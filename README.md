@@ -30,6 +30,16 @@
 - telegram-launch.js: فتح تطبيق تليكرام والخيارات البديلة.
 - cover.jpeg و tablet.jpeg و emy.jpeg: صور الكتاب والدورة والشعار.
 - reviews/: جميع صور آراء الزبائن.
+- chart.html: حاسبة الخريطة الفلكية (عربي وإنكليزي).
+- chart/js/: كود الحاسبة: الحساب (astro.js)، العجلة (wheel.js)، الجداول (tables.js)، البحث عن المدن (cities.js)، فرق التوقيت (tz.js)، النصوص (i18n.js).
+- chart/vendor/swisseph-1.1.0/: مكتبة Swiss Ephemeris (رخصة AGPL).
+- chart/data/cities/: بيانات مدن العالم من GeoNames، مقسمة لملفات صغيرة.
+- tools/: سكربتات تبني بيانات المدن ورموز الكواكب من جديد.
+- _headers: إعدادات التخزين المؤقت على Netlify.
+
+## الرخصة
+كود الموقع كامل منشور برخصة GNU AGPL 3.0 (ملف LICENSE)، لأنه يستخدم مكتبة Swiss Ephemeris من Astrodienst بنفس الرخصة.
+بيانات المدن من GeoNames برخصة CC BY 4.0، ورموز الكواكب مأخوذة من خط Noto Sans Symbols برخصة SIL OFL 1.1.
 
 ## ملاحظات
 - الموقع HTML/CSS/JavaScript عادي بدون خادم أو قاعدة بيانات خاصة به.

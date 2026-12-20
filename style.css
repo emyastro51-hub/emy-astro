@@ -424,3 +424,5 @@ header .course-link{text-wrap:balance}
 #telegram-options textarea{width:100%;min-height:110px;margin-top:10px;padding:10px;border:1px solid #bacbe2;border-radius:8px;font:inherit;resize:vertical}
 #telegram-options #telegram-copy-status:empty{display:none}
 html:has(#telegram-options[open]){overflow:hidden}
+.links a,header .book{white-space:nowrap}
+@media(min-width:801px){.links{flex-wrap:wrap;justify-content:center;row-gap:0;column-gap:clamp(14px,2.2vw,30px)}}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خريطتك الفلكية المجانية | المحللة ايـمـي</title>
+<meta name="description" content="احسب خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.">
+<meta name="theme-color" content="#0b1933">
+<meta property="og:title" content="خريطتك الفلكية المجانية | المحللة ايـمـي">
+<meta property="og:description" content="احسب خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.">
+<meta property="og:image" content="emy.jpeg">
+<link rel="icon" type="image/jpeg" href="emy.jpeg"><link rel="apple-touch-icon" href="emy.jpeg">
+<link rel="stylesheet" href="style.css?v=33">
+<link rel="stylesheet" href="chart/css/chart.css?v=1">
+<link rel="modulepreload" href="chart/js/app.js?v=1">
+</head><body class="chart-page">
+<header class="wrap">
+<a class="brand" href="./"><img width="50" height="50" src="emy.jpeg" alt=""><span data-ar="المحللة ايـمـي" data-en="Emy Astro">المحللة ايـمـي</span></a>
+<div class="links" role="navigation" aria-label="صفحات الموقع"><a href="./" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="chart.html" aria-current="page" data-ar="احسب خريطتك" data-en="Birth chart">احسب خريطتك</a><a href="course.html" class="course-link" data-ar="دورة تعليم الخرائط الفلكية" data-en="Astrology course">دورة تعليم الخرائط الفلكية</a><a href="charts.html" data-ar="فوائد الخرائط" data-en="Chart readings">فوائد الخرائط</a><a href="booking.html" data-ar="دليل الحجز" data-en="Booking">دليل الحجز</a></div>
+<a class="book" target="_blank" rel="noopener noreferrer" href="https://t.me/iplan4"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 11Q0 12 3 13L8 14L18 7L10 15L17 20Q20 22 20 19L23 4Q23 2 21 3Z"/></svg><span data-ar="الحجز عبر تلغرام" data-en="Book on Telegram">الحجز عبر تلغرام</span></a>
+</header>
+
+<main class="wrap chart-main">
+<div class="chart-top">
+<h1 data-t="title">خريطتك الفلكية</h1>
+<button type="button" id="lang" class="lang" lang="en">English</button>
+</div>
+<p class="intro" data-t="intro">احسب خريطتك الميلادية بدقة عالية، بنفس طريقة المواقع العالمية.</p>
+
+<form id="form" class="chart-form" novalidate autocomplete="off">
+<label class="field"><span data-t="name">الاسم</span>
+<input id="name" type="text" maxlength="60" data-ph="namePh" placeholder="اختياري" enterkeyhint="next"></label>
+
+<fieldset class="field"><legend data-t="date">تاريخ الولادة</legend>
+<div class="row3"><select id="day" required aria-label="اليوم"></select><select id="month" required aria-label="الشهر"></select><select id="year" required aria-label="السنة"></select></div>
+</fieldset>
+
+<fieldset class="field time-row"><legend data-t="time">ساعة الولادة</legend>
+<div class="row2"><select id="hour" required aria-label="الساعة"></select><select id="minute" required aria-label="الدقيقة"></select></div>
+<label class="check"><input id="unknown" type="checkbox"> <span data-t="unknownTime">ما أعرف ساعة الولادة</span></label>
+</fieldset>
+
+<div class="field city-field">
+<label for="city" data-t="place">مكان الولادة</label>
+<div class="combo">
+<input id="city" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest" data-ph="placePh" placeholder="اكتب اسم المدينة، مثلاً: بغداد" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+<ul id="suggest" role="listbox" hidden></ul>
+</div>
+<p id="city-err" class="err" hidden data-t="pickCity">اختر مدينة الولادة من القائمة</p>
+<div id="picked" class="picked" hidden><p id="picked-text"></p></div>
+<button type="button" id="manual-btn" class="linkish" data-t="manual">إدخال يدوي</button>
+<div id="manual" class="manual" hidden>
+<label><span data-t="lat">خط العرض</span><input id="m-lat" type="number" step="0.0001" min="-90" max="90" dir="ltr" placeholder="33.3406"></label>
+<label><span data-t="lon">خط الطول</span><input id="m-lon" type="number" step="0.0001" min="-180" max="180" dir="ltr" placeholder="44.4009"></label>
+<label><span data-t="offset">فرق التوقيت عن غرينتش (ساعات)</span><input id="m-off" type="number" step="0.25" min="-14" max="14" dir="ltr" placeholder="3"></label>
+</div>
+</div>
+
+<div class="actions">
+<button id="draw" class="draw" type="submit"><span data-t="draw">ارسم الخريطة</span></button>
+<button type="button" id="saved-btn" class="ghost" data-t="myCharts">خرائطي المحفوظة</button>
+</div>
+<p id="loading" class="loading" hidden data-t="loading">جاري تجهيز الحسابات…</p>
+</form>
+
+<section id="result" class="result" hidden aria-live="polite">
+<div id="head" class="head"></div>
+<div id="infobar" class="infobar"></div>
+<div id="wheel" class="wheel-box"></div>
+<div class="tools">
+<label id="hsys-wrap" class="hsys"><span data-t="houseSystem">نظام البيوت</span><select id="hsys"></select></label>
+<div class="tool-btns">
+<button type="button" id="save" class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span data-t="save">حفظ</span></button>
+<button type="button" id="share" class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></svg><span data-t="share">مشاركة</span></button>
+<button type="button" id="download" class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg><span data-t="download">تنزيل صورة</span></button>
+<button type="button" id="again" class="tool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-t="newChart">خريطة جديدة</span></button>
+</div>
+</div>
+<p id="note" class="note" hidden></p>
+<div id="tables"></div>
+<a class="book cta" target="_blank" rel="noopener noreferrer" href="https://t.me/iplan4"><span data-t="book">تريد تحليل خريطتك بالتفصيل؟ احجز عبر تلغرام</span></a>
+</section>
+
+<p class="credits"><span data-t="credits">الحسابات بواسطة Swiss Ephemeris من Astrodienst (رخصة AGPL)، وبيانات المدن من GeoNames.</span>
+<a href="https://github.com/emyastro51-hub/emy-astro" target="_blank" rel="noopener" data-t="source">الكود المصدري للموقع</a></p>
+
+<dialog id="saved" class="saved">
+<div class="saved-head"><h2 data-t="myCharts">خرائطي المحفوظة</h2><button type="button" id="saved-close" class="x" aria-label="✕">✕</button></div>
+<ul id="saved-list"></ul>
+</dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</main>
+
+<footer><div class="wrap foot">
+<strong data-ar="المحللة ايـمـي" data-en="Emy Astro">المحللة ايـمـي</strong>
+<a href="./#prices" data-ar="الأسعار والباقات" data-en="Prices">الأسعار والباقات</a><a href="chart.html" data-ar="خريطتك الفلكية" data-en="Birth chart">خريطتك الفلكية</a><a href="course.html" class="course-link" data-ar="دورة تعليم الخرائط الفلكية" data-en="Astrology course">دورة تعليم الخرائط الفلكية</a><a href="booking.html" data-ar="الحجز والدفع" data-en="Booking">الحجز والدفع</a>
+<a dir="rtl" target="_blank" rel="noopener noreferrer" href="https://t.me/iplan4">تليكرام <bdi dir="ltr">@iplan4</bdi></a>
+<a dir="rtl" target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@7.7ue">تيك توك <bdi dir="ltr">@7.7ue</bdi></a>
+</div><p data-ar="جميع الحقوق محفوظة للمحللة ايـمـي" data-en="© Emy Astro">جميع الحقوق محفوظة للمحللة ايـمـي</p></footer>
+<script type="module" src="chart/js/app.js?v=1"></script>
+</body>
+</html>

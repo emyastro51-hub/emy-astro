@@ -1,0 +1,8 @@
+# Netlify response headers.
+# The calculation engine sits in a versioned folder, so browsers may keep it for a year.
+/chart/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# City search data: one day, so a rebuilt index reaches visitors quickly.
+/chart/data/*
+  Cache-Control: public, max-age=86400

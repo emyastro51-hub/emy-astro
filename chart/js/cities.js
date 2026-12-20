@@ -1,0 +1,120 @@
+// City search over the static GeoNames shards built by tools/build-cities.py.
+// Only the shard for what the visitor has typed is downloaded.
+
+const BASE = new URL('../data/cities/', import.meta.url);
+const MIN_PREFIX = 2;
+
+let metaPromise = null;
+const shardCache = new Map();
+
+export function loadMeta() {
+  if (!metaPromise) {
+    metaPromise = fetch(new URL('meta.json', BASE)).then((r) => {
+      if (!r.ok) throw new Error('cities meta ' + r.status);
+      return r.json();
+    }).then((m) => {
+      m.prefixMap = new Map(m.prefixes.map(([p, split]) => [p, split]));
+      return m;
+    });
+    metaPromise.catch(() => { metaPromise = null; });
+  }
+  return metaPromise;
+}
+
+const fileName = (p) => [...p].map((c) => c.codePointAt(0).toString(16)).join('-');
+
+function loadShard(prefix) {
+  let p = shardCache.get(prefix);
+  if (!p) {
+    p = fetch(new URL(`s/${fileName(prefix)}.json`, BASE)).then((r) => (r.ok ? r.json() : []));
+    p.catch(() => shardCache.delete(prefix));
+    shardCache.set(prefix, p);
+  }
+  return p;
+}
+
+// Same rules as norm() in tools/build-cities.py. Keep the two in step.
+const AR_MARKS = /[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]/g;
+const AR_MAP = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ى': 'ي', 'ؤ': 'و', 'ئ': 'ي', 'ک': 'ك', 'ی': 'ي' };
+const LAT_MAP = { 'ß': 'ss', 'æ': 'ae', 'œ': 'oe', 'ø': 'o', 'ł': 'l', 'đ': 'd', 'ı': 'i', 'þ': 'th', 'ð': 'd' };
+
+export function normalize(s) {
+  s = s.toLowerCase().replace(/[ßæœøłđıþð]/g, (c) => LAT_MAP[c]);
+  s = s.normalize('NFD').replace(/\p{Mn}/gu, (m) => (m >= '\u0600' && m <= '\u06ff' ? m : ''));
+  s = s.replace(AR_MARKS, '').replace(/[أإآٱةىؤئکی]/g, (c) => AR_MAP[c]);
+  s = s.replace(/[’'`ʻʼ‘.,()]/g, '').replace(/[-_/]+/g, ' ');
+  return s.replace(/\s+/g, ' ').trim();
+}
+
+// Shards to read for query q (already normalized).
+function shardsFor(q, prefixMap) {
+  let p = q.slice(0, MIN_PREFIX);
+  if (!prefixMap.has(p)) return [];
+  while (prefixMap.get(p) === 1) { // split prefix: go one character deeper
+    if (q.length === p.length) {
+      const exact = p + '\u0000';
+      return prefixMap.has(exact) ? [p, exact] : [p];
+    }
+    const next = q.slice(0, p.length + 1);
+    if (!prefixMap.has(next)) {
+      const exact = p + '\u0000';
+      return prefixMap.has(exact) && q === p ? [exact] : [];
+    }
+    p = next;
+  }
+  return [p];
+}
+
+// Leading Arabic article, as in the build script ("Al Kut" is also stored as "kut").
+const ARTICLE = /^(?:al|el|ad|ar|as|at|az|an|ash|ath|adh|ud|ul) +|^ال/;
+
+// -> [{ name, nameAr, region, regionAr, cc, lat, lon, tz, pop }]
+export async function searchCities(text, limit = 12) {
+  const q = normalize(text);
+  if (q.length < MIN_PREFIX) return [];
+  const meta = await loadMeta();
+  const queries = [q];
+  const bare = q.replace(ARTICLE, '');
+  if (bare !== q && bare.length >= MIN_PREFIX) queries.push(bare);
+  const seen = new Set();
+  const hits = [];
+  for (const query of queries) {
+    const files = shardsFor(query, meta.prefixMap);
+    const rows = (await Promise.all(files.map(loadShard))).flat();
+    for (const r of rows) {
+      if (!r[0].startsWith(query)) continue;
+      const id = r[1] + '|' + r[4] + '|' + r[5];
+      if (seen.has(id)) continue;
+      seen.add(id);
+      // big cities first; a whole-name match counts like a city ~30 times bigger
+      hits.push({ r, score: Math.log10(r[7] + 10) + (r[0] === query ? 1.5 : 0) });
+    }
+  }
+  hits.sort((x, y) => y.score - x.score);
+  return hits.slice(0, limit).map(({ r }) => {
+    const [cc, region, regionAr] = meta.admins[r[3]];
+    return {
+      name: r[1], nameAr: r[2] || '', region, regionAr: regionAr || '', cc,
+      lat: r[4], lon: r[5], tz: meta.tz[r[6]], pop: r[7],
+    };
+  });
+}
+
+const displayNames = {};
+export function countryName(cc, lang) {
+  try {
+    displayNames[lang] ||= new Intl.DisplayNames([lang === 'ar' ? 'ar' : 'en'], { type: 'region' });
+    return displayNames[lang].of(cc) || cc;
+  } catch {
+    return cc;
+  }
+}
+
+// "Baghdad (Baghdad), Iraq" / "بغداد (بغداد)، العراق"
+export function placeLabel(c, lang) {
+  const ar = lang === 'ar';
+  const name = (ar && c.nameAr) || c.name;
+  const region = (ar && c.regionAr) || c.region;
+  const country = countryName(c.cc, lang);
+  return `${name}${region ? ` (${region})` : ''}${ar ? '، ' : ', '}${country}`;
+}
