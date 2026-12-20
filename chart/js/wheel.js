@@ -6,29 +6,35 @@ import { GLYPHS } from './glyphs.js';
 import { SIGNS } from './i18n.js';
 import { norm360, split } from './astro.js';
 
-const R_OUT = 300;   // outer circle
-const R_COMB = 268;  // base of the degree ticks
-const R_SIGN = 212;  // inner edge of the sign band
-const R_ASP = 160;   // aspect circle
-const R_GLYPH = 350; // planets
-const R_LABEL = 424; // their degrees
+// Emy Astro's own wheel: zodiac band outside, planets inside, house numbers
+// around the aspect circle, navy lines with gold accents on white.
+const R_Z_OUT = 446;  // outer edge of the zodiac band
+const R_Z_IN = 390;   // inner edge of the zodiac band
+const R_GLYPH = 351;  // planets
+const R_DEG = 301;    // their degrees
+const R_MIN = 268;    // and minutes
+const R_H_OUT = 245;  // house number ring
+const R_ASP = 215;    // aspect circle
 
+const NAVY = '#0b1933';
+const GOLD = '#b8893b';
 export const COLORS = {
-  sun: '#ee8a2b', moon: '#e9bd3c', mercury: '#7c3aed', venus: '#e46cc4', mars: '#e53935',
-  jupiter: '#2fb5bf', saturn: '#d83131', uranus: '#8c1c1c', neptune: '#1e6c67', pluto: '#e03a3a',
-  minor: '#9da2ab', angle: '#111111',
+  sun: '#c9821a', moon: '#6f7f9e', mercury: '#2f7a86', venus: '#bf4f80', mars: '#b4233a',
+  jupiter: '#6a46a6', saturn: '#3c4a60', uranus: '#14899a', neptune: '#2a4ea6', pluto: '#7a2338',
+  minor: '#8c7650', angle: NAVY,
 };
-const ELEMENT = ['#e0322c', '#8a6a1c', '#2a7c7c', '#1f2bd2']; // fire, earth, air, water
+const ELEMENT = ['#b23a2e', '#6c6a24', '#2b6e88', '#30449a']; // fire, earth, air, water
+const TINT = ['#fbf1ee', '#f5f3e6', '#edf4f7', '#eff1fa'];
 
 const ASPECT_STYLE = {
-  opposition: 'stroke:#e0322c;stroke-width:1.7',
-  square: 'stroke:#e0322c;stroke-width:1.7',
-  trine: 'stroke:#2537d4;stroke-width:1.7',
-  sextile: 'stroke:#3a9fe0;stroke-width:1.7',
-  quincunx: 'stroke:#2e9a3a;stroke-width:1.5',
-  semisextile: 'stroke:#a33bb3;stroke-width:1.3;stroke-dasharray:7 5',
-  semisquare: 'stroke:#a33bb3;stroke-width:1.3;stroke-dasharray:7 5',
-  sesquiquadrate: 'stroke:#a33bb3;stroke-width:1.3;stroke-dasharray:7 5',
+  opposition: 'stroke:#b4233a;stroke-width:1.8',
+  square: 'stroke:#b4233a;stroke-width:1.8',
+  trine: 'stroke:#2a4ea6;stroke-width:1.8',
+  sextile: 'stroke:#5b8ed8;stroke-width:1.6',
+  quincunx: 'stroke:#3d8a5a;stroke-width:1.5',
+  semisextile: 'stroke:#b8893b;stroke-width:1.4;stroke-dasharray:6 5',
+  semisquare: 'stroke:#b8893b;stroke-width:1.4;stroke-dasharray:6 5',
+  sesquiquadrate: 'stroke:#b8893b;stroke-width:1.4;stroke-dasharray:6 5',
 };
 const WHEEL_ASPECTS = new Set(['sun', 'moon', 'mercury', 'venus', 'mars', 'jupiter', 'saturn',
   'uranus', 'neptune', 'pluto', 'asc', 'mc']);
@@ -82,14 +88,9 @@ function customGlyph(id, x, y, size, color) {
     return `<text x="${f1(x)}" y="${f1(y + size * 0.36)}" font-size="${f1(size * 1.02)}" fill="${color}" ` +
       'text-anchor="middle" font-family="Georgia,\'Times New Roman\',serif" textLength="' + f1(size * 1.05) + '" lengthAdjust="spacingAndGlyphs">EP</text>';
   }
-  if (id === 'asc') {
-    return `<text x="${f1(x)}" y="${f1(y + size * 0.36)}" font-size="${f1(size * 1.05)}" fill="${color}" ` +
-      'text-anchor="middle" font-family="Georgia,\'Times New Roman\',serif" textLength="' + f1(size * 1.1) + '" lengthAdjust="spacingAndGlyphs">AC</text>';
-  }
-  if (id === 'mc') {
-    return `<g transform="${tr}"><circle r="${f1(size * 0.62)}" fill="#fff" stroke="${color}" stroke-width="3"/>` +
-      `<text y="${f1(size * 0.3)}" font-size="${f1(size * 0.8)}" fill="${color}" text-anchor="middle" ` +
-      `font-family="Georgia,'Times New Roman',serif" textLength="${f1(size * 0.95)}" lengthAdjust="spacingAndGlyphs">MC</text></g>`;
+  if (id === 'asc' || id === 'mc') {
+    return `<text x="${f1(x)}" y="${f1(y + size * 0.33)}" font-size="${f1(size * 0.86)}" fill="${color}" font-weight="700" ` +
+      `text-anchor="middle" font-family="Georgia,'Times New Roman',serif" letter-spacing="1">${id === 'asc' ? 'AC' : 'MC'}</text>`;
   }
   return '';
 }
@@ -101,8 +102,8 @@ function drawGlyph(p, x, y, size) {
 
 export const SIGN_COLORS = ELEMENT;
 export const ASPECT_COLORS = {
-  conjunction: '#2e9a3a', opposition: '#e0322c', square: '#e0322c', trine: '#2537d4',
-  sextile: '#3a9fe0', quincunx: '#2e9a3a', semisextile: '#a33bb3', semisquare: '#a33bb3', sesquiquadrate: '#a33bb3',
+  conjunction: GOLD, opposition: '#b4233a', square: '#b4233a', trine: '#2a4ea6',
+  sextile: '#5b8ed8', quincunx: '#3d8a5a', semisextile: GOLD, semisquare: GOLD, sesquiquadrate: GOLD,
 };
 export const pointColor = (id, kind) => COLORS[id] || COLORS[kind] || COLORS.minor;
 
@@ -144,67 +145,72 @@ export function renderWheel(chart, { selected = null } = {}) {
   const asc = chart.timeKnown ? chart.byId.asc.lon : 0;
   const ang = makeAngle(asc);
   const out = [];
+  const font = 'font-family="Arial,Helvetica,sans-serif"';
 
   out.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-462 -462 924 924" class="wheel" role="img" direction="ltr">');
   out.push('<rect x="-462" y="-462" width="924" height="924" fill="#fff"/>');
-  out.push('<defs><marker id="arrowOut" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">' +
-    '<path d="M0,0L10,5L0,10" fill="none" stroke="#111" stroke-width="1.4"/></marker></defs>');
 
-  // circles
-  out.push(`<g fill="none" stroke="#1d1d1d"><circle r="${R_OUT}" stroke-width="1.6"/><circle r="${R_COMB}" stroke-width="1.1"/>` +
-    `<circle r="${R_SIGN}" stroke-width="1.4"/><circle r="${R_ASP}" stroke-width="1.2"/></g>`);
+  // zodiac band: a soft element tint behind each sign
+  for (let sg = 0; sg < 12; sg++) {
+    const a = ang(sg * 30);
+    const b = ang(sg * 30 + 30);
+    out.push(`<path d="M${pt(R_Z_IN, a)}L${pt(R_Z_OUT, a)}A${R_Z_OUT},${R_Z_OUT} 0 0 0 ${pt(R_Z_OUT, b)}` +
+      `L${pt(R_Z_IN, b)}A${R_Z_IN},${R_Z_IN} 0 0 1 ${pt(R_Z_IN, a)}Z" fill="${TINT[sg % 4]}"/>`);
+  }
+  let seps = '';
+  for (let sg = 0; sg < 12; sg++) {
+    seps += `M${pt(R_Z_IN, ang(sg * 30))}L${pt(R_Z_OUT, ang(sg * 30))}`;
+    const [x, y] = xy((R_Z_IN + R_Z_OUT) / 2 + 2, ang(sg * 30 + 15));
+    out.push(glyphUse(SIGNS[sg], x, y, 37, ELEMENT[sg % 4]));
+  }
+  out.push(`<path d="${seps}" stroke="${GOLD}" stroke-width="1.2"/>`);
+  out.push(`<g fill="none" stroke="${NAVY}"><circle r="${R_Z_OUT}" stroke-width="2.2"/><circle r="${R_Z_OUT - 5}" stroke-width=".7"/>` +
+    `<circle r="${R_Z_IN}" stroke-width="1.4"/><circle r="${R_H_OUT}" stroke-width="1"/><circle r="${R_ASP}" stroke-width="1.4"/></g>`);
 
-  // degree comb (ticks every degree, longer every 5 and 10)
+  // degree ticks on the inner edge of the zodiac band, pointing in
   let comb = '';
   for (let d = 0; d < 360; d++) {
-    const len = d % 10 === 0 ? 12 : d % 5 === 0 ? 8.5 : 5;
-    const phi = ang(d);
-    comb += `M${pt(R_COMB, phi)}L${pt(R_COMB + len, phi)}`;
+    const len = d % 10 === 0 ? 11 : d % 5 === 0 ? 7.5 : 4;
+    comb += `M${pt(R_Z_IN, ang(d))}L${pt(R_Z_IN - len, ang(d))}`;
   }
-  out.push(`<path d="${comb}" stroke="#1d1d1d" stroke-width="1"/>`);
+  out.push(`<path d="${comb}" stroke="${NAVY}" stroke-width=".9" opacity=".75"/>`);
 
-  // signs
-  let seps = '';
-  for (let s = 0; s < 12; s++) {
-    seps += `M${pt(R_SIGN, ang(s * 30))}L${pt(R_COMB, ang(s * 30))}`;
-    const [x, y] = xy((R_SIGN + R_COMB) / 2, ang(s * 30 + 15));
-    out.push(glyphUse(SIGNS[s], x, y, 38, ELEMENT[s % 4]));
-  }
-  out.push(`<path d="${seps}" stroke="#1d1d1d" stroke-width="1.1"/>`);
-
-  // houses
+  // houses: fine cusp lines, house numbers around the aspect circle, bold axes
   if (chart.cusps) {
-    let marks = '';
+    let lines = '';
+    let axes = '';
     for (let h = 1; h <= 12; h++) {
       const phi = ang(chart.cusps[h]);
-      const angle = h % 3 === 1;
-      out.push(`<line x1="${xy(R_SIGN, phi)[0].toFixed(1)}" y1="${xy(R_SIGN, phi)[1].toFixed(1)}" x2="${xy(R_OUT, phi)[0].toFixed(1)}" y2="${xy(R_OUT, phi)[1].toFixed(1)}" stroke="#1d1d1d" stroke-width="${angle ? 1.8 : 1.2}"/>`);
-      // arrowhead on the outer circle pointing in; big and solid for the four angles
-      const w = angle ? 4.2 : 1.9; // half-width in degrees
-      const tip = angle ? R_OUT - 16 : R_OUT - 11;
-      const base = angle ? R_OUT + 10 : R_OUT + 1;
-      marks += `<path d="M${pt(base, phi - w)}L${pt(tip, phi)}L${pt(base, phi + w)}Z" fill="#111"/>`;
-      // house number just after the cusp, inside the outer band
+      // the planet ring stays clear: cusps show inside the house ring and as a notch on the band
+      if (h % 3 === 1) axes += `M${pt(R_ASP, phi)}L${pt(R_H_OUT, phi)}M${pt(R_Z_IN - 16, phi)}L${pt(R_Z_OUT + 5, phi)}`;
+      else lines += `M${pt(R_ASP, phi)}L${pt(R_H_OUT, phi)}M${pt(R_Z_IN - 12, phi)}L${pt(R_Z_IN, phi)}`;
       const span = norm360(chart.cusps[h === 12 ? 1 : h + 1] - chart.cusps[h]);
-      const [nx, ny] = xy((R_OUT + R_COMB) / 2 + 1, phi + Math.min(5, span / 2));
-      out.push(`<text x="${f1(nx)}" y="${f1(ny + 6.5)}" font-size="18" font-weight="700" text-anchor="middle" fill="#1d1d1d" font-family="Arial,Helvetica,sans-serif">${h}</text>`);
+      const [nx, ny] = xy((R_ASP + R_H_OUT) / 2, phi + span / 2);
+      out.push(`<text x="${f1(nx)}" y="${f1(ny + 6)}" font-size="16" text-anchor="middle" fill="${GOLD}" font-weight="700" ${font}>${h}</text>`);
     }
-    out.push(marks);
+    out.push(`<path d="${lines}" stroke="#aeb7c8" stroke-width="1"/>`);
+    out.push(`<path d="${axes}" stroke="${NAVY}" stroke-width="2.4" stroke-linecap="round"/>`);
+    // small gold diamonds where the axes meet the outer ring
+    for (const h of [1, 4, 7, 10]) {
+      const phi = ang(chart.cusps[h]);
+      const [cx, cy] = xy(R_Z_OUT + 6, phi);
+      out.push(`<rect x="${f1(cx - 4.5)}" y="${f1(cy - 4.5)}" width="9" height="9" fill="${GOLD}" transform="rotate(45 ${f1(cx)} ${f1(cy)})"/>`);
+    }
   }
 
   // aspect lines
   const shown = chart.aspects.filter((a) => WHEEL_ASPECTS.has(a.a) && WHEEL_ASPECTS.has(a.b));
   const byId = chart.byId;
-  out.push('<g class="aspects" fill="none">');
+  out.push('<g class="aspects" fill="none" stroke-linecap="round">');
   for (const a of shown) {
     const pa = ang(byId[a.a].lon);
     const pb = ang(byId[a.b].lon);
     const on = !selected || a.a === selected || a.b === selected;
-    const op = on ? 1 : 0.12;
+    const op = on ? 0.95 : 0.1;
     if (a.type === 'conjunction') {
       const mid = pa + ((norm360(pb - pa + 180) - 180) / 2);
-      const [cx, cy] = xy(R_ASP - 9, mid);
-      out.push(`<circle cx="${f1(cx)}" cy="${f1(cy)}" r="6" stroke="#2e9a3a" stroke-width="1.6" opacity="${op}" data-a="${a.a}" data-b="${a.b}"/>`);
+      const [cx, cy] = xy(R_ASP - 12, mid);
+      out.push(`<circle cx="${f1(cx)}" cy="${f1(cy)}" r="5.5" stroke="${GOLD}" stroke-width="1.8" opacity="${op}"/>`);
       continue;
     }
     const [x1, y1] = xy(R_ASP, pa);
@@ -212,51 +218,40 @@ export function renderWheel(chart, { selected = null } = {}) {
     out.push(`<line x1="${f1(x1)}" y1="${f1(y1)}" x2="${f1(x2)}" y2="${f1(y2)}" style="${ASPECT_STYLE[a.type]}" opacity="${op}"/>`);
   }
   out.push('</g>');
+  out.push(`<circle r="4" fill="${GOLD}"/>`);
 
-  // planets, points and angles around the outside
-  const items = chart.points.map((p) => {
-    const minor = p.kind === 'minor';
-    return {
-      p, phi: ang(p.lon),
-      size: p.kind === 'angle' ? 50 : minor ? 45 : 57,
-      sep: p.kind === 'angle' ? 1.15 : minor ? 0.9 : 1,
-      weight: p.kind === 'angle' ? 6 : 1,
-    };
-  });
-  spread(items, 10.4);
+  // planets, points and angles inside the zodiac band
+  const items = chart.points.map((p) => ({
+    p, phi: ang(p.lon),
+    size: p.kind === 'angle' ? 44 : p.kind === 'minor' ? 36 : 44,
+    sep: p.kind === 'angle' ? 1.45 : p.kind === 'minor' ? 0.85 : 1,
+    weight: p.kind === 'angle' ? 6 : 1,
+  }));
+  spread(items, 8.9);
 
   out.push('<g class="points">');
   for (const it of items) {
     const { p } = it;
     const color = colorOf(p);
-    // the AC label sits a little further out to leave room for its arrow
-    const [gx, gy] = xy(p.id === 'asc' ? R_GLYPH + 14 : R_GLYPH, it.d);
-    const [lx, ly] = xy(R_LABEL, it.d);
+    const [gx, gy] = xy(R_GLYPH, it.d);
     const sel = selected === p.id;
     out.push(`<g class="pt${sel ? ' sel' : ''}" data-id="${p.id}" tabindex="0" role="button">`);
-    if (sel) out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="33" fill="${color}" opacity=".13"/>`);
-    // leader line from the glyph to the exact degree on the ring
-    const lineColor = p.kind === 'angle' ? '#111' : color;
-    if (p.id === 'asc') {
-      // arrow from the Ascendant on the ring out to the "AC" label
-      out.push(`<polyline points="${pt(R_OUT + 12, it.phi)} ${pt(R_GLYPH - 16, it.d)}" fill="none" stroke="#111" stroke-width="1.6" marker-end="url(#arrowOut)"/>`);
-    } else {
-      const start = p.kind === 'angle' ? R_GLYPH - 32 : R_GLYPH - it.size * 0.6;
-      out.push(`<polyline points="${pt(start, it.d)} ${pt(R_OUT + 18, it.phi)} ${pt(R_OUT, it.phi)}" fill="none" stroke="${lineColor}" stroke-width="${p.kind === 'angle' ? 1.6 : 1.3}"/>`);
+    if (sel) out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="29" fill="${GOLD}" opacity=".16"/>`);
+    // exact degree: a short mark on the band, joined to the glyph when it had to move
+    out.push(`<path d="M${pt(R_Z_IN, it.phi)}L${pt(R_Z_IN - 13, it.phi)}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`);
+    if (Math.abs(it.d - it.phi) > 0.6) {
+      out.push(`<path d="M${pt(R_Z_IN - 13, it.phi)}L${pt(R_GLYPH + it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1" opacity=".6"/>`);
     }
     out.push(drawGlyph(p, gx, gy, it.size));
-    if (p.retro) {
-      out.push(`<text x="${f1(gx + it.size * 0.4)}" y="${f1(gy + it.size * 0.55)}" font-size="18" font-weight="700" fill="${color}" font-family="Arial,Helvetica,sans-serif">R</text>`);
-    }
-    // degrees with the minutes stacked small above them, as astrotheme does
     const { deg, min } = split(p.lon);
-    const big = p.kind === 'minor' ? 25 : 28;
-    const tc = color === COLORS.minor ? '#6f7480' : color;
-    out.push(`<g fill="${tc}" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">` +
-      `<text x="${f1(lx)}" y="${f1(ly - 8)}" font-size="18">${String(min).padStart(2, '0')}′</text>` +
-      `<text x="${f1(lx)}" y="${f1(ly + 17)}" font-size="${big}" font-weight="700">${deg}°</text></g>`);
-    // generous invisible tap target for phones
-    out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="34" fill="transparent"/></g>`);
+    const [dx, dy] = xy(R_DEG, it.d);
+    const [mx, my] = xy(R_MIN, it.d);
+    const tc = p.kind === 'minor' ? '#6f6046' : color;
+    out.push(`<g fill="${tc}" ${font} text-anchor="middle">` +
+      `<text x="${f1(dx)}" y="${f1(dy + 8)}" font-size="${p.kind === 'minor' ? 20 : 22}" font-weight="700">${deg}°</text>` +
+      `<text x="${f1(mx)}" y="${f1(my + 6)}" font-size="16"><tspan opacity=".85">${String(min).padStart(2, '0')}′</tspan>` +
+      `${p.retro ? '<tspan font-weight="700" dx="2">R</tspan>' : ''}</text></g>`);
+    out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="30" fill="transparent"/></g>`);
   }
   out.push('</g></svg>');
   return out.join('');

@@ -1,11 +1,12 @@
 // Birth chart page: form, city search, chart, tables, save / share / download.
 
-import { t, nameOf, getLang, setLang } from './i18n.js';
+import { t, getLang } from './i18n.js';
 import { loadEngine, computeChart, HOUSE_SYSTEMS } from './astro.js';
 import { localToUtc, fixedToUtc, formatOffset } from './tz.js';
 import { searchCities, loadMeta, placeLabel } from './cities.js';
 import { renderWheel } from './wheel.js';
 import { renderTables, describe } from './tables.js';
+import { loadReadings, renderReport } from './readings.js';
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -15,6 +16,7 @@ const MONTHS = {
   en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
 };
 const STORE = 'emy-charts';
+const locale = () => (getLang() === 'ar' ? 'ar-IQ-u-nu-latn' : getLang());
 
 const state = {
   city: null,          // picked search result
@@ -53,15 +55,9 @@ function wallDate(y, mo, d, h, mi) {
 // ---------- language ----------
 
 function applyLang() {
-  const lang = getLang();
-  document.documentElement.lang = lang;
-  document.documentElement.dir = t('dir');
   document.title = t('titleTag');
   for (const el of document.querySelectorAll('[data-t]')) el.textContent = t(el.dataset.t);
   for (const el of document.querySelectorAll('[data-ph]')) el.placeholder = t(el.dataset.ph);
-  for (const el of document.querySelectorAll('[data-ar]')) el.textContent = lang === 'ar' ? el.dataset.ar : el.dataset.en;
-  $('#lang').textContent = t('other');
-  $('#lang').lang = lang === 'ar' ? 'en' : 'ar';
   fillSelects();
   showPlace();
   if (state.chart) showChart();
@@ -77,16 +73,17 @@ function fillSelects() {
   const v = [day, month, year, hour, minute].map(keep);
   const opt = (value, label) => `<option value="${value}">${esc(label)}</option>`;
   day.innerHTML = opt('', t('day')) + Array.from({ length: 31 }, (_, i) => opt(i + 1, i + 1)).join('');
-  month.innerHTML = opt('', t('month')) + MONTHS[lang].map((m, i) => opt(i + 1, `${i + 1} - ${m}`)).join('');
+  const loc = locale();
+  const names = lang === 'ar' ? MONTHS.ar
+    : Array.from({ length: 12 }, (_, i) => new Intl.DateTimeFormat(loc, { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2001, i, 15)));
+  month.innerHTML = opt('', t('month')) + names.map((m, i) => opt(i + 1, `${i + 1} - ${m}`)).join('');
   const now = new Date().getFullYear();
   let years = '';
   for (let y = now + 5; y >= 1800; y--) years += opt(y, y);
   year.innerHTML = opt('', t('year')) + years;
-  hour.innerHTML = opt('', t('hour')) + Array.from({ length: 24 }, (_, h) => {
-    const h12 = h % 12 || 12;
-    const ap = lang === 'ar' ? (h < 12 ? 'ص' : 'م') : (h < 12 ? 'AM' : 'PM');
-    return opt(h, `${String(h).padStart(2, '0')}  (${h12} ${ap})`);
-  }).join('');
+  const h12 = new Intl.DateTimeFormat(loc, { hour: 'numeric', hour12: true, timeZone: 'UTC' });
+  hour.innerHTML = opt('', t('hour')) + Array.from({ length: 24 }, (_, h) =>
+    opt(h, `${String(h).padStart(2, '0')}  (${h12.format(Date.UTC(2001, 0, 1, h))})`)).join('');
   minute.innerHTML = opt('', t('minute')) + Array.from({ length: 60 }, (_, m) => opt(m, String(m).padStart(2, '0'))).join('');
   [day, month, year, hour, minute].forEach((sel, i) => { sel.value = v[i]; });
 }
@@ -259,7 +256,7 @@ async function draw(p) {
 function headerHtml() {
   const p = state.input;
   const lang = getLang();
-  const loc = t('locale');
+  const loc = locale();
   const h = p.timeKnown ? p.h : 12;
   const mi = p.timeKnown ? p.mi : 0;
   const wall = wallDate(p.y, p.mo, p.d, h, mi);
@@ -279,7 +276,10 @@ function showInfo() {
   const bar = $('#infobar');
   if (state.selected) {
     bar.className = 'infobar on';
-    bar.innerHTML = describe(state.chart, state.selected);
+    const target = state.selected === 'asc' ? 'read-asc' : `read-${state.selected}`;
+    const hasReading = !['mc', 'vertex', 'eastpoint'].includes(state.selected);
+    bar.innerHTML = describe(state.chart, state.selected) +
+      (hasReading ? `<a class="read-link" href="#${target}">${t('readMore')}</a>` : '');
   } else {
     bar.className = 'infobar';
     bar.textContent = t('selectHint');
@@ -298,6 +298,22 @@ function showChart() {
   $('#note').textContent = notes.join(' ');
   $('#hsys-wrap').hidden = !chart.timeKnown;
   $('#tables').innerHTML = renderTables(chart);
+  const report = $('#report');
+  report.innerHTML = `<p class="loading">${t('rLoading')}</p>`;
+  loadReadings().then((book) => {
+    if (state.chart === chart) report.innerHTML = renderReport(chart, book);
+  });
+}
+
+// open the section that holds a reading, then scroll to it
+function goToReading(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const sec = el.closest('details');
+  if (sec) sec.open = true;
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  el.classList.add('flash');
+  setTimeout(() => el.classList.remove('flash'), 1600);
 }
 
 function selectPoint(id) {
@@ -448,7 +464,7 @@ async function downloadImage() {
     .replace('<svg ', `<svg x="${(W - size) / 2}" y="${y + 4}" width="${size}" height="${size}" `);
   const brand = rtl ? 'المحللة ايـمـي' : 'Emy Astro';
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">` +
-    `<rect width="${W}" height="${H}" fill="#fff"/><rect x="34" y="28" width="${W - 68}" height="${y - 34}" rx="18" fill="#edf4fc"/>` +
+    `<rect width="${W}" height="${H}" fill="#fff"/><rect x="34" y="28" width="${W - 68}" height="${y - 34}" rx="18" fill="#faf6ec" stroke="#e2cf9f"/>` +
     text + wheel +
     `<text x="${W / 2}" y="${H - 34}" font-size="30" fill="#35528c" text-anchor="middle" font-family="Tahoma,Arial,sans-serif" font-weight="700">${brand}</text></svg>`;
   const img = new Image();
@@ -479,12 +495,6 @@ function init() {
   const hs = $('#hsys');
   hs.innerHTML = HOUSE_SYSTEMS.map(([k, n]) => `<option value="${k}">${n}</option>`).join('');
   applyLang();
-
-  $('#lang').addEventListener('click', () => {
-    setLang(getLang() === 'ar' ? 'en' : 'ar');
-    if (state.city) $('#city').value = placeLabel(state.city, getLang());
-    applyLang();
-  });
 
   ['#day', '#month', '#year', '#hour', '#minute'].forEach((s) => $(s).addEventListener('change', showPlace));
   $('#unknown').addEventListener('change', toggleTime);
@@ -534,6 +544,10 @@ function init() {
     draw(p);
   });
 
+  $('#infobar').addEventListener('click', (e) => {
+    const a = e.target.closest('a.read-link');
+    if (a) { e.preventDefault(); goToReading(a.getAttribute('href').slice(1)); }
+  });
   $('#wheel').addEventListener('click', (e) => {
     const g = e.target.closest('.pt');
     if (g) selectPoint(g.dataset.id);
@@ -574,7 +588,7 @@ function init() {
   if (fromUrl) loadParams(fromUrl);
 
   // start downloading the engine while the visitor fills the form
-  const warm = () => { loadEngine().catch(() => {}); loadMeta().catch(() => {}); };
+  const warm = () => { loadEngine().catch(() => {}); loadMeta().catch(() => {}); loadReadings(); };
   if ('requestIdleCallback' in window) requestIdleCallback(warm, { timeout: 1500 }); else setTimeout(warm, 400);
 }
 

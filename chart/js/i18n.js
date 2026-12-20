@@ -10,46 +10,52 @@ const AR_ORDINAL = ['', 'الأول', 'الثاني', 'الثالث', 'الرا�
 
 const T = {
   ar: {
-    dir: 'rtl', locale: 'ar-IQ-u-nu-latn', other: 'English',
-    title: 'خريطتك الفلكية', titleTag: 'خريطتك الفلكية المجانية | المحللة ايـمـي',
-    intro: 'احسب خريطتك الميلادية بدقة عالية، بنفس طريقة المواقع العالمية.',
+    dir: 'rtl', locale: 'ar-IQ-u-nu-latn',
+    title: 'خريطتك الفلكية', titleTag: 'احسب خريطتك الفلكية مجاناً | المحللة ايـمـي',
+    intro: 'احسب خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.',
     name: 'الاسم', namePh: 'اختياري',
-    date: 'تاريخ الولادة', day: 'اليوم', month: 'الشهر', year: 'السنة',
-    time: 'ساعة الولادة', hour: 'الساعة', minute: 'الدقيقة',
-    unknownTime: 'ما أعرف ساعة الولادة',
-    place: 'مكان الولادة', placePh: 'اكتب اسم المدينة، مثلاً: بغداد',
-    noCity: 'ما لقينا مدينة بهذا الاسم. جرّب تكتبها بطريقة ثانية أو بالإنكليزي.',
-    searching: 'جاري البحث…',
-    pickCity: 'اختر مدينة الولادة من القائمة',
+    date: 'تاريخ الميلاد', day: 'اليوم', month: 'الشهر', year: 'السنة',
+    time: 'وقت الميلاد', hour: 'الساعة', minute: 'الدقيقة',
+    unknownTime: 'لا أعرف وقت الميلاد',
+    place: 'مكان الميلاد', placePh: 'اكتب اسم المدينة، مثل: بغداد',
+    noCity: 'لم يُعثر على مدينة بهذا الاسم. جرّب كتابتها بطريقة أخرى أو باللغة الإنجليزية.',
+    searching: 'جارٍ البحث…',
+    pickCity: 'يُرجى اختيار مدينة الميلاد من القائمة.',
     tz: 'فرق التوقيت', tzAuto: 'تلقائي', edit: 'تعديل', manual: 'إدخال يدوي',
-    lat: 'خط العرض', lon: 'خط الطول', offset: 'فرق التوقيت عن غرينتش (ساعات)',
-    north: 'شمال', south: 'جنوب', east: 'شرق', west: 'غرب',
-    draw: 'ارسم الخريطة', loading: 'جاري تجهيز الحسابات…',
-    selectHint: 'اضغط على أي كوكب حتى تشوف موقعه',
+    lat: 'خط العرض', lon: 'خط الطول', offset: 'فرق التوقيت عن غرينتش (بالساعات)',
+    draw: 'ارسم الخريطة', loading: 'جارٍ تجهيز الحسابات…',
+    selectHint: 'اضغط على أي كوكب لعرض موقعه',
     houseSystem: 'نظام البيوت',
-    save: 'حفظ', saved: 'انحفظت الخريطة', share: 'مشاركة', linkCopied: 'انسخ الرابط',
+    save: 'حفظ', saved: 'تم حفظ الخريطة', share: 'مشاركة', linkCopied: 'تم نسخ الرابط',
     download: 'تنزيل صورة', newChart: 'خريطة جديدة', myCharts: 'خرائطي المحفوظة',
-    noSaved: 'ما عندك خرائط محفوظة بعد.', del: 'حذف', open: 'فتح',
+    noSaved: 'لا توجد خرائط محفوظة بعد.', del: 'حذف', open: 'فتح',
     tCusps: 'الأبراج على البيوت', tSigns: 'الكواكب في الأبراج',
     tHouses: 'الكواكب في البيوت', tAspects: 'الاتصالات',
     house: 'البيت', cusp: 'بداية البيت', sign: 'البرج', position: 'الموقع', planet: 'الكوكب',
     aspect: 'الاتصال', orb: 'الأورب', applying: 'تطبيقي', separating: 'انفصالي',
-    aspectList: 'عرض كل الاتصالات كقائمة',
-    retro: 'متراجع', noHouses: 'بدون ساعة الولادة ما نكدر نحسب الطالع والبيوت، والقمر ممكن يكون بفرق كم درجة.',
-    polar: 'نظام البيوت هذا ما يشتغل قرب القطبين، فاستخدمنا بورفيري.',
-    errEngine: 'صار خطأ بتحميل الحسابات. حدّث الصفحة وجرّب مرة ثانية.',
-    errDate: 'تأكد من التاريخ: لازم يكون بين سنة 1800 و2399.',
+    aspectList: 'عرض جميع الاتصالات في قائمة',
+    retro: 'متراجع', noHouses: 'من دون وقت الميلاد لا يمكن حساب الطالع والبيوت، وقد يختلف موقع القمر بضع درجات.',
+    polar: 'لا يعمل نظام البيوت هذا قرب القطبين، لذلك استُخدم نظام بورفيري.',
+    errEngine: 'تعذّر تحميل الحسابات. يُرجى تحديث الصفحة والمحاولة مرة أخرى.',
+    errDate: 'يُرجى التحقق من التاريخ: يجب أن يكون بين عامي 1800 و2399.',
     credits: 'الحسابات بواسطة Swiss Ephemeris من Astrodienst (رخصة AGPL)، وبيانات المدن من GeoNames.',
-    source: 'الكود المصدري للموقع',
-    book: 'تريد تحليل خريطتك بالتفصيل؟ احجز عبر تلغرام',
+    source: 'الشيفرة المصدرية للموقع',
     utc: 'GMT', ut: 'بتوقيت غرينتش',
+    report: 'تفسير خريطتك', rAsc: 'الطالع', rBodies: 'الكواكب والكويكبات',
+    rCusps: 'الأبراج على البيوت', rRulers: 'حكام البيوت', readMore: 'اقرأ التفسير',
+    rLoading: 'جارٍ تحميل التفسير…', rNoTime: 'لعرض تفسير الطالع والبيوت يُرجى إدخال وقت الميلاد.',
     houseName: (n) => `البيت ${AR_ORDINAL[n]}`,
     inHouse: (n) => `في البيت ${AR_ORDINAL[n]}`,
+    hAsc: (s) => `الطالع في برج ${s}`,
+    hSign: (p, s) => `${p} في برج ${s}`,
+    hHouse: (p, n) => `${p} في البيت ${AR_ORDINAL[n]}`,
+    hCusp: (s, n) => `برج ${s} على البيت ${AR_ORDINAL[n]}`,
+    hRuler: (n, p, m) => `حاكم البيت ${AR_ORDINAL[n]} (${p}) في البيت ${AR_ORDINAL[m]}`,
   },
   en: {
-    dir: 'ltr', locale: 'en-US', other: 'عربي',
+    dir: 'ltr', locale: 'en-US',
     title: 'Your Birth Chart', titleTag: 'Free Birth Chart Calculator | Emy Astro',
-    intro: 'Calculate your natal chart with high precision, the same way the big astrology sites do.',
+    intro: 'Calculate your natal chart with high precision and read the interpretation of your placements.',
     name: 'Name', namePh: 'Optional',
     date: 'Date of birth', day: 'Day', month: 'Month', year: 'Year',
     time: 'Time of birth', hour: 'Hour', minute: 'Minute',
@@ -78,10 +84,17 @@ const T = {
     errDate: 'Check the date: it must be between 1800 and 2399.',
     credits: 'Calculations by the Swiss Ephemeris from Astrodienst (AGPL licence); city data from GeoNames.',
     source: 'Source code of this site',
-    book: 'Want a detailed reading of your chart? Book on Telegram',
     utc: 'UTC', ut: 'UT',
+    report: 'Your chart reading', rAsc: 'Ascendant', rBodies: 'Planets and asteroids',
+    rCusps: 'Signs on the house cusps', rRulers: 'House rulers', readMore: 'Read the interpretation',
+    rLoading: 'Loading the reading…', rNoTime: 'Enter your birth time to read your Ascendant and houses.',
     houseName: (n) => `House ${ROMAN[n]}`,
     inHouse: (n) => `in House ${ROMAN[n]}`,
+    hAsc: (s) => `Ascendant in ${s}`,
+    hSign: (p, s) => `${p} in ${s}`,
+    hHouse: (p, n) => `${p} in House ${ROMAN[n]}`,
+    hCusp: (s, n) => `${s} on the cusp of House ${ROMAN[n]}`,
+    hRuler: (n, p, m) => `Ruler of House ${ROMAN[n]} (${p}) in House ${ROMAN[m]}`,
   },
 };
 
@@ -90,7 +103,7 @@ const NAMES = {
     sun: 'الشمس', moon: 'القمر', mercury: 'عطارد', venus: 'الزهرة', mars: 'المريخ',
     jupiter: 'المشتري', saturn: 'زحل', uranus: 'أورانوس', neptune: 'نبتون', pluto: 'بلوتو',
     chiron: 'كايرون', ceres: 'سيريس', pallas: 'بالاس', juno: 'جونو', vesta: 'فيستا',
-    lilith: 'ليليث', node: 'العقدة الشمالية', fortune: 'سهم السعادة', vertex: 'الفيرتكس',
+    lilith: 'ليليث', node: 'العقدة الشمالية', southnode: 'العقدة الجنوبية', fortune: 'سهم السعادة', vertex: 'الفيرتكس',
     eastpoint: 'نقطة الشرق', asc: 'الطالع', mc: 'وسط السماء',
     aries: 'الحمل', taurus: 'الثور', gemini: 'الجوزاء', cancer: 'السرطان', leo: 'الأسد',
     virgo: 'العذراء', libra: 'الميزان', scorpio: 'العقرب', sagittarius: 'القوس',
@@ -103,7 +116,7 @@ const NAMES = {
     sun: 'Sun', moon: 'Moon', mercury: 'Mercury', venus: 'Venus', mars: 'Mars',
     jupiter: 'Jupiter', saturn: 'Saturn', uranus: 'Uranus', neptune: 'Neptune', pluto: 'Pluto',
     chiron: 'Chiron', ceres: 'Ceres', pallas: 'Pallas', juno: 'Juno', vesta: 'Vesta',
-    lilith: 'Lilith', node: 'North Node', fortune: 'Part of Fortune', vertex: 'Vertex',
+    lilith: 'Lilith', node: 'North Node', southnode: 'South Node', fortune: 'Part of Fortune', vertex: 'Vertex',
     eastpoint: 'East Point', asc: 'Ascendant', mc: 'Midheaven',
     aries: 'Aries', taurus: 'Taurus', gemini: 'Gemini', cancer: 'Cancer', leo: 'Leo',
     virgo: 'Virgo', libra: 'Libra', scorpio: 'Scorpio', sagittarius: 'Sagittarius',
@@ -114,16 +127,11 @@ const NAMES = {
   },
 };
 
-let lang = 'ar';
-try {
-  const saved = localStorage.getItem('emy-chart-lang');
-  if (saved === 'ar' || saved === 'en') lang = saved;
-} catch { /* storage blocked: keep Arabic */ }
+// The page language decides: chart.html is Arabic, /en/chart.html English, and so on.
+// Interface words missing in a language fall back to English.
+export const SUPPORTED = Object.keys(T);
+let lang = (document.documentElement.lang || 'ar').slice(0, 2).toLowerCase();
 
 export const getLang = () => lang;
-export function setLang(l) {
-  lang = l;
-  try { localStorage.setItem('emy-chart-lang', l); } catch { /* ignore */ }
-}
-export const t = (key) => T[lang][key];
-export const nameOf = (key) => NAMES[lang][key] || key;
+export const t = (key) => (T[lang] && T[lang][key] !== undefined ? T[lang][key] : T.en[key]);
+export const nameOf = (key) => (NAMES[lang] && NAMES[lang][key]) || NAMES.en[key] || key;

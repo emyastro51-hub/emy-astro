@@ -103,7 +103,7 @@ export async function searchCities(text, limit = 12) {
 const displayNames = {};
 export function countryName(cc, lang) {
   try {
-    displayNames[lang] ||= new Intl.DisplayNames([lang === 'ar' ? 'ar' : 'en'], { type: 'region' });
+    displayNames[lang] ||= new Intl.DisplayNames([lang], { type: 'region' });
     return displayNames[lang].of(cc) || cc;
   } catch {
     return cc;
