@@ -1,0 +1,52 @@
+// Convert each service separately. Gift thresholds always use the USD menu values.
+const specialIQD = new Map([[5,5000],[10,15000],[15,20000],[25,40000]])
+function dinars(usd) { return specialIQD.get(usd) ?? Math.round(usd * 1700 / 5000) * 5000 }
+let currency='USD'
+function amount(usd) { return currency==='IQD'? dinars(usd) : usd }
+function formatted(value){return currency==='IQD'?value.toLocaleString('en-US')+' د.ع':'$'+value}
+function money(usd) {return formatted(amount(usd))}
+// Current IQD prices can differ from the general currency conversion.
+const bundleParts = {
+  "باقة بداية 2027":["الخريطة السنوية","تحليل سهم السعادة","تفعيل المشتري"],
+  "باقة الحب والعلاقات":["الخريطة التوافقية","تحليل الزواج والعلاقات","تحليل ليليث وجونو"],
+  "اكتشاف مستقبلك المهني":["الخريطة السنوية","تحليل العمل والثراء","تفعيل المشتري","كسر نحس زحل"],
+  "الباقة الذهبية 2027":["الخريطة الميلادية","الخريطة السنوية"],
+  "اكتشاف العلاقة":["الخريطة التوافقية","الخريطة المركبة"],
+  "قراءة ثلاثة أشهر":["الخريطة الشهرية","الخريطة الشهرية","الخريطة الشهرية"],
+  "اختياراتك الخاصة":["تحليل سهم السعادة","تفعيل المشتري","تفعيل الزهرة"],
+  "عرض الأصدقاء للخريطة الميلادية":["الخريطة الميلادية","الخريطة الميلادية"],
+  "الباقة العاطفية مع التوافق":["البكج العاطفي","التوافق والتذبذبات بين شخصين"],
+  "باقة بداية السنة الجديدة":["قراءة الاستبصار الشاملة","أربعة أسئلة بالتفصيل","رسالة حدسية سريعة"],
+  "باقة الأصدقاء للقراءات":["أربعة أسئلة بالتفصيل","أربعة أسئلة بالتفصيل"]
+}
+function servicePrice(item){
+  const [,usd,wasUSD,,iqd,wasIQD]=item.entry
+  const price=currency==='IQD'?(iqd??dinars(usd)):usd
+  const parts=bundleParts[item.entry[0]]
+  const prior=parts?parts.reduce((total,name)=>{
+    const [,partUSD,,,partIQD]=menu.get(name).entry
+    return total+(currency==='IQD'?(partIQD??dinars(partUSD)):partUSD)
+  },0):(currency==='IQD'?(wasIQD??dinars(wasUSD||0)):wasUSD)
+  return {price,previous:prior>price?prior:0,componentComparison:!!parts}
+}
+function giftFor(total,readingSubtotal){
+  if(offersEnded())return ''
+  if(total>=50)return 'تحليل فردي بقيمة '+money(10)+' مجاناً'
+  if(total>=30)return 'تحليل نقطتين فلكيتين مجاناً'
+  if(total>=15 || readingSubtotal>=10)return 'قراءة سؤال واحد مجاناً'
+  return ''
+}
+function orderSummary(names) {
+  let total=0,saving=0,usd=0,readings=0,giftUSD=0
+  const items=names.map(name=>{
+    const item=menu.get(name)
+    const {price,previous}=servicePrice(item)
+    total+=price
+    usd+=item.entry[1]
+    if(item.kind!=='كتاب')giftUSD+=item.entry[1]
+    if(item.kind==='حدس')readings+=item.entry[1]
+    if(previous)saving+=previous-price
+    return {name,price}
+  })
+  return {items,total,saving,gift:giftFor(giftUSD,readings),usd,readings}
+}
