@@ -74,7 +74,7 @@ const regularGroups=[
   ]]
 ]
 const bookGroup=["Astrology books","M12 5C8 2 4 3 2 4V20C6 19 9 19 12 22C15 19 18 19 22 20V4C20 3 16 2 12 5ZM12 5V22",[
-  ["Your Guide to Reading Astrology Charts",15,40,"Your complete guide to reading astrology charts yourself from scratch, in a simple and detailed style that gathers the most important astrological knowledge in one 145-page book (in Arabic)",25000,60000]
+  ["Your Guide to Reading Astrology Charts",15,40,"Your complete guide to reading astrology charts yourself from scratch, in a simple and detailed style that gathers the most important astrological knowledge in one 145-page book, available in Arabic and English",25000,60000]
 ]]
 const groups=[...seasonalGroups,...regularGroups,bookGroup]
 const menu = new Map(groups.flatMap(([group, , entries], i) => entries.map(entry =>

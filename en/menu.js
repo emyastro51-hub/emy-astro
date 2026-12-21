@@ -28,7 +28,7 @@ const sections=groups.map(([n,d,rows],groupIndex)=>{
     details.className='book-information'
     details.innerHTML=`
       <div class="book-facts">
-        <span>📚 145 pages, in Arabic</span>
+        <span>📚 145 pages, available in Arabic and English</span>
         <span>📩 An electronic PDF copy that is yours for life</span>
         <span>🎁 Free for students of the astrology chart course</span>
       </div>

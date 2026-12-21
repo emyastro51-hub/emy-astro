@@ -46,6 +46,8 @@ look similar to astrotheme's, not identical.
   planets and asteroids in signs and houses. No aspects, no special indications,
   no booking or course mentions in the chart section.
 - Files: chart/data/readings/<lang>.json (en falls back for missing languages).
+  These are Maryam's copyrighted book text: they are git-ignored and must never
+  be pushed to the public repo (decided 2026-12-21). They reach Netlify separately.
 
 ## Languages (agreed 2026-12-20)
 - Arabic pages in the repo root are the originals. Translations are generated:
@@ -56,5 +58,5 @@ look similar to astrotheme's, not identical.
   else English. The globe menu saves the visitor's choice.
 - Order: English first, then Spanish, French, German, Portuguese, Russian,
   Turkish, Persian, Hindi, Indonesian, Chinese, one at a time.
-- Translated sales pages say readings come in English or Arabic; the book and
-  the course are in Arabic.
+- Translated sales pages say: readings in English or Arabic, the book in Arabic
+  and English, the course in Arabic only (confirmed by Maryam 2026-12-21).
