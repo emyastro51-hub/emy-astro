@@ -1,5 +1,5 @@
 // The four tables under the wheel, in astrotheme's order:
-// signs on the house cusps, planets in signs, planets in houses, aspects.
+// signs on the house cusps, planets in signs, planets in houses, then the aspects as a written list.
 
 import { SIGNS, ROMAN, t, nameOf, getLang } from './i18n.js';
 import { split } from './astro.js';
@@ -31,28 +31,6 @@ function houseLabel(h) {
   return `${t('house')} ${ROMAN[h]}${extra}`;
 }
 
-function aspectGrid(chart) {
-  const pts = chart.points;
-  const map = new Map();
-  for (const a of chart.aspects) map.set(a.a + '|' + a.b, a).set(a.b + '|' + a.a, a);
-  let html = '<div class="grid-scroll" dir="ltr"><table class="aspect-grid"><tbody>';
-  for (let i = 1; i < pts.length; i++) {
-    html += `<tr><th scope="row" title="${esc(nameOf(pts[i].id))}">${icon(pts[i].id, pointColor(pts[i].id, pts[i].kind))}</th>`;
-    for (let j = 0; j < i; j++) {
-      const a = map.get(pts[i].id + '|' + pts[j].id);
-      if (!a) { html += '<td></td>'; continue; }
-      const label = `${nameOf(pts[i].id)} ${nameOf(a.type)} ${nameOf(pts[j].id)} · ${t('orb')} ${a.orb.toFixed(2)}°`;
-      html += `<td class="hit" title="${esc(label)}">${icon(a.type, ASPECT_COLORS[a.type])}` +
-        `<small>${Math.floor(a.orb)}°${String(Math.floor((a.orb % 1) * 60)).padStart(2, '0')}${getLang() === 'en' ? (a.applying ? 'a' : 's') : ''}</small></td>`;
-    }
-    html += '<td class="diag"></td></tr>';
-  }
-  html += '<tr><th></th>';
-  for (let j = 0; j < pts.length - 1; j++) html += `<th scope="col" title="${esc(nameOf(pts[j].id))}">${icon(pts[j].id, pointColor(pts[j].id, pts[j].kind))}</th>`;
-  html += '</tr></tbody></table></div>';
-  return html;
-}
-
 function aspectList(chart) {
   const order = (id) => chart.points.findIndex((p) => p.id === id);
   const rows = chart.aspects
@@ -63,10 +41,10 @@ function aspectList(chart) {
       const pb = chart.byId[a.b];
       const orb = `${Math.floor(a.orb)}°${String(Math.floor((a.orb % 1) * 60)).padStart(2, '0')}′`;
       return [pointCell(pa), `<span class="cell-asp">${icon(a.type, ASPECT_COLORS[a.type])}${esc(nameOf(a.type))}</span>`,
-        pointCell(pb), `<bdi dir="ltr" class="deg">${orb}</bdi>`, esc(a.applying ? t('applying') : t('separating'))];
+        pointCell(pb), `<bdi dir="ltr" class="deg">${orb}</bdi>`];
     });
-  return table('aspect-list', '', [t('planet'), t('aspect'), t('planet'), t('orb'), ''], rows)
-    .replace('<h2></h2>', '');
+  return table('aspects', t('tAspects'), [t('planet'), t('aspect'), t('planet'), t('orb')], rows)
+    .replace('<section class="tbl"', '<section class="tbl aspect-list"');
 }
 
 export function renderTables(chart) {
@@ -83,8 +61,7 @@ export function renderTables(chart) {
     html += table('houses', t('tHouses'), [t('planet'), t('house')],
       bodies.map((p) => [pointCell(p), houseLabel(p.house)]));
   }
-  html += `<section class="tbl" id="aspects"><h2>${esc(t('tAspects'))}</h2>${aspectGrid(chart)}` +
-    `<details class="asp-more"><summary>${esc(t('aspectList'))}</summary>${aspectList(chart)}</details></section>`;
+  html += aspectList(chart);
   return html;
 }
 

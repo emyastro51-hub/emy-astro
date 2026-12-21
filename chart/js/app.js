@@ -3,7 +3,7 @@
 import { t, getLang } from './i18n.js';
 import { loadEngine, computeChart, HOUSE_SYSTEMS } from './astro.js';
 import { localToUtc, fixedToUtc, formatOffset } from './tz.js';
-import { searchCities, loadMeta, placeLabel } from './cities.js';
+import { searchCities, loadMeta, placeLabel, visitorCity, NEW_YORK } from './cities.js';
 import { renderWheel } from './wheel.js';
 import { renderTables, describe } from './tables.js';
 import { loadReadings, renderReport } from './readings.js';
@@ -226,6 +226,18 @@ function paramsFromForm() {
   return p;
 }
 
+// the sky at this moment over a city: the chart the page opens on, like astrotheme
+function skyNow(city) {
+  const parts = {};
+  for (const x of new Intl.DateTimeFormat('en-US', {
+    timeZone: city.tz, year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', hourCycle: 'h23',
+  }).formatToParts(new Date())) parts[x.type] = Number(x.value);
+  return {
+    name: '', y: parts.year, mo: parts.month, d: parts.day, h: parts.hour % 24, mi: parts.minute, timeKnown: true,
+    hs: state.hsys, lat: city.lat, lon: city.lon, tz: city.tz, city, sky: true,
+  };
+}
+
 async function draw(p) {
   const btn = $('#draw');
   btn.disabled = true;
@@ -241,9 +253,11 @@ async function draw(p) {
     state.hsys = p.hs || 'P';
     $('#hsys').value = state.hsys;
     showChart();
-    writeUrl(p);
     $('#result').hidden = false;
-    $('#result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!p.sky) {
+      writeUrl(p);
+      $('#result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   } catch (err) {
     toast(err instanceof RangeError ? t('errDate') : t('errEngine'));
     console.error(err);
@@ -265,7 +279,8 @@ function headerHtml() {
   const timeTxt = p.timeKnown ? new Intl.DateTimeFormat(loc, timeFmt).format(wall) : '';
   const ut = new Intl.DateTimeFormat(loc, timeFmt).format(new Date(p.utcMs));
   const place = p.city ? placeLabel(p.city, lang) : t('manual');
-  return `${p.name ? `<p class="h-name">${esc(p.name)}</p>` : ''}` +
+  const title = p.sky ? t('skyNow') : p.name;
+  return `${title ? `<p class="h-name">${esc(title)}</p>` : ''}` +
     `<p class="h-date">${esc(dateTxt)}${timeTxt ? ` <bdi>${esc(timeTxt)}</bdi>` : ''}</p>` +
     `<p class="h-place">${esc(place)}</p>` +
     `<p class="h-coord"><bdi dir="ltr">${dms(p.lon, 'E', 'W')} ; ${dms(p.lat, 'N', 'S')} / ${t('utc')}${formatOffset(p.offset)}</bdi>` +
@@ -277,7 +292,7 @@ function showInfo() {
   if (state.selected) {
     bar.className = 'infobar on';
     const target = state.selected === 'asc' ? 'read-asc' : `read-${state.selected}`;
-    const hasReading = !['mc', 'vertex', 'eastpoint'].includes(state.selected);
+    const hasReading = !state.input?.sky && !['mc', 'vertex', 'eastpoint'].includes(state.selected);
     bar.innerHTML = describe(state.chart, state.selected) +
       (hasReading ? `<a class="read-link" href="#${target}">${t('readMore')}</a>` : '');
   } else {
@@ -299,6 +314,11 @@ function showChart() {
   $('#hsys-wrap').hidden = !chart.timeKnown;
   $('#tables').innerHTML = renderTables(chart);
   const report = $('#report');
+  if (state.input?.sky) {
+    // the sky chart is nobody's birth chart, so no reading: invite the visitor to enter theirs
+    report.innerHTML = `<p class="sky-note">${esc(t('skyHint'))}</p>`;
+    return;
+  }
   report.innerHTML = `<p class="loading">${t('rLoading')}</p>`;
   loadReadings().then((book) => {
     if (state.chart === chart) report.innerHTML = renderReport(chart, book);
@@ -585,7 +605,20 @@ function init() {
 
   // a shared link opens straight on the chart
   const fromUrl = fromQuery(new URLSearchParams(location.search));
-  if (fromUrl) loadParams(fromUrl);
+  if (fromUrl) {
+    loadParams(fromUrl);
+  } else {
+    // otherwise open on the sky right now over the visitor's city (New York when unknown),
+    // and put that city in the birth-place box as a starting point
+    visitorCity().catch(() => NEW_YORK).then((city) => {
+      if (!state.city && !state.manual && !$('#city').value) {
+        state.city = city;
+        $('#city').value = placeLabel(city, getLang());
+        showPlace();
+      }
+      if (!state.input) draw(skyNow(city));
+    });
+  }
 
   // start downloading the engine while the visitor fills the form
   const warm = () => { loadEngine().catch(() => {}); loadMeta().catch(() => {}); loadReadings(); };

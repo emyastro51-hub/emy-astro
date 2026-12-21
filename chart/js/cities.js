@@ -118,3 +118,33 @@ export function placeLabel(c, lang) {
   const country = countryName(c.cc, lang);
   return `${name}${region ? ` (${region})` : ''}${ar ? '، ' : ', '}${country}`;
 }
+
+// Old names some browsers still report for their time zone
+const TZ_ALIAS = {
+  'Asia/Calcutta': 'Asia/Kolkata', 'Asia/Saigon': 'Asia/Ho_Chi_Minh', 'Asia/Katmandu': 'Asia/Kathmandu',
+  'Asia/Rangoon': 'Asia/Yangon', 'Asia/Dacca': 'Asia/Dhaka', 'Europe/Kiev': 'Europe/Kyiv',
+  'America/Buenos_Aires': 'America/Argentina/Buenos_Aires', 'America/Indianapolis': 'America/Indiana/Indianapolis',
+  'Atlantic/Faeroe': 'Atlantic/Faroe', 'Asia/Ulan_Bator': 'Asia/Ulaanbaatar', 'Pacific/Truk': 'Pacific/Chuuk',
+  'US/Eastern': 'America/New_York', 'US/Central': 'America/Chicago', 'US/Mountain': 'America/Denver',
+  'US/Pacific': 'America/Los_Angeles', 'Asia/Istanbul': 'Europe/Istanbul', 'Asia/Chongqing': 'Asia/Shanghai',
+};
+
+// New York, as astrotheme uses when it cannot tell where the visitor is
+export const NEW_YORK = {
+  name: 'New York City', nameAr: 'نيويورك', region: 'New York', regionAr: 'نيويورك', cc: 'US',
+  lat: 40.71427, lon: -74.00597, tz: 'America/New_York',
+};
+
+let tzCityPromise = null;
+// The visitor's city, guessed from the time zone their device reports (no permission
+// needed, nothing sent anywhere). Falls back to New York.
+export async function visitorCity() {
+  let zone = '';
+  try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch { /* old browser */ }
+  zone = TZ_ALIAS[zone] || zone;
+  tzCityPromise ||= fetch(new URL('tz-city.json', BASE)).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  const row = (await tzCityPromise)[zone];
+  if (!row) return NEW_YORK;
+  const [name, nameAr, region, regionAr, cc, lat, lon] = row;
+  return { name, nameAr, region, regionAr, cc, lat, lon, tz: zone };
+}

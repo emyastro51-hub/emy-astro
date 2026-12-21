@@ -65,7 +65,7 @@
 .gl{width:22px;height:22px;flex-shrink:0;vertical-align:middle}
 .tbl{margin-top:26px}
 .tbl h2{font-size:22px;margin-bottom:8px;color:var(--navy)}
-.tbl-scroll,.grid-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .tbl table{width:100%;border-collapse:collapse;font-size:15px}
 .tbl th{background:#f4eee1;color:#2b2a24;font-weight:700;text-align:start;padding:9px 10px;font-size:14px;border-bottom:2px solid #d9c595}
 .tbl td{padding:8px 10px;border-bottom:1px solid #eee7d8;vertical-align:middle}
@@ -73,17 +73,6 @@
 .cell-pt,.cell-sign,.cell-asp{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
 .deg{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .retro{color:#d83131;font-weight:700;text-decoration:none;cursor:help}
-.aspect-grid{border-collapse:collapse;margin:0 auto}
-.aspect-grid th,.aspect-grid td{width:44px;min-width:44px;height:44px;padding:2px;text-align:center;border:1px solid #ece4d3;background:#fff}
-.aspect-grid th{background:#f7f2e7;border-color:#ece4d3}
-.aspect-grid th .gl{width:24px;height:24px}
-.aspect-grid td.hit .gl{width:20px;height:20px;display:block;margin:0 auto}
-.aspect-grid td small{display:block;font-size:10px;color:#5b6880;line-height:1.1;font-variant-numeric:tabular-nums}
-.aspect-grid td.diag{background:#f7f2e7}
-.aspect-grid tr:last-child th:first-child,.aspect-grid tr:last-child th{border:0;background:none}
-.asp-more{margin-top:12px}
-.asp-more summary{cursor:pointer;color:var(--blue);font-weight:700;padding:8px 0}
-.asp-more .tbl{margin-top:6px}
 .credits{margin-top:26px;font-size:13px;color:#6b778d;line-height:1.7;text-align:center}
 .credits a{color:var(--blue);text-decoration:underline;margin-inline-start:6px}
 
@@ -124,7 +113,6 @@
   .chart-form select{font-size:15px;padding-inline:6px 2px}
   .head{padding:12px 14px}
   .wheel-box{margin-inline:-4.35vw}
-  .aspect-grid th,.aspect-grid td{width:34px;min-width:34px;height:38px}
   .tools{flex-direction:column;align-items:stretch}
   .tool-btns{display:grid;grid-template-columns:1fr 1fr}
   .tool{justify-content:center}
@@ -135,3 +123,7 @@
   #suggest li:hover{background:#35528c0d}
   .infobar.on:hover{filter:none}
 }
+/* aspects: a written list that fits a phone without sideways scrolling */
+.aspect-list td:last-child,.aspect-list th:last-child{text-align:end;width:1%}
+@media (max-width:480px){.aspect-list table{font-size:13.5px}.aspect-list td,.aspect-list th{padding:8px 4px}.aspect-list .cell-pt,.aspect-list .cell-asp{gap:4px;white-space:normal;line-height:1.25}.aspect-list .gl{flex:none}.aspect-list .gl{width:19px;height:19px}}
+.sky-note{margin:22px 0 0;padding:14px 16px;border:1px solid #e6d8b8;background:#fbf7ee;border-radius:12px;color:#2b2a24;line-height:1.8}
