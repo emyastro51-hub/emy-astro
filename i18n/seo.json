@@ -55,6 +55,54 @@
    "home": "Ana sayfa",
    "locale": "tr_TR",
    "imageAlt": "Emy Astro: astroloji haritası yorumları"
+  },
+  "it": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Astrologa",
+   "home": "Home",
+   "locale": "it_IT",
+   "imageAlt": "Emy Astro: letture dei temi astrali"
+  },
+  "id": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Astrolog",
+   "home": "Beranda",
+   "locale": "id_ID",
+   "imageAlt": "Emy Astro: pembacaan peta astrologi"
+  },
+  "ru": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Астролог",
+   "home": "Главная",
+   "locale": "ru_RU",
+   "imageAlt": "Emy Astro: разборы астрологических карт"
+  },
+  "zh": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "占星师",
+   "home": "首页",
+   "locale": "zh_CN",
+   "imageAlt": "Emy Astro：星盘解读"
+  },
+  "ja": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "占星術師",
+   "home": "ホーム",
+   "locale": "ja_JP",
+   "imageAlt": "Emy Astro：ホロスコープ・リーディング"
+  },
+  "hi": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "ज्योतिषी",
+   "home": "होम",
+   "locale": "hi_IN",
+   "imageAlt": "Emy Astro: ज्योतिषीय कुंडली रीडिंग"
   }
  },
  "pages": {
@@ -86,6 +134,30 @@
    "tr": {
     "title": "Emy Astro | Astroloji haritası yorumları, sezgisel yorumlar ve astroloji kursu",
     "description": "Astrolog Emy ile kişisel bir astroloji yorumu ayırt: doğum haritası, güneş dönüşü, sinastri ve kompozit harita, sezgisel yorumlar, bir astroloji kursu ve harita yorumlama kitabı."
+   },
+   "it": {
+    "title": "Emy Astro | Letture del tema astrale, letture intuitive e corso di astrologia",
+    "description": "Prenota una lettura astrologica personale con l’astrologa Emy: tema natale, rivoluzione solare, sinastria e tema composito, letture intuitive, un corso di astrologia e il suo libro di interpretazione dei temi."
+   },
+   "id": {
+    "title": "Emy Astro | Pembacaan Peta Astrologi, Pembacaan Intuitif, dan Kursus Astrologi",
+    "description": "Pesan pembacaan astrologi pribadi dengan astrolog Emy: peta kelahiran, solar return, sinastri dan peta komposit, pembacaan intuitif, kursus astrologi, dan buku tafsir petanya."
+   },
+   "ru": {
+    "title": "Emy Astro | Разборы натальных карт, интуитивные разборы и курс астрологии",
+    "description": "Запишитесь на личный астрологический разбор к астрологу Emy: натальная карта, соляр, синастрия и композит, интуитивные разборы, курс астрологии и её книга по толкованию карт."
+   },
+   "zh": {
+    "title": "Emy Astro | 星盘解读、直觉解读和占星课程",
+    "description": "向占星师 Emy 预约个人占星解读：出生星盘、太阳返照盘、合盘和组合盘、直觉解读、占星课程以及她的星盘解读书籍。"
+   },
+   "ja": {
+    "title": "Emy Astro | ホロスコープ・リーディング、直感リーディング、占星術講座",
+    "description": "占星術師 Emy の個人リーディングをご予約いただけます：出生図、ソーラーリターン、シナストリー、コンポジット、直感リーディング、占星術講座、そしてホロスコープ解説の本。"
+   },
+   "hi": {
+    "title": "Emy Astro | कुंडली रीडिंग, अंतर्ज्ञान रीडिंग और ज्योतिष कोर्स",
+    "description": "ज्योतिषी Emy से अपनी निजी ज्योतिषीय रीडिंग बुक करें: जन्म कुंडली, सोलर रिटर्न, सिनेस्ट्री और कंपोज़िट कुंडली, अंतर्ज्ञान रीडिंग, ज्योतिष कोर्स और कुंडली व्याख्या की उनकी किताब।"
    }
   },
   "chart.html": {
@@ -116,6 +188,30 @@
    "tr": {
     "title": "Yorumlu ücretsiz doğum haritası | Emy Astro",
     "description": "Doğum haritanı Swiss Ephemeris hassasiyetiyle ücretsiz hesapla: Yükselen, gezegenler, asteroitler, evler ve açılar, yerleşimlerinin ücretsiz yorumuyla. Dünyadaki tüm şehirler."
+   },
+   "it": {
+    "title": "Tema natale gratis con interpretazione | Emy Astro",
+    "description": "Calcola gratis il tuo tema natale con la precisione della Swiss Ephemeris: Ascendente, pianeti, asteroidi, case e aspetti, con un’interpretazione gratuita delle tue posizioni. Tutte le città del mondo."
+   },
+   "id": {
+    "title": "Kalkulator Peta Kelahiran Gratis dengan Tafsiran | Emy Astro",
+    "description": "Hitung peta kelahiranmu secara gratis dengan presisi Swiss Ephemeris: Ascendant, planet, asteroid, rumah, dan aspek, dengan tafsiran gratis posisi-posisimu. Semua kota di dunia."
+   },
+   "ru": {
+    "title": "Натальная карта онлайн бесплатно с толкованием | Emy Astro",
+    "description": "Рассчитайте натальную карту бесплатно с точностью Swiss Ephemeris: Асцендент, планеты, астероиды, дома и аспекты, с бесплатным толкованием ваших положений. Все города мира."
+   },
+   "zh": {
+    "title": "免费出生星盘计算与解读 | Emy Astro",
+    "description": "用 Swiss Ephemeris 的精度免费计算你的出生星盘：上升点、行星、小行星、宫位和相位，并免费解读你的各个位置。支持全世界所有城市。"
+   },
+   "ja": {
+    "title": "無料ホロスコープ作成・解説付き | Emy Astro",
+    "description": "Swiss Ephemeris の精度で出生図を無料作成：アセンダント、天体、小惑星、ハウス、アスペクト、そして配置の無料解説つき。世界中のすべての都市に対応。"
+   },
+   "hi": {
+    "title": "मुफ़्त जन्म कुंडली, फलादेश के साथ | Emy Astro",
+    "description": "Swiss Ephemeris की सटीकता से अपनी जन्म कुंडली मुफ़्त बनाएँ: लग्न, ग्रह, क्षुद्रग्रह, भाव और दृष्टियाँ, आपकी स्थितियों के मुफ़्त फलादेश के साथ। दुनिया के सभी शहर।"
    }
   },
   "course.html": {
@@ -146,6 +242,30 @@
    "tr": {
     "title": "Astroloji kursu: Doğum haritasını okumayı öğren | Emy Astro",
     "description": "Placidus ve Whole Sign sistemleriyle doğum haritasını sıfırdan okumayı öğren: gezegenler, evler, asteroitler, açılar ve evlilik, göç ve servet işaretleri. Dersler Arapça."
+   },
+   "it": {
+    "title": "Corso di astrologia: impara a leggere il tema natale | Emy Astro",
+    "description": "Impara a leggere il tema natale da zero con i sistemi Placidus e Whole Sign: pianeti, case, asteroidi, aspetti e le indicazioni di matrimonio, emigrazione e ricchezza. Corso in arabo."
+   },
+   "id": {
+    "title": "Kursus Astrologi: Belajar Membaca Peta Kelahiran | Emy Astro",
+    "description": "Belajar membaca peta kelahiran dari nol dengan sistem Placidus dan Whole Sign: planet, rumah, asteroid, aspek, serta tanda pernikahan, merantau, dan kekayaan. Diajarkan dalam bahasa Arab."
+   },
+   "ru": {
+    "title": "Курс астрологии: научитесь читать натальную карту | Emy Astro",
+    "description": "Научитесь читать натальную карту с нуля в системах Плацидус и Whole Sign: планеты, дома, астероиды, аспекты и указания на брак, эмиграцию и богатство. Обучение на арабском языке."
+   },
+   "zh": {
+    "title": "占星课程：学习解读出生星盘 | Emy Astro",
+    "description": "用普拉西度斯和整宫制从零学习解读出生星盘：行星、宫位、小行星、相位，以及婚姻、移民和财富的迹象。阿拉伯语授课。"
+   },
+   "ja": {
+    "title": "占星術講座：ホロスコープの読み方を学ぶ | Emy Astro",
+    "description": "プラシーダス法とホールサイン法で、出生図の読み方をゼロから学べます：天体、ハウス、小惑星、アスペクト、そして結婚、移住、豊かさのサイン。アラビア語の講座です。"
+   },
+   "hi": {
+    "title": "ज्योतिष कोर्स: जन्म कुंडली पढ़ना सीखें | Emy Astro",
+    "description": "प्लेसिडस और होल साइन पद्धतियों से शुरू से जन्म कुंडली पढ़ना सीखें: ग्रह, भाव, क्षुद्रग्रह, दृष्टियाँ, और शादी, विदेश बसने और धन के संकेत। अरबी में पढ़ाया जाता है।"
    }
   },
   "charts.html": {
@@ -176,6 +296,30 @@
    "tr": {
     "title": "Harita yorumları: doğum haritası, güneş dönüşü, sinastri ve dahası | Emy Astro",
     "description": "Doğum haritası, güneş dönüşü, ay dönüşü, astrokartografi, sinastri, kompozit veya olay haritası yorumunun sana neler gösterebileceği ve astrolog Emy ile her yorumun neleri kapsadığı."
+   },
+   "it": {
+    "title": "Letture dei temi: tema natale, rivoluzione solare, sinastria e altro | Emy Astro",
+    "description": "Che cosa può mostrarti la lettura di un tema natale, di una rivoluzione solare o lunare, dell’astrocartografia, della sinastria, del tema composito o del tema di un evento, e che cosa comprende ogni lettura con l’astrologa Emy."
+   },
+   "id": {
+    "title": "Pembacaan Peta: Peta Kelahiran, Solar Return, Sinastri, dan Lainnya | Emy Astro",
+    "description": "Apa yang bisa ditunjukkan pembacaan peta kelahiran, solar return, lunar return, astrokartografi, sinastri, peta komposit, atau peta peristiwa, dan apa isi setiap pembacaan dengan astrolog Emy."
+   },
+   "ru": {
+    "title": "Разборы карт: натальная карта, соляр, синастрия и другие | Emy Astro",
+    "description": "Что может показать разбор натальной карты, соляра, лунара, астрокартографии, синастрии, композита или карты события и что входит в каждый разбор у астролога Emy."
+   },
+   "zh": {
+    "title": "星盘解读：出生星盘、太阳返照盘、合盘等 | Emy Astro",
+    "description": "出生星盘、太阳返照盘、月亮返照盘、占星地图、合盘、组合盘或事件盘的解读能告诉你什么，以及占星师 Emy 的每项解读包括哪些内容。"
+   },
+   "ja": {
+    "title": "ホロスコープ・リーディング：出生図、ソーラーリターン、シナストリーほか | Emy Astro",
+    "description": "出生図、ソーラーリターン、ルナーリターン、アストロカートグラフィー、シナストリー、コンポジット、イベントチャートのリーディングでわかること、そして占星術師 Emy の各リーディングの内容。"
+   },
+   "hi": {
+    "title": "कुंडली रीडिंग: जन्म कुंडली, सोलर रिटर्न, सिनेस्ट्री और बहुत कुछ | Emy Astro",
+    "description": "जन्म कुंडली, सोलर रिटर्न, लूनर रिटर्न, एस्ट्रोकार्टोग्राफ़ी, सिनेस्ट्री, कंपोज़िट या घटना कुंडली की रीडिंग आपको क्या दिखा सकती है, और ज्योतिषी Emy की हर रीडिंग में क्या शामिल है।"
    }
   },
   "booking.html": {
@@ -206,6 +350,30 @@
    "tr": {
     "title": "Astroloji yorumu nasıl ayırtılır | Emy Astro",
     "description": "Bir harita yorumu ayırtmak için gerekenler: adın ve doğum tarihin, saatin ve yerin. Teslim 7 ila 10 gün içinde; her ülkeden ödeme yapılabilir."
+   },
+   "it": {
+    "title": "Come prenotare una lettura astrologica | Emy Astro",
+    "description": "Che cosa serve per prenotare una lettura del tema: il tuo nome e data, ora e luogo di nascita. Consegna entro 7-10 giorni; si può pagare da qualsiasi paese."
+   },
+   "id": {
+    "title": "Cara Memesan Pembacaan Astrologi | Emy Astro",
+    "description": "Yang kamu perlukan untuk memesan pembacaan peta: nama serta tanggal, jam, dan tempat lahirmu. Dikirim dalam 7 sampai 10 hari; pembayaran bisa dari negara mana pun."
+   },
+   "ru": {
+    "title": "Как записаться на астрологический разбор | Emy Astro",
+    "description": "Что нужно для записи на разбор карты: ваше имя, дата, время и место рождения. Разбор готов за 7–10 дней; оплатить можно из любой страны."
+   },
+   "zh": {
+    "title": "如何预约占星解读 | Emy Astro",
+    "description": "预约星盘解读需要：你的名字以及出生日期、时间和地点。7 到 10 天内交付；任何国家都可以付款。"
+   },
+   "ja": {
+    "title": "占星術リーディングの予約方法 | Emy Astro",
+    "description": "ホロスコープのリーディング予約に必要なもの：お名前、生年月日、出生時刻、出生地。7〜10日でお届けし、どの国からでもお支払いいただけます。"
+   },
+   "hi": {
+    "title": "ज्योतिषीय रीडिंग कैसे बुक करें | Emy Astro",
+    "description": "कुंडली की रीडिंग बुक करने के लिए क्या चाहिए: आपका नाम और जन्म की तारीख़, समय और स्थान। 7 से 10 दिन में मिलती है; हर देश से भुगतान हो सकता है।"
    }
   },
   "compat.html": {
@@ -236,6 +404,30 @@
    "tr": {
     "title": "Doğum tarihine göre ücretsiz aşk uyumu hesaplayıcı | Emy Astro",
     "description": "Doğum tarihlerinizden partnerinle astrolojik uyum yüzdeni ücretsiz öğren; duygular, aşk, iletişim ve istikrar analiziyle. Doğum saati olmadan da çalışır."
+   },
+   "it": {
+    "title": "Calcolo gratuito della compatibilità di coppia per data di nascita | Emy Astro",
+    "description": "Scopri gratis la tua percentuale di compatibilità astrologica con il partner dalle date di nascita, con un’analisi di emozioni, amore, comunicazione e stabilità. Funziona anche senza ora di nascita."
+   },
+   "id": {
+    "title": "Kalkulator Kecocokan Cinta Gratis dari Tanggal Lahir | Emy Astro",
+    "description": "Cari tahu persentase kecocokan astrologimu dengan pasangan secara gratis dari tanggal lahir kalian, dengan analisis perasaan, cinta, komunikasi, dan kestabilan. Tetap bisa tanpa jam lahir."
+   },
+   "ru": {
+    "title": "Совместимость по дате рождения бесплатно | Emy Astro",
+    "description": "Узнайте бесплатно процент астрологической совместимости с партнёром по датам рождения, с разбором чувств, любви, общения и стабильности. Работает даже без времени рождения."
+   },
+   "zh": {
+    "title": "按出生日期免费星座配对 | Emy Astro",
+    "description": "根据出生日期免费算出你和伴侣的占星配对百分比，并分析情感、爱情、沟通和稳定性。没有出生时间也可以用。"
+   },
+   "ja": {
+    "title": "生年月日で無料の相性診断 | Emy Astro",
+    "description": "生年月日から、あなたとパートナーの占星術の相性パーセンテージを無料で診断。気持ち、恋愛、コミュニケーション、安定についての解説つき。出生時刻がなくても使えます。"
+   },
+   "hi": {
+    "title": "जन्म तिथि से मुफ़्त प्रेम अनुकूलता कैलकुलेटर | Emy Astro",
+    "description": "अपनी जन्म तिथियों से साथी के साथ अपनी ज्योतिषीय अनुकूलता का प्रतिशत मुफ़्त जानें, भावनाओं, प्यार, बातचीत और स्थिरता के विश्लेषण के साथ। जन्म समय के बिना भी काम करता है।"
    }
   },
   "today.html": {
@@ -266,6 +458,30 @@
    "tr": {
     "title": "Bugünün göğü: gezegen konumları, Ay burcu ve retrolar | Emy Astro",
     "description": "Gezegenler bugün nerede, Ay’ın burcu ve evresi, hangi gezegenler retro ve ne zaman düzelecekleri, günün açıları ve sonraki Yeni Ay ile Dolunay. Her gün otomatik güncellenir."
+   },
+   "it": {
+    "title": "Il cielo di oggi: posizioni dei pianeti, segno della Luna e retrogradi | Emy Astro",
+    "description": "Dove sono oggi i pianeti, il segno e la fase della Luna, quali pianeti sono retrogradi e quando tornano diretti, gli aspetti di oggi e la prossima Luna Nuova e Luna Piena. Aggiornato ogni giorno."
+   },
+   "id": {
+    "title": "Langit Hari Ini: Posisi Planet, Zodiak Bulan, dan Retrograde | Emy Astro",
+    "description": "Posisi planet hari ini, zodiak dan fase Bulan, planet yang retrograde dan kapan kembali direct, aspek hari ini, serta Bulan Baru dan Purnama berikutnya. Diperbarui otomatis setiap hari."
+   },
+   "ru": {
+    "title": "Небо сегодня: положения планет, знак Луны и ретрограды | Emy Astro",
+    "description": "Где сегодня находятся планеты, знак и фаза Луны, какие планеты ретроградны и когда станут директными, аспекты дня и ближайшие новолуние и полнолуние. Обновляется каждый день."
+   },
+   "zh": {
+    "title": "今日星象：行星位置、月亮星座和逆行 | Emy Astro",
+    "description": "今天行星的位置、月亮的星座和月相、哪些行星在逆行以及何时恢复顺行、今天的相位，以及下一次新月和满月。每天自动更新。"
+   },
+   "ja": {
+    "title": "今日の空：天体の位置、月星座、逆行 | Emy Astro",
+    "description": "今日の天体の位置、月の星座と月相、逆行中の天体と順行に戻る日、今日のアスペクト、次の新月と満月。毎日自動で更新されます。"
+   },
+   "hi": {
+    "title": "आज का आकाश: ग्रहों की स्थिति, चंद्र राशि और वक्री ग्रह | Emy Astro",
+    "description": "आज ग्रह कहाँ हैं, चंद्रमा की राशि और कला, कौन-से ग्रह वक्री हैं और कब मार्गी होंगे, आज की दृष्टियाँ, और अगली अमावस्या और पूर्णिमा। हर दिन अपने-आप अपडेट।"
    }
   },
   "daily.html": {
@@ -296,6 +512,30 @@
    "tr": {
     "title": "Doğum haritana göre günlük burç yorumu | Emy Astro",
     "description": "Kendi doğum haritana göre hesaplanan ücretsiz günlük burç yorumun: aşk, iş ve para, bugünkü ruh hâlin, ayın teması ve şansının nerede olduğu. Her gün güncellenir."
+   },
+   "it": {
+    "title": "Oroscopo del giorno basato sul tuo tema natale | Emy Astro",
+    "description": "Il tuo oroscopo del giorno gratuito, calcolato sul tuo tema natale: amore, lavoro e soldi, il tuo umore di oggi, il tema del mese e dove si trova la tua fortuna. Aggiornato ogni giorno."
+   },
+   "id": {
+    "title": "Ramalan Zodiak Harian dari Peta Kelahiranmu | Emy Astro",
+    "description": "Ramalan harian gratis yang dihitung dari peta kelahiranmu sendiri: cinta, pekerjaan dan uang, suasana hatimu hari ini, tema bulan ini, dan letak keberuntunganmu. Diperbarui setiap hari."
+   },
+   "ru": {
+    "title": "Гороскоп на сегодня по вашей натальной карте | Emy Astro",
+    "description": "Ваш бесплатный гороскоп на сегодня, рассчитанный по вашей натальной карте: любовь, работа и деньги, настроение дня, тема месяца и где ваша удача. Обновляется каждый день."
+   },
+   "zh": {
+    "title": "根据你的出生星盘计算的每日运势 | Emy Astro",
+    "description": "根据你自己的出生星盘计算的免费每日运势：爱情、工作和金钱、你今天的心情、本月的主题以及你的好运在哪里。每天更新。"
+   },
+   "ja": {
+    "title": "あなたのホロスコープで占う今日の星占い | Emy Astro",
+    "description": "あなた自身の出生図で計算する無料の毎日の星占い：恋愛、仕事とお金、今日の気分、その月のテーマ、そして幸運のありか。毎日更新。"
+   },
+   "hi": {
+    "title": "आपकी जन्म कुंडली पर आधारित आज का राशिफल | Emy Astro",
+    "description": "आपकी अपनी जन्म कुंडली पर बना मुफ़्त दैनिक राशिफल: प्यार, काम और पैसा, आज आपका मूड, महीने का विषय और आपकी किस्मत कहाँ है। हर दिन अपडेट।"
    }
   },
   "privacy.html": {
@@ -326,6 +566,30 @@
    "tr": {
     "title": "Gizlilik politikası | Emy Astro",
     "description": "Emy Astro’nun senin hakkında neyi, nerede sakladığı ve nasıl silebileceğin: cihazındaki doğum bilgileri, Google ile giriş ve reklamlar."
+   },
+   "it": {
+    "title": "Informativa sulla privacy | Emy Astro",
+    "description": "Che cosa conserva Emy Astro su di te, dove lo conserva e come cancellarlo: i dati di nascita sul tuo dispositivo, l’accesso con Google e gli annunci."
+   },
+   "id": {
+    "title": "Kebijakan Privasi | Emy Astro",
+    "description": "Apa yang disimpan Emy Astro tentang kamu, di mana disimpan, dan cara menghapusnya: data kelahiran di perangkatmu, masuk dengan Google, dan iklan."
+   },
+   "ru": {
+    "title": "Политика конфиденциальности | Emy Astro",
+    "description": "Что Emy Astro хранит о вас, где хранит и как это удалить: данные рождения на вашем устройстве, вход через Google и реклама."
+   },
+   "zh": {
+    "title": "隐私政策 | Emy Astro",
+    "description": "Emy Astro 保存了你的哪些信息、保存在哪里以及如何删除：你设备上的出生信息、Google 登录和广告。"
+   },
+   "ja": {
+    "title": "プライバシーポリシー | Emy Astro",
+    "description": "Emy Astro があなたについて何を保存し、どこに保存し、どう削除できるか：端末上の出生情報、Google でのログイン、広告について。"
+   },
+   "hi": {
+    "title": "गोपनीयता नीति | Emy Astro",
+    "description": "Emy Astro आपके बारे में क्या रखती है, कहाँ रखती है और उसे कैसे हटाएँ: आपके डिवाइस पर जन्म जानकारी, Google से साइन इन और विज्ञापन।"
    }
   },
   "account.html": {
@@ -356,6 +620,30 @@
    "tr": {
     "title": "Hesabım | Emy Astro",
     "description": "Google ile giriş yap, sitenin dilini seç ve Emy Astro ile iletişime geç."
+   },
+   "it": {
+    "title": "Il mio account | Emy Astro",
+    "description": "Accedi con Google, scegli la lingua del sito e contatta Emy Astro."
+   },
+   "id": {
+    "title": "Akunku | Emy Astro",
+    "description": "Masuk dengan Google, pilih bahasa situs, dan hubungi Emy Astro."
+   },
+   "ru": {
+    "title": "Мой аккаунт | Emy Astro",
+    "description": "Войдите через Google, выберите язык сайта и свяжитесь с Emy Astro."
+   },
+   "zh": {
+    "title": "我的账户 | Emy Astro",
+    "description": "使用 Google 登录、选择网站语言并联系 Emy Astro。"
+   },
+   "ja": {
+    "title": "マイアカウント | Emy Astro",
+    "description": "Google でログインし、サイトの言語を選び、Emy Astro に問い合わせることができます。"
+   },
+   "hi": {
+    "title": "मेरा खाता | Emy Astro",
+    "description": "Google से साइन इन करें, साइट की भाषा चुनें और Emy Astro से संपर्क करें।"
    }
   }
  },
@@ -429,6 +717,66 @@
    "Kompozit harita yorumu",
    "Olay haritası yorumu",
    "Sezgisel ve durugörü yorumları"
+  ],
+  "it": [
+   "Lettura del tema natale",
+   "Lettura della rivoluzione solare",
+   "Lettura della rivoluzione lunare",
+   "Lettura dell’astrocartografia",
+   "Lettura della sinastria",
+   "Lettura del tema composito",
+   "Lettura del tema di un evento",
+   "Letture intuitive e di chiaroveggenza"
+  ],
+  "id": [
+   "Pembacaan peta kelahiran",
+   "Pembacaan solar return",
+   "Pembacaan lunar return",
+   "Pembacaan astrokartografi",
+   "Pembacaan sinastri",
+   "Pembacaan peta komposit",
+   "Pembacaan peta peristiwa",
+   "Pembacaan intuitif dan kewaskitaan"
+  ],
+  "ru": [
+   "Разбор натальной карты",
+   "Разбор соляра",
+   "Разбор лунара",
+   "Разбор астрокартографии",
+   "Разбор синастрии",
+   "Разбор композита",
+   "Разбор карты события",
+   "Интуитивные разборы и ясновидение"
+  ],
+  "zh": [
+   "出生星盘解读",
+   "太阳返照盘解读",
+   "月亮返照盘解读",
+   "占星地图解读",
+   "合盘解读",
+   "组合盘解读",
+   "事件盘解读",
+   "直觉与通灵解读"
+  ],
+  "ja": [
+   "出生図のリーディング",
+   "ソーラーリターンのリーディング",
+   "ルナーリターンのリーディング",
+   "アストロカートグラフィーのリーディング",
+   "シナストリーのリーディング",
+   "コンポジットのリーディング",
+   "イベントチャートのリーディング",
+   "直感と透視のリーディング"
+  ],
+  "hi": [
+   "जन्म कुंडली रीडिंग",
+   "सोलर रिटर्न रीडिंग",
+   "लूनर रिटर्न रीडिंग",
+   "एस्ट्रोकार्टोग्राफ़ी रीडिंग",
+   "सिनेस्ट्री रीडिंग",
+   "कंपोज़िट कुंडली रीडिंग",
+   "घटना कुंडली रीडिंग",
+   "अंतर्ज्ञान और दिव्य दृष्टि रीडिंग"
   ]
  },
  "course": {
@@ -459,6 +807,30 @@
   "tr": {
    "name": "Astroloji Haritası Kursu",
    "teaches": "Placidus ve Whole Sign ev sistemleriyle doğum haritası okuma"
+  },
+  "it": {
+   "name": "Corso di astrologia",
+   "teaches": "Leggere il tema natale con i sistemi di case Placidus e Whole Sign"
+  },
+  "id": {
+   "name": "Kursus Astrologi",
+   "teaches": "Membaca peta kelahiran dengan sistem rumah Placidus dan Whole Sign"
+  },
+  "ru": {
+   "name": "Курс астрологии",
+   "teaches": "Чтение натальной карты в системах домов Плацидус и Whole Sign"
+  },
+  "zh": {
+   "name": "占星课程",
+   "teaches": "用普拉西度斯制和整宫制解读出生星盘"
+  },
+  "ja": {
+   "name": "占星術講座",
+   "teaches": "プラシーダス法とホールサイン法による出生図の読み方"
+  },
+  "hi": {
+   "name": "ज्योतिष कोर्स",
+   "teaches": "प्लेसिडस और होल साइन भाव पद्धतियों से जन्म कुंडली पढ़ना"
   }
  },
  "book": {
@@ -489,6 +861,30 @@
   "tr": {
    "name": "Astroloji Haritalarını Okuma Rehberin",
    "description": "Haritadaki her yerleşimi yorumlayan bir kitap: gezegenler, evler, yükselenler, ev yöneticileri, asteroitler, açılar ile evlilik ve göç işaretleri."
+  },
+  "it": {
+   "name": "La tua guida alla lettura dei temi astrali",
+   "description": "Un libro che interpreta ogni posizione del tema: pianeti, case, ascendenti, signori delle case, asteroidi, aspetti e le indicazioni di matrimonio ed emigrazione."
+  },
+  "id": {
+   "name": "Panduanmu Membaca Peta Astrologi",
+   "description": "Buku yang menafsirkan setiap posisi di peta: planet, rumah, ascendant, penguasa rumah, asteroid, aspek, serta tanda pernikahan dan merantau."
+  },
+  "ru": {
+   "name": "Ваш путеводитель по чтению астрологических карт",
+   "description": "Книга, которая толкует каждое положение в карте: планеты, дома, асценденты, управители домов, астероиды, аспекты, а также указания на брак и эмиграцию."
+  },
+  "zh": {
+   "name": "星盘解读指南",
+   "description": "一本解读星盘中每一个位置的书：行星、宫位、上升、宫主星、小行星、相位，以及婚姻和移民的迹象。"
+  },
+  "ja": {
+   "name": "ホロスコープを読み解くためのガイド",
+   "description": "ホロスコープのあらゆる配置を読み解く本：天体、ハウス、アセンダント、ハウスの支配星、小惑星、アスペクト、そして結婚と移住のサイン。"
+  },
+  "hi": {
+   "name": "ज्योतिषीय कुंडलियाँ पढ़ने की आपकी गाइड",
+   "description": "एक किताब जो कुंडली की हर स्थिति की व्याख्या करती है: ग्रह, भाव, लग्न, भावों के स्वामी, क्षुद्रग्रह, दृष्टियाँ, और शादी और विदेश बसने के संकेत।"
   }
  },
  "app": {
@@ -512,6 +908,24 @@
   },
   "tr": {
    "name": "Ücretsiz doğum haritası hesaplayıcı"
+  },
+  "it": {
+   "name": "Tema natale gratis"
+  },
+  "id": {
+   "name": "Kalkulator Peta Kelahiran Gratis"
+  },
+  "ru": {
+   "name": "Бесплатный калькулятор натальной карты"
+  },
+  "zh": {
+   "name": "免费出生星盘计算器"
+  },
+  "ja": {
+   "name": "無料ホロスコープ作成"
+  },
+  "hi": {
+   "name": "मुफ़्त जन्म कुंडली कैलकुलेटर"
   }
  },
  "compatApp": {
@@ -535,6 +949,24 @@
   },
   "tr": {
    "name": "Ücretsiz astrolojik uyum hesaplayıcı"
+  },
+  "it": {
+   "name": "Calcolo gratuito della compatibilità astrologica"
+  },
+  "id": {
+   "name": "Kalkulator Kecocokan Astrologi Gratis"
+  },
+  "ru": {
+   "name": "Бесплатный калькулятор астрологической совместимости"
+  },
+  "zh": {
+   "name": "免费占星配对计算器"
+  },
+  "ja": {
+   "name": "無料の占星術相性診断"
+  },
+  "hi": {
+   "name": "मुफ़्त ज्योतिषीय अनुकूलता कैलकुलेटर"
   }
  },
  "todayApp": {
@@ -558,6 +990,24 @@
   },
   "tr": {
    "name": "Bugünün göğü"
+  },
+  "it": {
+   "name": "Il cielo di oggi"
+  },
+  "id": {
+   "name": "Langit hari ini"
+  },
+  "ru": {
+   "name": "Небо сегодня"
+  },
+  "zh": {
+   "name": "今日星象"
+  },
+  "ja": {
+   "name": "今日の空"
+  },
+  "hi": {
+   "name": "आज का आकाश"
   }
  },
  "dailyApp": {
@@ -581,6 +1031,24 @@
   },
   "tr": {
    "name": "Günlük burç yorumu"
+  },
+  "it": {
+   "name": "Oroscopo del giorno"
+  },
+  "id": {
+   "name": "Ramalan zodiak harian"
+  },
+  "ru": {
+   "name": "Гороскоп на сегодня"
+  },
+  "zh": {
+   "name": "每日星座运势"
+  },
+  "ja": {
+   "name": "今日の星占い"
+  },
+  "hi": {
+   "name": "आज का राशिफल"
   }
  }
 }
