@@ -6,15 +6,16 @@ import { GLYPHS } from './glyphs.js';
 import { SIGNS } from './i18n.js';
 import { norm360, split } from './astro.js';
 
-// Emy Astro's own wheel: planets outside the zodiac band, house numbers around
-// the aspect circle, navy lines with gold accents on white.
+// Emy Astro's own wheel, from the outside in: planets, the house-number ring,
+// the degree comb, the zodiac band, then the aspect circle. Navy lines, gold accents.
 const R_MIN = 431;    // planet minutes (outermost)
 const R_DEG = 397;    // their degrees
 const R_GLYPH = 351;  // planet glyphs
-const R_Z_OUT = 312;  // outer edge of the zodiac band
-const R_Z_IN = 262;   // inner edge of the zodiac band
-const R_H_OUT = 244;  // house number ring
-const R_ASP = 214;    // aspect circle
+const R_OUT = 318;    // outer circle
+const R_NUM = 293;    // inner edge of the house-number ring
+const R_Z_OUT = 279;  // outer edge of the zodiac band (the degree comb sits between R_NUM and here)
+const R_Z_IN = 219;   // inner edge of the zodiac band
+const R_ASP = 219;    // aspect circle
 const ROW_R = [R_GLYPH, R_DEG, R_MIN];
 
 const NAVY = '#0b1933';
@@ -185,44 +186,44 @@ export function renderWheel(chart, { selected = null } = {}) {
   let seps = '';
   for (let sg = 0; sg < 12; sg++) {
     seps += `M${pt(R_Z_IN, ang(sg * 30))}L${pt(R_Z_OUT, ang(sg * 30))}`;
-    const [x, y] = xy((R_Z_IN + R_Z_OUT) / 2 + 2, ang(sg * 30 + 15));
-    out.push(glyphUse(SIGNS[sg], x, y, 33, ELEMENT[sg % 4]));
+    const [x, y] = xy((R_Z_IN + R_Z_OUT) / 2, ang(sg * 30 + 15));
+    out.push(glyphUse(SIGNS[sg], x, y, 38, ELEMENT[sg % 4]));
   }
   out.push(`<path d="${seps}" stroke="${GOLD}" stroke-width="1.2"/>`);
-  out.push(`<g fill="none" stroke="${NAVY}"><circle r="${R_Z_OUT}" stroke-width="2.2"/><circle r="${R_Z_OUT - 5}" stroke-width=".7"/>` +
-    `<circle r="${R_Z_IN}" stroke-width="1.4"/><circle r="${R_H_OUT}" stroke-width="1"/><circle r="${R_ASP}" stroke-width="1.4"/></g>`);
 
-  // degree ticks on the inner edge of the zodiac band, pointing in
+  // degree comb between the zodiac band and the house-number ring
   let comb = '';
   for (let d = 0; d < 360; d++) {
-    const len = d % 10 === 0 ? 11 : d % 5 === 0 ? 7.5 : 4;
-    comb += `M${pt(R_Z_IN, ang(d))}L${pt(R_Z_IN - len, ang(d))}`;
+    const len = d % 10 === 0 ? 12 : d % 5 === 0 ? 8 : 4.5;
+    comb += `M${pt(R_NUM, ang(d))}L${pt(R_NUM - len, ang(d))}`;
   }
-  out.push(`<path d="${comb}" stroke="${NAVY}" stroke-width=".9" opacity=".75"/>`);
+  out.push(`<path d="${comb}" stroke="${NAVY}" stroke-width=".9" opacity=".8"/>`);
+  out.push(`<g fill="none" stroke="${NAVY}"><circle r="${R_OUT}" stroke-width="2.2"/><circle r="${R_NUM}" stroke-width="1.1"/>` +
+    `<circle r="${R_Z_OUT}" stroke-width="1"/><circle r="${R_ASP}" stroke-width="1.6"/></g>`);
 
-  // houses: fine cusp lines, each house number just after its cusp, bold axes
+  // houses: cusp lines from the aspect circle to the outer circle, a small arrow on the outer
+  // circle for each cusp (bigger for the four angles), the house number just after its cusp
   if (chart.cusps) {
     let lines = '';
     let axes = '';
+    let marks = '';
     for (let h = 1; h <= 12; h++) {
       const phi = ang(chart.cusps[h]);
-      // the planet ring stays clear: cusps show inside the house ring and as a notch on the band
-      if (h % 3 === 1) axes += `M${pt(R_ASP, phi)}L${pt(R_H_OUT, phi)}M${pt(R_Z_IN - 16, phi)}L${pt(R_Z_OUT + 5, phi)}`;
-      else lines += `M${pt(R_ASP, phi)}L${pt(R_H_OUT, phi)}M${pt(R_Z_IN - 12, phi)}L${pt(R_Z_IN, phi)}`;
-      // house number right after its cusp, in the direction the houses run
+      const angle = h % 3 === 1;
+      if (angle) axes += `M${pt(R_ASP, phi)}L${pt(R_OUT, phi)}`;
+      else lines += `M${pt(R_ASP, phi)}L${pt(R_OUT, phi)}`;
+      const w = angle ? 3.4 : 1.6;
+      const tip = angle ? R_OUT - 15 : R_OUT - 10;
+      const base = angle ? R_OUT + 9 : R_OUT + 1;
+      marks += `M${pt(base, phi - w)}L${pt(tip, phi)}L${pt(base, phi + w)}Z`;
       const span = norm360(chart.cusps[h === 12 ? 1 : h + 1] - chart.cusps[h]);
-      const step = Math.min(span / 2, h >= 10 ? 6.6 : 5.2);
-      const [nx, ny] = xy((R_ASP + R_H_OUT) / 2, phi + step);
-      out.push(`<text x="${f1(nx)}" y="${f1(ny + 6.4)}" font-size="18" text-anchor="middle" fill="${NAVY}" font-weight="700" ${font}>${h}</text>`);
+      const step = Math.min(span / 2, h >= 10 ? 4.4 : 3.6);
+      const [nx, ny] = xy((R_OUT + R_NUM) / 2, phi + step);
+      out.push(`<text x="${f1(nx)}" y="${f1(ny + 6.2)}" font-size="17" text-anchor="middle" fill="${NAVY}" font-weight="700" ${font}>${h}</text>`);
     }
-    out.push(`<path d="${lines}" stroke="#aeb7c8" stroke-width="1"/>`);
+    out.push(`<path d="${lines}" stroke="${NAVY}" stroke-width="1.1" opacity=".85"/>`);
     out.push(`<path d="${axes}" stroke="${NAVY}" stroke-width="2.4" stroke-linecap="round"/>`);
-    // small gold diamonds where the axes meet the outer ring
-    for (const h of [1, 4, 7, 10]) {
-      const phi = ang(chart.cusps[h]);
-      const [cx, cy] = xy(R_Z_OUT + 6, phi);
-      out.push(`<rect x="${f1(cx - 4.5)}" y="${f1(cy - 4.5)}" width="9" height="9" fill="${GOLD}" transform="rotate(45 ${f1(cx)} ${f1(cy)})"/>`);
-    }
+    out.push(`<path d="${marks}" fill="${NAVY}"/>`);
   }
 
   // aspect lines
@@ -264,19 +265,23 @@ export function renderWheel(chart, { selected = null } = {}) {
   for (const it of items) {
     const { p } = it;
     const color = colorOf(p);
-    const [gx, gy] = xy(R_GLYPH, it.d);
+    // wide labels (AC, MC, EP) move out just enough to clear the cusp arrows on the outer circle
+    const rad = (it.d * Math.PI) / 180;
+    const reach = (it.rows[0][0] / 2) * Math.abs(Math.cos(rad)) + (it.rows[0][1] / 2) * Math.abs(Math.sin(rad));
+    const shift = it.rows[0][0] > 50 ? Math.max(0, R_OUT + 14 + reach - R_GLYPH) : 0;
+    const [gx, gy] = xy(R_GLYPH + shift, it.d);
     const sel = selected === p.id;
     out.push(`<g class="pt${sel ? ' sel' : ''}" data-id="${p.id}" tabindex="0" role="button">`);
     if (sel) out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="29" fill="${GOLD}" opacity=".16"/>`);
     // exact degree: a short mark on the outer edge of the band, joined to the glyph when it had to move
-    out.push(`<path d="M${pt(R_Z_OUT, it.phi)}L${pt(R_Z_OUT + 12, it.phi)}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`);
+    out.push(`<path d="M${pt(R_OUT, it.phi)}L${pt(R_OUT + 12, it.phi)}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`);
     if (Math.abs(it.d - it.phi) > 0.6) {
-      out.push(`<path d="M${pt(R_Z_OUT + 12, it.phi)}L${pt(R_GLYPH - it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1" opacity=".6"/>`);
+      out.push(`<path d="M${pt(R_OUT + 12, it.phi)}L${pt(R_GLYPH - it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1" opacity=".6"/>`);
     }
     out.push(drawGlyph(p, gx, gy, it.size));
     const { deg, min } = split(p.lon);
-    const [dx, dy] = xy(R_DEG, it.d);
-    const [mx, my] = xy(R_MIN, it.d);
+    const [dx, dy] = xy(R_DEG + shift, it.d);
+    const [mx, my] = xy(R_MIN + shift, it.d);
     const tc = p.kind === 'minor' ? '#6c727e' : color;
     out.push(`<g fill="${tc}" ${font} text-anchor="middle">` +
       `<text x="${f1(dx)}" y="${f1(dy + 8)}" font-size="${p.kind === 'minor' ? 20 : 22}" font-weight="700">${deg}°</text>` +
