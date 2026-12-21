@@ -13,7 +13,7 @@
 => Site pages
 @@ الأسعار
 => Prices
-@@ احسب خريطتك
+@@ استخرج خريطتك
 => Birth chart
 @@ دورة تعليم الخرائط الفلكية
 => Astrology course
@@ -236,5 +236,5 @@
 ######## app (manifest.webmanifest and home-screen title)
 @@ المحللة ايمي
 => Emy Astro
-@@ احسب خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
+@@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
 => Calculate your birth chart and book your reading with astrologer Emy

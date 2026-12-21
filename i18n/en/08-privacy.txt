@@ -9,7 +9,7 @@
 => Emy Astro (emyastro.com) is run by the astrologer Emy. This page explains what the site keeps about you, where it keeps it and how to delete it.
 @@ ما يُحفظ على جهازك
 => What is kept on your device
-@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «احسب خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «استخرج خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
 => When you enter your birth details (name, date, time and city) on the Daily horoscope, Compatibility or Birth chart pages, the site keeps them in your browser only, so you don’t have to type them every time, together with the sections you read most, so it can show them first. This information is not sent to us.
 @@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
 => You can delete it with the “Delete” button at the bottom of the Daily horoscope page, or by clearing this site’s data in your browser.

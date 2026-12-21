@@ -1,11 +1,11 @@
 ######## chart.html
 @@ خريطتك الفلكية المجانية | المحللة ايـمـي
 => Calcul du thème natal gratuit | Emy Astro
-@@ احسب خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
+@@ استخرج خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
 => Calculez votre thème natal gratuitement et avec une grande précision : planètes, astéroïdes, maisons et aspects, avec une interprétation gratuite de vos positions.
-@@ احسب خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
+@@ استخرج خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
 => Calculez votre thème natal avec une grande précision : planètes, maisons et aspects.
-@@ احسب خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
+@@ استخرج خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
 => Calculez votre thème natal avec une grande précision et lisez l'interprétation de vos positions.
 @@ الاسم
 => Prénom

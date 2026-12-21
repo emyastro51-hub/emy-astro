@@ -13,7 +13,7 @@
 => Pages du site
 @@ الأسعار
 => Tarifs
-@@ احسب خريطتك
+@@ استخرج خريطتك
 => Thème natal
 @@ دورة تعليم الخرائط الفلكية
 => Cours d'astrologie
@@ -236,5 +236,5 @@
 ######## app (manifest.webmanifest and home-screen title)
 @@ المحللة ايمي
 => Emy Astro
-@@ احسب خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
+@@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
 => Calculez votre thème natal et réservez votre lecture avec l'astrologue Emy

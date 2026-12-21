@@ -13,7 +13,7 @@ const TEXTS = {
   ar: { label: 'البحث', placeholder: 'ابحث: برجك، الأسعار، التوافق…', cancel: 'إلغاء', recent: 'عمليات البحث الأخيرة',
     clear: 'مسح', popular: 'الأكثر بحثاً', none: 'لا توجد نتائج لـ «{q}»', noneHint: 'جرّب كلمة ثانية، أو اسألنا مباشرة:',
     contact: 'تواصل عبر تلغرام', mine: 'برجك: {name}', mineSub: 'حسب تاريخ ميلادك المحفوظ',
-    popularList: ['برجك اليوم', 'احسب خريطتك', 'التوافق', 'الأسعار', 'الأبراج', 'الدورة'] },
+    popularList: ['برجك اليوم', 'استخرج خريطتك', 'التوافق', 'الأسعار', 'الأبراج', 'الدورة'] },
   en: { label: 'Search', placeholder: 'Search: your sign, prices, compatibility…', cancel: 'Cancel', recent: 'Recent searches',
     clear: 'Clear', popular: 'Popular', none: 'No results for “{q}”', noneHint: 'Try another word, or ask us directly:',
     contact: 'Contact on Telegram', mine: 'Your sign: {name}', mineSub: 'From your saved birth date',

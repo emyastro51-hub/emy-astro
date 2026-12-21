@@ -9,7 +9,7 @@
 => Emy Astro (emyastro.com) est tenu par l’astrologue Emy. Cette page explique ce que le site conserve à votre sujet, où il le conserve et comment le supprimer.
 @@ ما يُحفظ على جهازك
 => Ce qui est conservé sur votre appareil
-@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «احسب خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «استخرج خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
 => Quand vous saisissez vos données de naissance (nom, date, heure et ville) sur les pages Horoscope du jour, Compatibilité ou Thème natal, le site les garde uniquement dans votre navigateur pour que vous n’ayez pas à les retaper, ainsi que les rubriques que vous lisez le plus, pour vous les montrer en premier. Ces informations ne nous sont pas envoyées.
 @@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
 => Vous pouvez les effacer avec le bouton « Supprimer » en bas de la page Horoscope du jour, ou en effaçant les données de ce site dans votre navigateur.

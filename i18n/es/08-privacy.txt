@@ -9,7 +9,7 @@
 => Emy Astro (emyastro.com) está a cargo de la astróloga Emy. Esta página explica qué guarda el sitio sobre ti, dónde lo guarda y cómo borrarlo.
 @@ ما يُحفظ على جهازك
 => Lo que se guarda en tu dispositivo
-@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «احسب خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «استخرج خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
 => Cuando escribes tus datos de nacimiento (nombre, fecha, hora y ciudad) en las páginas Horóscopo del día, Compatibilidad o Carta natal, el sitio los guarda solo en tu navegador para que no tengas que escribirlos cada vez, junto con las secciones que más lees, para mostrártelas primero. Esta información no se nos envía.
 @@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
 => Puedes borrarla con el botón «Borrar» al final de la página Horóscopo del día, o borrando los datos de este sitio en tu navegador.

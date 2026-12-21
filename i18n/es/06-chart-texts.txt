@@ -1,5 +1,5 @@
 ######## chart page: the owner’s texts (intro, city tip, Big Three, readings box)
-@@ احسب خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
+@@ استخرج خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
 => Calcula tu carta astral y descubre tu Ascendente, tu signo solar y tu signo lunar, también conocidos como tus «Tres Grandes». Tu carta revela tus secretos y tu camino.
 @@ اكتب اسم مدينتك فقط. إذا كانت هناك مدن تحمل نفس الاسم، فاختر مدينتك من خلال التمرير عبر القائمة التي تظهر.
 => Escribe solo el nombre de tu ciudad (nada más, y nunca el país). Si hay varias ciudades con el mismo nombre, elige la tuya desplazándote por la lista que aparece.

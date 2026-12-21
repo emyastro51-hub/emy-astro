@@ -49,5 +49,5 @@
 => Empieza ahora
 @@ انطلق في رحلة لاكتشاف أعماقك واستعد للسيطرة على مستقبلك بوعي أكبر، خريطتك تنتظر من يقرأها!
 => Empieza hoy el viaje para descubrir quién eres de verdad y tomar el control de tu futuro. ¡Tu carta natal te está esperando!
-@@ احسب خريطتك الفلكية
+@@ استخرج خريطتك الفلكية
 => Calcula tu carta natal

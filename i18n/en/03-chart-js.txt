@@ -1,11 +1,11 @@
 ######## chart.html
 @@ خريطتك الفلكية المجانية | المحللة ايـمـي
 => Free Birth Chart Calculator | Emy Astro
-@@ احسب خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
+@@ استخرج خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
 => Calculate your birth chart for free with high precision: planets, asteroids, houses and aspects, with a free interpretation of your placements.
-@@ احسب خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
+@@ استخرج خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
 => Calculate your birth chart with high precision: planets, houses and aspects.
-@@ احسب خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
+@@ استخرج خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
 => Calculate your natal chart with high precision and read the interpretation of your placements.
 @@ الاسم
 => Name
