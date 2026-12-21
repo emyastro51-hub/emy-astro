@@ -2,10 +2,14 @@
 
 Static Arabic site (HTML/CSS/JS, no server). Hosting moved from Netlify to Cloudflare on 2026-12-21:
 a Worker with static assets only (free, unmetered) named `emy-astro` (emy-astro.emyastro51.workers.dev,
-Cloudflare account emyastro51@gmail.com, Free plan). Deploys: the owner uploads the site zip in Workers &
-Pages → emy-astro (static files upload). DNS for emyastro.com is on Cloudflare (nameservers braelyn/brett,
-changed at Hostinger, the registrar). Until the custom domains are attached to the Worker, the A and www
-CNAME records still point to Netlify as DNS only; keep the google-site-verification TXT records. Owner: the site owner (never write her name anywhere in the repo or on the site).
+Cloudflare account emyastro51@gmail.com, Free plan). Deploys: build the zip from the working tree without
+.git, .gitignore, CLAUDE.md, i18n/, tools/ (it must include the git-ignored readings and signs); the owner
+uploads it in Workers & Pages → emy-astro → New deployment (the button shows only when the phone is turned
+sideways; on a phone use Safari, not the Google app). Last deploy: emyastro-site-v3.zip, 630 files, 2026-12-22.
+DNS for emyastro.com is on Cloudflare (nameservers braelyn/brett, changed at Hostinger, the registrar).
+Custom domains emyastro.com and www.emyastro.com are attached to the Worker (2026-12-22); the old Netlify A and
+www CNAME records were deleted. Keep the TXT records (google-site-verification, SPF, DMARC). Keep the Netlify
+site a few days while DNS changes spread, then it can be deleted. Owner: the site owner (never write her name anywhere in the repo or on the site).
 Whole repo is public under AGPL-3.0 so it can use Swiss Ephemeris for free.
 
 ## Working rules
@@ -87,7 +91,7 @@ look similar to astrotheme's, not identical.
   no booking or course mentions in the chart section.
 - Files: chart/data/readings/<lang>.json (en falls back for missing languages).
   These are the owner’s copyrighted book text: they are git-ignored and must never
-  be pushed to the public repo (decided 2026-12-21). They reach Netlify separately.
+  be pushed to the public repo (decided 2026-12-21). They reach hosting only inside the deploy zip.
 
 ## Languages (agreed 2026-12-20)
 - Arabic pages in the repo root are the originals. Translations are generated:
