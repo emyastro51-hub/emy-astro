@@ -1,28 +1,29 @@
-// The chart wheel, drawn as SVG in the style of astrotheme.com:
-// degree comb, element-coloured signs, house cusps with numbers, coloured
-// planets outside the ring with their degrees, aspect lines in the centre.
+// The chart wheel, drawn as SVG: degree comb, element-coloured signs, house cusps
+// with numbers, coloured planets outside the ring with their degrees, aspect lines
+// in the centre.
 
 import { GLYPHS } from './glyphs.js';
 import { SIGNS } from './i18n.js';
 import { norm360, split } from './astro.js';
 
-// Emy Astro's own wheel: zodiac band outside, planets inside, house numbers
-// around the aspect circle, navy lines with gold accents on white.
-const R_Z_OUT = 446;  // outer edge of the zodiac band
-const R_Z_IN = 390;   // inner edge of the zodiac band
-const R_GLYPH = 351;  // planets
-const R_DEG = 301;    // their degrees
-const R_MIN = 268;    // and minutes
-const R_H_OUT = 245;  // house number ring
-const R_ASP = 215;    // aspect circle
+// Emy Astro's own wheel: planets outside the zodiac band, house numbers around
+// the aspect circle, navy lines with gold accents on white.
+const R_MIN = 431;    // planet minutes (outermost)
+const R_DEG = 397;    // their degrees
+const R_GLYPH = 351;  // planet glyphs
+const R_Z_OUT = 312;  // outer edge of the zodiac band
+const R_Z_IN = 262;   // inner edge of the zodiac band
+const R_H_OUT = 244;  // house number ring
+const R_ASP = 214;    // aspect circle
 const ROW_R = [R_GLYPH, R_DEG, R_MIN];
 
 const NAVY = '#0b1933';
 const GOLD = '#b8893b';
+// classic planet colours, in Emy's own shades
 export const COLORS = {
-  sun: '#c9821a', moon: '#6f7f9e', mercury: '#2f7a86', venus: '#bf4f80', mars: '#b4233a',
-  jupiter: '#6a46a6', saturn: '#3c4a60', uranus: '#14899a', neptune: '#2a4ea6', pluto: '#7a2338',
-  minor: '#8c7650', angle: NAVY,
+  sun: '#e47f22', moon: '#d4a52a', mercury: '#6b3fd4', venus: '#d35bb3', mars: '#d42f2f',
+  jupiter: '#22a1ab', saturn: '#b83a3a', uranus: '#7f2323', neptune: '#1f6f78', pluto: '#c83a4c',
+  minor: '#8f95a1', angle: NAVY,
 };
 const ELEMENT = ['#b23a2e', '#6c6a24', '#2b6e88', '#30449a']; // fire, earth, air, water
 const TINT = ['#fbf1ee', '#f5f3e6', '#edf4f7', '#eff1fa'];
@@ -120,7 +121,7 @@ export function icon(id, color) {
 // Space between two neighbouring labels, in degrees, so that none of their three rows
 // (glyph, degrees, minutes) touch. Text is horizontal, so near the top and bottom of the
 // wheel the width of a label counts, near the sides its height does.
-const LABEL_PAD = 24;
+const LABEL_PAD = 3;   // planets that gather stay packed together as one group
 // drawn widths of the glyphs (measured), so narrow glyphs do not take extra room
 const GLYPH_W = {
   sun: 40, moon: 30, mercury: 24, venus: 28, mars: 42, jupiter: 37, saturn: 29, uranus: 42, neptune: 41,
@@ -185,7 +186,7 @@ export function renderWheel(chart, { selected = null } = {}) {
   for (let sg = 0; sg < 12; sg++) {
     seps += `M${pt(R_Z_IN, ang(sg * 30))}L${pt(R_Z_OUT, ang(sg * 30))}`;
     const [x, y] = xy((R_Z_IN + R_Z_OUT) / 2 + 2, ang(sg * 30 + 15));
-    out.push(glyphUse(SIGNS[sg], x, y, 37, ELEMENT[sg % 4]));
+    out.push(glyphUse(SIGNS[sg], x, y, 33, ELEMENT[sg % 4]));
   }
   out.push(`<path d="${seps}" stroke="${GOLD}" stroke-width="1.2"/>`);
   out.push(`<g fill="none" stroke="${NAVY}"><circle r="${R_Z_OUT}" stroke-width="2.2"/><circle r="${R_Z_OUT - 5}" stroke-width=".7"/>` +
@@ -265,16 +266,16 @@ export function renderWheel(chart, { selected = null } = {}) {
     const sel = selected === p.id;
     out.push(`<g class="pt${sel ? ' sel' : ''}" data-id="${p.id}" tabindex="0" role="button">`);
     if (sel) out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="29" fill="${GOLD}" opacity=".16"/>`);
-    // exact degree: a short mark on the band, joined to the glyph when it had to move
-    out.push(`<path d="M${pt(R_Z_IN, it.phi)}L${pt(R_Z_IN - 13, it.phi)}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`);
+    // exact degree: a short mark on the outer edge of the band, joined to the glyph when it had to move
+    out.push(`<path d="M${pt(R_Z_OUT, it.phi)}L${pt(R_Z_OUT + 12, it.phi)}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`);
     if (Math.abs(it.d - it.phi) > 0.6) {
-      out.push(`<path d="M${pt(R_Z_IN - 13, it.phi)}L${pt(R_GLYPH + it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1" opacity=".6"/>`);
+      out.push(`<path d="M${pt(R_Z_OUT + 12, it.phi)}L${pt(R_GLYPH - it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1" opacity=".6"/>`);
     }
     out.push(drawGlyph(p, gx, gy, it.size));
     const { deg, min } = split(p.lon);
     const [dx, dy] = xy(R_DEG, it.d);
     const [mx, my] = xy(R_MIN, it.d);
-    const tc = p.kind === 'minor' ? '#6f6046' : color;
+    const tc = p.kind === 'minor' ? '#6c727e' : color;
     out.push(`<g fill="${tc}" ${font} text-anchor="middle">` +
       `<text x="${f1(dx)}" y="${f1(dy + 8)}" font-size="${p.kind === 'minor' ? 20 : 22}" font-weight="700">${deg}°</text>` +
       `<text x="${f1(mx)}" y="${f1(my + 6)}" font-size="16"><tspan opacity=".85">${String(min).padStart(2, '0')}′</tspan>` +
