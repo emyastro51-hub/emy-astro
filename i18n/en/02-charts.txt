@@ -1,0 +1,299 @@
+######## charts.html
+@@ فوائد تحليل الخرائط | المحللة ايـمـي
+=> Why Have a Chart Reading | Emy Astro
+@@ فوائد تحليل الخرائط الميلادية والسنوية والشهرية والجغرافية والتوافقية والمركبة وخريطة الحدث
+=> The benefits of reading the birth chart, solar return, lunar return, astrocartography, synastry, composite and event charts
+@@ فوائد تحليل الخرائط
+=> The benefits of chart readings
+@@ الخريطة الميلادية
+=> Birth chart
+@@ شنو الفايدة من تحليل الخريطة الميلادية؟ ✨
+=> What is the benefit of a birth chart reading? ✨
+@@ كم مرة سألت نفسك ليش دايما تتكرر معاي نفس المواقف حتى لو تغيروا الأشخاص؟ وليش في أشياء بحياتي تجيني بسهولة وأشياء ثانية مهما سعيت لها أحس إني أواجه صعوبات فيها؟
+=> How many times have you asked yourself why the same situations keep happening to you even when the people change? And why some things in your life come easily while others feel difficult no matter how hard you try?
+@@ تحليل خريطتك الميلادية يساعدك تتعمق بذاتك أكثر وتشوف حياتك من زاوية مختلفة وتفهم الكثير من الأمور اللي كانت تشغل بالك
+=> A reading of your birth chart helps you look deeper into yourself, see your life from a different angle and understand many of the things that have been on your mind
+@@ تتعرف على نقاط قوتك وكيف تستغلها لصالحك وتكتشف نقاط ضعفك ومخاوفك والأشياء اللي تحتاج تشتغل عليها حتى تطور من نفسك وتحسن جودة حياتك
+=> You learn your strengths and how to use them to your advantage, and you discover your weaknesses, your fears and the things you need to work on to grow and improve the quality of your life
+@@ يساعدك أيضا على فهم الآخرين ودوافعهم وطريقة تفكيرهم وليش يتصرفون معاك بطريقة معينة وتصير أكثر وعيا وحكمة في التعامل مع الأشخاص والمواقف اللي تمر فيها
+=> It also helps you understand other people, their motives, their way of thinking and why they behave with you in a certain way, so you become more aware and wiser in dealing with people and situations
+@@ ومن أجمل فوائد التحليل إنك تكتشف وين تتركز دلالات الحظ والفرص عندك وأي الجوانب بحياتك تحتاج منك جهد وصبر أكبر حتى تعرف وين تحط طاقتك ومتى تسعى ومتى تتوقف عن استنزاف نفسك
+=> One of the most beautiful benefits of a reading is discovering where your luck and opportunities are concentrated and which areas of your life need more effort and patience, so you know where to put your energy, when to push forward and when to stop draining yourself
+@@ وتتعلم تتعامل بهدوء أكثر مع الظروف اللي تمر فيها لأنك تدرك إن بعض المشاعر والمراحل مؤقتة ومو كل شعور تحس فيه لازم تتخذ قرار بناء عليه
+=> And you learn to deal more calmly with what you are going through, because you realise that some feelings and stages are temporary and that not every feeling has to lead to a decision
+@@ شنو يشمل تحليل الخريطة الميلادية بالتفصيل؟
+=> What does a detailed birth chart reading include?
+@@ ١ | شخصيتك وأسرار ذاتك
+=> 1 | Your personality and your inner self
+@@ صفاتك الإيجابية والسلبية ونقاط قوتك وضعفك ومخاوفك وطريقة تفكيرك والأشياء اللي تميزك عن غيرك والجوانب الخفية بشخصيتك اللي ممكن ما انتبهت إلها
+=> Your positive and negative traits, your strengths and weaknesses, your fears, your way of thinking, what sets you apart from others and the hidden sides of your personality you may not have noticed
+@@ ٢ | مظهرك الخارجي وجاذبيتك
+=> 2 | Your appearance and your attractiveness
+@@ كيف يشوفك الناس وشنو الانطباع الأول اللي تتركه عندهم وسر جاذبيتك وحضورك وذوقك بالملابس واهتمامك بمظهرك
+=> How people see you, the first impression you leave, the secret of your attractiveness and presence, your taste in clothes and how you care for your appearance
+@@ ٣ | الزواج وشريك الحياة
+=> 3 | Marriage and your life partner
+@@ صفات شريك الحياة الشكلية والشخصية وطبيعة العمل والوضع المادي وطريقة التعامل معاك ومكان وظروف اللقاء بينكم وهل دلالات الزواج عندك تميل للحب أو الزواج التقليدي ودلالات الزواج المبكر والمتأخر والفترات العمرية المحتملة للارتباط
+=> Your partner's looks and personality, their work and financial situation, how they treat you, where and how you meet, whether your chart points to a love marriage or a traditional one, the signs of early or late marriage and the likely ages for commitment
+@@ ٤ | حياتك بعد الزواج
+=> 4 | Your life after marriage
+@@ طبيعة حياتك الزوجية وعلاقتك بأهل الشريك ودلالات الاستقرار ونجاح الزواج والتحديات الزوجية ودلالات الانفصال واحتمالية تكرار الزواج للمرة الثانية والثالثة
+=> The nature of your married life, your relationship with your partner's family, the signs of stability and a successful marriage, the challenges of marriage, the signs of separation and the possibility of a second or third marriage
+@@ ٥ | الحب والعلاقات العاطفية
+=> 5 | Love and relationships
+@@ طبيعتك بالعلاقات العاطفية ونوعية الأشخاص اللي تنجذب لهم واللي ينجذبون لك وسبب تكرار بعض التجارب العاطفية بحياتك واحتياجاتك العاطفية والأشياء اللي تخليك تتعلق بشخص معين
+=> How you are in relationships, the kind of people you are drawn to and who are drawn to you, why some emotional experiences repeat in your life, your emotional needs and what makes you attached to a particular person
+@@ ٦ | التوافق العاطفي والجسدي
+=> 6 | Emotional and physical compatibility
+@@ مع أي زهرة تتوافق عاطفيا ومع أي مريخ يكون عندك انجذاب جسدي وشنو الصفات اللي تجذبك بالشريك وأكثر ثلاثة أبراج ممكن تواجه صعوبة بالتفاهم معاهم
+=> Which Venus you are emotionally compatible with, which Mars you are physically drawn to, the qualities that attract you in a partner and the three signs you may find hardest to get along with
+@@ ٧ | لغة الحب والمشاعر
+=> 7 | Your love language
+@@ شلون تعبر عن حبك ومشاعرك وشنو الطريقة اللي تحب الطرف الآخر يعبر لك فيها عن حبه وشنو اللي يمنحك الشعور بالأمان والاحتواء
+=> How you express your love and feelings, how you like your partner to express their love to you, and what gives you a feeling of security and care
+@@ ٨ | الدراسة والحياة الجامعية
+=> 8 | Study and university life
+@@ دلالات التفوق الدراسي بالمدرسة والجامعة وطريقة الدراسة المناسبة لك وطبيعة حياتك الجامعية وعلاقتك بزملائك وإمكانية التعرف على شريك حياتك بالجامعة ودلالات إكمال الدراسات العليا
+=> Signs of academic success at school and university, the way of studying that suits you, your university life and your relationship with classmates, the possibility of meeting your partner at university and the signs of postgraduate study
+@@ ٩ | السفر والهجرة والاغتراب
+=> 9 | Travel, emigration and living abroad
+@@ دلالات السفر المتكرر والهجرة والاستقرار خارج بلدك وأسباب السفر ومع من ممكن تسافر والفترات العمرية اللي يبرز فيها موضوع السفر بحياتك
+=> Signs of frequent travel, emigration and settling outside your country, the reasons for travel, who you may travel with and the ages at which travel becomes prominent in your life
+@@ ١٠ | العمل والمسار المهني
+=> 10 | Work and career
+@@ المجالات اللي تناسب شخصيتك والمهن اللي ممكن تبدع فيها ومواصفات بيئة العمل المناسبة لك وهل تميل للوظيفة أو العمل الحر والمشاريع الخاصة وكيف تستفيد من مواهبك
+=> The fields that suit your personality, the professions where you can excel, the work environment that suits you, whether you lean towards employment or self-employment and your own projects, and how to make use of your talents
+@@ ١١ | المال والثراء
+=> 11 | Money and wealth
+@@ دلالات الثراء بخريطتك ومصادر الأموال المحتملة عندك والطرق اللي ممكن تستفيد فيها من قدراتك لزيادة دخلك ودلالات الثراء المبكر والمتأخر والزواج من شخص ثري وعلاقتك بالصرف والادخار
+=> The signs of wealth in your chart, your likely sources of money, the ways you can use your abilities to increase your income, signs of early or late wealth and of marrying a wealthy person, and your relationship with spending and saving
+@@ ١٢ | الشهرة والمنصب والسلطة
+=> 12 | Fame, position and authority
+@@ دلالات الشهرة والظهور الاجتماعي والمناصب القيادية والنفوذ والسمعة بين الناس والمجالات اللي ممكن يبرز فيها اسمك
+=> Signs of fame and public visibility, leadership positions, influence and reputation, and the fields in which your name may become known
+@@ ١٣ | العائلة والعلاقات الاجتماعية
+=> 13 | Family and social relationships
+@@ علاقتك بالأم والأب والإخوة والأقارب والأصدقاء والجيران وطبيعة البيئة اللي نشأت فيها وتأثير طفولتك على شخصيتك وعلاقاتك الحالية
+=> Your relationship with your mother, father, siblings, relatives, friends and neighbours, the environment you grew up in and how your childhood shapes your personality and your relationships today
+@@ ١٤ | الإنجاب والأطفال
+=> 14 | Having children
+@@ نظرتك للإنجاب وتكوين الأسرة وطبيعة علاقتك بأطفالك وأسلوبك بالتربية والمسؤوليات العائلية
+=> Your view of having children and starting a family, your relationship with your children, your parenting style and family responsibilities
+@@ ١٥ | الصحة والروتين اليومي
+=> 15 | Health and daily routine
+@@ طبيعة عاداتك اليومية وعلاقتك بالراحة والنوم والعمل وكيف تتعامل مع الضغوط والإرهاق والجوانب اللي تحتاج منك اهتمام أكبر بالعناية بنفسك
+=> Your daily habits, your relationship with rest, sleep and work, how you deal with pressure and exhaustion, and the areas where you need to take better care of yourself
+@@ ١٦ | الحظ وتفعيل المشتري
+=> 16 | Luck and activating Jupiter
+@@ وين يكمن حظك بخريطتك وشنو المجالات اللي يرمز لها المشتري عندك وكيف تفعل دلالاته وتستفيد من الفرص اللي تمر عليك بحياتك
+=> Where your luck lies in your chart, the areas your Jupiter points to, and how to activate it and make the most of the opportunities that come your way
+@@ ١٧ | سهم السعادة
+=> 17 | The Part of Fortune
+@@ شنو الأشياء اللي تمنحك السعادة والرضا الداخلي وكيف تستفيد من موقع سهم سعادتك وتكتشف الأمور اللي تنسجم مع طبيعتك
+=> What gives you happiness and inner contentment, how to make use of your Part of Fortune and discover the things that are in harmony with your nature
+@@ ١٨ | زحل ودروس الحياة
+=> 18 | Saturn and life lessons
+@@ شنو الدروس اللي يرمز لها زحل بخريطتك ووين تواجه التأخير والتحديات وكيف تتعامل مع مخاوفك وتتجاوز العقبات وتطور نظرتك للسعي والنجاح
+=> The lessons Saturn points to in your chart, where you face delays and challenges, how to deal with your fears, overcome obstacles and develop your view of effort and success
+@@ ١٩ | الحدس والأحلام والروحانيات
+=> 19 | Intuition, dreams and spirituality
+@@ طبيعة نومك وأحلامك وعالمك الداخلي ودلالات الحدس والحساسية الروحية وعلاقتك بالدين والمعتقدات ورحلتك الخاصة بالتطور الروحي
+=> Your sleep, your dreams and your inner world, signs of intuition and spiritual sensitivity, your relationship with religion and beliefs, and your own journey of spiritual growth
+@@ ٢٠ | الكارما والدروس المتكررة
+=> 20 | Karma and repeating lessons
+@@ دلالات الكارما بخريطتك والعلاقات اللي تحمل لك دروس معينة وليش تتكرر بعض التجارب بحياتك وكيف تتعامل مع أثر الأشخاص اللي آذوك وتكسر الأنماط اللي تستنزفك
+=> The signs of karma in your chart, the relationships that carry particular lessons for you, why some experiences repeat in your life, how to deal with the impact of people who hurt you and how to break the patterns that drain you
+@@ ٢١ | رسالتك بالحياة
+=> 21 | Your purpose in life
+@@ تحليل العقدة الشمالية والجنوبية والأشياء اللي تحتاج تتجاوزها والصفات اللي تحتاج تطورها والاتجاهات اللي ممكن تساعدك على تحقيق طموحاتك والوصول لأفضل نسخة من نفسك
+=> A reading of the North and South Nodes, the things you need to move beyond, the qualities you need to develop and the directions that can help you achieve your ambitions and become the best version of yourself
+@@ كل شخص عنده رحلة مختلفة بالحياة وحتى الأشخاص اللي ينتمون لنفس البرج تختلف تفاصيل خرائطهم وتجاربهم
+=> Everyone has a different journey in life, and even people of the same sign have different chart details and experiences
+@@ والغاية من تحليل خريطتك إنك تفهم نفسك بعمق أكبر وتتصالح مع ذاتك وتعرف شلون تستفيد من مميزاتك وتشتغل على الجوانب اللي تعيق تقدمك وتختار طريقك بوعي أكبر
+=> The aim of reading your chart is to understand yourself more deeply, make peace with yourself, know how to use your strengths, work on what holds you back and choose your path with greater awareness
+@@ خريطتك تحمل دلالات واحتمالات كثيرة والاختيار بالنهاية يبقى بيدك 🤍
+=> Your chart holds many indications and possibilities, and in the end the choice is always yours 🤍
+@@ سعر الخريطة والحجز
+=> Price and booking
+@@ الخريطة السنوية
+=> Solar return chart
+@@ شنو الفايدة من تحليل الخريطة السنوية؟ ✨
+=> What is the benefit of a solar return reading? ✨
+@@ الخريطة السنوية تتجدد مع كل عيد ميلاد لك وتستمر لحد عيد ميلادك القادم ومن خلالها تتعرف على أبرز التغيرات والفرص والتحديات المحتملة خلال سنتك
+=> The solar return chart renews with every birthday and lasts until your next birthday. Through it you learn the main changes, opportunities and possible challenges of your year
+@@ تساعدك تعرف وين تتركز حظوظك وأي الجوانب تحتاج منك جهد وصبر أكبر وكيف تستغل سنتك بأفضل طريقة
+=> It helps you know where your luck is concentrated, which areas need more effort and patience, and how to make the best of your year
+@@ شنو يشمل تحليل الخريطة السنوية؟
+=> What does a solar return reading include?
+@@ ١ | أبرز أحداث سنتك والتغيرات بشخصيتك ومظهرك وجاذبيتك
+=> 1 | The main events of your year and changes in your personality, appearance and attractiveness
+@@ ٢ | دخول علاقة عاطفية جديدة ورجوع أشخاص من الماضي
+=> 2 | A new relationship, and people returning from the past
+@@ ٣ | دلالات الخطوبة والزواج والارتباط الرسمي والانفصال
+=> 3 | Signs of engagement, marriage, formal commitment and separation
+@@ ٤ | الحياة الزوجية والإنجاب والأطفال
+=> 4 | Married life and children
+@@ ٥ | النجاح الدراسي والتخرج والحياة الجامعية
+=> 5 | Academic success, graduation and university life
+@@ ٦ | الوظيفة والترقية والمشاريع والنجاح المهني
+=> 6 | Jobs, promotion, projects and professional success
+@@ ٧ | الوضع المادي ومصادر الأموال والمكاسب والمصاريف
+=> 7 | Finances, sources of money, gains and expenses
+@@ ٨ | الشهرة والانتشار والمكانة الاجتماعية
+=> 8 | Fame, reach and social standing
+@@ ٩ | السفر والهجرة وتغيير مكان السكن
+=> 9 | Travel, emigration and moving home
+@@ ١٠ | علاقتك بالأهل والأصدقاء ودخول أشخاص جدد لحياتك
+=> 10 | Your relationship with family and friends, and new people entering your life
+@@ ١١ | حالتك النفسية وروتينك اليومي واهتمامك بصحتك
+=> 11 | Your state of mind, your daily routine and your health
+@@ ١٢ | الحدس والأحلام والتطور الروحي
+=> 12 | Intuition, dreams and spiritual growth
+@@ ١٣ | تفعيل المشتري السنوي ومعرفة مواضع الحظ والسعادة
+=> 13 | Activating the year's Jupiter and finding where luck and happiness lie
+@@ ١٤ | دروس زحل والتحديات وكيفية التعامل معاها
+=> 14 | Saturn's lessons and challenges, and how to deal with them
+@@ ١٥ | دلالات تحقيق الأمنيات والأهداف وربط السنوية بالميلادية
+=> 15 | Signs of wishes and goals coming true, and linking the solar return with the birth chart
+@@ كل سنة تحمل لك فرص وتجارب مختلفة ومعرفة دلالات سنتك تساعدك تستقبلها بوعي أكبر وتعرف وين توجه طاقتك وسعيك 🤍
+=> Every year brings you different opportunities and experiences, and knowing what your year holds helps you meet it with greater awareness and know where to direct your energy and effort 🤍
+@@ الخريطة الشهرية
+=> Lunar return chart
+@@ شنو الفايدة من تحليل الخريطة الشهرية؟ ✨
+=> What is the benefit of a lunar return reading? ✨
+@@ لاحظت إن بعض الشهور تكون مليانة أحداث وتغيرات وفرص وشهور ثانية تحس فيها بالهدوء أو الضغط والرغبة بالانعزال؟
+=> Have you noticed that some months are full of events, changes and opportunities, while in others you feel calm, or pressure and a wish to withdraw?
+@@ الخريطة الشهرية تتجدد مع كل عودة للقمر لموقعه بخريطتك الميلادية وتساعدك تتعرف على أبرز الدلالات والتغيرات المحتملة خلال الفترة القادمة اللي تستمر حوالي ٢٧ يوم
+=> The lunar return chart renews every time the Moon returns to its place in your birth chart, and it shows you the main indications and possible changes of the coming period, which lasts about 27 days
+@@ شنو يشمل تحليل الخريطة الشهرية؟
+=> What does a lunar return reading include?
+@@ ١ | أبرز أحداث الشهر والجانب الأكثر بروزا بحياتك
+=> 1 | The main events of the month and the most prominent area of your life
+@@ ٢ | حالتك النفسية والعاطفية وتقلبات مزاجك
+=> 2 | Your emotional state and mood changes
+@@ ٣ | دلالات دخول علاقة جديدة أو رجوع شخص من الماضي
+=> 3 | Signs of a new relationship or someone returning from the past
+@@ ٤ | تطورات علاقتك الحالية ودلالات الصلح والابتعاد
+=> 4 | Developments in your current relationship, signs of reconciliation or distance
+@@ ٥ | الوضع المادي والمصاريف والمكاسب المحتملة
+=> 5 | Finances, expenses and possible gains
+@@ ٦ | الدراسة والامتحانات والعمل والإنجازات
+=> 6 | Study, exams, work and achievements
+@@ ٧ | السفر والتنقلات والمناسبات واللقاءات
+=> 7 | Travel, outings, occasions and meetings
+@@ ٨ | التغيرات بالمظهر والجاذبية والاهتمام بالنفس
+=> 8 | Changes in appearance, attractiveness and self-care
+@@ ٩ | الفرص والحظوظ والتحديات خلال الشهر
+=> 9 | Opportunities, luck and challenges during the month
+@@ ١٠ | علاقتك بالأهل والأصدقاء والمحيط الاجتماعي
+=> 10 | Your relationship with family, friends and your social circle
+@@ الخريطة الشهرية تناسبك إذا تحب تتعمق بتفاصيل الفترة القريبة وتعرف شنو الجوانب اللي تستحق اهتمامك وتركيزك خلال هالشهر 🤍
+=> The lunar return chart suits you if you like to look closely at the period ahead and know which areas deserve your attention and focus this month 🤍
+@@ الخريطة الجغرافية الفلكية
+=> Astrocartography chart
+@@ شنو الفايدة من تحليل الخريطة الجغرافية الفلكية؟ ✨
+=> What is the benefit of an astrocartography reading? ✨
+@@ قد تساءلت ليش تحس بانجذاب غريب لدولة معينة رغم إنك ما زرتها من قبل؟ أو ليش تحس براحة وانتماء بمكان أكثر من غيره؟
+=> Have you ever wondered why you feel a strange pull towards a particular country you have never visited? Or why you feel more at ease and at home in one place than another?
+@@ الخريطة الجغرافية تربط خريطتك الميلادية بخريطة العالم حتى تتعرف على دلالات خطوط كواكبك بمختلف الدول والمدن
+=> Astrocartography links your birth chart to the map of the world so you can learn what your planetary lines mean in different countries and cities
+@@ شنو يشمل تحليل الخريطة الجغرافية؟
+=> What does an astrocartography reading include?
+@@ ١ | الدول والمدن المرتبطة بدلالات الحظ والفرص
+=> 1 | Countries and cities linked with luck and opportunity
+@@ ٢ | الأماكن اللي تبرز فيها دلالات الحب والزواج والتعرف على الشريك
+=> 2 | Places where love, marriage and meeting a partner stand out
+@@ ٣ | الدول المرتبطة بدلالات الثراء والعمل والنجاح المهني
+=> 3 | Countries linked with wealth, work and professional success
+@@ ٤ | الأماكن المرتبطة بالراحة النفسية والاستقرار العائلي
+=> 4 | Places linked with peace of mind and family stability
+@@ ٥ | دلالات السفر والهجرة والاغتراب
+=> 5 | Signs of travel, emigration and living abroad
+@@ ٦ | الدول المرتبطة بالدراسة والتطور العلمي
+=> 6 | Countries linked with study and academic growth
+@@ ٧ | الأماكن اللي تبرز فيها دلالات الشهرة والجاذبية والانتشار
+=> 7 | Places where fame, attractiveness and reach stand out
+@@ ٨ | المناطق المرتبطة بالتحديات والضغوط والمسؤوليات
+=> 8 | Areas linked with challenges, pressure and responsibilities
+@@ ٩ | تحليل خطوط الكواكب ومعنى مرورها بالدول اللي تهمك
+=> 9 | Your planetary lines and what they mean in the countries that matter to you
+@@ كل مكان بالعالم يحمل دلالات مختلفة بخريطتك الجغرافية وممكن تكتشف ارتباطات بأماكن ما كانت على بالك 🤍
+=> Every place in the world carries different meanings in your astrocartography chart, and you may discover links with places you never thought of 🤍
+@@ الخريطة التوافقية
+=> Synastry chart
+@@ شنو الفايدة من تحليل الخريطة التوافقية؟ ✨
+=> What is the benefit of a synastry reading? ✨
+@@ قد سألت نفسك ليش تنجذب لشخص معين بشكل قوي رغم اختلافكم؟ وليش بعض الأشخاص يصعب عليك نسيانهم حتى بعد مرور سنوات؟
+=> Have you asked yourself why you are so strongly drawn to a particular person despite your differences? And why some people are hard to forget even after years?
+@@ الخريطة التوافقية تجمع بين خريطتك الميلادية وخريطة الشخص الآخر حتى تتعمق بفهم طبيعة العلاقة بينكم وتأثير كل واحد منكم على الثاني
+=> Synastry compares your birth chart with the other person's chart to understand the nature of the relationship between you and the effect each of you has on the other
+@@ شنو يشمل تحليل الخريطة التوافقية؟
+=> What does a synastry reading include?
+@@ ١ | طبيعة العلاقة وسبب الانجذاب بينكم
+=> 1 | The nature of the relationship and the reason for your attraction
+@@ ٢ | التوافق العاطفي والفكري والجسدي
+=> 2 | Emotional, intellectual and physical compatibility
+@@ ٣ | دلالات التعلق والغيرة والتملك
+=> 3 | Signs of attachment, jealousy and possessiveness
+@@ ٤ | نظرة كل طرف للآخر وتأثيره عليه
+=> 4 | How each of you sees the other, and your effect on each other
+@@ ٥ | نقاط القوة والضعف بالعلاقة
+=> 5 | The strengths and weaknesses of the relationship
+@@ ٦ | أسباب المشاكل والخلافات وكيفية التعامل معاها
+=> 6 | The causes of problems and disagreements, and how to deal with them
+@@ ٧ | دلالات الحب والزواج والاستقرار والاستمرارية
+=> 7 | Signs of love, marriage, stability and lasting together
+@@ ٨ | دلالات الانفصال وصعوبة النسيان
+=> 8 | Signs of separation and of finding it hard to forget
+@@ ٩ | الروابط الكارمية والدروس المشتركة بينكم
+=> 9 | Karmic bonds and the lessons you share
+@@ ١٠ | احتياجات كل طرف ولغة الحب الخاصة فيه
+=> 10 | Each person's needs and love language
+@@ التحليل يساعدك تفهم علاقتك بصورة أعمق وتعرف شلون تتعامل مع اختلافاتكم وتطور العلاقة بينكم 🤍
+=> The reading helps you understand your relationship more deeply, deal with your differences and help the relationship grow 🤍
+@@ الخريطة المركبة
+=> Composite chart
+@@ شنو الفايدة من تحليل الخريطة المركبة؟ ✨
+=> What is the benefit of a composite chart reading? ✨
+@@ قد تساءلت شنو سبب دخول شخص معين لحياتك وشنو الدرس اللي يجمعكم وليش علاقتكم مختلفة عن باقي العلاقات اللي مريت فيها؟
+=> Have you wondered why a particular person came into your life, what lesson brings you together and why your relationship is different from all your others?
+@@ الخريطة المركبة تمثل خريطة العلاقة نفسها وكأن العلاقة بينكم إلها شخصية خاصة فيها وصفات ونقاط قوة وضعف ودروس مشتركة
+=> The composite chart is the chart of the relationship itself, as if your relationship had its own personality, qualities, strengths, weaknesses and shared lessons
+@@ بالتوافقية نحلل تأثير كل شخص على الثاني وبالمركبة نتعمق بطبيعة العلاقة اللي تجمعكم ككل
+=> In synastry we read the effect each person has on the other; in the composite chart we look deeply at the relationship that joins you as a whole
+@@ شنو يشمل تحليل الخريطة المركبة؟
+=> What does a composite chart reading include?
+@@ ١ | طبيعة العلاقة والهدف والمعنى المشترك بينكم
+=> 1 | The nature of the relationship and its shared purpose and meaning
+@@ ٢ | دلالات الحب والانجذاب والارتباط العاطفي
+=> 2 | Signs of love, attraction and emotional commitment
+@@ ٣ | مدى الانسجام والراحة والأمان بالعلاقة
+=> 3 | How much harmony, comfort and security the relationship holds
+@@ ٤ | دلالات الزواج والاستقرار والاستمرارية على المدى البعيد
+=> 4 | Signs of marriage, stability and lasting together in the long term
+@@ ٥ | أسباب التعلق وصعوبة الابتعاد عن بعض
+=> 5 | Why you are attached and find it hard to stay apart
+@@ ٦ | دلالات العلاقات الكارمية والدروس المشتركة
+=> 6 | Signs of a karmic relationship and shared lessons
+@@ ٧ | المشاكل المتكررة والعقبات اللي تواجه العلاقة
+=> 7 | Repeating problems and the obstacles the relationship faces
+@@ ٨ | نظرة الناس لعلاقتكم وصورتكم كطرفين أمام الآخرين
+=> 8 | How people see your relationship and your image as a couple
+@@ ٩ | دلالات الغيرة والشك والسيطرة وعدم الوضوح
+=> 9 | Signs of jealousy, suspicion, control and lack of clarity
+@@ ١٠ | نقاط قوة العلاقة وضعفها وكيفية تطويرها
+=> 10 | The relationship's strengths and weaknesses, and how to develop it
+@@ ١١ | تأثير العلاقة على حياتكم وتطوركم الشخصي
+=> 11 | The relationship's effect on your lives and personal growth
+@@ الخريطة المركبة تساعدك تفهم شنو اللي يجمعكم وشنو اللي يبعدكم عن بعض وليش علاقتكم تاخذ هالشكل تحديدا 🤍
+=> The composite chart helps you understand what brings you together, what pulls you apart and why your relationship takes exactly this shape 🤍
+@@ خريطة الحدث
+=> Event chart
+@@ شنو الفايدة من تحليل خريطة الحدث؟ ✨
+=> What is the benefit of an event chart reading? ✨
+@@ خريطة الحدث تعتمد على تاريخ ووقت ومكان وقوع الحدث لقراءة دلالاته واحتمالات تطوره
+=> An event chart uses the date, time and place of an event to read what it means and how it may develop
+@@ تشمل الانفصال والرجوع وأول لقاء والرسالة أو الاتصال والاعتراف بالحب والبلوك والخلافات والخطوبة والزواج ومقابلة العمل أو بداية مشروع وأي موقف مهم
+=> It covers a break-up or getting back together, a first meeting, a message or call, a confession of love, being blocked, arguments, an engagement or wedding, a job interview or the start of a project, and any important moment
+@@ العودة للأسعار
+=> Back to prices

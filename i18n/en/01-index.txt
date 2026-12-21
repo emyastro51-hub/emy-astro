@@ -1,0 +1,234 @@
+######## index.html
+@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
+=> <span>Offers end <bdi dir="ltr">12/30</bdi>, Baghdad time</span>
+@@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
+=> <p class="send-hint">Send the message to <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> and wait for Emy's reply to confirm your booking</p>
+@@ الأسعار والباقات | المحللة ايـمـي
+=> Prices and Packages | Emy Astro
+@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Christmas and New Year 2027 offers on the astrology chart course and readings, and booking with astrologer Emy
+@@ المحللة ايـمـي
+=> Emy Astro
+@@ صفحات الموقع
+=> Site pages
+@@ الأسعار
+=> Prices
+@@ احسب خريطتك
+=> Birth chart
+@@ دورة تعليم الخرائط الفلكية
+=> Astrology course
+@@ فوائد الخرائط
+=> Readings
+@@ دليل الحجز
+=> How to book
+@@ آراء الزبائن
+=> Reviews
+@@ الحجز عبر تلغرام
+=> Book on Telegram
+@@ شرح الخريطة الفلكية على التابلت
+=> A birth chart explained on a tablet
+@@ تكبير غلاف الكتاب
+=> Enlarge the book cover
+@@ غلاف الدليل الشامل لتحليل جميع المواقع الفلكية
+=> Cover of the complete guide to interpreting every chart placement
+@@ الخصم
+=> Discount
+@@ عرض الكريسماس لفترة محدودة
+=> Christmas offer for a limited time
+@@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
+=> Learn to read the birth chart with the Placidus and Whole Sign house systems (taught in Arabic)
+@@ هديتين مع الدورة
+=> Two gifts with the course
+@@ كتاب «دليلك لتحليل الخرائط الفلكية»
+=> The book “Your Guide to Reading Astrology Charts”
+@@ تحليل جانبين من اختيارك
+=> A reading of two topics of your choice
+@@ المقاعد محدودة
+=> Limited places
+@@ الاشتراك بالدورة
+=> Join the course
+@@ تفاصيل الدورة
+=> Course details
+@@ الأسعار والباقات
+=> Prices and packages
+@@ شنو التحليل المناسب لي؟
+=> Which reading suits me?
+@@ نوع القائمة
+=> Menu type
+@@ عروض رأس السنة
+=> New Year offers
+@@ القراءات الاساسية
+=> Main readings
+@@ انتهت عروض رأس السنة 2027. الأسعار في هذا القسم سابقة
+=> The New Year 2027 offers have ended. The prices in this section are past prices
+@@ أقسام الأسعار
+=> Price sections
+@@ عروض رأس السنة 2027
+=> New Year 2027 offers
+@@ أستقبل عدد محدد سارعوا بالحجز
+=> I take a limited number of bookings, so book soon
+@@ إغلاق
+=> Close
+@@ اختيار موضوع واحد يعرض ٣ خيارات من الفلك والحدس
+=> Choose one topic to see 3 options from astrology and intuition
+@@ تغيير الموضوع
+=> Change topic
+@@ مشاركة السلة عبر تلغرام
+=> Send the basket on Telegram
+@@ مشاركة السلة
+=> Send basket
+@@ تفاصيل السلة
+=> Basket details
+@@ المجموع
+=> Total
+@@ نسخ تفاصيل السلة
+=> Copy basket details
+@@ فتح تطبيق تلغرام
+=> Open the Telegram app
+@@ نص السلة للنسخ
+=> Basket text to copy
+@@ إضافة خدمات أخرى
+=> Add other services
+@@ من تجارب الزبائن مع المحللة ايـمـي
+=> From customers' experiences with astrologer Emy
+@@ صورة من الآراء
+=> review images
+@@ صور آراء الزبائن، اسحب يميناً أو يساراً
+=> Customer review images, swipe right or left
+@@ السابق
+=> Previous
+@@ 1 من 147
+=> 1 of 147
+@@ التالي
+=> Next
+@@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
+=> Swipe right or left, and tap an image to enlarge it.
+@@ الصور من رسائل الآراء كما أُرسلت وبموافقة أصحابها.
+=> The images are the review messages as they were sent, shared with their senders' permission. Most are in Arabic.
+@@ عرض صورة الرأي
+=> Review image
+@@ إغلاق الصورة
+=> Close image
+@@ غلاف الكتاب
+=> Book cover
+@@ إغلاق الغلاف
+=> Close cover
+@@ الدليل الشامل لتحليل جميع المواقع الفلكية — الخريطة الميلادية
+=> The complete guide to interpreting every chart placement — the birth chart
+@@ خريطتك الفلكية
+=> Your birth chart
+@@ فائدة تحليل الخرائط
+=> Why have a chart reading
+@@ الحجز والدفع
+=> Booking and payment
+@@ تليكرام
+=> Telegram
+@@ تيك توك
+=> TikTok
+@@ جميع الحقوق محفوظة للمحللة ايـمـي
+=> All rights reserved © Emy Astro
+
+@@ <h2 id="menu-heading">الأسعار والباقات</h2>
+=> <h2 id="menu-heading">Prices and packages</h2><p class="lang-note">Readings are written in English or Arabic, as you prefer.</p>
+
+######## course.html
+@@ دورة تعليم الخرائط الفلكية | المحللة ايـمـي
+=> Astrology Chart Course | Emy Astro
+@@ تفاصيل دورة تعليم الخرائط الفلكية لتحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل وطريقة الاشتراك
+=> Details of the astrology course on reading the birth chart with the Placidus and Whole Sign systems, and how to join
+@@ الرئيسية
+=> Home
+@@ محتوى الدورة
+=> Course content
+@@ دورة تعليم الخرائط الفلكية 🪐
+=> Astrology Chart Course 🪐
+@@ تتضمن الدورة شرح من الصفر حتى اللي ما عدهم معرفة بالخريطة الفلكية راح يحترفون تحليلها بهذه الدورة
+=> The course explains everything from scratch, so even those with no knowledge of the birth chart will become skilled at reading it
+@@ راح تتعلمون شلون تربطون معلومة بمعلومة وتستنتجون الكلام
+=> You will learn how to connect one piece of information with another and draw your conclusions
+@@ راح تتعلمون شلون تحللون دلالات الماضي والحاضر والمستقبل بالخريطة
+=> You will learn how to read the indications of the past, present and future in the chart
+@@ راح تخرجون من هذه الدورة بخبرة قوية بتحليل الخرائط
+=> You will finish this course with solid experience in reading charts
+@@ لان الدورة تتضمن اسلوب يوصل المعلومة بسرعة وبشكل متسلسل اسلوب متعوب عليه اختاريت الكم افضل اسلوب يعتمدوه الدكاترة في اوربا في توصيل المعلومة للطلاب والطالبات ويتضمن اختبارات كثيرة راح تغنيكم عن كثير مصادر وتگدرون تسألوني بالخاص عن أي سؤال يخص الدورة
+=> The course uses a carefully prepared method that delivers information quickly and in a logical order. I chose for you the best method used by university lecturers in Europe to teach their students, and it includes many tests that will spare you from needing many other sources. You can also message me privately with any question about the course
+@@ يعني حرفيا ما امدحلكم بالدورة بس متاكدة كلكم حتجون وتمدحولي بيها اني واثقة من هالشي وگد مسؤولية الفلوس الي تدفعوها
+=> I am not simply praising my own course: I am sure you will all come back and praise it yourselves. I am confident of this, and I take full responsibility for the money you pay
+@@ الدورة تشمل فقط تحليل الخريطة الميلادية
+=> The course covers the birth chart only, and it is taught in Arabic
+@@ الدورة تعلمكم تحليل نظام بلاسيدوس (الاسهم) ونظام البرج الكامل (البيوت) وتختارون أي نظام يناسب طبيعتكم لان واحد يختلف عن الثاني واكو محللين يحبون هذا واكو يحبون هذا وثنينهم صحيح لكن يختلفون ببعض الامور تتوضح بالدورة
+=> The course teaches you both the Placidus system (cusps) and the Whole Sign system (houses), and you choose the one that suits you, because each differs from the other. Some astrologers prefer one and some prefer the other; both are correct, but they differ in some matters that the course explains
+@@ محتويات دورة تعليم الخرائط الفلكية 🪐
+=> Contents of the astrology chart course 🪐
+@@ شرح جميع الأساسيات بأسلوب احترافي
+=> All the basics, explained professionally
+@@ تحليل جميع الكواكب بالأبراج وجميع الكواكب بالبيوت، كل موقع بفيديو واحد قصير
+=> Every planet in every sign and every house, each placement in one short video
+@@ محاضرة شرح الكويكبات بمحاضرة وحدة
+=> One lecture on the asteroids
+@@ محاضرة شرح الاتصالات بمحاضرة وحدة (جزئين)
+=> One lecture on aspects (in two parts)
+@@ محاضرة شرح حكام جميع البيوت (جزئين أو 3)
+=> A lecture on the rulers of all the houses (in two or three parts)
+@@ محاضرة شرح كيف نحلل بيت الزواج بالتفصيل وجميع دلالات الزواج
+=> A lecture on reading the house of marriage in detail, with all the indications of marriage
+@@ محاضرة شرح كيف نستخرج ونحلل دلالات الهجرة بالخريطة
+=> A lecture on finding and reading the indications of emigration in the chart
+@@ محاضرة شرح العمل والمهنة ودلالات الثراء
+=> A lecture on work, career and the indications of wealth
+@@ محاضرة شرح كيف نحلل العبور الفلكي
+=> A lecture on reading transits
+@@ وما ننسى اختبار ورة كل محاضرة واختبار تحليل لكل كوكب
+=> And of course a test after every lecture and a reading test for every planet
+@@ والدورة حتضل موجودة عدكم ترجعولها شوكت ما تريدون ❤️
+=> The course stays with you, so you can come back to it whenever you like ❤️
+@@ طريقة الدفع
+=> Payment methods
+@@ ماستر كارد او رصيد اسيا او بايننس او ويسترن يونيون
+=> Mastercard, Asiacell credit, Binance or Western Union
+@@ 🤩 معرف الحجز تلكرام
+=> 🤩 Booking contact on Telegram
+
+######## booking.html
+@@ دليل الحجز | المحللة ايـمـي
+=> Booking Guide | Emy Astro
+@@ متطلبات حجز تحليل الخريطة ومدة التسليم وطرق الدفع والتعريف بالمحللة ايـمـي وآڤي
+=> What you need to book a chart reading, delivery time, payment methods, and an introduction to astrologer Emy and Avi
+@@ شنو المطلوب لحجز تحليل الخريطة؟
+=> What do I need to book a chart reading?
+@@ اسمك
+=> Your name
+@@ تاريخ ميلادك الكامل باليوم والشهر والسنة
+=> Your full date of birth: day, month and year
+@@ محافظة الولادة
+=> Place of birth (city)
+@@ ساعة الولادة بالضبط
+=> Exact time of birth
+@@ حالتك الاجتماعية حالياً وسابقاً (العزوبية أو الخطوبة أو الزواج)
+=> Your relationship status now and in the past (single, engaged or married)
+@@ مدة التسليم
+=> Delivery time
+@@ استلام التحليل خلال
+=> You receive your reading within
+@@ 7 إلى 10 أيام
+=> 7 to 10 days
+@@ طرق الدفع
+=> Payment methods
+@@ الدفع متاح من جميع دول العالم
+=> Payment is available from every country
+@@ ماستر كارد · رصيد آسيا · زين كاش · بايننس · ويسترن يونيون
+=> Mastercard · Asiacell credit · Zain Cash · Binance · Western Union
+@@ من نكون؟
+=> Who are we?
+@@ ايـمـي
+=> Emy
+@@ محللة وخبيرة فلكية من 10 سنين
+=> Astrologer and chart reader for 10 years
+@@ آڤي
+=> Avi
+@@ تتميز بحدس واستبصار قويين جداً
+=> Known for very strong intuition and clairvoyance
+@@ الحجز والاستفسار
+=> Booking and questions
+@@ <div class="reading"><p>استلام التحليل خلال <strong>7 إلى 10 أيام</strong></p></div>
+=> <div class="reading"><p>You receive your reading within <strong>7 to 10 days</strong></p><p>Readings are written in English or Arabic, as you prefer.</p></div>

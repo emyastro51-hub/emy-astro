@@ -14,17 +14,16 @@ Model: astrotheme.com. Copy its layout and behaviour closely. The wheel should
 look similar to astrotheme's, not identical.
 
 - Page: new `chart.html`, linked from the site menu.
-- Language: Arabic and English with a toggle (Arabic RTL default, English LTR).
+- Language: the page language (`<html lang>`); Arabic RTL is the original, /en/chart.html is English.
+- Chart section texts are formal Arabic (فصحى); the rest of the Arabic site stays in Maryam's own wording.
 - Engine: Swiss Ephemeris compiled to WebAssembly, running in the visitor's
   browser. Tropical zodiac. Lazy-load the engine and ephemeris files.
 - Bodies (exactly astrotheme's set): Sun to Pluto, Chiron, Ceres, Pallas, Juno,
   Vesta, Black Moon Lilith, North Node, Part of Fortune, Vertex, East Point,
   plus ASC and MC.
-- Wheel: light background; outer degree ring with ticks; zodiac ring with
-  element-coloured glyphs; numbered house cusps; planets outside the ring in
-  their own colours with degrees and minutes and leader lines; R for
-  retrograde; AC and MC arrows; aspect lines inside (harmonious blue, tense red,
-  minor green or dashed).
+- Wheel: Emy's own formal style on white (navy and gold, tinted element band),
+  deliberately not a copy of astrotheme's look. Aspect lines inside (harmonious
+  blue, tense crimson, minor gold dashed).
 - Clicking a planet shows only its position, e.g. "Mercury 27°17′ Scorpio,
   House IX", in a bar above the wheel.
 - Tables under the wheel, in this order: signs on the house cusps, planets in
@@ -38,3 +37,24 @@ look similar to astrotheme's, not identical.
   manual override and manual coordinates.
 - Extras: save charts in the browser, share link, download the wheel as an
   image, and an "I don't know the birth time" option (no houses or ASC).
+
+## Free reading under the chart (agreed 2026-12-20)
+- Source: Maryam's book (الدليل الشامل لتحليل جميع المواقع الفلكية). Arabic text
+  is used word for word (her dialect); only PDF-extraction damage is repaired
+  (tools/clean-readings.py). Other languages: clear formal translation, same length.
+- Shows only: Ascendant, signs on the house cusps, house rulers (modern rulers),
+  planets and asteroids in signs and houses. No aspects, no special indications,
+  no booking or course mentions in the chart section.
+- Files: chart/data/readings/<lang>.json (en falls back for missing languages).
+
+## Languages (agreed 2026-12-20)
+- Arabic pages in the repo root are the originals. Translations are generated:
+  edit i18n/<lang>/*.txt, then run `python3 tools/build-i18n.py` (it fails if any
+  Arabic text has no translation). Never edit files in en/ by hand.
+- lang.js picks the language: saved choice, else Arabic for Arab-world time zones
+  or any Arabic browser language, else the first supported browser language,
+  else English. The globe menu saves the visitor's choice.
+- Order: English first, then Spanish, French, German, Portuguese, Russian,
+  Turkish, Persian, Hindi, Indonesian, Chinese, one at a time.
+- Translated sales pages say readings come in English or Arabic; the book and
+  the course are in Arabic.

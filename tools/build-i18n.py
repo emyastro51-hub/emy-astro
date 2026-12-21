@@ -1,0 +1,312 @@
+#!/usr/bin/env python3
+"""Build the translated copies of the site from the Arabic pages.
+
+    python3 tools/build-i18n.py
+
+The Arabic pages in the repo root are the originals and are never translated.
+For every language in LANGS this writes <lang>/<page>.html and <lang>/<script>.js,
+replacing each Arabic text with its entry in i18n/<lang>/*.txt.
+It also rewrites the language menu (between <!--lang--> and <!--/lang-->)
+in every page, so adding a language updates all menus.
+
+Dictionary format (i18n/<lang>/*.txt):
+    @@ <Arabic text exactly as in the page or script>
+    => <translation>
+    @@re <regular expression>
+    => <replacement, \\1 for groups>
+Lines starting with ######## are comments. A key that contains "<" is an
+HTML fragment and is replaced as a whole before anything else.
+
+The build stops with a list of every Arabic text that has no translation.
+"""
+import glob
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAGES = ['index.html', 'chart.html', 'course.html', 'charts.html', 'booking.html']
+SCRIPTS = ['pricing.js', 'course.js', 'catalog.js', 'menu.js', 'guide.js', 'order.js',
+           'currency.js', 'telegram-launch.js']
+# Every language that has pages on the site, in menu order. 'ar' is the original.
+LANGS = {
+    'ar': {'name': 'العربية', 'dir': 'rtl', 'code': 'ع'},
+    'en': {'name': 'English', 'dir': 'ltr', 'code': 'EN'},
+}
+MENU_LABEL = {'ar': 'اللغة', 'en': 'Language'}
+
+AR = re.compile(r'[\u0600-\u06FF]')
+GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" '
+         'stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20'
+         'M12 2a15 15 0 0 0 0 20"/></svg>')
+
+
+# ---------------------------------------------------------------- dictionary
+
+class Dictionary:
+    def __init__(self, lang):
+        self.exact, self.norm, self.regex, self.fragments = {}, {}, [], []
+        for path in sorted(glob.glob(os.path.join(ROOT, 'i18n', lang, '*.txt'))):
+            key = None
+            for n, line in enumerate(open(path, encoding='utf-8').read().split('\n'), 1):
+                if line.startswith('########') or (not line.strip() and key is None):
+                    continue
+                if line.startswith('@@re '):
+                    key = ('re', line[5:])
+                elif line.startswith('@@ '):
+                    key = ('text', line[3:])
+                elif line.startswith('=>') and key:
+                    value = line[3:]
+                    kind, k = key
+                    if kind == 're':
+                        self.regex.append((re.compile(k), value))
+                    else:
+                        if '<' in k:            # also replaced as a whole inside pages
+                            self.fragments.append((k, value))
+                        self.exact[k] = value
+                        self.norm[' '.join(k.split())] = value
+                    key = None
+                elif line.strip():
+                    sys.exit(f'{path}:{n}: unexpected line: {line[:60]}')
+        self.missing = {}
+
+    def get(self, text):
+        """Translation of text, keeping its surrounding whitespace; None if unknown."""
+        if text in self.exact:
+            return self.exact[text]
+        core = ' '.join(text.split())
+        lead = text[:len(text) - len(text.lstrip())]
+        trail = text[len(text.rstrip()):]
+        if core in self.norm:
+            return lead + self.norm[core] + trail
+        for rx, rep in self.regex:
+            if rx.search(core):
+                return lead + rx.sub(rep, core) + trail
+        return None
+
+    def need(self, text, where):
+        self.missing.setdefault(' '.join(text.split()), where)
+
+
+# ---------------------------------------------------------------- markup
+
+TAG = re.compile(r'<!--.*?-->|<[^>]*>', re.S)
+ATTR = re.compile(r'''(\s[\w:-]+)=("([^"]*)"|'([^']*)')''')
+
+
+def translate_tag(tag, d, where, fix_path):
+    if tag.startswith('<!--'):
+        return tag
+
+    def attr(m):
+        name, quoted = m.group(1), m.group(2)
+        q = quoted[0]
+        value = m.group(3) if m.group(3) is not None else m.group(4)
+        n = name.strip().lower()
+        if n in ('data-ar', 'data-en'):
+            return ''
+        if AR.search(value):
+            # attribute values inside JS strings carry escaped quotes
+            t = d.get(value.replace('\\', ''))
+            if t is None:
+                d.need(value, where)
+                t = value
+            value = t
+        if n == 'dir' and value == 'rtl':
+            value = 'ltr'
+        if fix_path and n in ('href', 'src'):
+            value = fix_path(value)
+        return f'{name}={q}{value}{q}'
+    return ATTR.sub(attr, tag)
+
+
+def translate_markup(src, d, where, fix_path=None):
+    """Translate text and attributes of an HTML string (a page or a JS string)."""
+    out, pos = [], 0
+    for m in TAG.finditer(src):
+        out.append(translate_text(src[pos:m.start()], d, where))
+        out.append(translate_tag(m.group(0), d, where, fix_path))
+        pos = m.end()
+    out.append(translate_text(src[pos:], d, where))
+    return ''.join(out)
+
+
+def translate_text(text, d, where):
+    if not AR.search(text):
+        return text
+    t = d.get(text)
+    if t is None:
+        d.need(text, where)
+        return text
+    return t
+
+
+# ---------------------------------------------------------------- scripts
+
+def js_literals(src):
+    """Yield (start, end) of every string and template literal, skipping comments and regexes."""
+    i, n, prev = 0, len(src), ''
+    while i < n:
+        c = src[i]
+        if c in ' \t\r\n':
+            i += 1
+            continue
+        if src.startswith('//', i):
+            i = src.find('\n', i) if src.find('\n', i) >= 0 else n
+            continue
+        if src.startswith('/*', i):
+            i = src.find('*/', i + 2) + 2
+            continue
+        if c in '\'"`':
+            j = i + 1
+            depth = 0
+            while j < n:
+                if src[j] == '\\':
+                    j += 2
+                    continue
+                if c == '`' and src.startswith('${', j):
+                    depth += 1
+                    j += 2
+                    continue
+                if c == '`' and depth and src[j] == '}':
+                    depth -= 1
+                elif src[j] == c and not depth:
+                    break
+                j += 1
+            yield i, j + 1
+            i, prev = j + 1, c
+            continue
+        if c == '/' and (not prev or prev in '(,=:[!&|?{};+-*%<>~^' or prev == 'return'):
+            j = i + 1
+            cls = False
+            while j < n and (src[j] != '/' or cls):
+                if src[j] == '\\':
+                    j += 1
+                elif src[j] == '[':
+                    cls = True
+                elif src[j] == ']':
+                    cls = False
+                j += 1
+            i, prev = j + 1, ')'
+            continue
+        m = re.match(r'[A-Za-z_$][\w$]*', src[i:])
+        if m:
+            prev = m.group(0) if m.group(0) == 'return' else 'a'
+            i += len(m.group(0))
+            continue
+        prev = c
+        i += 1
+
+
+def fix_js_paths(s):
+    s = re.sub(r'''(["'])(reviews/)''', r'\1../\2', s)
+    s = re.sub(r'''(src=\\?["'])(?!https?:|data:|/|\.\./|#)([\w./-]+\.(?:jpe?g|png|webp|svg))''', r'\1../\2', s)
+    return s
+
+
+def translate_js(src, d, where):
+    out, pos = [], 0
+    for a, b in js_literals(src):
+        lit = src[a:b]
+        if not AR.search(lit):
+            continue
+        q, inner = lit[0], lit[1:-1]
+        t = d.get(inner)
+        if t is None:
+            t = translate_markup(inner, d, where)
+        if q in '\'"':
+            t = re.sub(r'(?<!\\)' + q, '\\' + q, t)
+        t = t.replace('dir="rtl"', 'dir="ltr"').replace('dir=\\"rtl\\"', 'dir=\\"ltr\\"')
+        out.append(src[pos:a])
+        out.append(q + t + q)
+        pos = b
+    out.append(src[pos:])
+    return fix_js_paths(''.join(out))
+
+
+# ---------------------------------------------------------------- pages
+
+def lang_menu(lang, page):
+    """The language menu for one page in one language (same markup in every language)."""
+    up = '' if lang == 'ar' else '../'
+    name = '' if page == 'index.html' else page
+    items = []
+    for code, info in LANGS.items():
+        href = up + ('' if code == 'ar' else code + '/') + name or './'
+        cur = ' aria-current="true"' if code == lang else ''
+        items.append(f'<a href="{href}" hreflang="{code}" lang="{code}" dir="{info["dir"]}"'
+                     f' data-lang="{code}"{cur}>{info["name"]}</a>')
+    return (f'<!--lang--><details class="lang-switch"><summary aria-label="{MENU_LABEL.get(lang, "Language")}">'
+            f'{GLOBE}<span>{LANGS[lang]["code"]}</span></summary><div class="lang-menu">'
+            + ''.join(items) + '</div></details><!--/lang-->')
+
+
+LANG_BLOCK = re.compile(r'<!--lang-->.*?<!--/lang-->', re.S)
+
+
+def page_fix_path(own_scripts):
+    def fix(v):
+        if not v or re.match(r'^(#|https?:|mailto:|tel:|tg:|data:|//|\.\./)', v):
+            return v
+        base = v.split('?')[0].split('#')[0]
+        if base in ('', './', '.') or base.endswith('.html') or base in own_scripts:
+            return v
+        return '../' + v
+    return fix
+
+
+def build_page(page, lang, d):
+    src = open(os.path.join(ROOT, page), encoding='utf-8').read()
+    src = LANG_BLOCK.sub(lambda m: lang_menu(lang, page), src)
+    for k, v in d.fragments:
+        src = src.replace(k, v)
+    src = re.sub(r'<html lang="ar" dir="rtl">', f'<html lang="{lang}" dir="{LANGS[lang]["dir"]}">', src)
+    fix = page_fix_path(set(SCRIPTS))
+    out, pos = [], 0
+    for m in re.finditer(r'(<script\b[^>]*>)(.*?)(</script>)|(<style\b[^>]*>.*?</style>)|<!--lang-->.*?<!--/lang-->', src, re.S):
+        out.append(translate_markup(src[pos:m.start()], d, page, fix))
+        if m.group(1):
+            out.append(translate_tag(m.group(1), d, page, fix))
+            out.append(translate_js(m.group(2), d, page))
+            out.append(m.group(3))
+        else:
+            out.append(m.group(0))
+        pos = m.end()
+    out.append(translate_markup(src[pos:], d, page, fix))
+    return ''.join(out)
+
+
+def main():
+    # keep the menus of the Arabic originals up to date
+    for page in PAGES:
+        path = os.path.join(ROOT, page)
+        src = open(path, encoding='utf-8').read()
+        new = LANG_BLOCK.sub(lambda m: lang_menu('ar', page), src)
+        if new != src:
+            open(path, 'w', encoding='utf-8').write(new)
+    missing = 0
+    for lang in LANGS:
+        if lang == 'ar':
+            continue
+        d = Dictionary(lang)
+        os.makedirs(os.path.join(ROOT, lang), exist_ok=True)
+        for page in PAGES:
+            html = build_page(page, lang, d)
+            open(os.path.join(ROOT, lang, page), 'w', encoding='utf-8').write(html)
+        for script in SCRIPTS:
+            js = translate_js(open(os.path.join(ROOT, script), encoding='utf-8').read(), d, script)
+            open(os.path.join(ROOT, lang, script), 'w', encoding='utf-8').write(js)
+        # anything Arabic left outside the language menu is a missing translation
+        for f in PAGES + SCRIPTS:
+            text = LANG_BLOCK.sub('', open(os.path.join(ROOT, lang, f), encoding='utf-8').read())
+            for line in text.split('\n'):
+                if AR.search(line):
+                    d.need(re.sub(r'\s+', ' ', line.strip())[:140], f + ' (left in output)')
+        for text, where in d.missing.items():
+            print(f'[{lang}] {where}: {text}')
+        missing += len(d.missing)
+        print(f'{lang}: {len(PAGES)} pages, {len(SCRIPTS)} scripts, {len(d.missing)} missing')
+    sys.exit(1 if missing else 0)
+
+
+main()
