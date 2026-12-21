@@ -41,6 +41,22 @@ look similar to astrotheme's, not identical.
 - Extras: save charts in the browser, share link, download the wheel as an
   image, and an "I don't know the birth time" option (no houses or ASC).
 
+- The page opens on the sky right now over the visitor's city, guessed from the
+  device time zone (chart/data/cities/tz-city.json, built by tools/build-tzcity.py),
+  New York when unknown; that city is also put in the birth-place box. No reading
+  for the sky chart. Aspects are a written list only (no grid); the Arabic orb
+  column is called الدرجة (agreed 2026-12-21).
+
+## Compatibility calculator (agreed 2026-12-21)
+- Page `compat.html`, in the menu. Two people's birth data only (time optional,
+  place optional without a time); no synastry chart is drawn.
+- Result: overall percentage plus four parts (emotional bond, love and attraction,
+  understanding and communication, stability and the future) with a free written
+  analysis. Scoring in chart/js/synastry.js (calibrated with tools/compat-cal.js).
+- Texts in chart/data/compat/<lang>.json are written by Claude (not from Maryam's
+  book), formal Arabic, gender-neutral (dual forms, names only after prepositions),
+  so they can live in the public repo.
+
 ## Free reading under the chart (agreed 2026-12-20)
 - Source: Maryam's book (الدليل الشامل لتحليل جميع المواقع الفلكية). Arabic text
   is used word for word (her dialect); only PDF-extraction damage is repaired

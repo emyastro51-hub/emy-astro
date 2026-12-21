@@ -1,0 +1,49 @@
+######## compat.html (compatibility calculator) and the menu link
+@@ حاسبة التوافق
+=> Compatibility
+@@ حاسبة التوافق الفلكي
+=> Astrology Compatibility Calculator
+@@ أدخل بيانات ميلادك وبيانات الطرف الآخر لتعرف نسبة التوافق بينكما، واقرأ تحليلاً مجانياً للعلاقة.
+=> Enter your birth details and your partner's to find your compatibility percentage and read a free analysis of your relationship.
+@@ الطرف الأول (أنت)
+=> Person 1 (you)
+@@ الطرف الثاني
+=> Person 2
+@@ تاريخ الميلاد
+=> Date of birth
+@@ وقت الميلاد
+=> Time of birth
+@@ لا أعرف وقت الميلاد
+=> I don't know the birth time
+@@ مكان الميلاد
+=> Place of birth
+@@ اكتب اسم المدينة، مثل: بغداد
+=> Type the city name, e.g. London
+@@ يُرجى اختيار مدينة الميلاد من القائمة.
+=> Please choose the city of birth from the list.
+@@ مكان الميلاد اختياري عندما يكون وقت الميلاد غير معروف.
+=> The place of birth is optional when the birth time is unknown.
+@@ احسب التوافق
+=> Calculate compatibility
+@@ جارٍ تجهيز الحسابات…
+=> Preparing the calculations…
+@@ عن حاسبة التوافق الفلكي
+=> About the compatibility calculator
+@@ ما هي حاسبة التوافق الفلكي؟
+=> What is the astrology compatibility calculator?
+@@ تقارن الحاسبة بين خريطتي الميلاد لشخصين: تنظر في الاتصالات بين كواكب أحدهما وكواكب الآخر، وفي العلاقة بين أبراج الشمس والقمر وعطارد والزهرة والمريخ عند كل منهما، ثم تعطي نسبة توافق عامة وأربع نسب فرعية مع تحليل مكتوب.
+=> The calculator compares two people's birth charts: it looks at the aspects between one person's planets and the other's, and at how their Sun, Moon, Mercury, Venus and Mars signs get on, then gives an overall compatibility percentage and four part scores with a written analysis.
+@@ كيف تُحسب نسبة التوافق؟
+=> How is the compatibility percentage calculated?
+@@ لكل اتصال بين كوكبين وزنٌ بحسب نوعه (اقتران أو تثليث أو تسديس أو تربيع أو تقابل) وبحسب قربه من الدرجة الدقيقة، ويُضاف إليه انسجام الأبراج. تُجمع النتائج في أربعة جوانب: العاطفة والانسجام، والحب والانجذاب، والتفاهم والتواصل، والاستقرار والمستقبل، ثم تُحسب النسبة العامة منها.
+=> Each aspect between two planets is weighted by its kind (conjunction, trine, sextile, square or opposition) and by how close it is to exact, and the harmony between the signs is added. The results are grouped into four areas: emotional bond, love and attraction, understanding and communication, and stability and the future, and the overall percentage is calculated from them.
+@@ هل أحتاج إلى وقت الميلاد؟
+=> Do I need the time of birth?
+@@ لا. يمكنك اختيار «لا أعرف وقت الميلاد» لأي من الطرفين، وعندها يُحسب القمر عند الظهيرة ولا يُحسب الطالع. أما إذا عرفت الوقت ومكان الميلاد، فتدخل اتصالات الطالع في الحساب وتصبح النتيجة أدق.
+=> No. You can choose “I don't know the birth time” for either person; the Moon is then taken at noon and the Ascendant is left out. If you know the time and place of birth, the Ascendant's aspects are included and the result is more precise.
+@@ هل النتيجة حكم نهائي على العلاقة؟
+=> Is the result a final verdict on the relationship?
+@@ لا. النسبة والتحليل قراءة فلكية عامة للانسجام بين الخريطتين، تساعدكما على فهم نقاط القوة والجوانب التي تحتاج إلى انتباه. ونجاح أي علاقة يعتمد في النهاية على الاحترام والتفاهم والجهد المشترك.
+=> No. The percentage and analysis are a general astrological reading of how the two charts get on, to help you understand your strengths and the areas that need attention. In the end, every relationship succeeds through respect, understanding and shared effort.
+@@ نعم، الحاسبة والتحليل مجانيان بالكامل. وتجري الحسابات داخل متصفحك، فلا تُرسل بياناتكما إلى أي مكان.
+=> Yes, the calculator and the analysis are completely free. The calculations run in your browser, so your details are not sent anywhere.

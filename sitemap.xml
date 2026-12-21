@@ -20,6 +20,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
   </url>
+  <url><loc>https://emyastro.com/compat</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/compat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
+  </url>
+  <url><loc>https://emyastro.com/en/compat</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/compat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
+  </url>
   <url><loc>https://emyastro.com/course</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/course"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>

@@ -19,12 +19,12 @@
 .check input{width:20px;height:20px;accent-color:var(--blue)}
 .time-row.off select{opacity:.45}
 .combo{position:relative}
-#suggest{position:absolute;z-index:20;inset-inline:0;top:calc(100% + 4px);margin:0;padding:6px;list-style:none;background:#fff;
+.suggest{position:absolute;z-index:20;inset-inline:0;top:calc(100% + 4px);margin:0;padding:6px;list-style:none;background:#fff;
   border:1px solid #c7d3eb;border-radius:14px;box-shadow:0 12px 32px #0b193326;max-height:min(360px,55vh);overflow:auto}
-#suggest li{padding:10px 12px;border-radius:10px;cursor:pointer;line-height:1.45}
-#suggest li span{color:#5b6880;font-size:14px}
-#suggest li[aria-selected=true]{background:#35528c14}
-#suggest li.empty{cursor:default;color:#5b6880}
+.suggest li{padding:10px 12px;border-radius:10px;cursor:pointer;line-height:1.45}
+.suggest li span{color:#5b6880;font-size:14px}
+.suggest li[aria-selected=true]{background:#35528c14}
+.suggest li.empty{cursor:default;color:#5b6880}
 .err{color:var(--wine);font-size:14px}
 .picked{background:#fff;border:1px dashed #c7d3eb;border-radius:12px;padding:9px 12px;font-size:14px;color:#43536e;line-height:1.6}
 .linkish{border:0;padding:4px 0;background:none;color:var(--blue);font-size:14px;font-weight:600;justify-self:start;text-decoration:underline;border-radius:6px}
@@ -120,7 +120,7 @@
   .tbl td,.tbl th{padding:8px 7px}
 }
 @media(hover:hover) and (pointer:fine){
-  #suggest li:hover{background:#35528c0d}
+  .suggest li:hover{background:#35528c0d}
   .infobar.on:hover{filter:none}
 }
 /* aspects: a written list that fits a phone without sideways scrolling */
