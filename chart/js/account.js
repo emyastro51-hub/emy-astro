@@ -233,6 +233,9 @@ function openPanel(mode) {
   }
   paintPanel(mode);
   panel.hidden = false;
+  // the little pointer on top of the panel points at the person icon it came from
+  const b = btn.getBoundingClientRect(), r = panel.getBoundingClientRect();
+  panel.style.setProperty('--tip', `${Math.round(b.left + b.width / 2 - r.left)}px`);
   if (!readFlag() && mode !== 'inapp' && !inAppBrowser()) loadFirebase().catch(() => {});
   btn.setAttribute('aria-expanded', 'true');
 }

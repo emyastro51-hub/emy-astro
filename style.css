@@ -559,6 +559,7 @@ header .links a[aria-current]:after{display:none}
 .acct-btn.in{border-color:#c9a45a}
 .acct-btn.in:not(:has(img)):after{content:"";position:absolute;top:6px;inset-inline-end:6px;width:8px;height:8px;border-radius:50%;background:#2e9d5b;border:1.5px solid #fff}
 .acct-panel{position:absolute;top:calc(100% + 8px);inset-inline-end:0;z-index:60;width:min(320px,calc(100vw - 24px));background:#fff;border:1px solid #dfe5ef;border-radius:6px;box-shadow:0 14px 34px #0b193333;padding:15px 16px 12px;text-align:start;color:var(--navy);font-size:15px;line-height:1.7}
+.acct-panel:before{content:"";position:absolute;top:-7px;left:var(--tip,50%);width:12px;height:12px;background:#fff;border-left:1px solid #dfe5ef;border-top:1px solid #dfe5ef;transform:translateX(-50%) rotate(45deg)}
 .acct-title{margin:0 0 4px;font-weight:700;font-size:17px}
 .acct-note{margin:0 0 12px;color:#4a5568}
 .acct-note.warn{background:#fff7e6;border:1px solid #f0d9a8;border-radius:6px;padding:9px 11px;color:#6b4c12}
