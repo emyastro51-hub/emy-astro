@@ -25,6 +25,8 @@ look similar to astrotheme's, not identical.
   deliberately not a copy of astrotheme's look. Aspect lines inside (harmonious
   blue, tense crimson, minor gold dashed; conjunctions as small green rings on the
   aspect circle between the two planets, like astrotheme).
+  Planets outside the wheel, big and clear; retrograde shown as a small R at the
+  glyph's lower right, like astrotheme.
 - Clicking a planet shows only its position, e.g. "Mercury 27°17′ Scorpio,
   House IX", in a bar above the wheel.
 - Tables under the wheel, in this order: signs on the house cusps, planets in

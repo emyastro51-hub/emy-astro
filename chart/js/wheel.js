@@ -8,9 +8,9 @@ import { norm360, split } from './astro.js';
 
 // Emy Astro's own wheel, from the outside in: planets, the house-number ring,
 // the degree comb, the zodiac band, then the aspect circle. Navy lines, gold accents.
-const R_MIN = 431;    // planet minutes (outermost)
-const R_DEG = 397;    // their degrees
-const R_GLYPH = 351;  // planet glyphs
+const R_MIN = 446;    // planet minutes (outermost)
+const R_DEG = 414;    // their degrees
+const R_GLYPH = 366;  // planet glyphs
 const R_OUT = 318;    // outer circle
 const R_NUM = 293;    // inner edge of the house-number ring
 const R_Z_OUT = 279;  // outer edge of the zodiac band (the degree comb sits between R_NUM and here)
@@ -174,8 +174,8 @@ export function renderWheel(chart, { selected = null } = {}) {
   const out = [];
   const font = 'font-family="Arial,Helvetica,sans-serif"';
 
-  out.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-462 -462 924 924" class="wheel" role="img" direction="ltr">');
-  out.push('<rect x="-462" y="-462" width="924" height="924" fill="#fff"/>');
+  out.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-476 -476 952 952" class="wheel" role="img" direction="ltr">');
+  out.push('<rect x="-476" y="-476" width="952" height="952" fill="#fff"/>');
 
   // zodiac band: a soft element tint behind each sign
   for (let sg = 0; sg < 12; sg++) {
@@ -252,14 +252,17 @@ export function renderWheel(chart, { selected = null } = {}) {
 
   // planets, points and angles inside the zodiac band
   const items = chart.points.map((p) => {
-    const size = p.kind === 'angle' ? 44 : p.kind === 'minor' ? 36 : 44;
-    const { deg, min } = split(p.lon);
+    // planets big and clear; the smaller points a step down; AC/MC stay as text
+    const size = p.kind === 'angle' ? 44 : p.kind === 'minor' ? 44 : 56;
+    const base = p.kind === 'minor' ? 36 : 44; // GLYPH_W was measured at these sizes
+    const { deg } = split(p.lon);
     const fs = p.kind === 'minor' ? 20 : 22;
-    // approximate boxes [width, height] of the glyph, the degrees and the minutes
-    const glyph = [GLYPH_W[p.id] || size * 0.92, p.kind === 'angle' ? 42 : size];
+    // approximate boxes [width, height] of the glyph (with its R when retrograde), the degrees and the minutes
+    const w = (GLYPH_W[p.id] || base * 0.92) * (p.kind === 'angle' ? 1 : size / base);
+    const glyph = [w + (p.retro ? 22 : 0), (p.kind === 'angle' ? 42 : size) + (p.retro ? 6 : 0)];
     const degBox = [String(deg).length * fs * 0.56 + fs * 0.42, fs * 0.95];
-    const minBox = [16 * 1.42 + (p.retro ? 14 : 0), 15];
-    return { p, phi: ang(p.lon), size, rows: [glyph, degBox, minBox], weight: p.kind === 'angle' ? 6 : 1 };
+    const minBox = [16 * 1.42, 15];
+    return { p, phi: ang(p.lon), size, w, rows: [glyph, degBox, minBox], weight: p.kind === 'angle' ? 6 : 1 };
   });
   spread(items);
 
@@ -274,22 +277,38 @@ export function renderWheel(chart, { selected = null } = {}) {
     const [gx, gy] = xy(R_GLYPH + shift, it.d);
     const sel = selected === p.id;
     out.push(`<g class="pt${sel ? ' sel' : ''}" data-id="${p.id}" tabindex="0" role="button">`);
-    if (sel) out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="29" fill="${GOLD}" opacity=".16"/>`);
+    if (sel) out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="${f1(it.size * 0.64)}" fill="${GOLD}" opacity=".16"/>`);
     // exact degree: a short mark on the outer edge of the band, joined to the glyph when it had to move
     out.push(`<path d="M${pt(R_OUT, it.phi)}L${pt(R_OUT + 12, it.phi)}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`);
     if (Math.abs(it.d - it.phi) > 0.6) {
       out.push(`<path d="M${pt(R_OUT + 12, it.phi)}L${pt(R_GLYPH - it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1" opacity=".6"/>`);
     }
     out.push(drawGlyph(p, gx, gy, it.size));
+    // retrograde: a small R at the glyph's lower right, as astrotheme does
+    if (p.retro) {
+      const rc = p.kind === 'minor' ? '#6c727e' : color;
+      out.push(`<text x="${f1(gx + it.w / 2 - 2)}" y="${f1(gy + it.size * 0.5 + 2)}" font-size="${p.kind === 'minor' ? 15 : 17}" font-weight="700" fill="${rc}" ${font}>R</text>`);
+    }
     const { deg, min } = split(p.lon);
-    const [dx, dy] = xy(R_DEG + shift, it.d);
-    const [mx, my] = xy(R_MIN + shift, it.d);
+    // keep the degrees clear of this planet's own R (it matters on the lower right of the wheel)
+    let extra = 0;
+    if (p.retro) {
+      const rx = gx + it.w / 2 - 2;
+      const ry = gy + it.size * 0.5 + 2;
+      const [bw, bh] = it.rows[1];
+      for (; extra < 24; extra += 2) {
+        const [cx, cy] = xy(R_DEG + shift + extra, it.d);
+        const clear = cx - bw / 2 > rx + 20 || cx + bw / 2 < rx - 6 || cy - bh / 2 > ry + 4 || cy + bh / 2 < ry - 15;
+        if (clear) break;
+      }
+    }
+    const [dx, dy] = xy(R_DEG + shift + extra, it.d);
+    const [mx, my] = xy(R_MIN + shift + extra, it.d);
     const tc = p.kind === 'minor' ? '#6c727e' : color;
     out.push(`<g fill="${tc}" ${font} text-anchor="middle">` +
       `<text x="${f1(dx)}" y="${f1(dy + 8)}" font-size="${p.kind === 'minor' ? 20 : 22}" font-weight="700">${deg}°</text>` +
-      `<text x="${f1(mx)}" y="${f1(my + 6)}" font-size="16"><tspan opacity=".85">${String(min).padStart(2, '0')}′</tspan>` +
-      `${p.retro ? '<tspan font-weight="700" dx="2">R</tspan>' : ''}</text></g>`);
-    out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="30" fill="transparent"/></g>`);
+      `<text x="${f1(mx)}" y="${f1(my + 6)}" font-size="16" opacity=".85">${String(min).padStart(2, '0')}′</text></g>`);
+    out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="${f1(it.size * 0.68)}" fill="transparent"/></g>`);
   }
   out.push('</g></svg>');
   return out.join('');
