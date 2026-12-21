@@ -88,9 +88,12 @@ look similar to astrotheme's, not identical.
 - Arabic pages in the repo root are the originals. Translations are generated:
   edit i18n/<lang>/*.txt, then run `python3 tools/build-i18n.py` (it fails if any
   Arabic text has no translation). Never edit files in en/ by hand.
-- lang.js picks the language: saved choice, else Arabic for Arab-world time zones
-  or any Arabic browser language, else the first supported browser language,
-  else English. The globe menu saves the visitor's choice.
+- lang.js picks the language. Both the phone's language and the site's own language menu work, and
+  the latest change wins: a choice made on the site is kept until the phone's language is changed
+  (lang.js remembers it in `emy-phone`), then the site follows the phone, also while a page is open
+  (owner, 2026-12-21). Without a choice: Arabic if any phone language is Arabic, else the first phone
+  language the site has; a phone in English (or a language the site lacks) in an Arab-world time zone
+  gets Arabic; otherwise English.
 - Order: English first, then Spanish, French, German, Portuguese, Russian,
   Turkish, Persian, Hindi, Indonesian, Chinese, one at a time.
 - Translated sales pages say: readings in English or Arabic, the book in Arabic

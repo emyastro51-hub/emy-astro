@@ -5,28 +5,49 @@
   var KEY = 'emy-lang';
   var html = document.documentElement;
   var current = (html.lang || 'ar').slice(0, 2).toLowerCase();
-  // Arab-world time zones: visitors there get Arabic even when their phone is set to English.
+  // Arab-world time zones: visitors there get Arabic when their phone is in English (or a language
+  // the site does not have), unless they changed the phone to English themselves.
   var ARAB_TZ = /^(Asia\/(Baghdad|Riyadh|Kuwait|Qatar|Bahrain|Dubai|Muscat|Aden|Amman|Damascus|Beirut|Gaza|Hebron)|Africa\/(Cairo|Khartoum|Tripoli|Tunis|Algiers|Casablanca|El_Aaiun|Nouakchott|Djibouti|Mogadishu))$/;
   var BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|whatsapp|telegram|lighthouse/i;
 
+  var PHONE = 'emy-phone';                    // the phone's language at the last visit
   function saved() {
     try { var s = localStorage.getItem(KEY); return LANGS.indexOf(s) >= 0 ? s : null; } catch (e) { return null; }
   }
   function remember(lang) {
     try { localStorage.setItem(KEY, lang); } catch (e) {}
   }
-  function preferred() {
-    var s = saved();
-    if (s) return s;
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    if (ARAB_TZ.test(tz)) return 'ar';
+  // The phone's (or browser's) languages as two-letter codes, most preferred first.
+  function phoneCodes() {
     var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
     var codes = [];
     for (var i = 0; i < list.length; i++) codes.push(String(list[i]).slice(0, 2).toLowerCase());
-    if (codes.indexOf('ar') >= 0) return 'ar';
+    return codes;
+  }
+  // The first phone language the site has, or null.
+  function fromPhone(codes) {
     for (var j = 0; j < codes.length; j++) if (LANGS.indexOf(codes[j]) >= 0) return codes[j];
-    return 'en';
+    return null;
+  }
+  // Both settings work and the latest change wins: a language picked on the site is kept until the
+  // phone's own language is changed; then the site follows the phone (owner, 2026-12-21).
+  function preferred() {
+    var codes = phoneCodes(), phone = codes[0] || '', last = null;
+    try { last = localStorage.getItem(PHONE); localStorage.setItem(PHONE, phone); } catch (e) {}
+    if (last && phone && last !== phone) {
+      var now = fromPhone(codes);
+      if (now) { remember(now); return now; }
+    }
+    var s = saved();
+    if (s) return s;
+    if (codes.indexOf('ar') >= 0) return 'ar';
+    var first = fromPhone(codes);
+    if (first && first !== 'en') return first;
+    // English is the factory setting on many phones in the Arab world, so there it means Arabic
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    if (ARAB_TZ.test(tz)) return 'ar';
+    return first || 'en';
   }
   function urlFor(lang) {
     var parts = location.pathname.split('/');
@@ -42,6 +63,11 @@
     location.replace(urlFor(want));
     return;
   }
+  // the phone's language changed while the page is open
+  window.addEventListener('languagechange', function () {
+    var lang = preferred();
+    if (lang !== current) location.replace(urlFor(lang));
+  });
 
   // Arrows at the ends of the scrolling page menu, shown only on a side that has hidden tabs,
   // so visitors see there are more tabs; tapping one scrolls the row.
