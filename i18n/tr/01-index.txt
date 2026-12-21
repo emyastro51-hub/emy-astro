@@ -1,0 +1,240 @@
+######## index.html
+@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
+=> <span>Kampanyalar <bdi dir="ltr">30.12</bdi> tarihinde sona eriyor, Bağdat saatiyle</span>
+@@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
+=> <p class="send-hint">Mesajı <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> adresine gönder ve rezervasyonunu onaylaması için Emy’nin cevabını bekle</p>
+@@ الأسعار والباقات | المحللة ايـمـي
+=> Fiyatlar ve Paketler | Emy Astro
+@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Astroloji haritası kursunda ve yorumlarda Noel ve 2027 Yılbaşı kampanyaları, astrolog Emy ile rezervasyon
+@@ المحللة ايـمـي
+=> Emy Astro
+@@ صفحات الموقع
+=> Sitenin sayfaları
+@@ الأسعار
+=> Fiyatlar
+@@ استخرج خريطتك
+=> Doğum haritası
+@@ دورة تعليم الخرائط الفلكية
+=> Astroloji kursu
+@@ فوائد الخرائط
+=> Yorumlar
+@@ دليل الحجز
+=> Nasıl rezervasyon yapılır
+@@ آراء الزبائن
+=> Değerlendirmeler
+@@ الحجز عبر تلغرام
+=> Telegram’dan rezervasyon
+@@ شرح الخريطة الفلكية على التابلت
+=> Tablette anlatılan bir doğum haritası
+@@ تكبير غلاف الكتاب
+=> Kitap kapağını büyüt
+@@ غلاف الدليل الشامل لتحليل جميع المواقع الفلكية
+=> Haritadaki tüm konumları yorumlama rehberinin kapağı
+@@ الخصم
+=> İndirim
+@@ عرض الكريسماس لفترة محدودة
+=> Sınırlı süreli Noel kampanyası
+@@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
+=> Doğum haritasını Placidus ve Whole Sign ev sistemleriyle okumayı öğren (dersler Arapça)
+@@ هديتين مع الدورة
+=> Kursla birlikte iki hediye
+@@ كتاب «دليلك لتحليل الخرائط الفلكية»
+=> “Astroloji Haritalarını Okuma Rehberin” kitabı
+@@ تحليل جانبين من اختيارك
+=> Seçtiğin iki konuda bir yorum
+@@ المقاعد محدودة
+=> Sınırlı kontenjan
+@@ الاشتراك بالدورة
+=> Kursa katıl
+@@ تفاصيل الدورة
+=> Kurs detayları
+@@ الأسعار والباقات
+=> Fiyatlar ve paketler
+@@ شنو التحليل المناسب لي؟
+=> Bana hangi yorum uygun?
+@@ نوع القائمة
+=> Liste türü
+@@ عروض رأس السنة
+=> Yılbaşı kampanyaları
+@@ القراءات الاساسية
+=> Ana yorumlar
+@@ انتهت عروض رأس السنة 2027. الأسعار في هذا القسم سابقة
+=> 2027 Yılbaşı kampanyaları sona erdi. Bu bölümdeki fiyatlar eski fiyatlardır
+@@ أقسام الأسعار
+=> Fiyat bölümleri
+@@ عروض رأس السنة 2027
+=> 2027 Yılbaşı kampanyaları
+@@ أستقبل عدد محدد سارعوا بالحجز
+=> Sınırlı sayıda rezervasyon alıyorum, bu yüzden erken ayırt
+@@ إغلاق
+=> Kapat
+@@ اختيار موضوع واحد يعرض ٣ خيارات من الفلك والحدس
+=> Astroloji ve sezgiden 3 seçenek görmek için bir konu seç
+@@ تغيير الموضوع
+=> Konuyu değiştir
+@@ مشاركة السلة عبر تلغرام
+=> Sepeti Telegram’dan gönder
+@@ مشاركة السلة
+=> Sepeti gönder
+@@ تفاصيل السلة
+=> Sepet detayları
+@@ المجموع
+=> Toplam
+@@ نسخ تفاصيل السلة
+=> Sepet detaylarını kopyala
+@@ فتح تطبيق تلغرام
+=> Telegram uygulamasını aç
+@@ نص السلة للنسخ
+=> Kopyalanacak sepet metni
+@@ إضافة خدمات أخرى
+=> Başka hizmetler ekle
+@@ من تجارب الزبائن مع المحللة ايـمـي
+=> Müşterilerin astrolog Emy ile deneyimlerinden
+@@ صورة من الآراء
+=> değerlendirme görselleri
+@@ صور آراء الزبائن، اسحب يميناً أو يساراً
+=> Müşteri değerlendirme görselleri, sağa veya sola kaydır
+@@ السابق
+=> Önceki
+@@ 1 من 147
+=> 147’den 1
+@@ التالي
+=> Sonraki
+@@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
+=> Sağa veya sola kaydır, büyütmek için bir görsele dokun.
+@@ الصور من رسائل الآراء كما أُرسلت وبموافقة أصحابها.
+=> Görseller, gönderildikleri haliyle değerlendirme mesajlarıdır ve gönderenlerin izniyle paylaşılmıştır. Çoğu Arapçadır.
+@@ عرض صورة الرأي
+=> Değerlendirme görseli
+@@ إغلاق الصورة
+=> Görseli kapat
+@@ غلاف الكتاب
+=> Kitap kapağı
+@@ إغلاق الغلاف
+=> Kapağı kapat
+@@ الدليل الشامل لتحليل جميع المواقع الفلكية — الخريطة الميلادية
+=> Haritadaki tüm konumları yorumlama rehberi — doğum haritası
+@@ خريطتك الفلكية
+=> Doğum haritan
+@@ فائدة تحليل الخرائط
+=> Neden harita yorumu
+@@ الحجز والدفع
+=> Rezervasyon ve ödeme
+@@ تليكرام
+=> Telegram
+@@ تيك توك
+=> TikTok
+@@ جميع الحقوق محفوظة للمحللة ايـمـي
+=> Tüm hakları saklıdır © Emy Astro
+
+@@ <h2 id="menu-heading">الأسعار والباقات</h2>
+=> <h2 id="menu-heading">Fiyatlar ve paketler</h2><p class="lang-note">Yorumlar tercihine göre İngilizce veya Arapça yazılır.</p>
+
+######## course.html
+@@ دورة تعليم الخرائط الفلكية | المحللة ايـمـي
+=> Astroloji Haritası Kursu | Emy Astro
+@@ تفاصيل دورة تعليم الخرائط الفلكية لتحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل وطريقة الاشتراك
+=> Doğum haritasını Placidus ve Whole Sign sistemleriyle okuma üzerine astroloji kursunun detayları ve nasıl katılınır
+@@ الرئيسية
+=> Ana sayfa
+@@ محتوى الدورة
+=> Kursun içeriği
+@@ دورة تعليم الخرائط الفلكية 🪐
+=> Astroloji Haritası Kursu 🪐
+@@ تتضمن الدورة شرح من الصفر حتى اللي ما عدهم معرفة بالخريطة الفلكية راح يحترفون تحليلها بهذه الدورة
+=> Kurs her şeyi sıfırdan anlatır; doğum haritası hakkında hiçbir bilgisi olmayanlar bile haritayı ustalıkla okuyabilir hale gelir
+@@ راح تتعلمون شلون تربطون معلومة بمعلومة وتستنتجون الكلام
+=> Bir bilgiyi diğerine bağlamayı ve kendi sonuçlarını çıkarmayı öğreneceksin
+@@ راح تتعلمون شلون تحللون دلالات الماضي والحاضر والمستقبل بالخريطة
+=> Haritada geçmişin, bugünün ve geleceğin işaretlerini okumayı öğreneceksin
+@@ راح تخرجون من هذه الدورة بخبرة قوية بتحليل الخرائط
+=> Bu kursu harita okumada sağlam bir deneyimle bitireceksin
+@@ لان الدورة تتضمن اسلوب يوصل المعلومة بسرعة وبشكل متسلسل اسلوب متعوب عليه اختاريت الكم افضل اسلوب يعتمدوه الدكاترة في اوربا في توصيل المعلومة للطلاب والطالبات ويتضمن اختبارات كثيرة راح تغنيكم عن كثير مصادر وتگدرون تسألوني بالخاص عن أي سؤال يخص الدورة
+=> Kurs, bilgiyi hızlı ve mantıklı bir sırayla aktaran, özenle hazırlanmış bir yöntem kullanır. Senin için Avrupa’daki üniversite hocalarının öğrencilerine ders verirken kullandığı en iyi yöntemi seçtim; içinde seni başka pek çok kaynağa ihtiyaç duymaktan kurtaracak birçok test var. Kursla ilgili her sorunu bana özelden de yazabilirsin
+@@ يعني حرفيا ما امدحلكم بالدورة بس متاكدة كلكم حتجون وتمدحولي بيها اني واثقة من هالشي وگد مسؤولية الفلوس الي تدفعوها
+=> Sadece kendi kursumu övmüyorum: Hepinizin geri dönüp onu kendiniz öveceğinizden eminim. Bundan eminim ve ödediğiniz paranın tüm sorumluluğunu alıyorum
+@@ الدورة تشمل فقط تحليل الخريطة الميلادية
+=> Kurs yalnızca doğum haritasını kapsar ve Arapça anlatılır
+@@ الدورة تعلمكم تحليل نظام بلاسيدوس (الاسهم) ونظام البرج الكامل (البيوت) وتختارون أي نظام يناسب طبيعتكم لان واحد يختلف عن الثاني واكو محللين يحبون هذا واكو يحبون هذا وثنينهم صحيح لكن يختلفون ببعض الامور تتوضح بالدورة
+=> Kurs sana hem Placidus sistemini (ev başlangıçları) hem de Whole Sign sistemini (evler) öğretir ve sana uygun olanı sen seçersin, çünkü ikisi birbirinden farklıdır. Bazı astrologlar birini, bazıları diğerini tercih eder; ikisi de doğrudur ama kursun açıkladığı bazı konularda ayrılırlar
+@@ محتويات دورة تعليم الخرائط الفلكية 🪐
+=> Astroloji haritası kursunun içeriği 🪐
+@@ شرح جميع الأساسيات بأسلوب احترافي
+=> Tüm temel bilgiler, profesyonelce anlatılmış
+@@ تحليل جميع الكواكب بالأبراج وجميع الكواكب بالبيوت، كل موقع بفيديو واحد قصير
+=> Her gezegen her burçta ve her evde, her konum kısa bir videoda
+@@ محاضرة شرح الكويكبات بمحاضرة وحدة
+=> Asteroitler üzerine bir ders
+@@ محاضرة شرح الاتصالات بمحاضرة وحدة (جزئين)
+=> Açılar üzerine bir ders (iki bölüm)
+@@ محاضرة شرح حكام جميع البيوت (جزئين أو 3)
+=> Tüm evlerin yöneticileri üzerine bir ders (iki veya üç bölüm)
+@@ محاضرة شرح كيف نحلل بيت الزواج بالتفصيل وجميع دلالات الزواج
+=> Evlilik evini ayrıntılı okumaya dair, evliliğin tüm işaretleriyle bir ders
+@@ محاضرة شرح كيف نستخرج ونحلل دلالات الهجرة بالخريطة
+=> Haritada göç işaretlerini bulma ve okuma üzerine bir ders
+@@ محاضرة شرح العمل والمهنة ودلالات الثراء
+=> İş, kariyer ve zenginlik işaretleri üzerine bir ders
+@@ محاضرة شرح كيف نحلل العبور الفلكي
+=> Transitleri okuma üzerine bir ders
+@@ وما ننسى اختبار ورة كل محاضرة واختبار تحليل لكل كوكب
+=> Ve elbette her dersten sonra bir test ve her gezegen için bir okuma testi
+@@ والدورة حتضل موجودة عدكم ترجعولها شوكت ما تريدون ❤️
+=> Kurs seninle kalır, istediğin zaman ona geri dönebilirsin ❤️
+@@ طريقة الدفع
+=> Ödeme yöntemleri
+@@ ماستر كارد او رصيد اسيا او بايننس او ويسترن يونيون
+=> Mastercard, Asiacell kontörü, Binance veya Western Union
+@@ 🤩 معرف الحجز تلكرام
+=> 🤩 Telegram’dan rezervasyon iletişimi
+
+######## booking.html
+@@ دليل الحجز | المحللة ايـمـي
+=> Rezervasyon Rehberi | Emy Astro
+@@ متطلبات حجز تحليل الخريطة ومدة التسليم وطرق الدفع والتعريف بالمحللة ايـمـي وآڤي
+=> Harita yorumu rezervasyonu için gerekenler, teslim süresi, ödeme yöntemleri ve astrolog Emy ile Avi’nin tanıtımı
+@@ شنو المطلوب لحجز تحليل الخريطة؟
+=> Harita yorumu ayırtmak için neye ihtiyacım var?
+@@ اسمك
+=> Adın
+@@ تاريخ ميلادك الكامل باليوم والشهر والسنة
+=> Tam doğum tarihin: gün, ay ve yıl
+@@ محافظة الولادة
+=> Doğum yeri (şehir)
+@@ ساعة الولادة بالضبط
+=> Tam doğum saati
+@@ حالتك الاجتماعية حالياً وسابقاً (العزوبية أو الخطوبة أو الزواج)
+=> Şimdiki ve geçmişteki ilişki durumun (bekar, nişanlı veya evli)
+@@ مدة التسليم
+=> Teslim süresi
+@@ استلام التحليل خلال
+=> Yorumunu şu süre içinde alırsın:
+@@ 7 إلى 10 أيام
+=> 7 ila 10 gün
+@@ طرق الدفع
+=> Ödeme yöntemleri
+@@ الدفع متاح من جميع دول العالم
+=> Ödeme her ülkeden yapılabilir
+@@ ماستر كارد · رصيد آسيا · زين كاش · بايننس · ويسترن يونيون
+=> Mastercard · Asiacell kontörü · Zain Cash · Binance · Western Union
+@@ من نكون؟
+=> Biz kimiz?
+@@ ايـمـي
+=> Emy
+@@ محللة وخبيرة فلكية من 10 سنين
+=> 10 yıldır astrolog ve harita yorumcusu
+@@ آڤي
+=> Avi
+@@ تتميز بحدس واستبصار قويين جداً
+=> Çok güçlü sezgisi ve durugörüsüyle bilinir
+@@ الحجز والاستفسار
+=> Rezervasyon ve sorular
+@@ <div class="reading"><p>استلام التحليل خلال <strong>7 إلى 10 أيام</strong></p></div>
+=> <div class="reading"><p>Yorumunu <strong>7 ila 10 gün</strong> içinde alırsın</p><p>Yorumlar tercihine göre İngilizce veya Arapça yazılır.</p></div>
+
+######## app (manifest.webmanifest and home-screen title)
+@@ المحللة ايمي
+=> Emy Astro
+@@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
+=> Doğum haritanı çıkar ve astrolog Emy ile yorumunu ayırt

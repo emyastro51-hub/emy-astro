@@ -1,0 +1,299 @@
+######## charts.html
+@@ فوائد تحليل الخرائط | المحللة ايـمـي
+=> Neden Harita Yorumu | Emy Astro
+@@ فوائد تحليل الخرائط الميلادية والسنوية والشهرية والجغرافية والتوافقية والمركبة وخريطة الحدث
+=> Doğum haritası, güneş dönüşü, ay dönüşü, astrokartografi, sinastri, kompozit ve olay haritası yorumlarının faydaları
+@@ فوائد تحليل الخرائط
+=> Harita yorumlarının faydaları
+@@ الخريطة الميلادية
+=> Doğum haritası
+@@ شنو الفايدة من تحليل الخريطة الميلادية؟ ✨
+=> Doğum haritası yorumunun faydası nedir? ✨
+@@ كم مرة سألت نفسك ليش دايما تتكرر معاي نفس المواقف حتى لو تغيروا الأشخاص؟ وليش في أشياء بحياتي تجيني بسهولة وأشياء ثانية مهما سعيت لها أحس إني أواجه صعوبات فيها؟
+=> İnsanlar değişse bile aynı durumların neden tekrar tekrar başına geldiğini kaç kez sordun kendine? Ve hayatındaki bazı şeyler neden kolayca gelirken, ne kadar uğraşırsan uğraş bazıları zor geliyor?
+@@ تحليل خريطتك الميلادية يساعدك تتعمق بذاتك أكثر وتشوف حياتك من زاوية مختلفة وتفهم الكثير من الأمور اللي كانت تشغل بالك
+=> Doğum haritanın yorumu, kendi içine daha derinden bakmana, hayatını başka bir açıdan görmene ve aklını kurcalayan pek çok şeyi anlamana yardım eder
+@@ تتعرف على نقاط قوتك وكيف تستغلها لصالحك وتكتشف نقاط ضعفك ومخاوفك والأشياء اللي تحتاج تشتغل عليها حتى تطور من نفسك وتحسن جودة حياتك
+=> Güçlü yanlarını ve onları lehine nasıl kullanacağını öğrenirsin; zayıf yanlarını, korkularını ve büyümek, hayat kaliteni yükseltmek için üzerinde çalışman gerekenleri keşfedersin
+@@ يساعدك أيضا على فهم الآخرين ودوافعهم وطريقة تفكيرهم وليش يتصرفون معاك بطريقة معينة وتصير أكثر وعيا وحكمة في التعامل مع الأشخاص والمواقف اللي تمر فيها
+=> Ayrıca başkalarını, onların niyetlerini, düşünme biçimlerini ve sana neden belli bir şekilde davrandıklarını anlamana yardım eder; böylece insanlarla ve durumlarla daha bilinçli ve daha akıllıca ilişki kurarsın
+@@ ومن أجمل فوائد التحليل إنك تكتشف وين تتركز دلالات الحظ والفرص عندك وأي الجوانب بحياتك تحتاج منك جهد وصبر أكبر حتى تعرف وين تحط طاقتك ومتى تسعى ومتى تتوقف عن استنزاف نفسك
+=> Yorumun en güzel faydalarından biri, şansının ve fırsatlarının nerede toplandığını, hayatının hangi alanlarının daha fazla emek ve sabır istediğini keşfetmektir; böylece enerjini nereye vereceğini, ne zaman ilerleyeceğini ve ne zaman kendini tüketmeyi bırakacağını bilirsin
+@@ وتتعلم تتعامل بهدوء أكثر مع الظروف اللي تمر فيها لأنك تدرك إن بعض المشاعر والمراحل مؤقتة ومو كل شعور تحس فيه لازم تتخذ قرار بناء عليه
+=> Ve yaşadıklarınla daha sakin başa çıkmayı öğrenirsin, çünkü bazı duyguların ve dönemlerin geçici olduğunu, her duygunun bir karara dönüşmesi gerekmediğini fark edersin
+@@ شنو يشمل تحليل الخريطة الميلادية بالتفصيل؟
+=> Ayrıntılı bir doğum haritası yorumu neleri kapsar?
+@@ ١ | شخصيتك وأسرار ذاتك
+=> 1 | Kişiliğin ve iç dünyan
+@@ صفاتك الإيجابية والسلبية ونقاط قوتك وضعفك ومخاوفك وطريقة تفكيرك والأشياء اللي تميزك عن غيرك والجوانب الخفية بشخصيتك اللي ممكن ما انتبهت إلها
+=> Olumlu ve olumsuz özelliklerin, güçlü ve zayıf yanların, korkuların, düşünme biçimin, seni başkalarından ayıran şeyler ve kişiliğinin belki fark etmediğin gizli yönleri
+@@ ٢ | مظهرك الخارجي وجاذبيتك
+=> 2 | Görünüşün ve çekiciliğin
+@@ كيف يشوفك الناس وشنو الانطباع الأول اللي تتركه عندهم وسر جاذبيتك وحضورك وذوقك بالملابس واهتمامك بمظهرك
+=> İnsanların seni nasıl gördüğü, bıraktığın ilk izlenim, çekiciliğinin ve varlığının sırrı, giyim zevkin ve görünüşüne nasıl özen gösterdiğin
+@@ ٣ | الزواج وشريك الحياة
+=> 3 | Evlilik ve hayat arkadaşın
+@@ صفات شريك الحياة الشكلية والشخصية وطبيعة العمل والوضع المادي وطريقة التعامل معاك ومكان وظروف اللقاء بينكم وهل دلالات الزواج عندك تميل للحب أو الزواج التقليدي ودلالات الزواج المبكر والمتأخر والفترات العمرية المحتملة للارتباط
+=> Partnerinin görünüşü ve kişiliği, işi ve maddi durumu, sana nasıl davrandığı, nerede ve nasıl tanıştığınız, haritanın aşk evliliğine mi yoksa görücü usulüne mi işaret ettiği, erken ya da geç evlilik işaretleri ve bağlanma için olası yaşlar
+@@ ٤ | حياتك بعد الزواج
+=> 4 | Evlilikten sonraki hayatın
+@@ طبيعة حياتك الزوجية وعلاقتك بأهل الشريك ودلالات الاستقرار ونجاح الزواج والتحديات الزوجية ودلالات الانفصال واحتمالية تكرار الزواج للمرة الثانية والثالثة
+=> Evlilik hayatının doğası, partnerinin ailesiyle ilişkin, istikrar ve mutlu evlilik işaretleri, evliliğin zorlukları, ayrılık işaretleri ve ikinci ya da üçüncü bir evlilik ihtimali
+@@ ٥ | الحب والعلاقات العاطفية
+=> 5 | Aşk ve ilişkiler
+@@ طبيعتك بالعلاقات العاطفية ونوعية الأشخاص اللي تنجذب لهم واللي ينجذبون لك وسبب تكرار بعض التجارب العاطفية بحياتك واحتياجاتك العاطفية والأشياء اللي تخليك تتعلق بشخص معين
+=> İlişkilerde nasıl biri olduğun, seni çeken ve sana çekilen insan tipi, bazı duygusal deneyimlerin hayatında neden tekrarlandığı, duygusal ihtiyaçların ve seni belli bir kişiye bağlayan şey
+@@ ٦ | التوافق العاطفي والجسدي
+=> 6 | Duygusal ve fiziksel uyum
+@@ مع أي زهرة تتوافق عاطفيا ومع أي مريخ يكون عندك انجذاب جسدي وشنو الصفات اللي تجذبك بالشريك وأكثر ثلاثة أبراج ممكن تواجه صعوبة بالتفاهم معاهم
+=> Hangi Venüs ile duygusal olarak uyumlu olduğun, hangi Mars’a fiziksel olarak çekildiğin, partnerde seni çeken özellikler ve anlaşmakta en çok zorlanabileceğin üç burç
+@@ ٧ | لغة الحب والمشاعر
+=> 7 | Aşk dilin
+@@ شلون تعبر عن حبك ومشاعرك وشنو الطريقة اللي تحب الطرف الآخر يعبر لك فيها عن حبه وشنو اللي يمنحك الشعور بالأمان والاحتواء
+=> Sevgini ve duygularını nasıl ifade ettiğin, partnerinin sevgisini sana nasıl göstermesini istediğin ve sana güven ve ilgi hissi veren şeyler
+@@ ٨ | الدراسة والحياة الجامعية
+=> 8 | Eğitim ve üniversite hayatı
+@@ دلالات التفوق الدراسي بالمدرسة والجامعة وطريقة الدراسة المناسبة لك وطبيعة حياتك الجامعية وعلاقتك بزملائك وإمكانية التعرف على شريك حياتك بالجامعة ودلالات إكمال الدراسات العليا
+=> Okulda ve üniversitede başarı işaretleri, sana uygun çalışma yöntemi, üniversite hayatın ve sınıf arkadaşlarınla ilişkin, partnerinle üniversitede tanışma ihtimali ve lisansüstü eğitim işaretleri
+@@ ٩ | السفر والهجرة والاغتراب
+=> 9 | Seyahat, göç ve yurt dışında yaşam
+@@ دلالات السفر المتكرر والهجرة والاستقرار خارج بلدك وأسباب السفر ومع من ممكن تسافر والفترات العمرية اللي يبرز فيها موضوع السفر بحياتك
+=> Sık seyahat, göç ve ülkenin dışında yerleşme işaretleri, seyahatlerin nedenleri, kiminle seyahat edebileceğin ve seyahatin hayatında öne çıktığı yaşlar
+@@ ١٠ | العمل والمسار المهني
+=> 10 | İş ve kariyer
+@@ المجالات اللي تناسب شخصيتك والمهن اللي ممكن تبدع فيها ومواصفات بيئة العمل المناسبة لك وهل تميل للوظيفة أو العمل الحر والمشاريع الخاصة وكيف تستفيد من مواهبك
+=> Kişiliğine uyan alanlar, öne çıkabileceğin meslekler, sana uygun çalışma ortamı, maaşlı işe mi yoksa kendi işine ve projelerine mi yöneldiğin ve yeteneklerini nasıl değerlendireceğin
+@@ ١١ | المال والثراء
+=> 11 | Para ve zenginlik
+@@ دلالات الثراء بخريطتك ومصادر الأموال المحتملة عندك والطرق اللي ممكن تستفيد فيها من قدراتك لزيادة دخلك ودلالات الثراء المبكر والمتأخر والزواج من شخص ثري وعلاقتك بالصرف والادخار
+=> Haritandaki zenginlik işaretleri, olası para kaynakların, gelirini artırmak için yeteneklerini kullanma yolları, erken ya da geç zenginlik ve varlıklı biriyle evlenme işaretleri, harcama ve birikimle ilişkin
+@@ ١٢ | الشهرة والمنصب والسلطة
+=> 12 | Şöhret, mevki ve otorite
+@@ دلالات الشهرة والظهور الاجتماعي والمناصب القيادية والنفوذ والسمعة بين الناس والمجالات اللي ممكن يبرز فيها اسمك
+=> Şöhret ve görünürlük işaretleri, liderlik pozisyonları, etki ve itibar, adının duyulabileceği alanlar
+@@ ١٣ | العائلة والعلاقات الاجتماعية
+=> 13 | Aile ve sosyal ilişkiler
+@@ علاقتك بالأم والأب والإخوة والأقارب والأصدقاء والجيران وطبيعة البيئة اللي نشأت فيها وتأثير طفولتك على شخصيتك وعلاقاتك الحالية
+=> Annen, baban, kardeşlerin, akrabaların, arkadaşların ve komşularınla ilişkin, büyüdüğün ortam ve çocukluğunun bugünkü kişiliğini ve ilişkilerini nasıl şekillendirdiği
+@@ ١٤ | الإنجاب والأطفال
+=> 14 | Çocuk sahibi olmak
+@@ نظرتك للإنجاب وتكوين الأسرة وطبيعة علاقتك بأطفالك وأسلوبك بالتربية والمسؤوليات العائلية
+=> Çocuk sahibi olmaya ve aile kurmaya bakışın, çocuklarınla ilişkin, ebeveynlik tarzın ve ailevi sorumlulukların
+@@ ١٥ | الصحة والروتين اليومي
+=> 15 | Sağlık ve günlük düzen
+@@ طبيعة عاداتك اليومية وعلاقتك بالراحة والنوم والعمل وكيف تتعامل مع الضغوط والإرهاق والجوانب اللي تحتاج منك اهتمام أكبر بالعناية بنفسك
+=> Günlük alışkanlıkların, dinlenme, uyku ve işle ilişkin, baskı ve yorgunlukla nasıl başa çıktığın ve kendine daha iyi bakman gereken alanlar
+@@ ١٦ | الحظ وتفعيل المشتري
+=> 16 | Şans ve Jüpiter’i aktive etmek
+@@ وين يكمن حظك بخريطتك وشنو المجالات اللي يرمز لها المشتري عندك وكيف تفعل دلالاته وتستفيد من الفرص اللي تمر عليك بحياتك
+=> Haritanda şansının nerede olduğu, Jüpiter’inin işaret ettiği alanlar ve onu nasıl aktive edip karşına çıkan fırsatları en iyi şekilde değerlendireceğin
+@@ ١٧ | سهم السعادة
+=> 17 | Şans Noktası
+@@ شنو الأشياء اللي تمنحك السعادة والرضا الداخلي وكيف تستفيد من موقع سهم سعادتك وتكتشف الأمور اللي تنسجم مع طبيعتك
+=> Sana mutluluk ve iç huzuru veren şeyler, Şans Noktanı nasıl kullanacağın ve doğanla uyumlu olanları nasıl keşfedeceğin
+@@ ١٨ | زحل ودروس الحياة
+=> 18 | Satürn ve hayat dersleri
+@@ شنو الدروس اللي يرمز لها زحل بخريطتك ووين تواجه التأخير والتحديات وكيف تتعامل مع مخاوفك وتتجاوز العقبات وتطور نظرتك للسعي والنجاح
+=> Satürn’ün haritanda işaret ettiği dersler, gecikme ve zorluklarla karşılaştığın alanlar, korkularınla nasıl başa çıkacağın, engelleri nasıl aşacağın ve emek ile başarıya bakışını nasıl geliştireceğin
+@@ ١٩ | الحدس والأحلام والروحانيات
+=> 19 | Sezgi, rüyalar ve maneviyat
+@@ طبيعة نومك وأحلامك وعالمك الداخلي ودلالات الحدس والحساسية الروحية وعلاقتك بالدين والمعتقدات ورحلتك الخاصة بالتطور الروحي
+=> Uykun, rüyaların ve iç dünyan, sezgi ve manevi hassasiyet işaretleri, din ve inançlarla ilişkin ve kendi manevi gelişim yolculuğun
+@@ ٢٠ | الكارما والدروس المتكررة
+=> 20 | Karma ve tekrarlanan dersler
+@@ دلالات الكارما بخريطتك والعلاقات اللي تحمل لك دروس معينة وليش تتكرر بعض التجارب بحياتك وكيف تتعامل مع أثر الأشخاص اللي آذوك وتكسر الأنماط اللي تستنزفك
+=> Haritandaki karma işaretleri, sana özel dersler taşıyan ilişkiler, bazı deneyimlerin neden tekrarlandığı, seni incitenlerin etkisiyle nasıl başa çıkacağın ve seni tüketen kalıpları nasıl kıracağın
+@@ ٢١ | رسالتك بالحياة
+=> 21 | Hayat amacın
+@@ تحليل العقدة الشمالية والجنوبية والأشياء اللي تحتاج تتجاوزها والصفات اللي تحتاج تطورها والاتجاهات اللي ممكن تساعدك على تحقيق طموحاتك والوصول لأفضل نسخة من نفسك
+=> Kuzey ve Güney Ay Düğümlerinin yorumu, geride bırakman gerekenler, geliştirmen gereken özellikler ve hedeflerine ulaşıp kendinin en iyi versiyonu olmana yardım edecek yönler
+@@ كل شخص عنده رحلة مختلفة بالحياة وحتى الأشخاص اللي ينتمون لنفس البرج تختلف تفاصيل خرائطهم وتجاربهم
+=> Her insanın hayatta farklı bir yolculuğu vardır; aynı burçtan insanların bile harita detayları ve deneyimleri farklıdır
+@@ والغاية من تحليل خريطتك إنك تفهم نفسك بعمق أكبر وتتصالح مع ذاتك وتعرف شلون تستفيد من مميزاتك وتشتغل على الجوانب اللي تعيق تقدمك وتختار طريقك بوعي أكبر
+=> Haritanı yorumlamanın amacı kendini daha derinden anlaman, kendinle barışman, güçlü yanlarını kullanmayı bilmen, seni geride tutanlar üzerinde çalışman ve yolunu daha bilinçli seçmendir
+@@ خريطتك تحمل دلالات واحتمالات كثيرة والاختيار بالنهاية يبقى بيدك 🤍
+=> Haritan pek çok işaret ve olasılık taşır ve sonunda seçim her zaman senindir 🤍
+@@ سعر الخريطة والحجز
+=> Fiyat ve rezervasyon
+@@ الخريطة السنوية
+=> Güneş dönüşü haritası
+@@ شنو الفايدة من تحليل الخريطة السنوية؟ ✨
+=> Güneş dönüşü yorumunun faydası nedir? ✨
+@@ الخريطة السنوية تتجدد مع كل عيد ميلاد لك وتستمر لحد عيد ميلادك القادم ومن خلالها تتعرف على أبرز التغيرات والفرص والتحديات المحتملة خلال سنتك
+=> Güneş dönüşü haritası her doğum gününde yenilenir ve bir sonraki doğum gününe kadar geçerlidir. Onunla yılının ana değişimlerini, fırsatlarını ve olası zorluklarını öğrenirsin
+@@ تساعدك تعرف وين تتركز حظوظك وأي الجوانب تحتاج منك جهد وصبر أكبر وكيف تستغل سنتك بأفضل طريقة
+=> Şansının nerede toplandığını, hangi alanların daha fazla emek ve sabır istediğini ve yılından en iyi şekilde nasıl yararlanacağını bilmene yardım eder
+@@ شنو يشمل تحليل الخريطة السنوية؟
+=> Güneş dönüşü yorumu neleri kapsar?
+@@ ١ | أبرز أحداث سنتك والتغيرات بشخصيتك ومظهرك وجاذبيتك
+=> 1 | Yılının ana olayları ve kişiliğindeki, görünüşündeki ve çekiciliğindeki değişimler
+@@ ٢ | دخول علاقة عاطفية جديدة ورجوع أشخاص من الماضي
+=> 2 | Yeni bir ilişki ve geçmişten geri dönen insanlar
+@@ ٣ | دلالات الخطوبة والزواج والارتباط الرسمي والانفصال
+=> 3 | Nişan, evlilik, resmi bağlılık ve ayrılık işaretleri
+@@ ٤ | الحياة الزوجية والإنجاب والأطفال
+=> 4 | Evlilik hayatı ve çocuklar
+@@ ٥ | النجاح الدراسي والتخرج والحياة الجامعية
+=> 5 | Eğitimde başarı, mezuniyet ve üniversite hayatı
+@@ ٦ | الوظيفة والترقية والمشاريع والنجاح المهني
+=> 6 | İşler, terfi, projeler ve mesleki başarı
+@@ ٧ | الوضع المادي ومصادر الأموال والمكاسب والمصاريف
+=> 7 | Finans, para kaynakları, kazançlar ve harcamalar
+@@ ٨ | الشهرة والانتشار والمكانة الاجتماعية
+=> 8 | Şöhret, erişim ve toplumsal konum
+@@ ٩ | السفر والهجرة وتغيير مكان السكن
+=> 9 | Seyahat, göç ve ev değiştirme
+@@ ١٠ | علاقتك بالأهل والأصدقاء ودخول أشخاص جدد لحياتك
+=> 10 | Ailen ve arkadaşlarınla ilişkin ve hayatına giren yeni insanlar
+@@ ١١ | حالتك النفسية وروتينك اليومي واهتمامك بصحتك
+=> 11 | Ruh halin, günlük düzenin ve sağlığın
+@@ ١٢ | الحدس والأحلام والتطور الروحي
+=> 12 | Sezgi, rüyalar ve manevi gelişim
+@@ ١٣ | تفعيل المشتري السنوي ومعرفة مواضع الحظ والسعادة
+=> 13 | Yılın Jüpiter’ini aktive etmek ve şansın ile mutluluğun nerede olduğunu bulmak
+@@ ١٤ | دروس زحل والتحديات وكيفية التعامل معاها
+=> 14 | Satürn’ün dersleri ve zorlukları, onlarla nasıl başa çıkılacağı
+@@ ١٥ | دلالات تحقيق الأمنيات والأهداف وربط السنوية بالميلادية
+=> 15 | Dileklerin ve hedeflerin gerçekleşme işaretleri, güneş dönüşünün doğum haritasıyla bağlantısı
+@@ كل سنة تحمل لك فرص وتجارب مختلفة ومعرفة دلالات سنتك تساعدك تستقبلها بوعي أكبر وتعرف وين توجه طاقتك وسعيك 🤍
+=> Her yıl sana farklı fırsatlar ve deneyimler getirir; yılının neler sakladığını bilmek onu daha bilinçli karşılamana, enerjini ve emeğini nereye yönelteceğini bilmene yardım eder 🤍
+@@ الخريطة الشهرية
+=> Ay dönüşü haritası
+@@ شنو الفايدة من تحليل الخريطة الشهرية؟ ✨
+=> Ay dönüşü yorumunun faydası nedir? ✨
+@@ لاحظت إن بعض الشهور تكون مليانة أحداث وتغيرات وفرص وشهور ثانية تحس فيها بالهدوء أو الضغط والرغبة بالانعزال؟
+=> Bazı ayların olaylar, değişimler ve fırsatlarla dolu olduğunu, bazılarında ise sakinlik ya da baskı ve geri çekilme isteği hissettiğini fark ettin mi?
+@@ الخريطة الشهرية تتجدد مع كل عودة للقمر لموقعه بخريطتك الميلادية وتساعدك تتعرف على أبرز الدلالات والتغيرات المحتملة خلال الفترة القادمة اللي تستمر حوالي ٢٧ يوم
+=> Ay dönüşü haritası, Ay doğum haritandaki yerine her döndüğünde yenilenir ve yaklaşık 27 gün süren bir sonraki dönemin ana işaretlerini ve olası değişimlerini gösterir
+@@ شنو يشمل تحليل الخريطة الشهرية؟
+=> Ay dönüşü yorumu neleri kapsar?
+@@ ١ | أبرز أحداث الشهر والجانب الأكثر بروزا بحياتك
+=> 1 | Ayın ana olayları ve hayatının en öne çıkan alanı
+@@ ٢ | حالتك النفسية والعاطفية وتقلبات مزاجك
+=> 2 | Duygusal durumun ve ruh hali değişimlerin
+@@ ٣ | دلالات دخول علاقة جديدة أو رجوع شخص من الماضي
+=> 3 | Yeni bir ilişkinin ya da geçmişten birinin geri dönüşünün işaretleri
+@@ ٤ | تطورات علاقتك الحالية ودلالات الصلح والابتعاد
+=> 4 | Mevcut ilişkindeki gelişmeler, barışma ya da uzaklaşma işaretleri
+@@ ٥ | الوضع المادي والمصاريف والمكاسب المحتملة
+=> 5 | Finans, harcamalar ve olası kazançlar
+@@ ٦ | الدراسة والامتحانات والعمل والإنجازات
+=> 6 | Eğitim, sınavlar, iş ve başarılar
+@@ ٧ | السفر والتنقلات والمناسبات واللقاءات
+=> 7 | Seyahatler, geziler, davetler ve buluşmalar
+@@ ٨ | التغيرات بالمظهر والجاذبية والاهتمام بالنفس
+=> 8 | Görünüş, çekicilik ve kendine bakımdaki değişimler
+@@ ٩ | الفرص والحظوظ والتحديات خلال الشهر
+=> 9 | Ay boyunca fırsatlar, şans ve zorluklar
+@@ ١٠ | علاقتك بالأهل والأصدقاء والمحيط الاجتماعي
+=> 10 | Ailen, arkadaşların ve sosyal çevrenle ilişkin
+@@ الخريطة الشهرية تناسبك إذا تحب تتعمق بتفاصيل الفترة القريبة وتعرف شنو الجوانب اللي تستحق اهتمامك وتركيزك خلال هالشهر 🤍
+=> Ay dönüşü haritası, önündeki döneme yakından bakmayı ve bu ay hangi alanların ilgini hak ettiğini bilmeyi seviyorsan sana göre 🤍
+@@ الخريطة الجغرافية الفلكية
+=> Astrokartografi haritası
+@@ شنو الفايدة من تحليل الخريطة الجغرافية الفلكية؟ ✨
+=> Astrokartografi yorumunun faydası nedir? ✨
+@@ قد تساءلت ليش تحس بانجذاب غريب لدولة معينة رغم إنك ما زرتها من قبل؟ أو ليش تحس براحة وانتماء بمكان أكثر من غيره؟
+=> Hiç gitmediğin bir ülkeye neden tuhaf bir çekim hissettiğini merak ettin mi? Ya da neden bir yerde diğerinden daha rahat ve evinde hissettiğini?
+@@ الخريطة الجغرافية تربط خريطتك الميلادية بخريطة العالم حتى تتعرف على دلالات خطوط كواكبك بمختلف الدول والمدن
+=> Astrokartografi doğum haritanı dünya haritasına bağlar; böylece gezegen çizgilerinin farklı ülke ve şehirlerde ne anlama geldiğini öğrenirsin
+@@ شنو يشمل تحليل الخريطة الجغرافية؟
+=> Astrokartografi yorumu neleri kapsar?
+@@ ١ | الدول والمدن المرتبطة بدلالات الحظ والفرص
+=> 1 | Şans ve fırsatlarla bağlantılı ülkeler ve şehirler
+@@ ٢ | الأماكن اللي تبرز فيها دلالات الحب والزواج والتعرف على الشريك
+=> 2 | Aşkın, evliliğin ve partnerle tanışmanın öne çıktığı yerler
+@@ ٣ | الدول المرتبطة بدلالات الثراء والعمل والنجاح المهني
+=> 3 | Zenginlik, iş ve mesleki başarıyla bağlantılı ülkeler
+@@ ٤ | الأماكن المرتبطة بالراحة النفسية والاستقرار العائلي
+=> 4 | Huzur ve aile istikrarıyla bağlantılı yerler
+@@ ٥ | دلالات السفر والهجرة والاغتراب
+=> 5 | Seyahat, göç ve yurt dışında yaşam işaretleri
+@@ ٦ | الدول المرتبطة بالدراسة والتطور العلمي
+=> 6 | Eğitim ve akademik gelişimle bağlantılı ülkeler
+@@ ٧ | الأماكن اللي تبرز فيها دلالات الشهرة والجاذبية والانتشار
+=> 7 | Şöhretin, çekiciliğin ve erişimin öne çıktığı yerler
+@@ ٨ | المناطق المرتبطة بالتحديات والضغوط والمسؤوليات
+=> 8 | Zorluk, baskı ve sorumluluklarla bağlantılı bölgeler
+@@ ٩ | تحليل خطوط الكواكب ومعنى مرورها بالدول اللي تهمك
+=> 9 | Gezegen çizgilerin ve senin için önemli ülkelerde ne anlama geldikleri
+@@ كل مكان بالعالم يحمل دلالات مختلفة بخريطتك الجغرافية وممكن تكتشف ارتباطات بأماكن ما كانت على بالك 🤍
+=> Dünyadaki her yer astrokartografi haritanda farklı anlamlar taşır ve hiç düşünmediğin yerlerle bağlar keşfedebilirsin 🤍
+@@ الخريطة التوافقية
+=> Sinastri haritası
+@@ شنو الفايدة من تحليل الخريطة التوافقية؟ ✨
+=> Sinastri yorumunun faydası nedir? ✨
+@@ قد سألت نفسك ليش تنجذب لشخص معين بشكل قوي رغم اختلافكم؟ وليش بعض الأشخاص يصعب عليك نسيانهم حتى بعد مرور سنوات؟
+=> Farklılıklarınıza rağmen birine neden bu kadar güçlü çekildiğini sordun mu kendine? Ve bazı insanları yıllar geçse de unutmanın neden zor olduğunu?
+@@ الخريطة التوافقية تجمع بين خريطتك الميلادية وخريطة الشخص الآخر حتى تتعمق بفهم طبيعة العلاقة بينكم وتأثير كل واحد منكم على الثاني
+=> Sinastri, aranızdaki ilişkinin doğasını ve birbirinize etkinizi anlamak için senin doğum haritanı diğer kişinin haritasıyla karşılaştırır
+@@ شنو يشمل تحليل الخريطة التوافقية؟
+=> Sinastri yorumu neleri kapsar?
+@@ ١ | طبيعة العلاقة وسبب الانجذاب بينكم
+=> 1 | İlişkinin doğası ve aranızdaki çekimin nedeni
+@@ ٢ | التوافق العاطفي والفكري والجسدي
+=> 2 | Duygusal, zihinsel ve fiziksel uyum
+@@ ٣ | دلالات التعلق والغيرة والتملك
+=> 3 | Bağlılık, kıskançlık ve sahiplenme işaretleri
+@@ ٤ | نظرة كل طرف للآخر وتأثيره عليه
+=> 4 | Birbirinizi nasıl gördüğünüz ve birbirinize etkiniz
+@@ ٥ | نقاط القوة والضعف بالعلاقة
+=> 5 | İlişkinin güçlü ve zayıf yanları
+@@ ٦ | أسباب المشاكل والخلافات وكيفية التعامل معاها
+=> 6 | Sorunların ve tartışmaların nedenleri, onlarla nasıl başa çıkılacağı
+@@ ٧ | دلالات الحب والزواج والاستقرار والاستمرارية
+=> 7 | Aşk, evlilik, istikrar ve birlikte kalma işaretleri
+@@ ٨ | دلالات الانفصال وصعوبة النسيان
+=> 8 | Ayrılık ve unutmakta zorlanma işaretleri
+@@ ٩ | الروابط الكارمية والدروس المشتركة بينكم
+=> 9 | Karmik bağlar ve paylaştığınız dersler
+@@ ١٠ | احتياجات كل طرف ولغة الحب الخاصة فيه
+=> 10 | Her birinizin ihtiyaçları ve aşk dili
+@@ التحليل يساعدك تفهم علاقتك بصورة أعمق وتعرف شلون تتعامل مع اختلافاتكم وتطور العلاقة بينكم 🤍
+=> Yorum, ilişkini daha derinden anlamana, farklılıklarınızla başa çıkmana ve ilişkinin büyümesine yardım eder 🤍
+@@ الخريطة المركبة
+=> Kompozit harita
+@@ شنو الفايدة من تحليل الخريطة المركبة؟ ✨
+=> Kompozit harita yorumunun faydası nedir? ✨
+@@ قد تساءلت شنو سبب دخول شخص معين لحياتك وشنو الدرس اللي يجمعكم وليش علاقتكم مختلفة عن باقي العلاقات اللي مريت فيها؟
+=> Belli bir kişinin neden hayatına girdiğini, sizi hangi dersin bir araya getirdiğini ve ilişkinizin neden diğerlerinden farklı olduğunu merak ettin mi?
+@@ الخريطة المركبة تمثل خريطة العلاقة نفسها وكأن العلاقة بينكم إلها شخصية خاصة فيها وصفات ونقاط قوة وضعف ودروس مشتركة
+=> Kompozit harita ilişkinin kendisinin haritasıdır; sanki ilişkinizin kendi kişiliği, özellikleri, güçlü ve zayıf yanları ve ortak dersleri varmış gibi
+@@ بالتوافقية نحلل تأثير كل شخص على الثاني وبالمركبة نتعمق بطبيعة العلاقة اللي تجمعكم ككل
+=> Sinastride her kişinin diğerine etkisini okuruz; kompozit haritada ise sizi birleştiren ilişkiye bir bütün olarak derinlemesine bakarız
+@@ شنو يشمل تحليل الخريطة المركبة؟
+=> Kompozit harita yorumu neleri kapsar?
+@@ ١ | طبيعة العلاقة والهدف والمعنى المشترك بينكم
+=> 1 | İlişkinin doğası, ortak amacı ve anlamı
+@@ ٢ | دلالات الحب والانجذاب والارتباط العاطفي
+=> 2 | Aşk, çekim ve duygusal bağlılık işaretleri
+@@ ٣ | مدى الانسجام والراحة والأمان بالعلاقة
+=> 3 | İlişkinin ne kadar uyum, rahatlık ve güven taşıdığı
+@@ ٤ | دلالات الزواج والاستقرار والاستمرارية على المدى البعيد
+=> 4 | Uzun vadede evlilik, istikrar ve birlikte kalma işaretleri
+@@ ٥ | أسباب التعلق وصعوبة الابتعاد عن بعض
+=> 5 | Neden birbirinize bağlı olduğunuz ve ayrı kalmakta zorlandığınız
+@@ ٦ | دلالات العلاقات الكارمية والدروس المشتركة
+=> 6 | Karmik bir ilişkinin ve ortak derslerin işaretleri
+@@ ٧ | المشاكل المتكررة والعقبات اللي تواجه العلاقة
+=> 7 | Tekrarlanan sorunlar ve ilişkinin karşılaştığı engeller
+@@ ٨ | نظرة الناس لعلاقتكم وصورتكم كطرفين أمام الآخرين
+=> 8 | İnsanların ilişkinizi nasıl gördüğü ve çift olarak imajınız
+@@ ٩ | دلالات الغيرة والشك والسيطرة وعدم الوضوح
+=> 9 | Kıskançlık, şüphe, kontrol ve belirsizlik işaretleri
+@@ ١٠ | نقاط قوة العلاقة وضعفها وكيفية تطويرها
+=> 10 | İlişkinin güçlü ve zayıf yanları ve onu nasıl geliştireceğiniz
+@@ ١١ | تأثير العلاقة على حياتكم وتطوركم الشخصي
+=> 11 | İlişkinin hayatlarınıza ve kişisel gelişiminize etkisi
+@@ الخريطة المركبة تساعدك تفهم شنو اللي يجمعكم وشنو اللي يبعدكم عن بعض وليش علاقتكم تاخذ هالشكل تحديدا 🤍
+=> Kompozit harita sizi neyin birleştirdiğini, neyin ayırdığını ve ilişkinizin neden tam bu şekli aldığını anlamana yardım eder 🤍
+@@ خريطة الحدث
+=> Olay haritası
+@@ شنو الفايدة من تحليل خريطة الحدث؟ ✨
+=> Olay haritası yorumunun faydası nedir? ✨
+@@ خريطة الحدث تعتمد على تاريخ ووقت ومكان وقوع الحدث لقراءة دلالاته واحتمالات تطوره
+=> Olay haritası, bir olayın tarihini, saatini ve yerini kullanarak ne anlama geldiğini ve nasıl gelişebileceğini okur
+@@ تشمل الانفصال والرجوع وأول لقاء والرسالة أو الاتصال والاعتراف بالحب والبلوك والخلافات والخطوبة والزواج ومقابلة العمل أو بداية مشروع وأي موقف مهم
+=> Bir ayrılığı ya da barışmayı, ilk buluşmayı, bir mesajı ya da aramayı, bir aşk itirafını, engellenmeyi, tartışmaları, bir nişanı ya da düğünü, bir iş görüşmesini ya da bir projenin başlangıcını ve her önemli anı kapsar
+@@ العودة للأسعار
+=> Fiyatlara dön

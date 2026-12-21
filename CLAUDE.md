@@ -18,6 +18,9 @@ look similar to astrotheme's, not identical.
 - Page: new `chart.html`, linked from the site menu.
 - Language: the page language (`<html lang>`); Arabic RTL is the original, /en/chart.html is English.
 - Chart section texts are formal Arabic (فصحى); the rest of the Arabic site stays in the owner’s own wording.
+- Arabic that Claude writes must be simple Arabic understood in every Arab country: no Iraqi-only
+  words (باچر، شلون، هواي، ويا…), and Google, not كوكل (owner, 2026-12-21). The owner’s own texts
+  and her book stay word for word.
 - Engine: Swiss Ephemeris compiled to WebAssembly, running in the visitor's
   browser. Tropical zodiac. Lazy-load the engine and ephemeris files.
 - Bodies (exactly astrotheme's set): Sun to Pluto, Chiron, Ceres, Pallas, Juno,
@@ -103,7 +106,7 @@ look similar to astrotheme's, not identical.
   houses, whole signs from the Ascendant (Sun sign without a birth time). Moon = mood,
   Venus = love, Mars + Mercury = work and money, Sun = theme of the month, Jupiter = luck,
   plus retrograde notes, tip of the day and today's Moon sign. No aspects.
-  Texts in chart/data/daily/<lang>.json; Arabic in the owner’s dialect (like her book).
+  Texts in chart/data/daily/<lang>.json; Arabic in simple Arabic that every Arab country understands.
 - The page learns interests (`emy-likes`: sections read for 5 s, links clicked) and puts
   the favourite topic first. "Saved on this device only" note with edit and delete.
 - Ends with a blue link "للقراءات المفصلة تواصل عبر تلغرام @iplan4".
@@ -123,8 +126,9 @@ look similar to astrotheme's, not identical.
 - `signs.html`: the 12 signs as round glyph images; each opens `sign-<id>.html` with personality,
   motto and traits, love, work and careers, element/mode/ruler, looks, health, hobbies, food.
   Menu link "الأبراج" (near the end); the daily page's sign chips link to the sign page.
-- Texts in signs/data/<lang>.json, rewritten from the owner’s pasted analyses (Arabic in her
-  book's dialect, other languages fresh wording). Built by tools/build-signs.py, which
+- Texts in signs/data/<lang>.json, rewritten from the owner’s pasted analyses (Arabic in simple
+  Arabic for all Arab countries, other languages fresh wording). The circles show glyph and name
+  only, no dates (owner, 2026-12-21). Built by tools/build-signs.py, which
   build-i18n.py runs. signs/ and the generated sign pages are git-ignored (zip only).
 
 ## Phone tab bar (built 2026-12-21, tabs are pages)

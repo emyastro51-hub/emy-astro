@@ -22,7 +22,7 @@ MODES = ['cardinal', 'fixed', 'mutable']
 RULER = {'aries': 'mars', 'taurus': 'venus', 'gemini': 'mercury', 'cancer': 'moon', 'leo': 'sun',
          'virgo': 'mercury', 'libra': 'venus', 'scorpio': 'pluto', 'sagittarius': 'jupiter',
          'capricorn': 'saturn', 'aquarius': 'uranus', 'pisces': 'neptune'}
-CSS = 'chart/css/signs.css?v=2'
+CSS = 'chart/css/signs.css?v=3'
 TG = 'https://t.me/iplan4'
 QUOTES = {'en': ('“', '”'), 'fr': ('«\u00a0', '\u00a0»')}
 
@@ -85,19 +85,12 @@ def template(bi, lang, page):
     return head, tail, up
 
 
-# day/month of each sign's first and last day, shown inside the circles (short enough to fit)
-SPAN = {'aries': '21/3 – 19/4', 'taurus': '20/4 – 20/5', 'gemini': '21/5 – 20/6', 'cancer': '21/6 – 22/7',
-        'leo': '23/7 – 22/8', 'virgo': '23/8 – 22/9', 'libra': '23/9 – 22/10', 'scorpio': '23/10 – 21/11',
-        'sagittarius': '22/11 – 21/12', 'capricorn': '22/12 – 19/1', 'aquarius': '20/1 – 18/2', 'pisces': '19/2 – 20/3'}
-
-
 def circle(data, i, up, cls=''):
-    """One sign as a round badge: glyph, name and dates all inside the circle."""
+    """One sign as a round badge: glyph and name inside the circle (no dates, owner 2026-12-21)."""
     s = data['signs'][i]
-    dates = '' if cls else f'<small>{SPAN[i]}</small>'
-    return (f'<li><a class="sign-circle{cls}" href="sign-{i}.html" title="{h(s["name"])}: {h(s["dates"])}">'
+    return (f'<li><a class="sign-circle{cls}" href="sign-{i}.html">'
             f'<span class="sign-disc"><img src="{up}signs/{i}.webp" alt="" width="256" height="256" loading="lazy" decoding="async">'
-            f'<b>{h(s["name"])}</b>{dates}</span></a></li>')
+            f'<b>{h(s["name"])}</b></span></a></li>')
 
 
 def index_main(bi, lang, data, up):

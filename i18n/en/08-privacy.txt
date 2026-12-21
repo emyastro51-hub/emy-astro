@@ -17,11 +17,11 @@
 => Astrology calculations run on your device
 @@ الخريطة الفلكية والتوافق وتوقعات اليوم تُحسب داخل متصفحك، ولا تُرسل معلومات ميلادك إلى أي خادم لإجراء هذه الحسابات.
 => Birth charts, compatibility and today’s forecasts are calculated inside your browser; your birth details are not sent to any server for these calculations.
-@@ تسجيل الدخول بحساب كوكل
+@@ تسجيل الدخول بحساب Google
 => Signing in with Google
-@@ تسجيل الدخول اختياري. إذا سجلت دخولك بحساب كوكل:
+@@ تسجيل الدخول اختياري. إذا سجلت دخولك بحساب Google:
 => Signing in is optional. If you sign in with your Google account:
-@@ نستلم من كوكل اسمك وبريدك الإلكتروني وصورة حسابك فقط، ولا نرى كلمة السر أبداً.
+@@ نستلم من Google اسمك وبريدك الإلكتروني وصورة حسابك فقط، ولا نرى كلمة السر أبداً.
 => We receive only your name, email address and profile picture from Google, and we never see your password.
 @@ نحفظ معلومات ميلادك في حسابك حتى تظهر لك على أي جهاز تسجل منه.
 => We save your birth details in your account so they appear on any device you sign in on.
