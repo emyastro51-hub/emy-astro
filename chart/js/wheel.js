@@ -200,7 +200,7 @@ export function renderWheel(chart, { selected = null } = {}) {
   }
   out.push(`<path d="${comb}" stroke="${NAVY}" stroke-width=".9" opacity=".75"/>`);
 
-  // houses: fine cusp lines, house numbers around the aspect circle, bold axes
+  // houses: fine cusp lines, each house number just after its cusp, bold axes
   if (chart.cusps) {
     let lines = '';
     let axes = '';
@@ -209,9 +209,11 @@ export function renderWheel(chart, { selected = null } = {}) {
       // the planet ring stays clear: cusps show inside the house ring and as a notch on the band
       if (h % 3 === 1) axes += `M${pt(R_ASP, phi)}L${pt(R_H_OUT, phi)}M${pt(R_Z_IN - 16, phi)}L${pt(R_Z_OUT + 5, phi)}`;
       else lines += `M${pt(R_ASP, phi)}L${pt(R_H_OUT, phi)}M${pt(R_Z_IN - 12, phi)}L${pt(R_Z_IN, phi)}`;
+      // house number right after its cusp, in the direction the houses run
       const span = norm360(chart.cusps[h === 12 ? 1 : h + 1] - chart.cusps[h]);
-      const [nx, ny] = xy((R_ASP + R_H_OUT) / 2, phi + span / 2);
-      out.push(`<text x="${f1(nx)}" y="${f1(ny + 6)}" font-size="16" text-anchor="middle" fill="${GOLD}" font-weight="700" ${font}>${h}</text>`);
+      const step = Math.min(span / 2, h >= 10 ? 6.6 : 5.2);
+      const [nx, ny] = xy((R_ASP + R_H_OUT) / 2, phi + step);
+      out.push(`<text x="${f1(nx)}" y="${f1(ny + 6.4)}" font-size="18" text-anchor="middle" fill="${NAVY}" font-weight="700" ${font}>${h}</text>`);
     }
     out.push(`<path d="${lines}" stroke="#aeb7c8" stroke-width="1"/>`);
     out.push(`<path d="${axes}" stroke="${NAVY}" stroke-width="2.4" stroke-linecap="round"/>`);
