@@ -1,0 +1,591 @@
+######## chart.html
+@@ خريطتك الفلكية المجانية | المحللة ايـمـي
+=> Calcul du thème natal gratuit | Emy Astro
+@@ احسب خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
+=> Calculez votre thème natal gratuitement et avec une grande précision : planètes, astéroïdes, maisons et aspects, avec une interprétation gratuite de vos positions.
+@@ احسب خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
+=> Calculez votre thème natal avec une grande précision : planètes, maisons et aspects.
+@@ احسب خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
+=> Calculez votre thème natal avec une grande précision et lisez l'interprétation de vos positions.
+@@ الاسم
+=> Prénom
+@@ اختياري
+=> Facultatif
+@@ تاريخ الولادة
+=> Date de naissance
+@@ اليوم
+=> Jour
+@@ الشهر
+=> Mois
+@@ السنة
+=> Année
+@@ ساعة الولادة
+=> Heure de naissance
+@@ الساعة
+=> Heure
+@@ الدقيقة
+=> Minute
+@@ ما أعرف ساعة الولادة
+=> Je ne connais pas mon heure de naissance
+@@ مكان الولادة
+=> Lieu de naissance
+@@ اكتب اسم المدينة، مثلاً: بغداد
+=> Tapez une ville, par ex. Paris
+@@ اختر مدينة الولادة من القائمة
+=> Choisissez votre ville de naissance dans la liste
+@@ إدخال يدوي
+=> Saisie manuelle
+@@ خط العرض
+=> Latitude
+@@ خط الطول
+=> Longitude
+@@ فرق التوقيت عن غرينتش (ساعات)
+=> Décalage par rapport à UTC (heures)
+@@ ارسم الخريطة
+=> Calculer le thème
+@@ خرائطي المحفوظة
+=> Mes thèmes enregistrés
+@@ جاري تجهيز الحسابات…
+=> Préparation des calculs…
+@@ نظام البيوت
+=> Système de maisons
+@@ حفظ
+=> Enregistrer
+@@ مشاركة
+=> Partager
+@@ تنزيل صورة
+=> Télécharger l'image
+@@ خريطة جديدة
+=> Nouveau thème
+@@ الحسابات بواسطة Swiss Ephemeris من Astrodienst (رخصة AGPL)، وبيانات المدن من GeoNames.
+=> Calculs par la Swiss Ephemeris d'Astrodienst (licence AGPL) ; données des villes de GeoNames.
+@@ الكود المصدري للموقع
+=> Code source de ce site
+
+######## pricing.js
+@@  د.ع
+=>  IQD
+@@ باقة بداية 2027
+=> Formule Début 2027
+@@ تحليل سهم السعادة
+=> Lecture de la Part de Fortune
+@@ تفعيل المشتري
+=> Activation de Jupiter
+@@ باقة الحب والعلاقات
+=> Formule Amour et Relations
+@@ تحليل الزواج والعلاقات
+=> Lecture mariage et relations
+@@ تحليل ليليث وجونو
+=> Lecture de Lilith et Junon
+@@ اكتشاف مستقبلك المهني
+=> Découvrez votre avenir professionnel
+@@ تحليل العمل والثراء
+=> Lecture travail et richesse
+@@ كسر نحس زحل
+=> Adoucir les épreuves de Saturne
+@@ الباقة الذهبية 2027
+=> Formule Or 2027
+@@ اكتشاف العلاقة
+=> Découvrir la relation
+@@ قراءة ثلاثة أشهر
+=> Lecture sur trois mois
+@@ اختياراتك الخاصة
+=> Votre propre sélection
+@@ تفعيل الزهرة
+=> Activation de Vénus
+@@ عرض الأصدقاء للخريطة الميلادية
+=> Offre thème natal entre amis
+@@ الباقة العاطفية مع التوافق
+=> Formule amour avec compatibilité
+@@ البكج العاطفي
+=> Formule lecture amoureuse
+@@ التوافق والتذبذبات بين شخصين
+=> Compatibilité et énergie entre deux personnes
+@@ باقة بداية السنة الجديدة
+=> Formule Nouveaux Départs
+@@ قراءة الاستبصار الشاملة
+=> Lecture de voyance complète
+@@ أربعة أسئلة بالتفصيل
+=> Quatre questions détaillées
+@@ رسالة حدسية سريعة
+=> Message intuitif rapide
+@@ باقة الأصدقاء للقراءات
+=> Formule lectures entre amis
+@@ تحليل فردي بقيمة
+=> Une lecture individuelle offerte d'une valeur de
+@@  مجاناً
+=>
+@@ تحليل نقطتين فلكيتين مجاناً
+=> Une lecture offerte de deux points du thème
+@@ قراءة سؤال واحد مجاناً
+=> Une question offerte
+@@ كتاب
+=> Livre
+@@ حدس
+=> Intuition
+
+######## course.js
+@@ الاستفسار عن الدورة
+=> Se renseigner sur le cours
+@@ مرحبا ايـمـي أريد أستفسر عن الاشتراك بدورة تعليم الخرائط الفلكية
+=> Bonjour Emy, je voudrais me renseigner pour m'inscrire au cours de thèmes astraux
+@@  بسعر
+=>  au prix de
+@@  مع هديتي الكتاب وتحليل جانبين من اختياري
+=>  avec mes cadeaux : le livre et une lecture de deux sujets de mon choix
+
+######## catalog.js
+@@ الباقات الفلكية
+=> Formules d'astrologie
+@@ الخريطة السنوية وتحليل سهم السعادة وتفعيل المشتري
+=> Révolution solaire, lecture de la Part de Fortune et activation de Jupiter
+@@ الخريطة التوافقية وتحليل الزواج والعلاقات وليليث وجونو
+=> Synastrie, lecture mariage et relations, et Lilith et Junon
+@@ الخريطة السنوية وتحليل العمل والثراء وتفعيل المشتري وتحليل زحل
+=> Révolution solaire, lecture travail et richesse, activation de Jupiter et lecture de Saturne
+@@ الخريطة الميلادية والخريطة السنوية
+=> Thème natal et révolution solaire
+@@ الخريطة التوافقية والخريطة المركبة
+=> Synastrie et thème composite
+@@ تحليل الخرائط الشهرية لشهور يناير وفبراير ومارس. يمكن زيادة عدد الأشهر مع خصم قوي
+=> Lectures de révolution lunaire pour janvier, février et mars. D'autres mois peuvent être ajoutés avec une forte réduction
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5 دولارات للتحليل الواحد
+=> Choisissez trois lectures dans la catégorie à 5 $
+@@ السفر والاغتراب
+=> Voyages et vie à l'étranger
+@@ تحليل بيوت السفر والهجرة والسفر والاغتراب
+=> Une lecture des maisons du voyage et de l'émigration, des voyages et de la vie à l'étranger
+@@ تحليل خريطتين ميلاديتين لشخصين بالسعر الإجمالي
+=> Deux lectures de thème natal pour deux personnes, prix total
+@@ التحليلات الفردية
+=> Lectures individuelles
+@@ ثلاث نقاط فلكية من اختيارك
+=> Trois points du thème de votre choix
+@@ تحليل الزواج والعمل معاً
+=> Lectures mariage et travail ensemble
+@@ الحدس والاستبصار
+=> Intuition et voyance
+@@ قراءة حدسية لمشاعر الشريك ونواياه والجانب الحميمي وتحديات العلاقة ودروسها ومسارها المحتمل
+=> Une lecture intuitive des sentiments et des intentions de votre partenaire, du côté intime, des défis et des leçons de la relation, et de son évolution probable
+@@ الجوانب العاطفية والعملية والنفسية والصحية مع قراءة للطاقة الحالية وإرشاد للفترة المقبلة
+=> Amour, travail, questions affectives et santé, avec une lecture de votre énergie actuelle et des conseils pour la période à venir
+@@ عن أي موضوع ببالك
+=> Sur tout ce qui vous préoccupe
+@@ المواضيع اللي تهمك من اختيارك
+=> Les sujets qui comptent pour vous, à votre choix
+@@ سؤالان مفصلان وسؤال بنعم أو لا
+=> Deux questions détaillées et une question oui ou non
+@@ كشف البلوك أو العرقلة الطاقية
+=> Révéler un blocage énergétique
+@@ قراءة حول العوائق والتأخيرات
+=> Une lecture sur les obstacles et les retards
+@@ قراءة للتوافق ومسار العلاقة المحتمل
+=> Une lecture de la compatibilité et de l'évolution probable de la relation
+@@ كشف عميق لموضوع أو علاقة واحدة
+=> Une lecture approfondie d'un sujet ou d'une relation
+@@ قراءة مفصلة لحدث أو علاقة أو موضوع يشغل بالك
+=> Une lecture détaillée d'un événement, d'une relation ou d'un sujet qui vous préoccupe
+@@ باقات القراءات
+=> Formules de lectures
+@@ تهكير مشاعر الشريك وكشف التوافق بين شخصين
+=> Lecture des sentiments de votre partenaire et de la compatibilité entre deux personnes
+@@ الاستبصار الشامل وأربعة أسئلة من اختيارك ورسالة حدسية
+=> Voyance complète, quatre questions de votre choix et un message intuitif
+@@ أربعة أسئلة لكل شخص
+=> Quatre questions pour chaque personne
+@@ إغلاق صفحة 2026
+=> Clore le chapitre 2026
+@@ دروس السنة الماضية والأنماط المتكررة بحياتك وعلاقاتك والأمور اللي تحتاج لتجاوزها وأولويات السنة الجديدة
+=> Les leçons de l'année passée, les schémas qui se répètent dans votre vie et vos relations, ce que vous devez dépasser et vos priorités pour la nouvelle année
+@@ مفترق الطرق
+=> À la croisée des chemins
+@@ مقارنة خيارين بالعمل أو الدراسة أو العلاقات من حيث الإيجابيات والسلبيات والفرص والتحديات
+=> Comparer deux choix de travail, d'études ou de relation : avantages, inconvénients, opportunités et défis
+@@ اكتشاف الذات
+=> Connaissance de soi
+@@ نقاط القوة والاحتياجات العاطفية والمخاوف الداخلية وأنماط العلاقات وإرشادات لتطوير الذات
+=> Forces, besoins affectifs, peurs intérieures, schémas relationnels et conseils pour l'évolution personnelle
+@@ اشتراك القراءات الشهرية
+=> Abonnement mensuel de lectures
+@@ أربع قراءات خلال شهر واحد بواقع قراءة كل أسبوع عن موضوع من اختيارك
+=> Quatre lectures en un mois, une par semaine, sur le sujet de votre choix
+@@ الدمج بين الفلك والحدس
+=> Astrologie et intuition réunies
+@@ تحليل جانب واحد من الخريطة الفلكية مع قراءة حدسية لنفس الموضوع مثل العلاقات أو العمل أو تطوير الذات
+=> Une lecture d'un domaine de votre thème avec une lecture intuitive sur le même sujet, comme les relations, le travail ou l'évolution personnelle
+@@ الهدايا
+=> Cadeaux
+@@ بطاقة هدية رأس السنة
+=> Carte cadeau du Nouvel An
+@@ إهداء قراءة مع بطاقة إلكترونية بالاسم ورسالة من اختيارك. للاستفسار عن السعر عبر تلغرام
+=> Offrez une lecture avec une carte électronique portant le prénom et le message de votre choix. Demandez le prix sur Telegram
+@@ الهدية المجهولة
+=> Le cadeau mystère
+@@ سؤال إضافي مجاني من اختيارك عند حجز قراءات حدس بقيمة 10 دولارات أو أكثر
+=> Une question supplémentaire offerte au choix pour toute réservation de lectures intuitives de 10 $ ou plus
+@@ هدايا الحجز
+=> Cadeaux de réservation
+@@ من <bdi dir=\"ltr\">$15</bdi> قراءة سؤال واحد مجاناً<br>من <bdi dir=\"ltr\">$30</bdi> تحليل نقطتين فلكيتين مجاناً<br>من <bdi dir=\"ltr\">$50</bdi> تحليل فردي بقيمة 10$ مجاناً<br>هدية واحدة لكل حجز حسب قيمته
+=> Dès <bdi dir=\"ltr\">15 $</bdi> : une question offerte<br>Dès <bdi dir=\"ltr\">30 $</bdi> : une lecture offerte de deux points du thème<br>Dès <bdi dir=\"ltr\">50 $</bdi> : une lecture individuelle offerte d'une valeur de 10 $<br>Un cadeau par réservation, selon son montant
+@@ تحليل الخرائط الفلكية
+=> Lectures de thèmes
+@@ خريطة حدث
+=> Lecture du thème d'un événement
+@@ الباقات المتخصصة
+=> Formules spéciales
+@@ باقة اكتشاف الذات الفلكية
+=> Formule Connaissance de soi astrologique
+@@ تحليل سهم السعادة وتفعيل الزهرة وتحليل العقدتين الشمالية والجنوبية
+=> Lecture de la Part de Fortune, activation de Vénus, et les Nœuds Nord et Sud
+@@ باقة الطموح والمسار المهني
+=> Formule Ambition et Carrière
+@@ تحليل العمل والثراء وتفعيل المشتري وكسر نحس زحل
+=> Lecture travail et richesse, activation de Jupiter et adoucissement des épreuves de Saturne
+@@ باقة الحب والجاذبية
+=> Formule Amour et Séduction
+@@ تحليل الزواج والعلاقات وتحليل ليليث وجونو
+=> Lecture mariage et relations, et Lilith et Junon
+@@ الحزمة الشاملة
+=> La formule complète
+@@ قراءة المشتري وزحل والزهرة وسهم السعادة وكايرون والعقدتين الشمالية والجنوبية
+=> Une lecture de Jupiter, Saturne, Vénus, la Part de Fortune, Chiron et les Nœuds Nord et Sud
+@@ تفعيل وتحليل نقاط مهمة
+=> Activation et lecture des points clés
+@@ طرق تحقيق السعادة الحقيقية
+=> Les chemins du vrai bonheur
+@@ دلالات الحظ والفرص
+=> Signes de chance et d'opportunités
+@@ دلالات الجاذبية
+=> Signes de séduction
+@@ دروس زحل والتحديات
+=> Leçons et défis de Saturne
+@@ تحليل العقدتين الشمالية والجنوبية
+=> Lecture des Nœuds Nord et Sud
+@@ العوائق والراحة الداخلية
+=> Obstacles et paix intérieure
+@@ الأسئلة والاتصالات
+=> Questions et appels
+@@ قراءة سؤال واحد
+=> Une question
+@@ اتصال الأسئلة لمدة ساعة
+=> Appel de questions d'une heure
+@@ للنساء فقط · أي سؤال من اختيارك
+=> Réservé aux femmes · toutes les questions que vous voulez
+@@ اتصال الأسئلة لمدة ساعتين
+=> Appel de questions de deux heures
+@@ الكتب الفلكية
+=> Livres d'astrologie
+@@ دليلك لتحليل الخرائط الفلكية
+=> Votre guide pour lire les thèmes astraux
+@@ دليلك الشامل لتحليل الخرائط الفلكية بنفسك من الصفر بأسلوب مبسط ومفصل يجمع لك أهم المعلومات الفلكية في كتاب واحد مكون من 145 صفحة
+=> Votre guide complet pour lire vous-même les thèmes astraux depuis le début, dans un style simple et détaillé qui réunit l'essentiel du savoir astrologique dans un livre de 145 pages, disponible en arabe et en anglais
+@@ فلك وحدس
+=> Astrologie et intuition
+@@ فلك
+=> Astrologie
+
+######## menu.js
+@@ حجز
+=> Réserver
+@@ استفسار
+=> Demander
+@@ 📚 145 صفحة
+=> 📚 145 pages, disponible en arabe et en anglais
+@@ 📩 نسخة إلكترونية PDF تبقى عندكم مدى الحياة
+=> 📩 Une copie électronique en PDF, à vous pour toujours
+@@ 🎁 مجاناً لمشتركي دورة تعليم الخرائط الفلكية
+=> 🎁 Offert aux élèves du cours de thèmes astraux
+@@ تفاصيل الكتاب ومحتوياته
+=> Détails et contenu du livre
+@@ كتاب يحتوي على تحليل جميع المواقع الفلكية (الكواكب والبيوت والأوتاد والطوالع وحكام البيوت والكويكبات والاتصالات ودلالات الزواج والهجرة والطلاق وغيرها)
+=> Un livre qui interprète toutes les positions du thème (planètes, maisons, angles, ascendants, maîtres des maisons, astéroïdes, aspects, et les indications de mariage, d'émigration, de divorce et plus encore)
+@@ شنو راح تتعلمون من خلال الكتاب؟
+=> Qu'allez-vous apprendre dans ce livre ?
+@@ أساسيات قراءة الخريطة الفلكية وفهم رموزها
+=> Les bases pour lire un thème et comprendre ses symboles
+@@ تحليل الأبراج الـ12 في جميع البيوت الفلكية بالتفصيل
+=> Les 12 signes dans chaque maison, en détail
+@@ تحليل حكام البيوت وتأثير مواقعهم بالتفصيل
+=> Les maîtres des maisons et l'effet de leurs positions, en détail
+@@ تحليل جميع الكواكب في الأبراج والبيوت
+=> Chaque planète dans les signes et les maisons
+@@ فهم تراجعات الكواكب وتأثيراتها ومعالجتها بالتفصيل
+=> Les planètes rétrogrades, leurs effets et comment travailler avec elles, en détail
+@@ تحليل جميع الكويكبات والعقد القمرية وسهم السعادة وليليث بالتفصيل
+=> Tous les astéroïdes, les nœuds lunaires, la Part de Fortune et Lilith, en détail
+@@ شرح الاتصالات الفلكية الإيجابية والسلبية بالتفصيل
+=> Les aspects harmonieux et tendus expliqués en détail
+@@ دلالات الزواج عن حب والطلاق وطريقة اللقاء بالشريك
+=> Les signes d'un mariage d'amour, de divorce, et de la façon dont vous rencontrez votre partenaire
+@@ دلالات الذكاء والعبقرية
+=> Les signes d'intelligence et de génie
+@@ دلالات الثراء والحصول على المال
+=> Les signes de richesse et de gains d'argent
+@@ دلالات الشهرة بأنواعها
+=> Les signes de toutes les formes de célébrité
+@@ والكثير من التفاصيل والدلالات الفلكية الأخرى اللي تساعدكم على فهم خرائطكم وتحليل خرائط الأشخاص المحيطين بيكم أو عملائكم
+=> Et bien d'autres détails et indications qui vous aident à comprendre votre propre thème et à lire celui de votre entourage ou de vos clients
+@@ الكتاب مناسب لجميع الفئات سواء للمبتدئين أو المحترفين وللي عندهم معرفة سابقة ويرغبون بتطوير مهاراتهم بالتحليل
+=> Ce livre convient à tous : débutants, professionnels, et à ceux qui ont déjà quelques connaissances et veulent progresser
+@@ تأليف المحللة الفلكية ايـمـي 🪐
+=> Écrit par l'astrologue Emy 🪐
+@@ الكل
+=> Tout
+@@ العروض السابقة
+=> Offres passées
+
+######## guide.js
+@@ الزواج وشريك الحياة
+=> Mariage et partenaire de vie
+@@ لفهم صفات شريك الحياة وطبيعة الارتباط بخريطتك
+=> Pour comprendre les qualités de votre partenaire et la nature de l'engagement dans votre thème
+@@ إذا ببالك أسئلة محددة عن الارتباط من اختيارك
+=> Si vous avez des questions précises sur l'engagement
+@@ إذا ببالك شخص معين والجمع بين توافقكم وتحليل الزواج يهمك
+=> Si vous pensez à une personne en particulier et voulez votre compatibilité avec une lecture du mariage
+@@ الحب والعلاقات
+=> Amour et relations
+@@ لقراءة دلالات الحب والارتباط بخريطتك
+=> Pour lire les signes d'amour et d'engagement dans votre thème
+@@ للتأمل بالتجارب المتكررة والاحتياجات العاطفية
+=> Pour réfléchir aux expériences qui se répètent et à vos besoins affectifs
+@@ لقراءة نفس الجانب العاطفي من زاويتين
+=> Pour lire le même domaine affectif sous deux angles
+@@ مشاعر شخص تجاهي
+=> Les sentiments de quelqu'un pour moi
+@@ للتأمل بالإشارات المحيّرة وتحديات التواصل بينكم
+=> Pour réfléchir aux signaux confus et aux difficultés de communication entre vous
+@@ إذا ببالك موقف واحد أو سؤال قصير عن علاقتكم
+=> Si vous avez une situation ou une courte question sur votre relation
+@@ لقراءة دلالات الانجذاب والتوافق بين خريطتين
+=> Pour lire l'attirance et la compatibilité entre deux thèmes
+@@ الرجوع بعد الانفصال
+=> Se remettre ensemble
+@@ لمراجعة شنو صار بعلاقة محددة بعد الانفصال
+=> Pour comprendre ce qui s'est passé dans une relation après la rupture
+@@ لمراجعة نمط علاقاتك واحتياجاتك من أي ارتباط
+=> Pour voir votre schéma relationnel et ce dont vous avez besoin dans un engagement
+@@ لفهم نقاط الاتفاق والاختلاف بينكم عند توفر بيانات الخريطتين
+=> Pour comprendre vos points d'accord et de désaccord, quand les données des deux thèmes sont disponibles
+@@ العمل والثراء
+=> Travail et richesse
+@@ إذا اهتمامك بجانب الشغل والمال بخريطتك بشكل خاص
+=> Si le travail et l'argent dans votre thème vous intéressent particulièrement
+@@ إذا عندك حيرة بين وظيفتين أو بين مشروع ووظيفة
+=> Si vous hésitez entre deux emplois, ou entre un projet et un emploi
+@@ لقراءة سنوية تجمع العمل والمال مع المشتري وزحل
+=> Pour une lecture annuelle qui réunit travail et argent avec Jupiter et Saturne
+@@ السفر والهجرة
+=> Voyages et émigration
+@@ إذا اهتمامك ببيوت السفر ودلالات الهجرة والاستقرار خارج البلد
+=> Si les maisons du voyage et les signes d'émigration et d'installation à l'étranger vous intéressent
+@@ إذا عندك أسئلة محددة عن تجربة الغربة أو التغيير
+=> Si vous avez des questions précises sur la vie à l'étranger ou un changement
+@@ لمقارنة دلالات البلدان والمدن اللي ببالك السفر إلها
+=> Pour comparer ce que signifient pour vous les pays et les villes où vous pensez vous installer
+@@ الدراسة والجامعة
+=> Études et université
+@@ إذا عندك حيرة بين تخصصين أو جامعتين لمقارنة الخيارين
+=> Si vous hésitez entre deux filières ou deux universités et voulez les comparer
+@@ لقراءة دلالات الدراسة بالميلادية والسنوية سوا
+=> Pour lire les signes d'études dans le thème natal et la révolution solaire ensemble
+@@ للتركيز على أسئلتك عن الدراسة والحياة الجامعية
+=> Pour vous concentrer sur vos questions sur les études et la vie universitaire
+@@ لفهم نقاط القوة والمخاوف والاحتياجات العاطفية
+=> Pour comprendre vos forces, vos peurs et vos besoins affectifs
+@@ للتعمق بثلاث نقاط محددة بخريطتك
+=> Pour examiner en profondeur trois points précis de votre thème
+@@ لقراءة ملامح شخصيتك بالميلادية ومقارنتها بمواضيع سنتك
+=> Pour lire votre personnalité dans votre thème natal et la comparer aux thèmes de votre année
+@@ أحداث السنة القادمة
+=> L'année à venir
+@@ لخريطة سنوية ويا تحليل سهم السعادة وتفعيل المشتري
+=> Pour une révolution solaire avec lecture de la Part de Fortune et activation de Jupiter
+@@ لتفصيل شهري ليناير وفبراير ومارس
+=> Pour une lecture mois par mois de janvier, février et mars
+@@ لقراءة حدسية شاملة ويا أربعة أسئلة ورسالة
+=> Pour une lecture intuitive complète avec quatre questions et un message
+@@ التوافق بين شخصين
+=> Compatibilité entre deux personnes
+@@ لمقارنة الخريطتين وقراءة العلاقة ككل بالخريطة المركبة
+=> Pour comparer les deux thèmes et lire toute la relation à travers le thème composite
+@@ لقراءة حدسية تركز على التوافق وفترات القرب والبعد
+=> Pour une lecture intuitive centrée sur la compatibilité et les moments de rapprochement et d'éloignement
+@@ إذا اهتمامك بالتوافق مع دلالات الزواج وليليث وجونو
+=> Si vous voulez la compatibilité avec les signes de mariage, Lilith et Junon
+@@ الحظ والفرص
+=> Chance et opportunités
+@@ لقراءة دلالات المشتري وسهم السعادة ويا السنوية
+=> Pour lire Jupiter et la Part de Fortune avec la révolution solaire
+@@ للتأمل بإيجابيات وتحديات كل فرصة من فرصتين
+=> Pour peser les avantages et les défis de deux opportunités
+@@ إذا اهتمامك بثلاث نقاط محددة مثل المشتري وسهم السعادة وزحل
+=> Si trois points précis vous intéressent, comme Jupiter, la Part de Fortune et Saturne
+@@ تحليل حدث معين
+=> Lecture d'un événement précis
+@@ لقراءة مفصلة لموقف واحد يشغل بالك
+=> Pour une lecture détaillée d'une situation qui vous préoccupe
+@@ إذا عندك سؤال قصير عن الحدث
+=> Si vous avez une courte question sur l'événement
+@@ لقراءة دلالات الموقف الفلكية عند توفر تاريخه ووقته ومكانه
+=> Pour lire l'astrologie du moment quand sa date, son heure et son lieu sont connus
+@@ تحليل شامل لحياتي
+=> Une lecture complète de ma vie
+@@ لفهم شخصيتك ونقاط قوتك ودلالات العلاقات والعمل بحياتك
+=> Pour comprendre votre personnalité, vos forces et les signes de relations et de travail dans votre vie
+@@ لقراءة حدسية عن أكثر من جانب بحياتك بنفس الوقت
+=> Pour une lecture intuitive de plusieurs domaines de votre vie à la fois
+@@ إذا أكثر شي يهمك بحياتك هو الارتباط والمسار المهني
+=> Si l'engagement et votre carrière comptent le plus pour vous
+@@ شنو الموضوع اللي يهمك؟
+=> Quel sujet vous intéresse ?
+@@ استفسار عن
+=> Se renseigner sur
+@@ حجز
+=> Réserver
+@@re ^صورة من آراء الزبائن (\d+)$
+=> Image d'avis client \1
+@@ تكبير صورة الرأي
+=> Agrandir l'image d'avis
+@@ جاري تحميل الصورة...
+=> Chargement de l'image...
+@@ اضغط لإعادة تحميل الصورة
+=> Touchez pour recharger l'image
+@@  من
+=>  sur
+
+######## order.js
+@@ دليلك لتحليل الخرائط الفلكية جميعها
+=> Votre guide pour lire tous les thèmes astraux
+@@ أول ثلاثة أشهر من 2027
+=> Les trois premiers mois de 2027
+@@ عرض الصديقات للخريطة الميلادية
+=> Offre thème natal entre amies
+@@ باقة الصديقات للقراءات
+=> Formule lectures entre amies
+@@ ثلاث نقاط فلكية من اختيارج
+=> Trois points du thème que vous choisissez
+@@ مضاف
+=> Ajouté
+@@ إضافة
+=> Ajouter
+@@ حذف من الطلب
+=> Retirer de la commande :
+@@ إضافة للطلب
+=> Ajouter à la commande :
+@@ تم الحذف من السلة
+=> Retiré du panier
+@@ تمت الإضافة إلى السلة ✓
+=> Ajouté au panier ✓
+@@ تم نسخ السلة. يمكن لصق النص بمحادثة @iplan4
+=> Panier copié. Vous pouvez coller le texte dans une conversation avec @iplan4
+@@ يمكن تحديد النص ونسخه إلى محادثة @iplan4
+=> Sélectionnez le texte et copiez-le dans une conversation avec @iplan4
+@@ <span>السلة (
+=> <span>Panier (
+@@ </bdi><button type="button" class="remove" aria-label="حذف
+=> </bdi><button type="button" class="remove" aria-label="Retirer
+@@ هدية الطلب ·
+=> Cadeau de la commande ·
+@@ مرحبا ايـمـي أريد أطلب الكتاب
+=> Bonjour Emy, je voudrais commander le livre
+@@ مرحبا ايـمـي أريد أثبّت حجزي
+=> Bonjour Emy, je voudrais confirmer ma réservation
+@@ الخصم
+=> Réduction
+@@ المجموع
+=> Total
+@@ ممكن تأكيد توفّر الحجز وطريقة الدفع؟
+=> Pouvez-vous me confirmer la disponibilité et le moyen de paiement ? (Envoyé depuis le site en français.)
+@@ شراء
+=> Acheter
+@@ شراء
+=> Acheter
+@@  عبر تلغرام
+=>  sur Telegram
+@@ تكبير صورة الكتاب
+=> Agrandir l'image du livre
+@@ غلاف دليلك لتحليل الخرائط الفلكية
+=> Couverture de Votre guide pour lire les thèmes astraux
+
+######## currency.js
+@@ عملة الأسعار
+=> Devise du prix
+@@ دولار $
+=> Dollar américain $
+@@ دينار عراقي
+=> Dinar irakien
+@@  class="component-price" title="مجموع أسعار الخدمات منفردة"
+=>  class="component-price" title="Total des prix des services pris séparément"
+@@ منفردة
+=> séparément
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5,000 د.ع للتحليل الواحد
+=> Choisissez trois lectures dans la catégorie à 5 000 IQD
+@@ مرحبا ايـمـي أريد
+=> Bonjour Emy, je voudrais
+@@ أشتري
+=> acheter
+@@ أحجز
+=> réserver
+@@ \nهدية الطلب ·
+=> \nCadeau de la commande ·
+@@ تُحسب الهدايا حسب أسعار الخدمات بالدولار
+=> Les cadeaux sont calculés à partir des prix des services en dollars américains
+
+######## telegram-launch.js
+@@ فتح تليكرام
+=> Ouvrir Telegram
+@@ جاري محاولة فتح تطبيق تليكرام
+=> Ouverture de l'application Telegram
+@@ الحجز مع
+=> Réserver avec
+@@ فتح تطبيق تليكرام
+=> Ouvrir l'application Telegram
+@@ فتح الرابط بالمتصفح
+=> Ouvrir le lien dans le navigateur
+@@ استخدام Telegram Web
+=> Utiliser Telegram Web
+@@ نسخ معرف الحجز
+=> Copier le nom d'utilisateur pour réserver
+@@ تفاصيل الحجز للنسخ
+=> Détails de la réservation à copier
+@@ إذا ما فتح التطبيق، استخدم أحد الخيارات أدناه
+=> Si l'application ne s'ouvre pas, utilisez l'une des options ci-dessous
+@@ نسخ تفاصيل الطلب والمعرف
+=> Copier les détails de la commande et le nom d'utilisateur
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح أو انسخ تفاصيل الطلب
+=> Si l'application ne s'ouvre pas, utilisez le lien dans le navigateur ou copiez les détails de la commande
+@@ تعذر فتح التطبيق. يمكنك فتح الرابط بالمتصفح أو استخدام Telegram Web
+=> Impossible d'ouvrir l'application. Vous pouvez ouvrir le lien dans le navigateur ou utiliser Telegram Web
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح
+=> Si l'application ne s'ouvre pas, utilisez le lien dans le navigateur
+@@ تم النسخ. ابحث عن @iplan4 وألصق تفاصيل الطلب
+=> Copié. Recherchez @iplan4 et collez les détails de la commande
+@@ تم نسخ معرف الحجز @iplan4
+=> Nom d'utilisateur @iplan4 copié
+@@ حدد النص وانسخه يدوياً
+=> Sélectionnez le texte et copiez-le manuellement
+
+######## chart.html: about the calculator
+@@ عن حاسبة الخريطة الفلكية
+=> À propos du calcul du thème natal
+@@ ما هي الخريطة الفلكية الميلادية؟
+=> Qu'est-ce qu'un thème natal ?
+@@ الخريطة الفلكية الميلادية صورة للسماء لحظة ولادتك كما تُرى من مكان الولادة: مواقع الشمس والقمر والكواكب والكويكبات في الأبراج الاثني عشر، والطالع ووسط السماء، وتوزيع البيوت الفلكية، والاتصالات بين الكواكب.
+=> Le thème natal est une image du ciel au moment de votre naissance, vue depuis votre lieu de naissance : les positions du Soleil, de la Lune, des planètes et des astéroïdes dans les douze signes, l'Ascendant et le Milieu du Ciel, les maisons et les aspects entre les planètes.
+@@ لماذا أحتاج إلى وقت الولادة الدقيق؟
+=> Pourquoi ai-je besoin de mon heure de naissance exacte ?
+@@ يتغير الطالع درجةً واحدة كل أربع دقائق تقريباً، ومعه تتغير البيوت الفلكية. لذلك يعطي الوقت الدقيق نتيجة أصح. وإذا لم تعرف وقت الولادة فاختر «لا أعرف وقت الميلاد»، وستُحسب مواقع الكواكب في الأبراج من دون الطالع والبيوت.
+=> L'Ascendant avance d'environ un degré toutes les quatre minutes et les maisons bougent avec lui, donc une heure exacte donne un résultat plus précis. Si vous ne connaissez pas votre heure de naissance, choisissez « Je ne connais pas mon heure de naissance » : les planètes seront calculées dans leurs signes, sans l'Ascendant ni les maisons.
+@@ ما مدى دقة الحسابات؟
+=> Quelle est la précision des calculs ?
+@@ تعتمد الحاسبة على Swiss Ephemeris، وهي من أدق مكتبات الحساب الفلكي، وتعمل داخل متصفحك مباشرة. ويُحسب فرق التوقيت والتوقيت الصيفي تلقائياً حسب تاريخ الولادة ومدينتها، مع إمكانية إدخال الإحداثيات وفرق التوقيت يدوياً.
+=> Le calcul utilise la Swiss Ephemeris, l'une des bibliothèques astronomiques les plus précises, directement dans votre navigateur. Les fuseaux horaires et l'heure d'été sont déterminés automatiquement à partir de votre date et de votre ville de naissance, et vous pouvez aussi saisir à la main les coordonnées et le décalage horaire.
+@@ ما نظام البيوت المستخدم؟
+=> Quel système de maisons est utilisé ?
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
+=> Placidus est le système par défaut. Vous pouvez passer à Whole Sign, Equal, Koch, Porphyry, Regiomontanus ou Campanus depuis le menu « Système de maisons » sous le thème.
+@@ هل الحاسبة مجانية؟
+=> Le calcul est-il gratuit ?
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
+=> Oui. Le calcul et la courte interprétation de vos positions sont entièrement gratuits. Vous pouvez enregistrer vos thèmes dans votre navigateur, les partager par un lien et les télécharger en image.

@@ -30,14 +30,15 @@ const ELEMENT = ['#b23a2e', '#6c6a24', '#2b6e88', '#30449a']; // fire, earth, ai
 const TINT = ['#fbf1ee', '#f5f3e6', '#edf4f7', '#eff1fa'];
 
 const ASPECT_STYLE = {
-  opposition: 'stroke:#b4233a;stroke-width:1.8',
-  square: 'stroke:#b4233a;stroke-width:1.8',
-  trine: 'stroke:#2a4ea6;stroke-width:1.8',
-  sextile: 'stroke:#5b8ed8;stroke-width:1.6',
-  quincunx: 'stroke:#3d8a5a;stroke-width:1.5',
-  semisextile: 'stroke:#b8893b;stroke-width:1.4;stroke-dasharray:6 5',
-  semisquare: 'stroke:#b8893b;stroke-width:1.4;stroke-dasharray:6 5',
-  sesquiquadrate: 'stroke:#b8893b;stroke-width:1.4;stroke-dasharray:6 5',
+  // bold enough to read on a phone, where the wheel is shown at about 40% of its size
+  opposition: 'stroke:#b4233a;stroke-width:3.4',
+  square: 'stroke:#b4233a;stroke-width:3.4',
+  trine: 'stroke:#2a4ea6;stroke-width:3.4',
+  sextile: 'stroke:#4f86d6;stroke-width:3',
+  quincunx: 'stroke:#3d8a5a;stroke-width:2.6',
+  semisextile: 'stroke:#b8893b;stroke-width:2.4;stroke-dasharray:10 7',
+  semisquare: 'stroke:#b8893b;stroke-width:2.4;stroke-dasharray:10 7',
+  sesquiquadrate: 'stroke:#b8893b;stroke-width:2.4;stroke-dasharray:10 7',
 };
 const WHEEL_ASPECTS = new Set(['sun', 'moon', 'mercury', 'venus', 'mars', 'jupiter', 'saturn',
   'uranus', 'neptune', 'pluto', 'asc', 'mc']);
@@ -190,7 +191,7 @@ export function renderWheel(chart, { selected = null } = {}) {
     const [x, y] = xy((R_Z_IN + R_Z_OUT) / 2, ang(sg * 30 + 15));
     out.push(glyphUse(SIGNS[sg], x, y, 38, ELEMENT[sg % 4]));
   }
-  out.push(`<path d="${seps}" stroke="${GOLD}" stroke-width="1.2"/>`);
+  out.push(`<path d="${seps}" stroke="${GOLD}" stroke-width="2"/>`);
 
   // degree comb between the zodiac band and the house-number ring
   let comb = '';
@@ -198,9 +199,9 @@ export function renderWheel(chart, { selected = null } = {}) {
     const len = d % 10 === 0 ? 12 : d % 5 === 0 ? 8 : 4.5;
     comb += `M${pt(R_NUM, ang(d))}L${pt(R_NUM - len, ang(d))}`;
   }
-  out.push(`<path d="${comb}" stroke="${NAVY}" stroke-width=".9" opacity=".8"/>`);
-  out.push(`<g fill="none" stroke="${NAVY}"><circle r="${R_OUT}" stroke-width="2.2"/><circle r="${R_NUM}" stroke-width="1.1"/>` +
-    `<circle r="${R_Z_OUT}" stroke-width="1"/><circle r="${R_ASP}" stroke-width="1.6"/></g>`);
+  out.push(`<path d="${comb}" stroke="${NAVY}" stroke-width="1.5"/>`);
+  out.push(`<g fill="none" stroke="${NAVY}"><circle r="${R_OUT}" stroke-width="3.6"/><circle r="${R_NUM}" stroke-width="2"/>` +
+    `<circle r="${R_Z_OUT}" stroke-width="1.8"/><circle r="${R_ASP}" stroke-width="3"/></g>`);
 
   // houses: cusp lines from the aspect circle to the outer circle, a small arrow on the outer
   // circle for each cusp (bigger for the four angles), the house number just after its cusp
@@ -222,8 +223,8 @@ export function renderWheel(chart, { selected = null } = {}) {
       const [nx, ny] = xy((R_OUT + R_NUM) / 2, phi + step);
       out.push(`<text x="${f1(nx)}" y="${f1(ny + 6.2)}" font-size="17" text-anchor="middle" fill="${NAVY}" font-weight="700" ${font}>${h}</text>`);
     }
-    out.push(`<path d="${lines}" stroke="${NAVY}" stroke-width="1.1" opacity=".85"/>`);
-    out.push(`<path d="${axes}" stroke="${NAVY}" stroke-width="2.4" stroke-linecap="round"/>`);
+    out.push(`<path d="${lines}" stroke="${NAVY}" stroke-width="2"/>`);
+    out.push(`<path d="${axes}" stroke="${NAVY}" stroke-width="4.2" stroke-linecap="round"/>`);
     out.push(`<path d="${marks}" fill="${NAVY}"/>`);
   }
 
@@ -240,7 +241,7 @@ export function renderWheel(chart, { selected = null } = {}) {
       const mid = pa + ((norm360(pb - pa + 180) - 180) / 2);
       // like astrotheme: a small ring sitting on the aspect circle between the two planets
       const [cx, cy] = xy(R_ASP, mid);
-      out.push(`<circle cx="${f1(cx)}" cy="${f1(cy)}" r="7.5" stroke="${CONJ}" stroke-width="2.2" opacity="${op}"/>`);
+      out.push(`<circle cx="${f1(cx)}" cy="${f1(cy)}" r="9" stroke="${CONJ}" stroke-width="3.2" opacity="${op}"/>`);
       continue;
     }
     const [x1, y1] = xy(R_ASP, pa);
@@ -279,9 +280,9 @@ export function renderWheel(chart, { selected = null } = {}) {
     out.push(`<g class="pt${sel ? ' sel' : ''}" data-id="${p.id}" tabindex="0" role="button">`);
     if (sel) out.push(`<circle cx="${f1(gx)}" cy="${f1(gy)}" r="${f1(it.size * 0.64)}" fill="${GOLD}" opacity=".16"/>`);
     // exact degree: a short mark on the outer edge of the band, joined to the glyph when it had to move
-    out.push(`<path d="M${pt(R_OUT, it.phi)}L${pt(R_OUT + 12, it.phi)}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`);
+    out.push(`<path d="M${pt(R_OUT, it.phi)}L${pt(R_OUT + 12, it.phi)}" stroke="${color}" stroke-width="3.6" stroke-linecap="round"/>`);
     if (Math.abs(it.d - it.phi) > 0.6) {
-      out.push(`<path d="M${pt(R_OUT + 12, it.phi)}L${pt(R_GLYPH - it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1" opacity=".6"/>`);
+      out.push(`<path d="M${pt(R_OUT + 12, it.phi)}L${pt(R_GLYPH - it.size * 0.5, it.d)}" stroke="${color}" stroke-width="1.8" opacity=".7"/>`);
     }
     out.push(drawGlyph(p, gx, gy, it.size));
     // retrograde: a small R at the glyph's lower right, as astrotheme does

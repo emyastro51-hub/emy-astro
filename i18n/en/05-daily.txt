@@ -1,0 +1,35 @@
+######## daily horoscope page, menu link and homepage banner
+@@ برجك اليوم
+=> Daily horoscope
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Daily forecasts calculated on your own chart
+@@ توقعات برجك تنتظرك الان
+=> Your horoscope is waiting for you now
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> A short daily forecast calculated on your own chart: today's sky moving through the houses of your birth chart.
+@@ معلومات ميلادك
+=> Your birth details
+@@ مرة وحدة بس. الموقع يحفظها على جهازك ويطلعلك برجك اليومي كل ما تفتح.
+=> Just once. The site saves them on your device and shows your daily horoscope every time you come back.
+@@ اعرض توقعاتي
+=> Show my horoscope
+@@ عن برجك اليوم
+=> About the daily horoscope
+@@ شلون تنحسب توقعات برجك اليوم؟
+=> How is the daily horoscope calculated?
+@@ الموقع يحسب مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري بهذا اليوم، ويشوف بيا بيت من بيوت خريطتك الميلادية يمشي كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد الشغل والفلوس، والشمس موضوع الشهر، والمشتري وين حظك.
+=> The site calculates where the Moon, Sun, Mercury, Venus, Mars and Jupiter are on the day and which house of your birth chart each one is passing through. The Moon sets the mood of the day, Venus love, Mars and Mercury work and money, the Sun the theme of the month and Jupiter where your luck is.
+@@ ليش أحتاج وقت ميلادي؟
+=> Why do I need my birth time?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. ويا الوقت تصير التوقعات على طالعك وأدق، وبدونه تنحسب على برج الشمس.
+=> Your birth time gives your Ascendant, and the Ascendant sets the houses of your chart. With the time, the forecast is based on your Ascendant and is more precise; without it, it is based on your Sun sign.
+@@ وين تنحفظ معلوماتي؟
+=> Where are my details saved?
+@@ معلوماتك تنحفظ على جهازك، داخل المتصفح. وإذا سجلت دخولك بكوكل تنحفظ بحسابك هم، حتى تشوفها على أي جهاز، ومحد غيرك يكدر يقراها. تكدر تعدلها أو تحذفها بأي وقت من الأزرار تحت التوقعات.
+=> Your details are saved on your device, in your browser. If you sign in with Google, they are also saved in your account so you can see them on any device, and no one else can read them. You can edit or delete them at any time with the buttons under the forecast.
+@@ احسب التوافق بين شخصين
+=> Compatibility of two people
+
+######## zodiac signs section (menu)
+@@ الأبراج
+=> Zodiac signs

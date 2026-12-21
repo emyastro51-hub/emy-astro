@@ -1,7 +1,7 @@
 // Language of the site: follows the visitor's choice, otherwise their phone or browser.
 // Loaded at the top of <head> so a visitor is moved to their language before the page paints.
 (function () {
-  var LANGS = ['ar', 'en'];      // languages that have pages (tools/build-i18n.py)
+  var LANGS = ['ar', 'en', 'es', 'fr'];      // languages that have pages (tools/build-i18n.py)
   var KEY = 'emy-lang';
   var html = document.documentElement;
   var current = (html.lang || 'ar').slice(0, 2).toLowerCase();
@@ -32,7 +32,7 @@
     var parts = location.pathname.split('/');
     var page = parts.pop();
     if (page === 'index.html') page = '';
-    if (current !== 'ar') parts.pop();              // leave /en/
+    if (current !== 'ar') parts.pop();              // leave /en/, /es/, /fr/
     var path = parts.join('/') + '/' + (lang === 'ar' ? '' : lang + '/') + page;
     return path + location.search + location.hash;
   }
@@ -43,7 +43,56 @@
     return;
   }
 
+  // Arrows at the ends of the scrolling page menu, shown only on a side that has hidden tabs,
+  // so visitors see there are more tabs; tapping one scrolls the row.
+  function menuArrows(strip) {
+    if (!strip || !strip.scrollBy) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'links-wrap';
+    strip.parentNode.insertBefore(wrap, strip);
+    wrap.appendChild(strip);
+    var rtl = getComputedStyle(strip).direction === 'rtl';
+    function arrow(cls, toEnd) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'links-more ' + cls;
+      b.tabIndex = -1;
+      b.setAttribute('aria-hidden', 'true');
+      b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+      b.addEventListener('click', function () {
+        var step = strip.clientWidth * 0.7 * (toEnd ? 1 : -1) * (rtl ? -1 : 1);
+        strip.scrollBy({ left: step, behavior: 'smooth' });
+      });
+      wrap.appendChild(b);
+    }
+    arrow('to-start', false);
+    arrow('to-end', true);
+    function update() {
+      var max = strip.scrollWidth - strip.clientWidth, pos = Math.abs(strip.scrollLeft);
+      wrap.className = 'links-wrap' + (max > 4 && pos > 4 ? ' can-start' : '') + (max > 4 && pos < max - 4 ? ' can-end' : '');
+    }
+    strip.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+    return update;
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    // on phones the page menu is one scrolling row: show arrows where tabs are hidden and bring the
+    // current page's tab into view (again on load, in case the styles arrived after this event)
+    var update = menuArrows(document.querySelector('header .links'));
+    var centred = false;
+    function centreCurrent() {
+      var cur = document.querySelector('header .links a[aria-current]');
+      if (!centred && cur && cur.parentNode.scrollWidth > cur.parentNode.clientWidth) {
+        var box = cur.parentNode;
+        box.scrollLeft += cur.getBoundingClientRect().left - box.getBoundingClientRect().left - (box.clientWidth - cur.offsetWidth) / 2;
+        centred = true;
+      }
+      if (update) update();
+    }
+    centreCurrent();
+    window.addEventListener('load', centreCurrent);
     var menus = document.querySelectorAll('.lang-switch');
     for (var i = 0; i < menus.length; i++) {
       var links = menus[i].querySelectorAll('a[data-lang]');

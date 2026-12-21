@@ -14,3 +14,13 @@
 # Share images
 /og/*
   Cache-Control: public, max-age=604800
+
+# Basic protection for every page (works on Netlify and Cloudflare Pages):
+# no framing by other sites, no MIME guessing, HTTPS only, no camera/microphone access.
+/*
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Permissions-Policy: camera=(), microphone=(), payment=(), usb=()

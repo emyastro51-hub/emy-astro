@@ -1,0 +1,63 @@
+######## privacy page, account button, privacy link in the footer
+@@ حسابي
+=> My account
+@@ سياسة الخصوصية
+=> Privacy policy
+@@ آخر تحديث: 21 كانون الأول 2026
+=> Last updated: 21 December 2026
+@@ موقع Emy Astro (emyastro.com) تديره المحللة ايمي. توضح هذه الصفحة ما يحفظه الموقع عنك، وأين يحفظه، وكيف تحذفه.
+=> Emy Astro (emyastro.com) is run by the astrologer Emy. This page explains what the site keeps about you, where it keeps it and how to delete it.
+@@ ما يُحفظ على جهازك
+=> What is kept on your device
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «احسب خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+=> When you enter your birth details (name, date, time and city) on the Daily horoscope, Compatibility or Birth chart pages, the site keeps them in your browser only, so you don’t have to type them every time, together with the sections you read most, so it can show them first. This information is not sent to us.
+@@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
+=> You can delete it with the “Delete” button at the bottom of the Daily horoscope page, or by clearing this site’s data in your browser.
+@@ الحسابات الفلكية تتم على جهازك
+=> Astrology calculations run on your device
+@@ الخريطة الفلكية والتوافق وتوقعات اليوم تُحسب داخل متصفحك، ولا تُرسل معلومات ميلادك إلى أي خادم لإجراء هذه الحسابات.
+=> Birth charts, compatibility and today’s forecasts are calculated inside your browser; your birth details are not sent to any server for these calculations.
+@@ تسجيل الدخول بحساب كوكل
+=> Signing in with Google
+@@ تسجيل الدخول اختياري. إذا سجلت دخولك بحساب كوكل:
+=> Signing in is optional. If you sign in with your Google account:
+@@ نستلم من كوكل اسمك وبريدك الإلكتروني وصورة حسابك فقط، ولا نرى كلمة السر أبداً.
+=> We receive only your name, email address and profile picture from Google, and we never see your password.
+@@ نحفظ معلومات ميلادك في حسابك حتى تظهر لك على أي جهاز تسجل منه.
+=> We save your birth details in your account so they appear on any device you sign in on.
+@@ الحسابات يديرها Firebase Authentication من Google، والمعلومات محفوظة في Cloud Firestore على خوادم في أوروبا.
+=> Accounts are managed by Firebase Authentication from Google, and the data is stored in Cloud Firestore on servers in Europe.
+@@ لا يستطيع أحد غيرك قراءة المعلومات المحفوظة في حسابك.
+=> No one but you can read the data saved in your account.
+@@ تحذف حسابك وكل معلوماتك نهائياً من زر «حسابي» أعلى الصفحة، ثم «حذف حسابي ومعلوماتي».
+=> You can delete your account and all your data for good with the “My account” button at the top of the page, then “Delete my account and data”.
+@@ الإعلانات وملفات تعريف الارتباط
+=> Ads and cookies
+@@ يعرض الموقع إعلانات من Google AdSense. تستخدم Google وشركاؤها ملفات تعريف الارتباط (الكوكيز) لعرض إعلانات تناسب زياراتك السابقة لهذا الموقع ولمواقع أخرى.
+=> The site shows ads from Google AdSense. Google and its partners use cookies to show ads based on your previous visits to this site and other sites.
+@@ تقدر توقف الإعلانات المخصصة من
+=> You can turn off personalised ads in
+@@ مركز الإعلانات في Google
+=> Google’s My Ad Center
+@@ ، وتقرأ كيف تستخدم Google هذه المعلومات في
+=> , and read how Google uses this information on
+@@ صفحة Google عن مواقع الشركاء
+=> Google’s page about partner sites
+@@ التواصل والحجز
+=> Contact and bookings
+@@ عندما تتواصل معنا عبر تلغرام أو البريد الإلكتروني لحجز قراءة، نستخدم المعلومات التي ترسلها فقط لتقديم القراءة التي طلبتها.
+=> When you contact us on Telegram or by email to book a reading, we use the information you send only to provide the reading you asked for.
+@@ ما لا نفعله
+=> What we don’t do
+@@ لا نبيع معلوماتك ولا نشاركها مع أي جهة لأغراض تسويقية.
+=> We don’t sell your information or share it with anyone for marketing.
+@@ لا نرسل لك رسائل بريد إلكتروني إلا إذا طلبت ذلك.
+=> We don’t send you emails unless you ask us to.
+@@ الأطفال
+=> Children
+@@ الموقع غير موجه لمن هم دون 13 عاماً، ولا يُسمح لهم بإنشاء حساب.
+=> The site is not meant for children under 13, and they may not create an account.
+@@ تواصل معنا
+=> Contact us
+@@ لأي سؤال عن خصوصيتك أو لطلب حذف معلوماتك، راسلنا على
+=> For any question about your privacy, or to ask us to delete your data, write to

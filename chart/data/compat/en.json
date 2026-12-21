@@ -4,25 +4,25 @@
       "title": "Emotional bond",
       "high": "Your feelings understand each other easily, and each of you feels safe and at ease with the other. This emotional harmony is a solid foundation for the relationship.",
       "mid": "There is a good measure of emotional harmony between you, with differences in how you express feelings and in what each of you needs. Listening and patience bring you closer.",
-      "low": "You sense things and express them in different ways, and one of you may sometimes feel misunderstood. This side of the relationship needs open conversation and mutual care."
+      "low": "You sense things and express them in different ways, and one of you feels misunderstood. This side of the relationship needs open conversation and mutual care."
     },
     "love": {
       "title": "Love and attraction",
       "high": "The attraction between you is clear and strong, with warm feelings and a sincere wish to be close. Love grows easily here when it is looked after.",
       "mid": "There is real attraction between you, but each of you loves and shows love differently. The more you learn each other's language of love, the warmer things become.",
-      "low": "The attraction between you is quieter or more changeable, and you may want different things from the relationship. Small attentions and clearly expressed feelings make a big difference."
+      "low": "The attraction between you is quieter or more changeable, and you want different things from the relationship. Small attentions and clearly expressed feelings make a big difference."
     },
     "mind": {
       "title": "Understanding and communication",
       "high": "You understand each other quickly, and talking together is easy and enjoyable. This helps you settle disagreements through conversation and plan together.",
       "mid": "Communication between you is good most of the time, with differences in how you think or how fast you decide. Explaining yourselves and not assuming intentions prevent misunderstandings.",
-      "low": "Your ways of thinking and speaking may differ, so misunderstandings can repeat. Choosing the right moment to talk and staying calm in discussions improve communication a great deal."
+      "low": "Your ways of thinking and speaking differ, so misunderstandings repeat. Choosing the right moment to talk and staying calm in discussions improve communication a great deal."
     },
     "future": {
       "title": "Stability and the future",
-      "high": "You share similar goals and a wish to build something lasting. This relationship can endure and weather difficulties when both of you are committed.",
+      "high": "You share similar goals and a wish to build something lasting. This relationship endures and weathers difficulties when both of you are committed.",
       "mid": "You have a reasonable basis for stability, with differences in priorities or in how each of you sees the future. Agreeing on shared goals strengthens the relationship.",
-      "low": "You may see commitment and the future differently, or one of you may feel more restricted than the other. The relationship needs clarity, patience and agreement on what each of you wants."
+      "low": "You see commitment and the future differently, and one of you feels more restricted than the other. The relationship needs clarity, patience and agreement on what each of you wants."
     }
   },
   "overall": [
@@ -32,13 +32,19 @@
     "Your compatibility is strong, with more points of harmony than of difference. With a little care for the weaker areas, the relationship is comfortable and fulfilling for both of you.",
     "A remarkably harmonious energy brings you together, and your compatibility shows in most areas of the relationship. There is a natural harmony here that makes love and understanding easy."
   ],
-  "verdicts": ["A match that takes work", "Moderate match", "Good match", "Strong match", "Exceptional match"],
+  "verdicts": [
+    "A match that takes work",
+    "Moderate match",
+    "Good match",
+    "Strong match",
+    "Exceptional match"
+  ],
   "signs": {
     "moon": [
       "Your emotional needs are very similar, so each of you understands what comforts the other without long explanations.",
-      "The signs are neighbours, so your emotional needs differ, but they can be understood and adapted to over time.",
+      "The signs are neighbours, so your emotional needs differ, but you understand and adapt to them over time.",
       "The signs are in harmony, so it is easy for each of you to support the other emotionally and bring comfort.",
-      "The signs clash in temperament, so one of you may need what the other does not expect, which calls for patience and understanding.",
+      "The signs clash in temperament, so one of you needs what the other does not expect, which calls for patience and understanding.",
       "The signs share the same element, one of the loveliest signs of emotional harmony: you feel and express things in similar ways.",
       "The signs have little in common, so you find security in different ways, and this needs ongoing understanding.",
       "The signs are opposite, so you complete each other emotionally: what one lacks the other has, with some push and pull."
@@ -47,19 +53,19 @@
       "Your natures and life goals are alike, so you move in the same direction; just leave room for each of you to shine.",
       "The signs are neighbours, so your natures differ, but each of you learns from the other what you lack.",
       "The signs are in harmony, so each of you encourages the other's goals, and working together comes easily.",
-      "The signs clash in temperament, so you may pursue goals in different ways, which needs flexibility from both sides.",
+      "The signs clash in temperament, so you pursue goals in different ways, which needs flexibility from both sides.",
       "The signs share the same element, so you see life in similar ways and building a shared future comes easily.",
       "The signs differ in temperament and pace, so each of you needs to understand the other's priorities to move forward together.",
-      "The signs are opposite, so each of you is drawn by what is different in the other, and you can reach a lovely balance if you accept that difference."
+      "The signs are opposite, so each of you is drawn by what is different in the other, and you reach a lovely balance once you accept that difference."
     ],
     "mercury": [
       "You think alike, so you speak the same language and understand each other's ideas halfway through.",
       "The signs are neighbours, so you think differently, but your conversations open a new angle for each of you.",
       "The signs are in harmony, so conversation flows and is useful, and you exchange ideas easily.",
-      "Your ways of thinking clash, so you may see things from completely different angles; calm discussion is essential here.",
+      "Your ways of thinking clash, so you see things from completely different angles; calm discussion is essential here.",
       "The signs share the same element, so you often agree in your opinions and in how you deal with things.",
-      "Your thinking styles differ, so words may sometimes be misunderstood; explaining yourselves protects the relationship from small quarrels.",
-      "The signs are opposite, so your opinions often differ, but that difference can make your conversations rich and enjoyable."
+      "Your thinking styles differ, so words get misunderstood; explaining yourselves protects the relationship from small quarrels.",
+      "The signs are opposite, so your opinions often differ, and that difference makes your conversations rich and enjoyable."
     ],
     "venusmars": [
       "One of you loves in a way that matches how the other expresses desire, a strong and direct attraction.",
@@ -67,7 +73,7 @@
       "The signs are in harmony, so the attraction between you is gentle and easy, and each of you feels appreciated.",
       "The signs clash in temperament, so the attraction is strong but comes with tension and occasional quarrels.",
       "The signs share the same element, so the attraction feels natural and harmonious, and your desires agree easily.",
-      "The signs differ, so one of you may not understand what attracts the other, and you need to get to know each other more deeply.",
+      "The signs differ, so one of you does not understand what attracts the other, and you need to get to know each other more deeply.",
       "The signs are opposite, one of the strongest kinds of attraction: each of you completes the other and draws the other close."
     ]
   },
@@ -75,147 +81,147 @@
     "sun-sun": {
       "c": "Your personalities and goals are very alike, so you understand each other's motives easily. Just watch for rivalry, and give each other room.",
       "h": "You respect each other's personality, and each of you encourages the other to be themselves. This harmony gives the relationship trust and ease.",
-      "t": "Each of you has a strong will and a different way of living, so you may clash over decisions or over who leads. Give and take turns this tension into strength."
+      "t": "Each of you has a strong will and a different way of living, so you clash over decisions and over who leads. Give and take turns this tension into strength."
     },
     "sun-moon": {
       "c": "One of the strongest signs of compatibility: {p1}'s personality is in tune with {p2}'s feelings, and each of you gives the other the warmth and confidence they need.",
       "h": "{p1}'s personality and {p2}'s feelings fit together easily, so daily life between you is calm, and each of you feels understood.",
-      "t": "{p1}'s personality may not meet {p2}'s emotional needs as it should, so one of you sometimes feels unappreciated. Saying openly what you need eases this tension."
+      "t": "{p1}'s personality does not meet {p2}'s emotional needs as it should, so one of you feels unappreciated. Saying openly what you need eases this tension."
     },
     "sun-mercury": {
       "c": "{p2}'s mind understands {p1}'s goals well, so your conversations are encouraging, and one of you has ideas that support the other's plans.",
       "h": "Talking together is easy and fruitful: {p2}'s ideas support {p1}'s ambitions, and you are good at planning and deciding together.",
-      "t": "{p2}'s ideas may criticise {p1}'s way of life, or one of you may feel unheard. Staying calm in discussions prevents needless arguments."
+      "t": "{p2}'s ideas criticise {p1}'s way of life, and one of you feels unheard. Staying calm in discussions prevents needless arguments."
     },
     "sun-venus": {
       "c": "Warm attraction and clear affection: {p2}'s Venus admires {p1}'s personality, so both of you feel appreciated and loved, one of the loveliest signs of love.",
       "h": "There is affection and mutual admiration between you: {p2} brings gentleness and beauty into {p1}'s life, and compliments and loving words come easily.",
-      "t": "The admiration is there, but your tastes and ways of showing love may differ, so one of you may feel less appreciated than they would like. Attention to small details fixes this."
+      "t": "The admiration is there, but your tastes and ways of showing love differ, so one of you feels less appreciated than they would like. Attention to small details fixes this."
     },
     "sun-mars": {
-      "c": "{p2}'s Mars fills {p1} with enthusiasm and drive, so there is attraction and energy between you, with a sharpness that can lead to quick quarrels.",
+      "c": "{p2}'s Mars fills {p1} with enthusiasm and drive, so there is attraction and energy between you, with a sharpness that leads to quick quarrels.",
       "h": "You work together with enthusiasm: {p2}'s energy supports {p1}'s goals, and you succeed together in shared activities and projects, with a healthy attraction.",
-      "t": "Your enthusiasm can turn into stubbornness and a battle of wills, as {p2}'s impulsiveness meets {p1}'s pride. Avoid challenging each other and choose cooperation over competition."
+      "t": "Your enthusiasm turns into stubbornness and a battle of wills, as {p2}'s impulsiveness meets {p1}'s pride. Avoid challenging each other and choose cooperation over competition."
     },
     "sun-jupiter": {
       "c": "{p2}'s Jupiter gives {p1} support and optimism, so you feel the relationship opens doors to growth and opportunity, with generosity and good faith between you.",
       "h": "You support each other generously: {p2} widens {p1}'s horizons and strengthens their confidence, and the relationship brings you optimism and opportunity.",
-      "t": "There is optimism and affection between you, but one of you may over-promise or expect too much, or your values may differ on some things. Realistic plans protect this lovely side."
+      "t": "There is optimism and affection between you, but one of you over-promises or expects too much, and your values differ on some things. Realistic plans protect this lovely side."
     },
     "sun-saturn": {
-      "c": "A serious relationship with commitment and responsibility: {p2}'s Saturn gives it stability, but can sometimes make {p1} feel restricted or criticised. Encouragement instead of blame keeps the balance.",
-      "h": "{p2}'s Saturn gives the relationship stability and patience and helps {p1} reach long-term goals. This is a sign of a relationship that can last.",
-      "t": "A sense of restriction or too much criticism may weigh on the relationship, as {p2}'s seriousness feels heavy to {p1}'s spontaneity. Mutual appreciation and flexibility lighten the load."
+      "c": "A serious relationship with commitment and responsibility: {p2}'s Saturn gives it stability, but makes {p1} feel restricted or criticised. Encouragement instead of blame keeps the balance.",
+      "h": "{p2}'s Saturn gives the relationship stability and patience and helps {p1} reach long-term goals. This is the mark of a relationship that lasts.",
+      "t": "A sense of restriction and too much criticism weighs on the relationship, as {p2}'s seriousness feels heavy to {p1}'s spontaneity. Mutual appreciation and flexibility lighten the load."
     },
     "moon-moon": {
       "c": "Your feelings are very close, so you feel the same things at the same time and find a home and safety in the relationship. Just watch how quickly a bad mood passes between you.",
       "h": "A lovely emotional harmony: you understand each other's needs easily, and daily life between you is calm and comfortable.",
-      "t": "Your emotional needs and ways of handling feelings differ, so misunderstandings can happen in difficult moments. Respecting each other's moods brings you closer."
+      "t": "Your emotional needs and ways of handling feelings differ, so misunderstandings arise in difficult moments. Respecting each other's moods brings you closer."
     },
     "moon-mercury": {
-      "c": "{p2}'s mind understands {p1}'s feelings well, so you can talk about your deepest emotions easily, and each of you feels listened to.",
+      "c": "{p2}'s mind understands {p1}'s feelings well, so you talk about your deepest emotions easily, and each of you feels listened to.",
       "h": "Your conversations comfort the heart: {p2}'s words reassure {p1}, and you are good at putting your feelings into words.",
-      "t": "{p2}'s words may feel dry or too logical for {p1}'s feelings, causing unintended hurt. Choosing words gently makes a difference."
+      "t": "{p2}'s words feel dry or too logical for {p1}'s feelings, causing unintended hurt. Choosing words gently makes a difference."
     },
     "moon-venus": {
       "c": "Tenderness and sincere affection: {p2}'s Venus gives {p1}'s feelings warmth and gentleness, one of the loveliest signs of love and comfort in a relationship.",
       "h": "There is kindness and tenderness between you, so you feel at ease together, and the relationship is full of affection and care.",
-      "t": "The affection is there, but what comforts one of you emotionally may not match the other's taste and way of loving. Stating your needs clearly removes this difference."
+      "t": "The affection is there, but what comforts one of you emotionally does not match the other's taste and way of loving. Stating your needs clearly removes this difference."
     },
     "moon-mars": {
-      "c": "Strong attraction and intense feelings: {p2}'s Mars stirs {p1}'s feelings powerfully, so the relationship is lively and warm, but quick tempers can sometimes hurt.",
+      "c": "Strong attraction and intense feelings: {p2}'s Mars stirs {p1}'s feelings powerfully, so the relationship is lively and warm, and quick tempers hurt.",
       "h": "{p2}'s Mars protects {p1}'s feelings and gives them courage, so there is balanced warmth and enthusiasm between you, and you move forward together with confidence.",
-      "t": "{p2}'s impulsiveness may hurt {p1}'s sensitivity, so emotional quarrels can repeat. Pausing before answering and avoiding harsh words protect the relationship."
+      "t": "{p2}'s impulsiveness hurts {p1}'s sensitivity, so emotional quarrels repeat. Pausing before answering and avoiding harsh words protect the relationship."
     },
     "moon-jupiter": {
       "c": "{p2}'s Jupiter gives {p1}'s feelings security and optimism, so you feel happy and generous together, and the relationship is a constant source of support.",
       "h": "A comfortable, optimistic relationship: {p1}'s heart finds support and reassurance in {p2}, and generosity and tolerance prevail between you.",
-      "t": "There is kindness and generosity between you, but your expectations may differ, or one of you may give or ask too much. Balancing giving and taking keeps the harmony."
+      "t": "There is kindness and generosity between you, but your expectations differ and one of you gives or asks too much. Balancing giving and taking keeps the harmony."
     },
     "moon-saturn": {
-      "c": "A serious, long-term bond: {p2}'s Saturn gives {p1}'s feelings stability, but can sometimes seem cold or reserved. Warmth in how you express yourselves balances this seriousness.",
-      "h": "{p2}'s Saturn gives the relationship stability and loyalty, and {p1}'s heart feels this relationship can be trusted. This is a sign of long commitment.",
-      "t": "{p2}'s seriousness may feel harsh or cold to {p1}'s feelings, so one of you may feel lonely within the relationship. Daily tenderness and appreciation ease this feeling."
+      "c": "A serious, long-term bond: {p2}'s Saturn gives {p1}'s feelings stability, but comes across as cold or reserved. Warmth in how you express yourselves balances this seriousness.",
+      "h": "{p2}'s Saturn gives the relationship stability and loyalty, and {p1}'s heart knows this relationship deserves trust. This is the mark of long commitment.",
+      "t": "{p2}'s seriousness feels harsh or cold to {p1}'s feelings, so one of you feels lonely within the relationship. Daily tenderness and appreciation ease this feeling."
     },
     "mercury-mercury": {
       "c": "Your thinking is very close, so you finish each other's sentences, understand ideas halfway through, and never run out of things to say.",
       "h": "Communication between you is smooth and enjoyable: you exchange ideas easily and find shared solutions to problems.",
-      "t": "Your ways of thinking and speaking differ, so a discussion can turn into an argument. Listening to the end before answering improves communication a great deal."
+      "t": "Your ways of thinking and speaking differ, so discussions turn into arguments. Listening to the end before answering improves communication a great deal."
     },
     "mercury-venus": {
       "c": "Kind words and gentle understanding: {p1}'s mind finds taste and beauty in {p2}'s Venus, so you love talking together, and compliments come easily.",
       "h": "You speak kindly and understand each other easily, and your shared taste makes your conversations especially enjoyable.",
-      "t": "What one of you says may differ from what the other wants to hear, so words can sometimes seem dry or unappreciative. A kind word makes a big difference between you."
+      "t": "What one of you says differs from what the other wants to hear, so words come across as dry or unappreciative. A kind word makes a big difference between you."
     },
     "mercury-mars": {
-      "c": "Lively discussions and ideas that become actions: {p2}'s Mars pushes {p1}'s ideas into practice, but conversations can turn sharp quickly.",
+      "c": "Lively discussions and ideas that become actions: {p2}'s Mars pushes {p1}'s ideas into practice, and conversations turn sharp quickly.",
       "h": "You work actively together: {p1}'s ideas find in {p2} the enthusiasm to carry them out, and you succeed together at work and in projects.",
-      "t": "Your conversations may turn into sharp arguments, as {p2}'s replies feel aggressive to {p1}. Postponing discussions when angry spares you words you would regret."
+      "t": "Your conversations turn into sharp arguments, as {p2}'s replies feel aggressive to {p1}. Postponing discussions when angry spares you words you would regret."
     },
     "mercury-jupiter": {
       "c": "Broad-minded conversation: {p2}'s Jupiter widens {p1}'s ideas, so you learn from each other and love talking about plans and dreams.",
       "h": "You share knowledge and ideas with optimism, and each of you finds in the other encouragement and a wider view of things.",
-      "t": "Your opinions may differ on principles, or {p1}'s details may seem small beside {p2}'s broad view. Respecting the other point of view makes conversation fruitful."
+      "t": "Your opinions differ on principles, and {p1}'s details look small beside {p2}'s broad view. Respecting the other point of view makes conversation fruitful."
     },
     "mercury-saturn": {
-      "c": "Serious, responsible conversation: {p2}'s Saturn gives {p1}'s ideas depth and order, but can sometimes seem critical.",
+      "c": "Serious, responsible conversation: {p2}'s Saturn gives {p1}'s ideas depth and order, and comes across as critical.",
       "h": "You understand each other in serious matters and planning, and {p2}'s Saturn helps {p1}'s ideas become realistic and solid.",
-      "t": "{p2}'s remarks may feel like criticism or rejection of {p1}'s ideas, so you may talk less. Encouragement before remarks opens the door to conversation."
+      "t": "{p2}'s remarks feel like criticism or rejection of {p1}'s ideas, so you talk less. Encouragement before remarks opens the door to conversation."
     },
     "venus-venus": {
       "c": "Your tastes in love and beauty are very alike, so you enjoy the same things and know how to make each other happy.",
       "h": "You agree in taste and in how you express love, so the relationship is full of beautiful shared moments.",
-      "t": "Your tastes and ways of loving differ, so one of you may show love in a way the other does not notice. Learning each other's language of love closes the gap."
+      "t": "Your tastes and ways of loving differ, so one of you shows love in a way the other does not notice. Learning each other's language of love closes the gap."
     },
     "venus-mars": {
       "c": "Strong, clear attraction: the gentleness of {p1}'s Venus meets the passion of {p2}'s Mars, one of the strongest signs of attraction and love between two people.",
       "h": "Harmonious, warm attraction: {p2}'s passion complements {p1}'s gentleness, so there is a wish to be close and a lovely balance between tenderness and passion.",
-      "t": "The attraction between you is strong but comes with tension and push and pull, so the relationship may swing between passion and quarrels. Patience turns this spark into lasting love."
+      "t": "The attraction between you is strong but comes with tension and push and pull, so the relationship swings between passion and quarrels. Patience turns this spark into lasting love."
     },
     "venus-jupiter": {
       "c": "A generous, affectionate relationship: {p2}'s Jupiter multiplies {p1}'s love and joy, so you feel happy and grateful together.",
       "h": "Affection, generosity and optimism bring you together, so you enjoy life together, and the relationship is a source of joy for both of you.",
-      "t": "There is love and generosity between you, but one of you may expect too much or overdo spending and indulgence. Moderation keeps this lovely side of the relationship."
+      "t": "There is love and generosity between you, but one of you expects too much or overdoes spending and indulgence. Moderation keeps this lovely side of the relationship."
     },
     "venus-saturn": {
-      "c": "Serious, faithful love: {p2}'s Saturn gives {p1}'s feelings steadiness and commitment, but can sometimes be reserved in expressing love.",
+      "c": "Serious, faithful love: {p2}'s Saturn gives {p1}'s feelings steadiness and commitment, but is reserved in expressing love.",
       "h": "A sign of lasting love: {p2}'s Saturn protects the relationship and gives it loyalty and stability, and your feelings mature over time.",
-      "t": "The relationship may sometimes feel cold or restricted, as {p2}'s way of showing love differs from what {p1}'s Venus is waiting for. Warmth and compliments break this coldness."
+      "t": "The relationship feels cold or restricted, as {p2}'s way of showing love differs from what {p1}'s Venus is waiting for. Warmth and compliments break this coldness."
     },
     "mars-mars": {
-      "c": "Your energy and drive are alike, so you rush towards your goals together, but your stubbornness may clash if both of you want to lead.",
+      "c": "Your energy and drive are alike, so you rush towards your goals together, and your stubbornness clashes when both of you want to lead.",
       "h": "You move at the same pace, so you work together actively, enjoy shared activities, and share a healthy attraction.",
       "t": "Your energies clash easily, so quarrels flare up fast and backing down is hard. Channelling this energy into shared work or sport eases the tension."
     },
     "mars-jupiter": {
       "c": "Shared ambition and great enthusiasm: {p2}'s Jupiter amplifies {p1}'s drive, so you succeed together in adventures and projects.",
       "h": "You support each other's ambitions with optimism and confidence, and find success and enjoyment in working together.",
-      "t": "You may push each other to excess or to hasty decisions, or your convictions may differ. Calm planning makes your enthusiasm fruitful."
+      "t": "You push each other to excess and hasty decisions, and your convictions differ. Calm planning makes your enthusiasm fruitful."
     },
     "mars-saturn": {
-      "c": "A relationship with friction and seriousness: {p2}'s Saturn holds back {p1}'s drive, so one of you may feel frustrated or controlled. Agreeing on roles eases this pressure.",
+      "c": "A relationship with friction and seriousness: {p2}'s Saturn holds back {p1}'s drive, so one of you feels frustrated or controlled. Agreeing on roles eases this pressure.",
       "h": "{p2}'s Saturn gives {p1}'s enthusiasm patience and structure, so together you achieve big, long-term things.",
-      "t": "One of the hardest contacts between two charts: {p1}'s drive collides with {p2}'s limits, so quarrels over freedom and control may repeat. Patience and mutual respect are essential here."
+      "t": "One of the hardest contacts between two charts: {p1}'s drive collides with {p2}'s limits, so quarrels over freedom and control repeat. Patience and mutual respect are essential here."
     },
     "sun-asc": {
       "c": "A strong first impression and clear closeness: {p1}'s personality is in tune with {p2}'s Ascendant, so you both feel familiar from the very beginning.",
       "h": "{p1}'s personality harmonises with {p2}'s Ascendant, so you feel at ease together, and each of you supports the other's image in public.",
-      "t": "{p1}'s personality may clash with {p2}'s outward manner, so harmony is harder at first. Getting to know each other more deeply eases this difference."
+      "t": "{p1}'s personality clashes with {p2}'s outward manner, so harmony is harder at first. Getting to know each other more deeply eases this difference."
     },
     "moon-asc": {
       "c": "Quick familiarity and clear comfort: {p1}'s feelings are in tune with {p2}'s Ascendant, so you both feel safe and close from the first meeting.",
       "h": "You both feel comfortable and reassured together, as {p1}'s Moon harmonises with {p2}'s Ascendant, which makes shared life easy.",
-      "t": "{p1}'s feelings may not fit {p2}'s outward manner, so reactions can be misunderstood. Patience and getting to know each other bring you closer."
+      "t": "{p1}'s feelings do not fit {p2}'s outward manner, so reactions get misunderstood. Patience and getting to know each other bring you closer."
     },
     "venus-asc": {
       "c": "Clear admiration from the start: {p1}'s Venus falls on {p2}'s Ascendant, so there is charm, mutual admiration and easy affection between you.",
       "h": "There is admiration and gentle attraction between you, as {p1}'s Venus harmonises with {p2}'s Ascendant, and compliments and closeness come easily.",
-      "t": "The admiration is there, but {p1}'s taste may not fully match {p2}'s manner, so the relationship needs understanding of your different temperaments."
+      "t": "The admiration is there, but {p1}'s taste does not fully match {p2}'s manner, so the relationship needs understanding of your different temperaments."
     },
     "mars-asc": {
-      "c": "Strong attraction and direct enthusiasm: {p1}'s Mars stirs {p2}'s Ascendant powerfully, so there is energy and vitality between you, though the manner can sometimes be sharp.",
+      "c": "Strong attraction and direct enthusiasm: {p1}'s Mars stirs {p2}'s Ascendant powerfully, so there is energy and vitality between you, and the manner is sharp.",
       "h": "{p1}'s Mars gives {p2}'s Ascendant enthusiasm and courage, so you are active together and feel full of life in the relationship.",
-      "t": "{p1}'s drive may seem irritating or aggressive to {p2}, so small confrontations can repeat. A gentler manner eases this friction."
+      "t": "{p1}'s drive comes across as irritating or aggressive to {p2}, so small confrontations repeat. A gentler manner eases this friction."
     }
   }
 }

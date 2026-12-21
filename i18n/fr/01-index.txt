@@ -1,0 +1,240 @@
+######## index.html
+@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
+=> <span>Offres valables jusqu'au <bdi dir="ltr">30/12</bdi>, heure de Bagdad</span>
+@@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
+=> <p class="send-hint">Envoyez le message à <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> et attendez la réponse d'Emy pour confirmer votre réservation</p>
+@@ الأسعار والباقات | المحللة ايـمـي
+=> Tarifs et formules | Emy Astro
+@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Offres de Noël et du Nouvel An 2027 sur le cours de thèmes astraux et les lectures, et réservation avec l'astrologue Emy
+@@ المحللة ايـمـي
+=> Emy Astro
+@@ صفحات الموقع
+=> Pages du site
+@@ الأسعار
+=> Tarifs
+@@ احسب خريطتك
+=> Thème natal
+@@ دورة تعليم الخرائط الفلكية
+=> Cours d'astrologie
+@@ فوائد الخرائط
+=> Lectures
+@@ دليل الحجز
+=> Comment réserver
+@@ آراء الزبائن
+=> Avis
+@@ الحجز عبر تلغرام
+=> Réserver sur Telegram
+@@ شرح الخريطة الفلكية على التابلت
+=> Un thème natal expliqué sur une tablette
+@@ تكبير غلاف الكتاب
+=> Agrandir la couverture du livre
+@@ غلاف الدليل الشامل لتحليل جميع المواقع الفلكية
+=> Couverture du guide complet pour interpréter toutes les positions du thème
+@@ الخصم
+=> Réduction
+@@ عرض الكريسماس لفترة محدودة
+=> Offre de Noël pour une durée limitée
+@@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
+=> Apprenez à lire le thème natal avec les systèmes de maisons Placidus et Whole Sign (cours en arabe)
+@@ هديتين مع الدورة
+=> Deux cadeaux avec le cours
+@@ كتاب «دليلك لتحليل الخرائط الفلكية»
+=> Le livre « Votre guide pour lire les thèmes astraux »
+@@ تحليل جانبين من اختيارك
+=> Une lecture de deux sujets de votre choix
+@@ المقاعد محدودة
+=> Places limitées
+@@ الاشتراك بالدورة
+=> S'inscrire au cours
+@@ تفاصيل الدورة
+=> Détails du cours
+@@ الأسعار والباقات
+=> Tarifs et formules
+@@ شنو التحليل المناسب لي؟
+=> Quelle lecture me convient ?
+@@ نوع القائمة
+=> Type de menu
+@@ عروض رأس السنة
+=> Offres du Nouvel An
+@@ القراءات الاساسية
+=> Lectures principales
+@@ انتهت عروض رأس السنة 2027. الأسعار في هذا القسم سابقة
+=> Les offres du Nouvel An 2027 sont terminées. Les prix de cette section sont des prix passés
+@@ أقسام الأسعار
+=> Rubriques de tarifs
+@@ عروض رأس السنة 2027
+=> Offres du Nouvel An 2027
+@@ أستقبل عدد محدد سارعوا بالحجز
+=> Je prends un nombre limité de réservations, alors réservez vite
+@@ إغلاق
+=> Fermer
+@@ اختيار موضوع واحد يعرض ٣ خيارات من الفلك والحدس
+=> Choisissez un sujet pour voir 3 options d'astrologie et d'intuition
+@@ تغيير الموضوع
+=> Changer de sujet
+@@ مشاركة السلة عبر تلغرام
+=> Envoyer le panier sur Telegram
+@@ مشاركة السلة
+=> Envoyer le panier
+@@ تفاصيل السلة
+=> Détails du panier
+@@ المجموع
+=> Total
+@@ نسخ تفاصيل السلة
+=> Copier les détails du panier
+@@ فتح تطبيق تلغرام
+=> Ouvrir l'application Telegram
+@@ نص السلة للنسخ
+=> Texte du panier à copier
+@@ إضافة خدمات أخرى
+=> Ajouter d'autres services
+@@ من تجارب الزبائن مع المحللة ايـمـي
+=> Témoignages de clients de l'astrologue Emy
+@@ صورة من الآراء
+=> images d'avis
+@@ صور آراء الزبائن، اسحب يميناً أو يساراً
+=> Images d'avis de clients, faites glisser vers la droite ou la gauche
+@@ السابق
+=> Précédent
+@@ 1 من 147
+=> 1 sur 147
+@@ التالي
+=> Suivant
+@@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
+=> Faites glisser vers la droite ou la gauche, et touchez une image pour l'agrandir.
+@@ الصور من رسائل الآراء كما أُرسلت وبموافقة أصحابها.
+=> Les images sont les messages d'avis tels qu'ils ont été envoyés, partagés avec l'accord de leurs auteurs. La plupart sont en arabe.
+@@ عرض صورة الرأي
+=> Image d'avis
+@@ إغلاق الصورة
+=> Fermer l'image
+@@ غلاف الكتاب
+=> Couverture du livre
+@@ إغلاق الغلاف
+=> Fermer la couverture
+@@ الدليل الشامل لتحليل جميع المواقع الفلكية — الخريطة الميلادية
+=> Le guide complet pour interpréter toutes les positions du thème : le thème natal
+@@ خريطتك الفلكية
+=> Votre thème natal
+@@ فائدة تحليل الخرائط
+=> Pourquoi faire lire son thème
+@@ الحجز والدفع
+=> Réservation et paiement
+@@ تليكرام
+=> Telegram
+@@ تيك توك
+=> TikTok
+@@ جميع الحقوق محفوظة للمحللة ايـمـي
+=> Tous droits réservés © Emy Astro
+
+@@ <h2 id="menu-heading">الأسعار والباقات</h2>
+=> <h2 id="menu-heading">Tarifs et formules</h2><p class="lang-note">Les lectures sont rédigées en anglais ou en arabe, selon votre préférence.</p>
+
+######## course.html
+@@ دورة تعليم الخرائط الفلكية | المحللة ايـمـي
+=> Cours de thèmes astraux | Emy Astro
+@@ تفاصيل دورة تعليم الخرائط الفلكية لتحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل وطريقة الاشتراك
+=> Détails du cours d'astrologie pour lire le thème natal avec les systèmes Placidus et Whole Sign, et comment s'inscrire
+@@ الرئيسية
+=> Accueil
+@@ محتوى الدورة
+=> Contenu du cours
+@@ دورة تعليم الخرائط الفلكية 🪐
+=> Cours de thèmes astraux 🪐
+@@ تتضمن الدورة شرح من الصفر حتى اللي ما عدهم معرفة بالخريطة الفلكية راح يحترفون تحليلها بهذه الدورة
+=> Le cours explique tout depuis le début : même sans aucune connaissance du thème natal, vous saurez le lire avec aisance
+@@ راح تتعلمون شلون تربطون معلومة بمعلومة وتستنتجون الكلام
+=> Vous apprendrez à relier une information à une autre et à en tirer vos conclusions
+@@ راح تتعلمون شلون تحللون دلالات الماضي والحاضر والمستقبل بالخريطة
+=> Vous apprendrez à lire dans le thème les indications du passé, du présent et de l'avenir
+@@ راح تخرجون من هذه الدورة بخبرة قوية بتحليل الخرائط
+=> Vous terminerez ce cours avec une solide expérience de la lecture des thèmes
+@@ لان الدورة تتضمن اسلوب يوصل المعلومة بسرعة وبشكل متسلسل اسلوب متعوب عليه اختاريت الكم افضل اسلوب يعتمدوه الدكاترة في اوربا في توصيل المعلومة للطلاب والطالبات ويتضمن اختبارات كثيرة راح تغنيكم عن كثير مصادر وتگدرون تسألوني بالخاص عن أي سؤال يخص الدورة
+=> Le cours suit une méthode préparée avec soin, qui transmet l'information rapidement et dans un ordre logique. J'ai choisi pour vous la meilleure méthode qu'utilisent les enseignants des universités européennes avec leurs étudiants, et elle comprend de nombreux tests qui vous éviteront de chercher beaucoup d'autres sources. Vous pouvez aussi m'écrire en privé pour toute question sur le cours
+@@ يعني حرفيا ما امدحلكم بالدورة بس متاكدة كلكم حتجون وتمدحولي بيها اني واثقة من هالشي وگد مسؤولية الفلوس الي تدفعوها
+=> Je ne fais pas simplement l'éloge de mon propre cours : je suis sûre que vous en ferez l'éloge vous-même. J'en suis convaincue et j'assume l'entière responsabilité de l'argent que vous payez
+@@ الدورة تشمل فقط تحليل الخريطة الميلادية
+=> Le cours porte uniquement sur le thème natal et il est enseigné en arabe
+@@ الدورة تعلمكم تحليل نظام بلاسيدوس (الاسهم) ونظام البرج الكامل (البيوت) وتختارون أي نظام يناسب طبيعتكم لان واحد يختلف عن الثاني واكو محللين يحبون هذا واكو يحبون هذا وثنينهم صحيح لكن يختلفون ببعض الامور تتوضح بالدورة
+=> Le cours vous enseigne à la fois le système Placidus (cuspides) et le système Whole Sign (maisons), et vous choisissez celui qui vous convient, car ils sont différents. Certains astrologues préfèrent l'un, d'autres l'autre ; les deux sont justes, mais ils diffèrent sur certains points que le cours explique
+@@ محتويات دورة تعليم الخرائط الفلكية 🪐
+=> Contenu du cours de thèmes astraux 🪐
+@@ شرح جميع الأساسيات بأسلوب احترافي
+=> Toutes les bases, expliquées de façon professionnelle
+@@ تحليل جميع الكواكب بالأبراج وجميع الكواكب بالبيوت، كل موقع بفيديو واحد قصير
+=> Chaque planète dans chaque signe et chaque maison, chaque position dans une courte vidéo
+@@ محاضرة شرح الكويكبات بمحاضرة وحدة
+=> Un cours sur les astéroïdes
+@@ محاضرة شرح الاتصالات بمحاضرة وحدة (جزئين)
+=> Un cours sur les aspects (en deux parties)
+@@ محاضرة شرح حكام جميع البيوت (جزئين أو 3)
+=> Un cours sur les maîtres de toutes les maisons (en deux ou trois parties)
+@@ محاضرة شرح كيف نحلل بيت الزواج بالتفصيل وجميع دلالات الزواج
+=> Un cours sur la lecture détaillée de la maison du mariage, avec toutes ses indications
+@@ محاضرة شرح كيف نستخرج ونحلل دلالات الهجرة بالخريطة
+=> Un cours pour trouver et lire les indications d'émigration dans le thème
+@@ محاضرة شرح العمل والمهنة ودلالات الثراء
+=> Un cours sur le travail, la carrière et les indications de richesse
+@@ محاضرة شرح كيف نحلل العبور الفلكي
+=> Un cours sur la lecture des transits
+@@ وما ننسى اختبار ورة كل محاضرة واختبار تحليل لكل كوكب
+=> Et bien sûr un test après chaque cours et un exercice de lecture pour chaque planète
+@@ والدورة حتضل موجودة عدكم ترجعولها شوكت ما تريدون ❤️
+=> Le cours vous reste acquis : vous pouvez y revenir quand vous voulez ❤️
+@@ طريقة الدفع
+=> Moyens de paiement
+@@ ماستر كارد او رصيد اسيا او بايننس او ويسترن يونيون
+=> Mastercard, crédit Asiacell, Binance ou Western Union
+@@ 🤩 معرف الحجز تلكرام
+=> 🤩 Contact pour réserver sur Telegram
+
+######## booking.html
+@@ دليل الحجز | المحللة ايـمـي
+=> Guide de réservation | Emy Astro
+@@ متطلبات حجز تحليل الخريطة ومدة التسليم وطرق الدفع والتعريف بالمحللة ايـمـي وآڤي
+=> Ce qu'il faut pour réserver une lecture de thème, le délai de livraison, les moyens de paiement, et une présentation de l'astrologue Emy et d'Avi
+@@ شنو المطلوب لحجز تحليل الخريطة؟
+=> De quoi ai-je besoin pour réserver une lecture de thème ?
+@@ اسمك
+=> Votre prénom
+@@ تاريخ ميلادك الكامل باليوم والشهر والسنة
+=> Votre date de naissance complète : jour, mois et année
+@@ محافظة الولادة
+=> Lieu de naissance (ville)
+@@ ساعة الولادة بالضبط
+=> Heure exacte de naissance
+@@ حالتك الاجتماعية حالياً وسابقاً (العزوبية أو الخطوبة أو الزواج)
+=> Votre situation amoureuse actuelle et passée (célibataire, fiancé(e) ou marié(e))
+@@ مدة التسليم
+=> Délai de livraison
+@@ استلام التحليل خلال
+=> Vous recevez votre lecture sous
+@@ 7 إلى 10 أيام
+=> 7 à 10 jours
+@@ طرق الدفع
+=> Moyens de paiement
+@@ الدفع متاح من جميع دول العالم
+=> Le paiement est possible depuis tous les pays
+@@ ماستر كارد · رصيد آسيا · زين كاش · بايننس · ويسترن يونيون
+=> Mastercard · crédit Asiacell · Zain Cash · Binance · Western Union
+@@ من نكون؟
+=> Qui sommes-nous ?
+@@ ايـمـي
+=> Emy
+@@ محللة وخبيرة فلكية من 10 سنين
+=> Astrologue et interprète de thèmes depuis 10 ans
+@@ آڤي
+=> Avi
+@@ تتميز بحدس واستبصار قويين جداً
+=> Une intuition et une voyance très fortes
+@@ الحجز والاستفسار
+=> Réservations et questions
+@@ <div class="reading"><p>استلام التحليل خلال <strong>7 إلى 10 أيام</strong></p></div>
+=> <div class="reading"><p>Vous recevez votre lecture sous <strong>7 à 10 jours</strong></p><p>Les lectures sont rédigées en anglais ou en arabe, selon votre préférence.</p></div>
+
+######## app (manifest.webmanifest and home-screen title)
+@@ المحللة ايمي
+=> Emy Astro
+@@ احسب خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
+=> Calculez votre thème natal et réservez votre lecture avec l'astrologue Emy

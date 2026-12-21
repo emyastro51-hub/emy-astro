@@ -1,0 +1,69 @@
+{
+  "moonSign": {
+    "aries": "La Lune en Bélier enflamme l'enthousiasme et pousse à prendre les devants. Aujourd'hui est fait pour les départs rapides et les décisions audacieuses ; la patience manque et les esprits s'échauffent vite.",
+    "taurus": "La Lune en Taureau, son signe d'exaltation, donne à la journée calme et stabilité. C'est un jour pour le plaisir, le repos, l'argent et le corps, et les changements soudains sont malvenus.",
+    "gemini": "La Lune en Gémeaux remplit la journée de mouvement, de conversations et de nouvelles. Messages, appels et rencontres brèves réussissent aujourd'hui ; se concentrer sur une seule chose est difficile.",
+    "cancer": "La Lune en Cancer, son signe de domicile, amplifie chaque sentiment. Aujourd'hui est fait pour la famille, la maison et les souvenirs, et un mot blessant laisse une marque plus profonde que d'habitude.",
+    "leo": "La Lune en Lion rend les cœurs généreux et le désir de briller évident. Aujourd'hui est fait pour la fête, la créativité et l'amour, et la fierté est très présente.",
+    "virgo": "La Lune en Vierge oriente l'énergie vers l'ordre, le travail et le détail. Aujourd'hui est fait pour terminer les tâches en retard et prendre soin de sa santé ; la critique vient plus facilement que l'éloge.",
+    "libra": "La Lune en Balance recherche l'harmonie et la beauté. Aujourd'hui est fait pour les relations, les réconciliations et les accords ; les décisions fermes sont retardées par l'hésitation.",
+    "scorpio": "La Lune en Scorpion, son signe de chute, approfondit les émotions et révèle ce qui était caché. Aujourd'hui est fait pour l'analyse, la recherche et les décisions déterminantes ; jalousie et méfiance atteignent leur sommet.",
+    "sagittarius": "La Lune en Sagittaire ouvre l'horizon et fait monter l'optimisme. Aujourd'hui est fait pour les voyages, l'apprentissage et les projets à long terme ; les promesses dépassent les moyens de les tenir.",
+    "capricorn": "La Lune en Capricorne rend la journée sérieuse et organisée. C'est un jour pour le travail, les responsabilités et les objectifs à long terme, et les sentiments sont retenus plutôt que dits.",
+    "aquarius": "La Lune en Verseau donne à la journée un esprit indépendant et original. Les idées nouvelles, les amis et le travail d'équipe passent en premier, et les sentiments sont gérés par la tête.",
+    "pisces": "La Lune en Poissons adoucit les cœurs et aiguise l'intuition. Aujourd'hui est fait pour la spiritualité, l'art et la compassion ; les limites se dissolvent et les apparences trompent plus facilement."
+  },
+  "phases": [
+    {
+      "name": "Nouvelle Lune",
+      "text": "Un nouveau cycle lunaire commence. C'est le moment des intentions, des débuts et des idées que l'on sème ; l'énergie est calme et tournée vers l'intérieur."
+    },
+    {
+      "name": "Premier croissant",
+      "text": "L'énergie grandit et les idées prennent leur première forme. C'est le moment des petits pas réguliers et de rassembler ses ressources."
+    },
+    {
+      "name": "Premier quartier",
+      "text": "Le moment d'agir et de surmonter les obstacles. Ce qui a commencé à la Nouvelle Lune est mis à l'épreuve maintenant, et il faut de la détermination."
+    },
+    {
+      "name": "Lune gibbeuse croissante",
+      "text": "Le moment de peaufiner et d'ajuster avant l'aboutissement. L'effort fourni maintenant fait la différence dans le résultat."
+    },
+    {
+      "name": "Pleine Lune",
+      "text": "Le sommet du cycle lunaire. Les émotions sont à leur maximum, les vérités éclatent et ce qui a été semé montre sa récolte."
+    },
+    {
+      "name": "Lune gibbeuse décroissante",
+      "text": "Le moment de partager, de remercier et de transmettre son expérience. Ce qui a été accompli est mis à profit et les leçons sont recueillies."
+    },
+    {
+      "name": "Dernier quartier",
+      "text": "Le moment de faire le bilan et de lâcher prise. Ce qui ne sert plus est relâché maintenant, sans hésiter."
+    },
+    {
+      "name": "Dernier croissant",
+      "text": "La fin du cycle lunaire. Le moment du repos, du tri et de la préparation d'un nouveau départ ; l'énergie physique est plus basse."
+    }
+  ],
+  "retro": {
+    "mercury": "Mercure rétrograde perturbe la communication, les rendez-vous, les appareils et les voyages. C'est le temps de la révision et de la réflexion ; les nouveaux contrats et les gros achats sont reportés, et des personnes du passé reviennent.",
+    "venus": "Vénus rétrograde rouvre les questions d'amour et d'argent. D'anciennes relations refont surface, les valeurs en amour sont revues, et les retouches esthétiques et les grosses dépenses d'apparence sont reportées.",
+    "mars": "Mars rétrograde ralentit l'énergie et tourne la colère vers l'intérieur. Les nouveaux projets et les affrontements piétinent ; la bonne démarche est de finir ce qui a été commencé et de régler les vieux conflits.",
+    "jupiter": "Jupiter rétrograde tourne la croissance vers l'intérieur. Les opportunités viennent de la révision des projets et des croyances, et l'expansion extérieure ralentit jusqu'à son retour direct.",
+    "saturn": "Saturne rétrograde ramène les responsabilités et les leçons reportées. Les engagements sont revus et les structures fragiles sont mises à nu ; ce qui a été bâti sur un sol solide tient bon.",
+    "uranus": "Uranus rétrograde rend le changement intérieur avant qu'il ne devienne extérieur. Le désir de liberté mûrit en silence, et les décisions soudaines sont reconsidérées.",
+    "neptune": "Neptune rétrograde dissipe les illusions et révèle la vérité. Les rêves sont confrontés à la réalité, et l'intuition devient plus claire et plus juste.",
+    "pluto": "Pluton rétrograde approfondit la transformation intérieure. Ce qui était enfoui remonte pour être guéri, et le pouvoir et le contrôle dans les relations sont revus.",
+    "chiron": "Chiron rétrograde rouvre les vieilles blessures pour les guérir. La douleur qui a refait surface porte en elle son propre chemin de guérison."
+  },
+  "noRetro": "Aucune planète n'est rétrograde aujourd'hui. L'énergie avance clairement, et c'est le moment de commencer et d'aller de l'avant.",
+  "aspects": {
+    "conjunction": "Les deux énergies fusionnent et agissent ensemble avec force.",
+    "trine": "Harmonie et facilité ; les choses coulent sans résistance.",
+    "sextile": "Une opportunité ouverte qu'une petite initiative suffit à saisir.",
+    "square": "Une tension et un défi qui poussent à agir et à changer.",
+    "opposition": "Un tiraillement entre deux pôles ; l'équilibre est la réponse."
+  }
+}

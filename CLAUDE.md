@@ -1,11 +1,13 @@
 # Emy Astro (المحللة ايمي)
 
-Static Arabic site (HTML/CSS/JS, no server) hosted on Netlify. Owner: Maryam.
+Static Arabic site (HTML/CSS/JS, no server) hosted on Netlify. Owner: the site owner (never write her name anywhere in the repo or on the site).
 Whole repo is public under AGPL-3.0 so it can use Swiss Ephemeris for free.
 
 ## Working rules
-- Maryam directs; Claude writes the code.
-- Show Maryam what changed and get her OK before every push to `main`.
+- The owner directs; Claude writes the code.
+- Never put the owner's real name on the site, in files, or in commit messages (her rule, 2026-12-21).
+  Test data uses a made-up name. Before a push, check the unpushed commit messages too.
+- Show the owner what changed and get her OK before every push to `main`.
 - Keep the site fast and mobile-first (most visitors come from TikTok on phones).
 - Never commit secrets, keys or customer data.
 
@@ -15,7 +17,7 @@ look similar to astrotheme's, not identical.
 
 - Page: new `chart.html`, linked from the site menu.
 - Language: the page language (`<html lang>`); Arabic RTL is the original, /en/chart.html is English.
-- Chart section texts are formal Arabic (فصحى); the rest of the Arabic site stays in Maryam's own wording.
+- Chart section texts are formal Arabic (فصحى); the rest of the Arabic site stays in the owner’s own wording.
 - Engine: Swiss Ephemeris compiled to WebAssembly, running in the visitor's
   browser. Tropical zodiac. Lazy-load the engine and ephemeris files.
 - Bodies (exactly astrotheme's set): Sun to Pluto, Chiron, Ceres, Pallas, Juno,
@@ -55,19 +57,28 @@ look similar to astrotheme's, not identical.
 - Result: overall percentage plus four parts (emotional bond, love and attraction,
   understanding and communication, stability and the future) with a free written
   analysis. Scoring in chart/js/synastry.js (calibrated with tools/compat-cal.js).
-- Texts in chart/data/compat/<lang>.json are written by Claude (not from Maryam's
+- Texts in chart/data/compat/<lang>.json are written by Claude (not from the owner’s
   book), formal Arabic, gender-neutral (dual forms, names only after prepositions),
   so they can live in the public repo.
+- Tone (owner, 2026-12-21): decisive astrology, no hedging (no قد/may) and no
+  "just a guide" disclaimer, in the compatibility analysis and the today page.
+
+## Today's sky (agreed 2026-12-21)
+- Page `today.html`, in the menu: Moon sign and phase, next Moon sign change,
+  retrogrades with turning dates, retrogrades starting within six weeks, planet
+  positions, exact aspects (orb 1°, Moon left out), sign changes that day, next
+  New and Full Moon, the wheel; previous/next day buttons. Computed in the browser
+  in the visitor's device time. Texts in chart/data/today/<lang>.json.
 
 ## Free reading under the chart (agreed 2026-12-20)
-- Source: Maryam's book (الدليل الشامل لتحليل جميع المواقع الفلكية). Arabic text
+- Source: the owner’s book (الدليل الشامل لتحليل جميع المواقع الفلكية). Arabic text
   is used word for word (her dialect); only PDF-extraction damage is repaired
   (tools/clean-readings.py). Other languages: clear formal translation, same length.
 - Shows only: Ascendant, signs on the house cusps, house rulers (modern rulers),
   planets and asteroids in signs and houses. No aspects, no special indications,
   no booking or course mentions in the chart section.
 - Files: chart/data/readings/<lang>.json (en falls back for missing languages).
-  These are Maryam's copyrighted book text: they are git-ignored and must never
+  These are the owner’s copyrighted book text: they are git-ignored and must never
   be pushed to the public repo (decided 2026-12-21). They reach Netlify separately.
 
 ## Languages (agreed 2026-12-20)
@@ -80,4 +91,56 @@ look similar to astrotheme's, not identical.
 - Order: English first, then Spanish, French, German, Portuguese, Russian,
   Turkish, Persian, Hindi, Indonesian, Chinese, one at a time.
 - Translated sales pages say: readings in English or Arabic, the book in Arabic
-  and English, the course in Arabic only (confirmed by Maryam 2026-12-21).
+  and English, the course in Arabic only (confirmed by the owner 2026-12-21).
+
+## Daily horoscope and visitor memory (agreed 2026-12-21)
+- Page `daily.html` ("برجك اليوم"), second in the menu, plus a banner at the top of the
+  homepage ("توقعات برجك تنتظرك الان" once the visitor is known).
+- No list of signs to pick from: the first time, the visitor enters their birth data once;
+  it is saved on the device (chart/js/me.js, localStorage `emy-me`). The compatibility page
+  (person 1 = "you") and the first chart drawn from the chart form also save it.
+- Reading (~300-400 words, decisive): today's (or tomorrow's) sky through the visitor's
+  houses, whole signs from the Ascendant (Sun sign without a birth time). Moon = mood,
+  Venus = love, Mars + Mercury = work and money, Sun = theme of the month, Jupiter = luck,
+  plus retrograde notes, tip of the day and today's Moon sign. No aspects.
+  Texts in chart/data/daily/<lang>.json; Arabic in the owner’s dialect (like her book).
+- The page learns interests (`emy-likes`: sections read for 5 s, links clicked) and puts
+  the favourite topic first. "Saved on this device only" note with edit and delete.
+- Ends with a blue link "للقراءات المفصلة تواصل عبر تلغرام @iplan4".
+- Planned: Facebook sign-in later, daily morning notification "توقعات برجك تنتظرك الان".
+  Welcome email postponed (owner, 2026-12-21). No Telegram channel.
+
+## the owner’s texts (2026-12-21)
+- Chart page: her "Big Three" intro above the form, "type only your city" tip under the
+  city box, the Ascendant/Sun/Moon explanation under the form, and after the visitor's own
+  chart (not the sky chart) a small side box "يوفر موقع Emy Astro قراءات شاملة..." with
+  "اضغط هنا للاشتراك" linking to Telegram @iplan4 (this replaces the earlier
+  no-booking rule for the chart section). Texts live in chart/js/i18n.js (data-t keys).
+- Homepage ends with "لماذا تحتاج إلى قراءة خريطتك الفلكية؟": her text merged with the
+  chart-benefits text from charts.html; "تطبيق/app" is always written "موقع/site".
+
+## Zodiac signs (agreed 2026-12-21)
+- `signs.html`: the 12 signs as round glyph images; each opens `sign-<id>.html` with personality,
+  motto and traits, love, work and careers, element/mode/ruler, looks, health, hobbies, food.
+  Menu link "الأبراج" (near the end); the daily page's sign chips link to the sign page.
+- Texts in signs/data/<lang>.json, rewritten from the owner’s pasted analyses (Arabic in her
+  book's dialect, other languages fresh wording). Built by tools/build-signs.py, which
+  build-i18n.py runs. signs/ and the generated sign pages are git-ignored (zip only).
+
+## Planned, wait for the owner’s go (2026-12-21)
+- Phone bottom bar like SHEIN/Instagram: الرئيسية، برجك اليوم، خريطتك، التوافق، المزيد (sheet with
+  the other pages); desktop keeps the current menu row. AdSense anchor ads go to the top so they
+  don't cover the bar. the owner agreed, but build it only when she says so.
+
+## Google sign-in (built 2026-12-21)
+- Firebase project `emy-astro` (owner account emyastro51@gmail.com, free Spark plan, never Blaze).
+  Web config in chart/js/firebase-config.js (public by design). Authorized domains: emyastro.com,
+  www.emyastro.com (add the new domain there if hosting moves). Firestore Standard, eur3, rules:
+  users/{uid} readable and writable only by that signed-in user.
+- chart/js/account.js on every page: header button .acct-btn (panel: sign in / account / sign out /
+  delete account). Formal wording, and no sign-in invitations anywhere else: visitors who want an
+  account open it from the header themselves (owner, 2026-12-21). Firebase app+auth come from gstatic
+  only when needed; Firestore through its REST API. Birth data (emy-me) syncs both ways, newest wins.
+- Google blocks sign-in inside TikTok/Instagram in-app browsers: the panel tells visitors to open the
+  site in Safari or Chrome instead.
+- privacy.html (all languages, footer link): device storage, Google sign-in, Firestore, AdSense cookies.

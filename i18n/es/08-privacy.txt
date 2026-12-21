@@ -1,0 +1,63 @@
+######## privacy page, account button, privacy link in the footer
+@@ حسابي
+=> Mi cuenta
+@@ سياسة الخصوصية
+=> Política de privacidad
+@@ آخر تحديث: 21 كانون الأول 2026
+=> Última actualización: 21 de diciembre de 2026
+@@ موقع Emy Astro (emyastro.com) تديره المحللة ايمي. توضح هذه الصفحة ما يحفظه الموقع عنك، وأين يحفظه، وكيف تحذفه.
+=> Emy Astro (emyastro.com) está a cargo de la astróloga Emy. Esta página explica qué guarda el sitio sobre ti, dónde lo guarda y cómo borrarlo.
+@@ ما يُحفظ على جهازك
+=> Lo que se guarda en tu dispositivo
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «احسب خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+=> Cuando escribes tus datos de nacimiento (nombre, fecha, hora y ciudad) en las páginas Horóscopo del día, Compatibilidad o Carta natal, el sitio los guarda solo en tu navegador para que no tengas que escribirlos cada vez, junto con las secciones que más lees, para mostrártelas primero. Esta información no se nos envía.
+@@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
+=> Puedes borrarla con el botón «Borrar» al final de la página Horóscopo del día, o borrando los datos de este sitio en tu navegador.
+@@ الحسابات الفلكية تتم على جهازك
+=> Los cálculos astrológicos se hacen en tu dispositivo
+@@ الخريطة الفلكية والتوافق وتوقعات اليوم تُحسب داخل متصفحك، ولا تُرسل معلومات ميلادك إلى أي خادم لإجراء هذه الحسابات.
+=> Las cartas natales, la compatibilidad y las predicciones del día se calculan dentro de tu navegador; tus datos de nacimiento no se envían a ningún servidor para estos cálculos.
+@@ تسجيل الدخول بحساب كوكل
+=> Inicio de sesión con Google
+@@ تسجيل الدخول اختياري. إذا سجلت دخولك بحساب كوكل:
+=> Iniciar sesión es opcional. Si inicias sesión con tu cuenta de Google:
+@@ نستلم من كوكل اسمك وبريدك الإلكتروني وصورة حسابك فقط، ولا نرى كلمة السر أبداً.
+=> Solo recibimos de Google tu nombre, tu correo electrónico y tu foto de perfil, y nunca vemos tu contraseña.
+@@ نحفظ معلومات ميلادك في حسابك حتى تظهر لك على أي جهاز تسجل منه.
+=> Guardamos tus datos de nacimiento en tu cuenta para que aparezcan en cualquier dispositivo donde inicies sesión.
+@@ الحسابات يديرها Firebase Authentication من Google، والمعلومات محفوظة في Cloud Firestore على خوادم في أوروبا.
+=> Las cuentas las gestiona Firebase Authentication de Google, y los datos se guardan en Cloud Firestore en servidores de Europa.
+@@ لا يستطيع أحد غيرك قراءة المعلومات المحفوظة في حسابك.
+=> Nadie más que tú puede leer los datos guardados en tu cuenta.
+@@ تحذف حسابك وكل معلوماتك نهائياً من زر «حسابي» أعلى الصفحة، ثم «حذف حسابي ومعلوماتي».
+=> Puedes eliminar tu cuenta y todos tus datos para siempre con el botón «Mi cuenta» arriba de la página y luego «Eliminar mi cuenta y mis datos».
+@@ الإعلانات وملفات تعريف الارتباط
+=> Anuncios y cookies
+@@ يعرض الموقع إعلانات من Google AdSense. تستخدم Google وشركاؤها ملفات تعريف الارتباط (الكوكيز) لعرض إعلانات تناسب زياراتك السابقة لهذا الموقع ولمواقع أخرى.
+=> El sitio muestra anuncios de Google AdSense. Google y sus socios usan cookies para mostrar anuncios según tus visitas anteriores a este sitio y a otros.
+@@ تقدر توقف الإعلانات المخصصة من
+=> Puedes desactivar los anuncios personalizados en
+@@ مركز الإعلانات في Google
+=> Mi Centro de Anuncios de Google
+@@ ، وتقرأ كيف تستخدم Google هذه المعلومات في
+=> , y leer cómo usa Google esta información en
+@@ صفحة Google عن مواقع الشركاء
+=> la página de Google sobre sitios asociados
+@@ التواصل والحجز
+=> Contacto y reservas
+@@ عندما تتواصل معنا عبر تلغرام أو البريد الإلكتروني لحجز قراءة، نستخدم المعلومات التي ترسلها فقط لتقديم القراءة التي طلبتها.
+=> Cuando nos escribes por Telegram o por correo para reservar una lectura, usamos la información que envías solo para hacer la lectura que pediste.
+@@ ما لا نفعله
+=> Lo que no hacemos
+@@ لا نبيع معلوماتك ولا نشاركها مع أي جهة لأغراض تسويقية.
+=> No vendemos tu información ni la compartimos con nadie con fines de marketing.
+@@ لا نرسل لك رسائل بريد إلكتروني إلا إذا طلبت ذلك.
+=> No te enviamos correos salvo que nos lo pidas.
+@@ الأطفال
+=> Menores
+@@ الموقع غير موجه لمن هم دون 13 عاماً، ولا يُسمح لهم بإنشاء حساب.
+=> El sitio no está dirigido a menores de 13 años, y no pueden crear una cuenta.
+@@ تواصل معنا
+=> Contacto
+@@ لأي سؤال عن خصوصيتك أو لطلب حذف معلوماتك، راسلنا على
+=> Para cualquier pregunta sobre tu privacidad, o para pedirnos que borremos tus datos, escríbenos a

@@ -31,20 +31,46 @@ function houseLabel(h) {
   return `${t('house')} ${ROMAN[h]}${extra}`;
 }
 
+const ASPECT_ORDER = ['conjunction', 'opposition', 'trine', 'square', 'sextile',
+  'quincunx', 'sesquiquadrate', 'semisquare', 'semisextile'];
+
+// group titles in the aspects list
+const GROUPS = {
+  ar: { conjunction: 'الاقترانات', opposition: 'التقابلات', trine: 'التثليثات', square: 'التربيعات',
+    sextile: 'التسديسات', quincunx: 'الكوينكونكس', sesquiquadrate: 'تربيع ونصف', semisquare: 'نصف التربيع', semisextile: 'نصف التسديس' },
+  en: { conjunction: 'Conjunctions', opposition: 'Oppositions', trine: 'Trines', square: 'Squares', sextile: 'Sextiles',
+    quincunx: 'Quincunxes', sesquiquadrate: 'Sesquiquadrates', semisquare: 'Semi-squares', semisextile: 'Semi-sextiles' },
+  es: { conjunction: 'Conjunciones', opposition: 'Oposiciones', trine: 'Trígonos', square: 'Cuadraturas', sextile: 'Sextiles',
+    quincunx: 'Quincuncios', sesquiquadrate: 'Sesquicuadraturas', semisquare: 'Semicuadraturas', semisextile: 'Semisextiles' },
+  fr: { conjunction: 'Conjonctions', opposition: 'Oppositions', trine: 'Trigones', square: 'Carrés', sextile: 'Sextiles',
+    quincunx: 'Quinconces', sesquiquadrate: 'Sesqui-carrés', semisquare: 'Semi-carrés', semisextile: 'Semi-sextiles' },
+};
+
 function aspectList(chart) {
   const order = (id) => chart.points.findIndex((p) => p.id === id);
-  const rows = chart.aspects
+  // grouped by aspect, conjunctions first, as astrotheme lists them; then in planet order
+  const kind = (t) => ASPECT_ORDER.indexOf(t);
+  const list = chart.aspects
     .slice()
-    .sort((x, y) => order(x.a) - order(y.a) || order(x.b) - order(y.b))
-    .map((a) => {
-      const pa = chart.byId[a.a];
-      const pb = chart.byId[a.b];
-      const orb = `${Math.floor(a.orb)}°${String(Math.floor((a.orb % 1) * 60)).padStart(2, '0')}′`;
-      return [pointCell(pa), `<span class="cell-asp">${icon(a.type, ASPECT_COLORS[a.type])}${esc(nameOf(a.type))}</span>`,
-        pointCell(pb), `<bdi dir="ltr" class="deg">${orb}</bdi>`];
-    });
-  return table('aspects', t('tAspects'), [t('planet'), t('aspect'), t('planet'), t('orb')], rows)
-    .replace('<section class="tbl"', '<section class="tbl aspect-list"');
+    .sort((x, y) => kind(x.type) - kind(y.type) || order(x.a) - order(y.a) || order(x.b) - order(y.b));
+  const names = GROUPS[getLang()] || GROUPS.en;
+  let body = '';
+  let last = '';
+  for (const a of list) {
+    if (a.type !== last) {
+      last = a.type;
+      const count = list.filter((x) => x.type === a.type).length;
+      body += `<tr class="asp-group"><th colspan="4" scope="rowgroup"><span class="cell-asp">${icon(a.type, ASPECT_COLORS[a.type])}` +
+        `${esc(names[a.type] || nameOf(a.type))} <small>(${count})</small></span></th></tr>`;
+    }
+    const orb = `${Math.floor(a.orb)}°${String(Math.floor((a.orb % 1) * 60)).padStart(2, '0')}′`;
+    const cells = [pointCell(chart.byId[a.a]), `<span class="cell-asp">${icon(a.type, ASPECT_COLORS[a.type])}${esc(nameOf(a.type))}</span>`,
+      pointCell(chart.byId[a.b]), `<bdi dir="ltr" class="deg">${orb}</bdi>`];
+    body += `<tr>${cells.map((c) => `<td>${c}</td>`).join('')}</tr>`;
+  }
+  const head = [t('planet'), t('aspect'), t('planet'), t('orb')];
+  return `<section class="tbl aspect-list" id="aspects"><h2>${esc(t('tAspects'))}</h2><div class="tbl-scroll"><table>` +
+    `<thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div></section>`;
 }
 
 export function renderTables(chart) {

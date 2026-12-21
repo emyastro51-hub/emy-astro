@@ -1,0 +1,34 @@
+/* The sky today */
+.t-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1px solid #e9dfc9;border-top:3px solid #c59b56;border-radius:6px;padding:10px 12px}
+.t-bar .ghost{min-height:44px;padding:8px 14px;font-size:14px;flex:none}
+.t-day{text-align:center;min-width:0}
+.t-day p{margin:0}
+#t-date{font-weight:700;color:var(--navy);font-size:17px}
+.t-back{text-align:center;margin:6px 0 0}
+.t-back .linkish{justify-self:center}
+.t-muted{color:#6b778d}
+.t-grid{display:grid;gap:16px;margin-top:14px}
+@media(min-width:900px){.t-grid{grid-template-columns:1fr 1fr}.t-grid .t-wheel,.t-grid .tbl{grid-column:1/-1}}
+.t-card{background:#fff;border:1px solid #e9dfc9;border-radius:6px;padding:16px 18px;margin:0}
+.t-card h2{font-family:var(--display);font-size:22px;color:var(--navy);margin:0 0 10px}
+.t-card h3{font-size:17px;color:var(--navy);margin:14px 0 6px;border-top:1px dashed #e6d8b8;padding-top:12px}
+.t-card p{line-height:1.85;color:#33415e;margin:6px 0 0}
+.t-moonhead{display:flex;align-items:center;gap:14px}
+.t-moonhead .t-moonpic{width:82px;height:82px;flex:none}
+.t-big{font-weight:700;font-size:19px;color:var(--navy)!important;margin:0!important}
+.t-phase{color:#7b5a1f!important;font-weight:600}
+.t-next,.t-when{color:#2a4ea6!important;font-size:14.5px;font-weight:600}
+.t-item{border-top:1px dashed #e6d8b8;padding-top:10px;margin-top:10px}
+.t-item:first-of-type{border-top:0;padding-top:0}
+.t-card .c-line{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-weight:700;color:#24324f;font-size:15px}
+.c-who{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.c-who .gl{width:20px;height:20px;flex:none}
+.c-who .t-moonpic{width:22px;height:22px}
+.t-card .sep{color:#a87b2c;font-weight:400}
+.t-card abbr.retro{color:#b4233a;font-weight:700;text-decoration:none}
+.t-wheel .wheel-box{max-width:620px;margin:0 auto}
+@media(max-width:480px){
+  .t-card{padding:14px 14px}
+  .t-bar .ghost{padding:8px 10px;font-size:13px}
+  #t-date{font-size:15px}
+}

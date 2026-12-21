@@ -1,0 +1,591 @@
+######## chart.html
+@@ خريطتك الفلكية المجانية | المحللة ايـمـي
+=> Calculadora de carta natal gratis | Emy Astro
+@@ احسب خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
+=> Calcula tu carta natal gratis y con gran precisión: planetas, asteroides, casas y aspectos, con una interpretación gratuita de tus posiciones.
+@@ احسب خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
+=> Calcula tu carta natal con gran precisión: planetas, casas y aspectos.
+@@ احسب خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
+=> Calcula tu carta natal con gran precisión y lee la interpretación de tus posiciones.
+@@ الاسم
+=> Nombre
+@@ اختياري
+=> Opcional
+@@ تاريخ الولادة
+=> Fecha de nacimiento
+@@ اليوم
+=> Día
+@@ الشهر
+=> Mes
+@@ السنة
+=> Año
+@@ ساعة الولادة
+=> Hora de nacimiento
+@@ الساعة
+=> Hora
+@@ الدقيقة
+=> Minuto
+@@ ما أعرف ساعة الولادة
+=> No sé mi hora de nacimiento
+@@ مكان الولادة
+=> Lugar de nacimiento
+@@ اكتب اسم المدينة، مثلاً: بغداد
+=> Escribe una ciudad, p. ej. Madrid
+@@ اختر مدينة الولادة من القائمة
+=> Elige tu ciudad de nacimiento en la lista
+@@ إدخال يدوي
+=> Introducir a mano
+@@ خط العرض
+=> Latitud
+@@ خط الطول
+=> Longitud
+@@ فرق التوقيت عن غرينتش (ساعات)
+=> Diferencia con UTC (horas)
+@@ ارسم الخريطة
+=> Dibujar la carta
+@@ خرائطي المحفوظة
+=> Mis cartas guardadas
+@@ جاري تجهيز الحسابات…
+=> Preparando los cálculos…
+@@ نظام البيوت
+=> Sistema de casas
+@@ حفظ
+=> Guardar
+@@ مشاركة
+=> Compartir
+@@ تنزيل صورة
+=> Descargar imagen
+@@ خريطة جديدة
+=> Nueva carta
+@@ الحسابات بواسطة Swiss Ephemeris من Astrodienst (رخصة AGPL)، وبيانات المدن من GeoNames.
+=> Cálculos con Swiss Ephemeris de Astrodienst (licencia AGPL); datos de ciudades de GeoNames.
+@@ الكود المصدري للموقع
+=> Código fuente de este sitio
+
+######## pricing.js
+@@  د.ع
+=>  IQD
+@@ باقة بداية 2027
+=> Paquete Comienzo de 2027
+@@ تحليل سهم السعادة
+=> Lectura de la Parte de la Fortuna
+@@ تفعيل المشتري
+=> Activación de Júpiter
+@@ باقة الحب والعلاقات
+=> Paquete Amor y Relaciones
+@@ تحليل الزواج والعلاقات
+=> Lectura de matrimonio y relaciones
+@@ تحليل ليليث وجونو
+=> Lectura de Lilith y Juno
+@@ اكتشاف مستقبلك المهني
+=> Descubre tu futuro profesional
+@@ تحليل العمل والثراء
+=> Lectura de trabajo y riqueza
+@@ كسر نحس زحل
+=> Aliviar las dificultades de Saturno
+@@ الباقة الذهبية 2027
+=> Paquete Dorado 2027
+@@ اكتشاف العلاقة
+=> Descubre la relación
+@@ قراءة ثلاثة أشهر
+=> Lectura de tres meses
+@@ اختياراتك الخاصة
+=> Tu propia selección
+@@ تفعيل الزهرة
+=> Activación de Venus
+@@ عرض الأصدقاء للخريطة الميلادية
+=> Oferta de carta natal para amigos
+@@ الباقة العاطفية مع التوافق
+=> Paquete de amor con compatibilidad
+@@ البكج العاطفي
+=> Paquete de lectura de amor
+@@ التوافق والتذبذبات بين شخصين
+=> Compatibilidad y energía entre dos personas
+@@ باقة بداية السنة الجديدة
+=> Paquete Nuevos Comienzos
+@@ قراءة الاستبصار الشاملة
+=> Lectura completa de clarividencia
+@@ أربعة أسئلة بالتفصيل
+=> Cuatro preguntas detalladas
+@@ رسالة حدسية سريعة
+=> Mensaje intuitivo rápido
+@@ باقة الأصدقاء للقراءات
+=> Paquete de lecturas para amigos
+@@ تحليل فردي بقيمة
+=> Una lectura individual gratis por valor de
+@@  مجاناً
+=>
+@@ تحليل نقطتين فلكيتين مجاناً
+=> Una lectura gratis de dos puntos de la carta
+@@ قراءة سؤال واحد مجاناً
+=> Una pregunta gratis
+@@ كتاب
+=> Libro
+@@ حدس
+=> Intuición
+
+######## course.js
+@@ الاستفسار عن الدورة
+=> Preguntar por el curso
+@@ مرحبا ايـمـي أريد أستفسر عن الاشتراك بدورة تعليم الخرائط الفلكية
+=> Hola Emy, quiero información para inscribirme en el curso de cartas astrales
+@@  بسعر
+=>  al precio de
+@@  مع هديتي الكتاب وتحليل جانبين من اختياري
+=>  con mis regalos: el libro y una lectura de dos temas a mi elección
+
+######## catalog.js
+@@ الباقات الفلكية
+=> Paquetes de astrología
+@@ الخريطة السنوية وتحليل سهم السعادة وتفعيل المشتري
+=> Revolución solar, lectura de la Parte de la Fortuna y activación de Júpiter
+@@ الخريطة التوافقية وتحليل الزواج والعلاقات وليليث وجونو
+=> Sinastría, lectura de matrimonio y relaciones, y Lilith y Juno
+@@ الخريطة السنوية وتحليل العمل والثراء وتفعيل المشتري وتحليل زحل
+=> Revolución solar, lectura de trabajo y riqueza, activación de Júpiter y lectura de Saturno
+@@ الخريطة الميلادية والخريطة السنوية
+=> Carta natal y revolución solar
+@@ الخريطة التوافقية والخريطة المركبة
+=> Sinastría y carta compuesta
+@@ تحليل الخرائط الشهرية لشهور يناير وفبراير ومارس. يمكن زيادة عدد الأشهر مع خصم قوي
+=> Lecturas de revolución lunar de enero, febrero y marzo. Puedes añadir más meses con un gran descuento
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5 دولارات للتحليل الواحد
+=> Elige tres lecturas de la categoría de $5
+@@ السفر والاغتراب
+=> Viajes y vida en el extranjero
+@@ تحليل بيوت السفر والهجرة والسفر والاغتراب
+=> Una lectura de las casas de los viajes y la emigración, los viajes y la vida en el extranjero
+@@ تحليل خريطتين ميلاديتين لشخصين بالسعر الإجمالي
+=> Dos lecturas de carta natal para dos personas, precio total
+@@ التحليلات الفردية
+=> Lecturas individuales
+@@ ثلاث نقاط فلكية من اختيارك
+=> Tres puntos de la carta a tu elección
+@@ تحليل الزواج والعمل معاً
+=> Lecturas de matrimonio y trabajo juntas
+@@ الحدس والاستبصار
+=> Intuición y clarividencia
+@@ قراءة حدسية لمشاعر الشريك ونواياه والجانب الحميمي وتحديات العلاقة ودروسها ومسارها المحتمل
+=> Una lectura intuitiva de los sentimientos e intenciones de tu pareja, el lado íntimo, los retos y lecciones de la relación y su rumbo probable
+@@ الجوانب العاطفية والعملية والنفسية والصحية مع قراءة للطاقة الحالية وإرشاد للفترة المقبلة
+=> Amor, trabajo, asuntos emocionales y de salud, con una lectura de tu energía actual y orientación para el periodo que viene
+@@ عن أي موضوع ببالك
+=> Sobre cualquier cosa que tengas en mente
+@@ المواضيع اللي تهمك من اختيارك
+=> Los temas que te importan, a tu elección
+@@ سؤالان مفصلان وسؤال بنعم أو لا
+=> Dos preguntas detalladas y una pregunta de sí o no
+@@ كشف البلوك أو العرقلة الطاقية
+=> Descubrir un bloqueo energético
+@@ قراءة حول العوائق والتأخيرات
+=> Una lectura sobre obstáculos y retrasos
+@@ قراءة للتوافق ومسار العلاقة المحتمل
+=> Una lectura de la compatibilidad y del rumbo probable de la relación
+@@ كشف عميق لموضوع أو علاقة واحدة
+=> Una lectura profunda de un tema o una relación
+@@ قراءة مفصلة لحدث أو علاقة أو موضوع يشغل بالك
+=> Una lectura detallada de un evento, una relación o un tema que tengas en mente
+@@ باقات القراءات
+=> Paquetes de lecturas
+@@ تهكير مشاعر الشريك وكشف التوافق بين شخصين
+=> Lectura de los sentimientos de tu pareja y de la compatibilidad entre dos personas
+@@ الاستبصار الشامل وأربعة أسئلة من اختيارك ورسالة حدسية
+=> Clarividencia completa, cuatro preguntas a tu elección y un mensaje intuitivo
+@@ أربعة أسئلة لكل شخص
+=> Cuatro preguntas para cada persona
+@@ إغلاق صفحة 2026
+=> Cerrar el capítulo de 2026
+@@ دروس السنة الماضية والأنماط المتكررة بحياتك وعلاقاتك والأمور اللي تحتاج لتجاوزها وأولويات السنة الجديدة
+=> Las lecciones del año pasado, los patrones que se repiten en tu vida y en tus relaciones, lo que necesitas dejar atrás y tus prioridades para el nuevo año
+@@ مفترق الطرق
+=> En una encrucijada
+@@ مقارنة خيارين بالعمل أو الدراسة أو العلاقات من حيث الإيجابيات والسلبيات والفرص والتحديات
+=> Comparar dos opciones de trabajo, estudios o relaciones: pros, contras, oportunidades y retos
+@@ اكتشاف الذات
+=> Autoconocimiento
+@@ نقاط القوة والاحتياجات العاطفية والمخاوف الداخلية وأنماط العلاقات وإرشادات لتطوير الذات
+=> Fortalezas, necesidades emocionales, miedos internos, patrones en las relaciones y orientación para el crecimiento personal
+@@ اشتراك القراءات الشهرية
+=> Suscripción mensual de lecturas
+@@ أربع قراءات خلال شهر واحد بواقع قراءة كل أسبوع عن موضوع من اختيارك
+=> Cuatro lecturas en un mes, una cada semana, sobre un tema a tu elección
+@@ الدمج بين الفلك والحدس
+=> Astrología e intuición juntas
+@@ تحليل جانب واحد من الخريطة الفلكية مع قراءة حدسية لنفس الموضوع مثل العلاقات أو العمل أو تطوير الذات
+=> Una lectura de un área de tu carta con una lectura intuitiva sobre el mismo tema, como las relaciones, el trabajo o el crecimiento personal
+@@ الهدايا
+=> Regalos
+@@ بطاقة هدية رأس السنة
+=> Tarjeta regalo de Año Nuevo
+@@ إهداء قراءة مع بطاقة إلكترونية بالاسم ورسالة من اختيارك. للاستفسار عن السعر عبر تلغرام
+=> Regala una lectura con una tarjeta electrónica con el nombre y el mensaje que elijas. Pregunta el precio por Telegram
+@@ الهدية المجهولة
+=> El regalo sorpresa
+@@ سؤال إضافي مجاني من اختيارك عند حجز قراءات حدس بقيمة 10 دولارات أو أكثر
+=> Una pregunta extra gratis a tu elección al reservar lecturas intuitivas de $10 o más
+@@ هدايا الحجز
+=> Regalos por reserva
+@@ من <bdi dir=\"ltr\">$15</bdi> قراءة سؤال واحد مجاناً<br>من <bdi dir=\"ltr\">$30</bdi> تحليل نقطتين فلكيتين مجاناً<br>من <bdi dir=\"ltr\">$50</bdi> تحليل فردي بقيمة 10$ مجاناً<br>هدية واحدة لكل حجز حسب قيمته
+=> Desde <bdi dir=\"ltr\">$15</bdi>: una pregunta gratis<br>Desde <bdi dir=\"ltr\">$30</bdi>: una lectura gratis de dos puntos de la carta<br>Desde <bdi dir=\"ltr\">$50</bdi>: una lectura individual gratis por valor de $10<br>Un regalo por reserva, según su importe
+@@ تحليل الخرائط الفلكية
+=> Lecturas de cartas
+@@ خريطة حدث
+=> Lectura de la carta de un evento
+@@ الباقات المتخصصة
+=> Paquetes especiales
+@@ باقة اكتشاف الذات الفلكية
+=> Paquete de autoconocimiento astrológico
+@@ تحليل سهم السعادة وتفعيل الزهرة وتحليل العقدتين الشمالية والجنوبية
+=> Lectura de la Parte de la Fortuna, activación de Venus y los Nodos Norte y Sur
+@@ باقة الطموح والمسار المهني
+=> Paquete Ambición y Carrera
+@@ تحليل العمل والثراء وتفعيل المشتري وكسر نحس زحل
+=> Lectura de trabajo y riqueza, activación de Júpiter y alivio de las dificultades de Saturno
+@@ باقة الحب والجاذبية
+=> Paquete Amor y Atracción
+@@ تحليل الزواج والعلاقات وتحليل ليليث وجونو
+=> Lectura de matrimonio y relaciones, y Lilith y Juno
+@@ الحزمة الشاملة
+=> El paquete completo
+@@ قراءة المشتري وزحل والزهرة وسهم السعادة وكايرون والعقدتين الشمالية والجنوبية
+=> Una lectura de Júpiter, Saturno, Venus, la Parte de la Fortuna, Quirón y los Nodos Norte y Sur
+@@ تفعيل وتحليل نقاط مهمة
+=> Activación y lectura de puntos clave
+@@ طرق تحقيق السعادة الحقيقية
+=> Caminos hacia la felicidad real
+@@ دلالات الحظ والفرص
+=> Señales de suerte y oportunidades
+@@ دلالات الجاذبية
+=> Señales de atracción
+@@ دروس زحل والتحديات
+=> Lecciones y retos de Saturno
+@@ تحليل العقدتين الشمالية والجنوبية
+=> Lectura de los Nodos Norte y Sur
+@@ العوائق والراحة الداخلية
+=> Obstáculos y paz interior
+@@ الأسئلة والاتصالات
+=> Preguntas y llamadas
+@@ قراءة سؤال واحد
+=> Una pregunta
+@@ اتصال الأسئلة لمدة ساعة
+=> Llamada de preguntas de una hora
+@@ للنساء فقط · أي سؤال من اختيارك
+=> Solo mujeres · cualquier pregunta que quieras
+@@ اتصال الأسئلة لمدة ساعتين
+=> Llamada de preguntas de dos horas
+@@ الكتب الفلكية
+=> Libros de astrología
+@@ دليلك لتحليل الخرائط الفلكية
+=> Tu guía para leer cartas astrales
+@@ دليلك الشامل لتحليل الخرائط الفلكية بنفسك من الصفر بأسلوب مبسط ومفصل يجمع لك أهم المعلومات الفلكية في كتاب واحد مكون من 145 صفحة
+=> Tu guía completa para leer cartas astrales por tu cuenta desde cero, con un estilo sencillo y detallado que reúne los conocimientos astrológicos más importantes en un solo libro de 145 páginas, disponible en árabe y en inglés
+@@ فلك وحدس
+=> Astrología e intuición
+@@ فلك
+=> Astrología
+
+######## menu.js
+@@ حجز
+=> Reservar
+@@ استفسار
+=> Preguntar
+@@ 📚 145 صفحة
+=> 📚 145 páginas, disponible en árabe y en inglés
+@@ 📩 نسخة إلكترونية PDF تبقى عندكم مدى الحياة
+=> 📩 Una copia electrónica en PDF que es tuya para siempre
+@@ 🎁 مجاناً لمشتركي دورة تعليم الخرائط الفلكية
+=> 🎁 Gratis para los alumnos del curso de cartas astrales
+@@ تفاصيل الكتاب ومحتوياته
+=> Detalles y contenido del libro
+@@ كتاب يحتوي على تحليل جميع المواقع الفلكية (الكواكب والبيوت والأوتاد والطوالع وحكام البيوت والكويكبات والاتصالات ودلالات الزواج والهجرة والطلاق وغيرها)
+=> Un libro que interpreta todas las posiciones de la carta (planetas, casas, ángulos, ascendentes, regentes de las casas, asteroides, aspectos, y las indicaciones de matrimonio, emigración, divorcio y más)
+@@ شنو راح تتعلمون من خلال الكتاب؟
+=> ¿Qué aprenderás con el libro?
+@@ أساسيات قراءة الخريطة الفلكية وفهم رموزها
+=> Las bases para leer una carta y entender sus símbolos
+@@ تحليل الأبراج الـ12 في جميع البيوت الفلكية بالتفصيل
+=> Los 12 signos en cada casa, en detalle
+@@ تحليل حكام البيوت وتأثير مواقعهم بالتفصيل
+=> Los regentes de las casas y el efecto de sus posiciones, en detalle
+@@ تحليل جميع الكواكب في الأبراج والبيوت
+=> Cada planeta en los signos y en las casas
+@@ فهم تراجعات الكواكب وتأثيراتها ومعالجتها بالتفصيل
+=> Los planetas retrógrados, sus efectos y cómo trabajar con ellos, en detalle
+@@ تحليل جميع الكويكبات والعقد القمرية وسهم السعادة وليليث بالتفصيل
+=> Todos los asteroides, los nodos lunares, la Parte de la Fortuna y Lilith, en detalle
+@@ شرح الاتصالات الفلكية الإيجابية والسلبية بالتفصيل
+=> Los aspectos armónicos y tensos explicados en detalle
+@@ دلالات الزواج عن حب والطلاق وطريقة اللقاء بالشريك
+=> Señales de un matrimonio por amor, de divorcio y de cómo conoces a tu pareja
+@@ دلالات الذكاء والعبقرية
+=> Señales de inteligencia y genialidad
+@@ دلالات الثراء والحصول على المال
+=> Señales de riqueza y de ganar dinero
+@@ دلالات الشهرة بأنواعها
+=> Señales de todo tipo de fama
+@@ والكثير من التفاصيل والدلالات الفلكية الأخرى اللي تساعدكم على فهم خرائطكم وتحليل خرائط الأشخاص المحيطين بيكم أو عملائكم
+=> Y muchos otros detalles e indicaciones que te ayudan a entender tu propia carta y a leer las cartas de las personas de tu entorno o de tus clientes
+@@ الكتاب مناسب لجميع الفئات سواء للمبتدئين أو المحترفين وللي عندهم معرفة سابقة ويرغبون بتطوير مهاراتهم بالتحليل
+=> El libro es para todos: principiantes, profesionales y quienes ya saben algo y quieren mejorar su lectura
+@@ تأليف المحللة الفلكية ايـمـي 🪐
+=> Escrito por la astróloga Emy 🪐
+@@ الكل
+=> Todo
+@@ العروض السابقة
+=> Ofertas anteriores
+
+######## guide.js
+@@ الزواج وشريك الحياة
+=> Matrimonio y pareja
+@@ لفهم صفات شريك الحياة وطبيعة الارتباط بخريطتك
+=> Para entender las cualidades de tu pareja y la naturaleza del compromiso en tu carta
+@@ إذا ببالك أسئلة محددة عن الارتباط من اختيارك
+=> Si tienes preguntas concretas sobre el compromiso
+@@ إذا ببالك شخص معين والجمع بين توافقكم وتحليل الزواج يهمك
+=> Si tienes en mente a una persona concreta y quieres vuestra compatibilidad junto con una lectura de matrimonio
+@@ الحب والعلاقات
+=> Amor y relaciones
+@@ لقراءة دلالات الحب والارتباط بخريطتك
+=> Para leer las señales de amor y compromiso en tu carta
+@@ للتأمل بالتجارب المتكررة والاحتياجات العاطفية
+=> Para reflexionar sobre experiencias que se repiten y necesidades emocionales
+@@ لقراءة نفس الجانب العاطفي من زاويتين
+=> Para leer la misma área emocional desde dos ángulos
+@@ مشاعر شخص تجاهي
+=> Los sentimientos de alguien hacia mí
+@@ للتأمل بالإشارات المحيّرة وتحديات التواصل بينكم
+=> Para reflexionar sobre señales confusas y las dificultades de comunicación entre vosotros
+@@ إذا ببالك موقف واحد أو سؤال قصير عن علاقتكم
+=> Si tienes una situación o una pregunta corta sobre tu relación
+@@ لقراءة دلالات الانجذاب والتوافق بين خريطتين
+=> Para leer la atracción y la compatibilidad entre dos cartas
+@@ الرجوع بعد الانفصال
+=> Volver con tu ex
+@@ لمراجعة شنو صار بعلاقة محددة بعد الانفصال
+=> Para ver lo que pasó en una relación concreta después de la ruptura
+@@ لمراجعة نمط علاقاتك واحتياجاتك من أي ارتباط
+=> Para ver tu patrón en las relaciones y lo que necesitas de cualquier compromiso
+@@ لفهم نقاط الاتفاق والاختلاف بينكم عند توفر بيانات الخريطتين
+=> Para entender en qué coincidís y en qué os diferenciáis, cuando se tienen los datos de las dos cartas
+@@ العمل والثراء
+=> Trabajo y riqueza
+@@ إذا اهتمامك بجانب الشغل والمال بخريطتك بشكل خاص
+=> Si te interesan sobre todo el trabajo y el dinero en tu carta
+@@ إذا عندك حيرة بين وظيفتين أو بين مشروع ووظيفة
+=> Si dudas entre dos trabajos, o entre un proyecto y un empleo
+@@ لقراءة سنوية تجمع العمل والمال مع المشتري وزحل
+=> Para una lectura anual que une el trabajo y el dinero con Júpiter y Saturno
+@@ السفر والهجرة
+=> Viajes y emigración
+@@ إذا اهتمامك ببيوت السفر ودلالات الهجرة والاستقرار خارج البلد
+=> Si te interesan las casas de los viajes y las señales de emigrar y establecerte en el extranjero
+@@ إذا عندك أسئلة محددة عن تجربة الغربة أو التغيير
+=> Si tienes preguntas concretas sobre vivir en el extranjero o sobre un cambio
+@@ لمقارنة دلالات البلدان والمدن اللي ببالك السفر إلها
+=> Para comparar lo que significan para ti los países y ciudades a los que piensas mudarte
+@@ الدراسة والجامعة
+=> Estudios y universidad
+@@ إذا عندك حيرة بين تخصصين أو جامعتين لمقارنة الخيارين
+=> Si dudas entre dos carreras o dos universidades y quieres compararlas
+@@ لقراءة دلالات الدراسة بالميلادية والسنوية سوا
+=> Para leer las señales de estudios en la carta natal y en la revolución solar juntas
+@@ للتركيز على أسئلتك عن الدراسة والحياة الجامعية
+=> Para centrarte en tus preguntas sobre los estudios y la vida universitaria
+@@ لفهم نقاط القوة والمخاوف والاحتياجات العاطفية
+=> Para entender tus fortalezas, tus miedos y tus necesidades emocionales
+@@ للتعمق بثلاث نقاط محددة بخريطتك
+=> Para mirar a fondo tres puntos concretos de tu carta
+@@ لقراءة ملامح شخصيتك بالميلادية ومقارنتها بمواضيع سنتك
+=> Para leer tu personalidad en tu carta natal y compararla con los temas de tu año
+@@ أحداث السنة القادمة
+=> El año que viene
+@@ لخريطة سنوية ويا تحليل سهم السعادة وتفعيل المشتري
+=> Para una revolución solar con lectura de la Parte de la Fortuna y activación de Júpiter
+@@ لتفصيل شهري ليناير وفبراير ومارس
+=> Para una lectura mes a mes de enero, febrero y marzo
+@@ لقراءة حدسية شاملة ويا أربعة أسئلة ورسالة
+=> Para una lectura intuitiva completa con cuatro preguntas y un mensaje
+@@ التوافق بين شخصين
+=> Compatibilidad entre dos personas
+@@ لمقارنة الخريطتين وقراءة العلاقة ككل بالخريطة المركبة
+=> Para comparar las dos cartas y leer toda la relación a través de la carta compuesta
+@@ لقراءة حدسية تركز على التوافق وفترات القرب والبعد
+=> Para una lectura intuitiva centrada en la compatibilidad y en los momentos de cercanía y distancia
+@@ إذا اهتمامك بالتوافق مع دلالات الزواج وليليث وجونو
+=> Si quieres la compatibilidad junto con las señales de matrimonio, Lilith y Juno
+@@ الحظ والفرص
+=> Suerte y oportunidades
+@@ لقراءة دلالات المشتري وسهم السعادة ويا السنوية
+=> Para leer Júpiter y la Parte de la Fortuna junto con la revolución solar
+@@ للتأمل بإيجابيات وتحديات كل فرصة من فرصتين
+=> Para sopesar los pros y los retos de dos oportunidades
+@@ إذا اهتمامك بثلاث نقاط محددة مثل المشتري وسهم السعادة وزحل
+=> Si te interesan tres puntos concretos, como Júpiter, la Parte de la Fortuna y Saturno
+@@ تحليل حدث معين
+=> Lectura de un evento concreto
+@@ لقراءة مفصلة لموقف واحد يشغل بالك
+=> Para una lectura detallada de una situación que tengas en mente
+@@ إذا عندك سؤال قصير عن الحدث
+=> Si tienes una pregunta corta sobre el evento
+@@ لقراءة دلالات الموقف الفلكية عند توفر تاريخه ووقته ومكانه
+=> Para leer la astrología del momento cuando se conocen su fecha, hora y lugar
+@@ تحليل شامل لحياتي
+=> Una lectura completa de mi vida
+@@ لفهم شخصيتك ونقاط قوتك ودلالات العلاقات والعمل بحياتك
+=> Para entender tu personalidad, tus fortalezas y las señales de relaciones y trabajo en tu vida
+@@ لقراءة حدسية عن أكثر من جانب بحياتك بنفس الوقت
+=> Para una lectura intuitiva de varias áreas de tu vida a la vez
+@@ إذا أكثر شي يهمك بحياتك هو الارتباط والمسار المهني
+=> Si lo que más te importa es el compromiso y tu carrera
+@@ شنو الموضوع اللي يهمك؟
+=> ¿Qué tema te importa?
+@@ استفسار عن
+=> Preguntar por
+@@ حجز
+=> Reservar
+@@re ^صورة من آراء الزبائن (\d+)$
+=> Imagen de opinión de cliente \1
+@@ تكبير صورة الرأي
+=> Ampliar la imagen de opinión
+@@ جاري تحميل الصورة...
+=> Cargando la imagen...
+@@ اضغط لإعادة تحميل الصورة
+=> Toca para volver a cargar la imagen
+@@  من
+=>  de
+
+######## order.js
+@@ دليلك لتحليل الخرائط الفلكية جميعها
+=> Tu guía para leer todas las cartas astrales
+@@ أول ثلاثة أشهر من 2027
+=> Primeros tres meses de 2027
+@@ عرض الصديقات للخريطة الميلادية
+=> Oferta de carta natal para amigas
+@@ باقة الصديقات للقراءات
+=> Paquete de lecturas para amigas
+@@ ثلاث نقاط فلكية من اختيارج
+=> Tres puntos de la carta que eliges
+@@ مضاف
+=> Añadido
+@@ إضافة
+=> Añadir
+@@ حذف من الطلب
+=> Quitar del pedido:
+@@ إضافة للطلب
+=> Añadir al pedido:
+@@ تم الحذف من السلة
+=> Quitado de la cesta
+@@ تمت الإضافة إلى السلة ✓
+=> Añadido a la cesta ✓
+@@ تم نسخ السلة. يمكن لصق النص بمحادثة @iplan4
+=> Cesta copiada. Puedes pegar el texto en un chat con @iplan4
+@@ يمكن تحديد النص ونسخه إلى محادثة @iplan4
+=> Selecciona el texto y cópialo en un chat con @iplan4
+@@ <span>السلة (
+=> <span>Cesta (
+@@ </bdi><button type="button" class="remove" aria-label="حذف
+=> </bdi><button type="button" class="remove" aria-label="Quitar
+@@ هدية الطلب ·
+=> Regalo del pedido ·
+@@ مرحبا ايـمـي أريد أطلب الكتاب
+=> Hola Emy, quiero pedir el libro
+@@ مرحبا ايـمـي أريد أثبّت حجزي
+=> Hola Emy, quiero confirmar mi reserva
+@@ الخصم
+=> Descuento
+@@ المجموع
+=> Total
+@@ ممكن تأكيد توفّر الحجز وطريقة الدفع؟
+=> ¿Puedes confirmarme la disponibilidad y la forma de pago? (Enviado desde la web en español.)
+@@ شراء
+=> Comprar
+@@ شراء
+=> Comprar
+@@  عبر تلغرام
+=>  por Telegram
+@@ تكبير صورة الكتاب
+=> Ampliar la imagen del libro
+@@ غلاف دليلك لتحليل الخرائط الفلكية
+=> Portada de Tu guía para leer cartas astrales
+
+######## currency.js
+@@ عملة الأسعار
+=> Moneda del precio
+@@ دولار $
+=> Dólar estadounidense $
+@@ دينار عراقي
+=> Dinar iraquí
+@@  class="component-price" title="مجموع أسعار الخدمات منفردة"
+=>  class="component-price" title="Suma de los precios de los servicios por separado"
+@@ منفردة
+=> por separado
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5,000 د.ع للتحليل الواحد
+=> Elige tres lecturas de la categoría de 5.000 IQD
+@@ مرحبا ايـمـي أريد
+=> Hola Emy, quiero
+@@ أشتري
+=> comprar
+@@ أحجز
+=> reservar
+@@ \nهدية الطلب ·
+=> \nRegalo del pedido ·
+@@ تُحسب الهدايا حسب أسعار الخدمات بالدولار
+=> Los regalos se calculan a partir de los precios de los servicios en dólares estadounidenses
+
+######## telegram-launch.js
+@@ فتح تليكرام
+=> Abrir Telegram
+@@ جاري محاولة فتح تطبيق تليكرام
+=> Intentando abrir la aplicación de Telegram
+@@ الحجز مع
+=> Reservar con
+@@ فتح تطبيق تليكرام
+=> Abrir la aplicación de Telegram
+@@ فتح الرابط بالمتصفح
+=> Abrir el enlace en el navegador
+@@ استخدام Telegram Web
+=> Usar Telegram Web
+@@ نسخ معرف الحجز
+=> Copiar el usuario de reservas
+@@ تفاصيل الحجز للنسخ
+=> Datos de la reserva para copiar
+@@ إذا ما فتح التطبيق، استخدم أحد الخيارات أدناه
+=> Si la aplicación no se abre, usa una de las opciones de abajo
+@@ نسخ تفاصيل الطلب والمعرف
+=> Copiar los datos del pedido y el usuario
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح أو انسخ تفاصيل الطلب
+=> Si la aplicación no se abre, usa el enlace en el navegador o copia los datos del pedido
+@@ تعذر فتح التطبيق. يمكنك فتح الرابط بالمتصفح أو استخدام Telegram Web
+=> No se pudo abrir la aplicación. Puedes abrir el enlace en el navegador o usar Telegram Web
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح
+=> Si la aplicación no se abre, usa el enlace en el navegador
+@@ تم النسخ. ابحث عن @iplan4 وألصق تفاصيل الطلب
+=> Copiado. Busca @iplan4 y pega los datos del pedido
+@@ تم نسخ معرف الحجز @iplan4
+=> Usuario de reservas @iplan4 copiado
+@@ حدد النص وانسخه يدوياً
+=> Selecciona el texto y cópialo a mano
+
+######## chart.html: about the calculator
+@@ عن حاسبة الخريطة الفلكية
+=> Sobre la calculadora de carta natal
+@@ ما هي الخريطة الفلكية الميلادية؟
+=> ¿Qué es una carta natal?
+@@ الخريطة الفلكية الميلادية صورة للسماء لحظة ولادتك كما تُرى من مكان الولادة: مواقع الشمس والقمر والكواكب والكويكبات في الأبراج الاثني عشر، والطالع ووسط السماء، وتوزيع البيوت الفلكية، والاتصالات بين الكواكب.
+=> La carta natal es una imagen del cielo en el momento de tu nacimiento, vista desde tu lugar de nacimiento: las posiciones del Sol, la Luna, los planetas y los asteroides en los doce signos, el Ascendente y el Medio Cielo, las casas y los aspectos entre los planetas.
+@@ لماذا أحتاج إلى وقت الولادة الدقيق؟
+=> ¿Por qué necesito mi hora exacta de nacimiento?
+@@ يتغير الطالع درجةً واحدة كل أربع دقائق تقريباً، ومعه تتغير البيوت الفلكية. لذلك يعطي الوقت الدقيق نتيجة أصح. وإذا لم تعرف وقت الولادة فاختر «لا أعرف وقت الميلاد»، وستُحسب مواقع الكواكب في الأبراج من دون الطالع والبيوت.
+=> El Ascendente avanza aproximadamente un grado cada cuatro minutos y las casas se mueven con él, así que una hora exacta da un resultado más preciso. Si no conoces tu hora de nacimiento, elige «No sé mi hora de nacimiento» y los planetas se calcularán en sus signos, sin el Ascendente ni las casas.
+@@ ما مدى دقة الحسابات؟
+=> ¿Qué precisión tienen los cálculos?
+@@ تعتمد الحاسبة على Swiss Ephemeris، وهي من أدق مكتبات الحساب الفلكي، وتعمل داخل متصفحك مباشرة. ويُحسب فرق التوقيت والتوقيت الصيفي تلقائياً حسب تاريخ الولادة ومدينتها، مع إمكانية إدخال الإحداثيات وفرق التوقيت يدوياً.
+=> La calculadora usa Swiss Ephemeris, una de las bibliotecas astronómicas más precisas, y funciona directamente en tu navegador. Las zonas horarias y el horario de verano se calculan automáticamente a partir de tu fecha y ciudad de nacimiento, y también puedes introducir a mano las coordenadas y la diferencia horaria.
+@@ ما نظام البيوت المستخدم؟
+=> ¿Qué sistema de casas se usa?
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
+=> Placidus es el sistema por defecto. Puedes cambiar a Whole Sign, Equal, Koch, Porphyry, Regiomontanus o Campanus desde el menú «Sistema de casas», debajo de la carta.
+@@ هل الحاسبة مجانية؟
+=> ¿La calculadora es gratuita?
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
+=> Sí. La calculadora y la interpretación breve de tus posiciones son completamente gratuitas. Puedes guardar tus cartas en tu navegador, compartirlas con un enlace y descargarlas como imagen.

@@ -1,0 +1,69 @@
+{
+  "moonSign": {
+    "aries": "La Luna en Aries enciende el entusiasmo y empuja a tomar la iniciativa. Hoy es día de arranques rápidos y decisiones audaces; la paciencia escasea y los ánimos se calientan enseguida.",
+    "taurus": "La Luna en Tauro, su signo de exaltación, da al día calma y estabilidad. Es un día para el placer, el descanso, el dinero y el cuerpo, y los cambios repentinos no son bienvenidos.",
+    "gemini": "La Luna en Géminis llena el día de movimiento, conversaciones y noticias. Hoy triunfan los mensajes, las llamadas y los encuentros cortos; concentrarse en una sola cosa cuesta.",
+    "cancer": "La Luna en Cáncer, su signo de domicilio, intensifica cada sentimiento. Hoy es día de familia, hogar y recuerdos, y una palabra hiriente deja una huella más profunda de lo habitual.",
+    "leo": "La Luna en Leo hace los corazones generosos y el deseo de brillar evidente. Hoy es día de celebración, creatividad y amor, y el orgullo está muy presente.",
+    "virgo": "La Luna en Virgo dirige la energía hacia el orden, el trabajo y los detalles. Hoy es día de terminar tareas pendientes y cuidar la salud; la crítica sale más fácil que el elogio.",
+    "libra": "La Luna en Libra busca armonía y belleza. Hoy es día de relaciones, reconciliaciones y acuerdos; las decisiones firmes se retrasan por la indecisión.",
+    "scorpio": "La Luna en Escorpio, su signo de caída, profundiza las emociones y saca a la luz lo oculto. Hoy es día de análisis, investigación y decisiones decisivas; los celos y la desconfianza llegan a su punto máximo.",
+    "sagittarius": "La Luna en Sagitario abre el horizonte y eleva el optimismo. Hoy es día de viajes, aprendizaje y planes a largo plazo; las promesas superan la capacidad de cumplirlas.",
+    "capricorn": "La Luna en Capricornio hace el día serio y organizado. Es un día de trabajo, responsabilidad y metas a largo plazo, y los sentimientos se guardan en lugar de decirse.",
+    "aquarius": "La Luna en Acuario da al día un espíritu independiente y original. Las ideas nuevas, los amigos y el trabajo en equipo van primero, y los sentimientos se gestionan con la cabeza.",
+    "pisces": "La Luna en Piscis ablanda los corazones y agudiza la intuición. Hoy es día de espiritualidad, arte y compasión; los límites se disuelven y las apariencias engañan con más facilidad."
+  },
+  "phases": [
+    {
+      "name": "Luna Nueva",
+      "text": "Empieza un nuevo ciclo lunar. Es el momento de las intenciones, los comienzos y de sembrar ideas; la energía es tranquila y se vuelve hacia dentro."
+    },
+    {
+      "name": "Luna creciente",
+      "text": "La energía crece y las ideas toman su primera forma. Es el momento de dar pasos pequeños y constantes y de reunir recursos."
+    },
+    {
+      "name": "Cuarto creciente",
+      "text": "El momento de actuar y superar obstáculos. Lo que empezó con la Luna Nueva se pone a prueba ahora, y hace falta decisión."
+    },
+    {
+      "name": "Gibosa creciente",
+      "text": "El momento de pulir y ajustar antes de culminar. El esfuerzo que se hace ahora marca la diferencia en el resultado."
+    },
+    {
+      "name": "Luna Llena",
+      "text": "La cima del ciclo lunar. Las emociones están en su punto más alto, las verdades salen a la luz y lo sembrado muestra su cosecha."
+    },
+    {
+      "name": "Gibosa menguante",
+      "text": "El momento de compartir, agradecer y transmitir la experiencia. Lo conseguido se aprovecha y se recogen las lecciones."
+    },
+    {
+      "name": "Cuarto menguante",
+      "text": "El momento de revisar y soltar. Lo que ya no sirve se deja ir ahora, sin dudar."
+    },
+    {
+      "name": "Luna menguante",
+      "text": "El final del ciclo lunar. El momento de descansar, limpiar y prepararse para un nuevo comienzo; la energía física está más baja."
+    }
+  ],
+  "retro": {
+    "mercury": "Mercurio retrógrado altera la comunicación, las citas, los aparatos y los viajes. Es tiempo de revisar y replantear; los contratos nuevos y las compras grandes se aplazan, y vuelven personas del pasado.",
+    "venus": "Venus retrógrada reabre los asuntos de amor y dinero. Resurgen relaciones antiguas, se revisan los valores en el amor y se aplazan los retoques estéticos y los grandes gastos en imagen.",
+    "mars": "Marte retrógrado frena la energía y vuelve la ira hacia dentro. Los proyectos nuevos y los enfrentamientos se estancan; lo acertado es terminar lo empezado y cerrar viejas disputas.",
+    "jupiter": "Júpiter retrógrado vuelve el crecimiento hacia dentro. Las oportunidades llegan al revisar planes y creencias, y la expansión exterior se frena hasta que vuelve a ir directo.",
+    "saturn": "Saturno retrógrado trae de vuelta responsabilidades y lecciones aplazadas. Se revisan los compromisos y quedan al descubierto las estructuras débiles; lo construido sobre terreno firme se mantiene.",
+    "uranus": "Urano retrógrado hace que el cambio sea interior antes de volverse exterior. El deseo de libertad madura en silencio y las decisiones repentinas se reconsideran.",
+    "neptune": "Neptuno retrógrado quita las ilusiones y revela la verdad. Los sueños se ponen a prueba frente a la realidad, y la intuición se vuelve más clara y certera.",
+    "pluto": "Plutón retrógrado profundiza la transformación interior. Lo enterrado sale a la superficie para sanar, y se revisan el poder y el control en las relaciones.",
+    "chiron": "Quirón retrógrado abre viejas heridas para curarlas. El dolor que ha vuelto a salir trae consigo su propio camino de sanación."
+  },
+  "noRetro": "Hoy no hay ningún planeta retrógrado. La energía avanza con claridad y es el momento de empezar y avanzar.",
+  "aspects": {
+    "conjunction": "Las dos energías se funden y actúan juntas con fuerza.",
+    "trine": "Armonía y facilidad; las cosas fluyen sin resistencia.",
+    "sextile": "Una oportunidad abierta que se aprovecha con una pequeña iniciativa.",
+    "square": "Tensión y desafío que empujan a actuar y a cambiar.",
+    "opposition": "Un tira y afloja entre dos lados; el equilibrio es la respuesta."
+  }
+}

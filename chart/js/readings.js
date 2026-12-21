@@ -13,6 +13,7 @@ export function loadReadings(lang = getLang()) {
   if (!cache.has(lang)) {
     const p = fetch(new URL(`${lang}.json`, BASE))
       .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((book) => { if (book) book.lang ||= lang; return book; })   // remembers which language was found
       .catch(() => (lang === 'en' ? null : loadReadings('en')));
     cache.set(lang, p);
   }
@@ -65,6 +66,8 @@ export function renderReport(chart, book) {
   byId.southnode = south;
 
   let html = `<section class="report" dir="${textDir}"><h2>${esc(t('report'))}</h2>`;
+  // a language without its own translation of the readings shows the English text, and says so
+  if (book.lang && book.lang !== lang && t('rLangNote')) html += `<p class="note">${esc(t('rLangNote'))}</p>`;
 
   if (chart.cusps) {
     const s = signOf(chart.byId.asc.lon);

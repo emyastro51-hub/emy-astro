@@ -1,0 +1,35 @@
+######## daily horoscope page, menu link and homepage banner
+@@ برجك اليوم
+=> Horoscope du jour
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Des prévisions quotidiennes calculées sur votre propre thème
+@@ توقعات برجك تنتظرك الان
+=> Votre horoscope vous attend maintenant
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> Une courte prévision quotidienne calculée sur votre propre thème : le ciel du jour qui traverse les maisons de votre thème natal.
+@@ معلومات ميلادك
+=> Vos données de naissance
+@@ مرة وحدة بس. الموقع يحفظها على جهازك ويطلعلك برجك اليومي كل ما تفتح.
+=> Une seule fois. Le site les enregistre sur votre appareil et affiche votre horoscope à chaque visite.
+@@ اعرض توقعاتي
+=> Voir mon horoscope
+@@ عن برجك اليوم
+=> À propos de l'horoscope du jour
+@@ شلون تنحسب توقعات برجك اليوم؟
+=> Comment l'horoscope du jour est-il calculé ?
+@@ الموقع يحسب مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري بهذا اليوم، ويشوف بيا بيت من بيوت خريطتك الميلادية يمشي كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد الشغل والفلوس، والشمس موضوع الشهر، والمشتري وين حظك.
+=> Le site calcule où se trouvent ce jour-là la Lune, le Soleil, Mercure, Vénus, Mars et Jupiter, et dans quelle maison de votre thème natal passe chacun d'eux. La Lune donne l'humeur du jour, Vénus l'amour, Mars et Mercure le travail et l'argent, le Soleil le thème du mois et Jupiter l'endroit où se trouve votre chance.
+@@ ليش أحتاج وقت ميلادي؟
+=> Pourquoi ai-je besoin de mon heure de naissance ?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. ويا الوقت تصير التوقعات على طالعك وأدق، وبدونه تنحسب على برج الشمس.
+=> L'heure de naissance donne votre Ascendant, et l'Ascendant fixe les maisons de votre thème. Avec l'heure, la prévision se base sur votre Ascendant et devient plus précise ; sans elle, elle se base sur votre signe solaire.
+@@ وين تنحفظ معلوماتي؟
+=> Où mes données sont-elles enregistrées ?
+@@ معلوماتك تنحفظ على جهازك، داخل المتصفح. وإذا سجلت دخولك بكوكل تنحفظ بحسابك هم، حتى تشوفها على أي جهاز، ومحد غيرك يكدر يقراها. تكدر تعدلها أو تحذفها بأي وقت من الأزرار تحت التوقعات.
+=> Vos données sont enregistrées sur votre appareil, dans votre navigateur. Si vous vous connectez avec Google, elles sont aussi enregistrées dans votre compte pour que vous les retrouviez sur tous vos appareils, et personne d’autre ne peut les lire. Vous pouvez les modifier ou les supprimer à tout moment avec les boutons sous la prévision.
+@@ احسب التوافق بين شخصين
+=> Compatibilité entre deux personnes
+
+######## zodiac signs section (menu)
+@@ الأبراج
+=> Signes du zodiaque

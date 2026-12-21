@@ -15,6 +15,22 @@
    "home": "Home",
    "locale": "en_US",
    "imageAlt": "Emy Astro: astrology chart readings"
+  },
+  "es": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Astróloga",
+   "home": "Inicio",
+   "locale": "es_ES",
+   "imageAlt": "Emy Astro: lecturas de cartas astrales"
+  },
+  "fr": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Astrologue",
+   "home": "Accueil",
+   "locale": "fr_FR",
+   "imageAlt": "Emy Astro : lectures de thèmes astraux"
   }
  },
  "pages": {
@@ -26,6 +42,14 @@
    "en": {
     "title": "Emy Astro | Astrology Chart Readings, Intuitive Readings and Astrology Course",
     "description": "Book a personal astrology reading with astrologer Emy: birth chart, solar return, synastry and composite charts, intuitive readings, an astrology course and her chart interpretation book."
+   },
+   "es": {
+    "title": "Emy Astro | Lecturas de cartas astrales, lecturas intuitivas y curso de astrología",
+    "description": "Reserva una lectura astrológica personal con la astróloga Emy: carta natal, revolución solar, sinastría y carta compuesta, lecturas intuitivas, un curso de astrología y su libro de interpretación de cartas."
+   },
+   "fr": {
+    "title": "Emy Astro | Lectures de thèmes astraux, voyance et cours d'astrologie",
+    "description": "Réservez une lecture astrologique personnelle avec l'astrologue Emy : thème natal, révolution solaire, synastrie et thème composite, lectures intuitives, un cours d'astrologie et son livre d'interprétation des thèmes."
    }
   },
   "chart.html": {
@@ -36,6 +60,14 @@
    "en": {
     "title": "Free Birth Chart Calculator with Interpretation | Emy Astro",
     "description": "Calculate your natal chart for free with Swiss Ephemeris precision: Ascendant, planets, asteroids, houses and aspects, with a free interpretation of your placements. Every city in the world."
+   },
+   "es": {
+    "title": "Calculadora de carta natal gratis con interpretación | Emy Astro",
+    "description": "Calcula tu carta natal gratis con la precisión de Swiss Ephemeris: Ascendente, planetas, asteroides, casas y aspectos, con una interpretación gratuita de tus posiciones. Todas las ciudades del mundo."
+   },
+   "fr": {
+    "title": "Thème astral gratuit avec interprétation | Emy Astro",
+    "description": "Calculez gratuitement votre thème natal avec la précision de la Swiss Ephemeris : Ascendant, planètes, astéroïdes, maisons et aspects, avec une interprétation gratuite de vos positions. Toutes les villes du monde."
    }
   },
   "course.html": {
@@ -46,6 +78,14 @@
    "en": {
     "title": "Astrology Course: Learn to Read the Birth Chart | Emy Astro",
     "description": "Learn to read the birth chart from scratch with the Placidus and Whole Sign systems: planets, houses, asteroids, aspects, and the indications of marriage, emigration and wealth. Taught in Arabic."
+   },
+   "es": {
+    "title": "Curso de astrología: aprende a leer la carta natal | Emy Astro",
+    "description": "Aprende a leer la carta natal desde cero con los sistemas Placidus y Whole Sign: planetas, casas, asteroides, aspectos y las indicaciones de matrimonio, emigración y riqueza. Impartido en árabe."
+   },
+   "fr": {
+    "title": "Cours d'astrologie : apprendre à lire le thème natal | Emy Astro",
+    "description": "Apprenez à lire le thème natal depuis le début avec les systèmes Placidus et Whole Sign : planètes, maisons, astéroïdes, aspects et indications de mariage, d'émigration et de richesse. Cours en arabe."
    }
   },
   "charts.html": {
@@ -56,6 +96,14 @@
    "en": {
     "title": "Chart Readings: Birth Chart, Solar Return, Synastry and More | Emy Astro",
     "description": "What a birth chart, solar return, lunar return, astrocartography, synastry, composite or event chart reading can show you, and what each reading with astrologer Emy includes."
+   },
+   "es": {
+    "title": "Lecturas de cartas: carta natal, revolución solar, sinastría y más | Emy Astro",
+    "description": "Lo que puede mostrarte una lectura de carta natal, revolución solar, revolución lunar, astrocartografía, sinastría, carta compuesta o carta de un evento, y lo que incluye cada lectura con la astróloga Emy."
+   },
+   "fr": {
+    "title": "Lectures de thèmes : thème natal, révolution solaire, synastrie et plus | Emy Astro",
+    "description": "Ce que peut vous révéler la lecture d'un thème natal, d'une révolution solaire ou lunaire, d'une astrocartographie, d'une synastrie, d'un thème composite ou d'un événement, et ce que comprend chaque lecture avec l'astrologue Emy."
    }
   },
   "booking.html": {
@@ -66,6 +114,14 @@
    "en": {
     "title": "How to Book an Astrology Reading | Emy Astro",
     "description": "What you need to book a chart reading: your name and your date, time and place of birth. Delivered within 7 to 10 days; payment is available from every country."
+   },
+   "es": {
+    "title": "Cómo reservar una lectura astrológica | Emy Astro",
+    "description": "Lo que necesitas para reservar una lectura de la carta: tu nombre y tu fecha, hora y lugar de nacimiento. Entrega en 7 a 10 días; se puede pagar desde cualquier país."
+   },
+   "fr": {
+    "title": "Comment réserver une lecture astrologique | Emy Astro",
+    "description": "Ce qu'il faut pour réserver une lecture de thème : votre prénom, votre date, heure et lieu de naissance. Livraison sous 7 à 10 jours ; paiement possible depuis tous les pays."
    }
   },
   "compat.html": {
@@ -76,6 +132,68 @@
    "en": {
     "title": "Free Love Compatibility Calculator by Birth Date | Emy Astro",
     "description": "Find your astrological compatibility percentage with your partner for free from your birth dates, with an analysis of emotions, love, communication and stability. Works even without birth times."
+   },
+   "es": {
+    "title": "Calculadora de compatibilidad amorosa por fecha de nacimiento gratis | Emy Astro",
+    "description": "Descubre gratis tu porcentaje de compatibilidad astrológica con tu pareja a partir de vuestras fechas de nacimiento, con un análisis de emociones, amor, comunicación y estabilidad. Funciona incluso sin la hora de nacimiento."
+   },
+   "fr": {
+    "title": "Compatibilité amoureuse gratuite par date de naissance | Emy Astro",
+    "description": "Découvrez gratuitement votre pourcentage de compatibilité astrologique avec votre partenaire à partir de vos dates de naissance, avec une analyse des émotions, de l'amour, de la communication et de la stabilité. Fonctionne même sans heure de naissance."
+   }
+  },
+  "today.html": {
+   "ar": {
+    "title": "خريطة السماء اليوم: مواقع الكواكب والقمر والتراجعات | المحللة ايمي",
+    "description": "مواقع الكواكب اليوم، والقمر في أي برج وما طوره، والكواكب المتراجعة وموعد استقامتها، واتصالات اليوم، وموعد المحاق والبدر القادمين. تتحدث تلقائياً كل يوم."
+   },
+   "en": {
+    "title": "Today's Sky: Planet Positions, Moon Sign and Retrogrades | Emy Astro",
+    "description": "Where the planets are today, the Moon sign and phase, which planets are retrograde and when they turn direct, today's aspects and the next New and Full Moon. Updated automatically every day."
+   },
+   "es": {
+    "title": "El cielo de hoy: posiciones de los planetas, signo lunar y retrógrados | Emy Astro",
+    "description": "Dónde están hoy los planetas, el signo y la fase de la Luna, qué planetas están retrógrados y cuándo vuelven a ir directos, los aspectos de hoy y la próxima Luna Nueva y Llena. Se actualiza solo cada día."
+   },
+   "fr": {
+    "title": "Le ciel du jour : positions des planètes, signe lunaire et rétrogrades | Emy Astro",
+    "description": "Où sont les planètes aujourd'hui, le signe et la phase de la Lune, les planètes rétrogrades et la date de leur retour direct, les aspects du jour et les prochaines Nouvelle et Pleine Lune. Mis à jour automatiquement chaque jour."
+   }
+  },
+  "daily.html": {
+   "ar": {
+    "title": "برجك اليوم: توقعات الأبراج اليومية على خريطتك | المحللة ايمي",
+    "description": "توقعات برجك اليومية محسوبة على خريطتك الميلادية: الحب والشغل والفلوس ومزاج اليوم، وموضوع الشهر ووين حظك. مجانية وتتحدث كل يوم."
+   },
+   "en": {
+    "title": "Daily Horoscope Based on Your Birth Chart | Emy Astro",
+    "description": "Your free daily horoscope calculated on your own birth chart: love, work and money, your mood today, the theme of the month and where your luck is. Updated every day."
+   },
+   "es": {
+    "title": "Horóscopo diario según tu carta natal | Emy Astro",
+    "description": "Tu horóscopo diario gratis calculado sobre tu propia carta natal: amor, trabajo y dinero, tu ánimo de hoy, el tema del mes y dónde está tu suerte. Se actualiza cada día."
+   },
+   "fr": {
+    "title": "Horoscope du jour selon votre thème natal | Emy Astro",
+    "description": "Votre horoscope du jour gratuit calculé sur votre propre thème natal : amour, travail et argent, humeur du jour, thème du mois et où se trouve votre chance. Mis à jour chaque jour."
+   }
+  },
+  "privacy.html": {
+   "ar": {
+    "title": "سياسة الخصوصية | المحللة ايمي",
+    "description": "ما يحفظه موقع المحللة ايمي عنك وأين يحفظه وكيف تحذفه: معلومات الميلاد على جهازك، وتسجيل الدخول بكوكل، والإعلانات."
+   },
+   "en": {
+    "title": "Privacy Policy | Emy Astro",
+    "description": "What Emy Astro keeps about you, where it is kept and how to delete it: birth details on your device, Google sign-in and ads."
+   },
+   "es": {
+    "title": "Política de privacidad | Emy Astro",
+    "description": "Qué guarda Emy Astro sobre ti, dónde lo guarda y cómo borrarlo: datos de nacimiento en tu dispositivo, inicio de sesión con Google y anuncios."
+   },
+   "fr": {
+    "title": "Politique de confidentialité | Emy Astro",
+    "description": "Ce qu’Emy Astro conserve à votre sujet, où et comment le supprimer : données de naissance sur votre appareil, connexion Google et publicités."
    }
   }
  },
@@ -99,6 +217,26 @@
    "Composite chart reading",
    "Event chart reading",
    "Intuitive and clairvoyant readings"
+  ],
+  "es": [
+   "Lectura de la carta natal",
+   "Lectura de la revolución solar",
+   "Lectura de la revolución lunar",
+   "Lectura de astrocartografía",
+   "Lectura de sinastría",
+   "Lectura de la carta compuesta",
+   "Lectura de la carta de un evento",
+   "Lecturas intuitivas y de clarividencia"
+  ],
+  "fr": [
+   "Lecture du thème natal",
+   "Lecture de la révolution solaire",
+   "Lecture de la révolution lunaire",
+   "Lecture d'astrocartographie",
+   "Lecture de synastrie",
+   "Lecture du thème composite",
+   "Lecture du thème d'un événement",
+   "Lectures intuitives et voyance"
   ]
  },
  "course": {
@@ -109,6 +247,14 @@
   "en": {
    "name": "Astrology Chart Course",
    "teaches": "Reading the birth chart with the Placidus and Whole Sign house systems"
+  },
+  "es": {
+   "name": "Curso de cartas astrales",
+   "teaches": "Lectura de la carta natal con los sistemas de casas Placidus y Whole Sign"
+  },
+  "fr": {
+   "name": "Cours de thèmes astraux",
+   "teaches": "Lecture du thème natal avec les systèmes de maisons Placidus et Whole Sign"
   }
  },
  "book": {
@@ -119,6 +265,14 @@
   "en": {
    "name": "Your Guide to Reading Astrology Charts",
    "description": "A book that interprets every chart placement: planets, houses, ascendants, house rulers, asteroids, aspects, and the indications of marriage and emigration."
+  },
+  "es": {
+   "name": "Tu guía para leer cartas astrales",
+   "description": "Un libro que interpreta todas las posiciones de la carta: planetas, casas, ascendentes, regentes de las casas, asteroides, aspectos y las indicaciones de matrimonio y emigración."
+  },
+  "fr": {
+   "name": "Votre guide pour lire les thèmes astraux",
+   "description": "Un livre qui interprète toutes les positions du thème : planètes, maisons, ascendants, maîtres des maisons, astéroïdes, aspects, et les indications de mariage et d'émigration."
   }
  },
  "app": {
@@ -127,6 +281,12 @@
   },
   "en": {
    "name": "Free Birth Chart Calculator"
+  },
+  "es": {
+   "name": "Calculadora de carta natal gratis"
+  },
+  "fr": {
+   "name": "Calcul gratuit du thème natal"
   }
  },
  "compatApp": {
@@ -135,6 +295,40 @@
   },
   "en": {
    "name": "Free Astrology Compatibility Calculator"
+  },
+  "es": {
+   "name": "Calculadora de compatibilidad astrológica gratis"
+  },
+  "fr": {
+   "name": "Calculateur gratuit de compatibilité astrologique"
+  }
+ },
+ "todayApp": {
+  "ar": {
+   "name": "خريطة السماء اليوم"
+  },
+  "en": {
+   "name": "Today's sky"
+  },
+  "es": {
+   "name": "El cielo de hoy"
+  },
+  "fr": {
+   "name": "Le ciel du jour"
+  }
+ },
+ "dailyApp": {
+  "ar": {
+   "name": "برجك اليوم"
+  },
+  "en": {
+   "name": "Daily horoscope"
+  },
+  "es": {
+   "name": "Horóscopo diario"
+  },
+  "fr": {
+   "name": "Horoscope du jour"
   }
  }
 }

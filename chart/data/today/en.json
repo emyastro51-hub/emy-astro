@@ -1,0 +1,45 @@
+{
+  "moonSign": {
+    "aries": "The Moon in Aries fires up enthusiasm and pushes people to take the lead. Today is for quick starts and bold decisions; patience is short and tempers flare fast.",
+    "taurus": "The Moon in Taurus, its sign of exaltation, gives the day calm and stability. It is a day for pleasure, rest, money and the body, and sudden change is unwelcome.",
+    "gemini": "The Moon in Gemini fills the day with movement, talk and news. Messages, calls and short meetings succeed today; focusing on one thing is hard.",
+    "cancer": "The Moon in Cancer, its home sign, heightens every feeling. Today is for family, home and memories, and a hurtful word leaves a deeper mark than usual.",
+    "leo": "The Moon in Leo makes hearts generous and the wish to shine obvious. Today is for celebration, creativity and love, and pride is strongly present.",
+    "virgo": "The Moon in Virgo directs energy towards order, work and detail. Today is for finishing postponed tasks and looking after health; criticism comes easier than praise.",
+    "libra": "The Moon in Libra seeks harmony and beauty. Today is for relationships, reconciliation and agreements; firm decisions are delayed by hesitation.",
+    "scorpio": "The Moon in Scorpio, its sign of fall, deepens emotions and uncovers what was hidden. Today is for analysis, research and fateful decisions; jealousy and suspicion peak.",
+    "sagittarius": "The Moon in Sagittarius opens the horizon and lifts optimism. Today is for travel, learning and long-range plans; promises outgrow the ability to keep them.",
+    "capricorn": "The Moon in Capricorn makes the day serious and organised. It is a day for work, responsibility and long-term goals, and feelings are held back rather than spoken.",
+    "aquarius": "The Moon in Aquarius gives the day an independent, unusual spirit. New ideas, friends and teamwork come first, and feelings are handled by the mind.",
+    "pisces": "The Moon in Pisces softens hearts and sharpens intuition. Today is for spirituality, art and compassion; boundaries dissolve and appearances deceive more easily."
+  },
+  "phases": [
+    { "name": "New Moon", "text": "A new lunar cycle begins. This is the time for intentions, beginnings and planting ideas; the energy is quiet and turned inward." },
+    { "name": "Waxing Crescent", "text": "Energy grows and ideas take their first shape. This is the time for small, steady steps and gathering resources." },
+    { "name": "First Quarter", "text": "The moment to act and overcome obstacles. What began at the New Moon is tested now, and decisiveness is required." },
+    { "name": "Waxing Gibbous", "text": "The time to refine and adjust before completion. Effort made now makes the difference in the result." },
+    { "name": "Full Moon", "text": "The peak of the lunar cycle. Emotions run highest, truths come out, and what was planted shows its harvest." },
+    { "name": "Waning Gibbous", "text": "The time for sharing, gratitude and passing on experience. What was achieved is put to use and the lessons are gathered." },
+    { "name": "Last Quarter", "text": "The time to review and let go. Whatever no longer serves is released now, without hesitation." },
+    { "name": "Waning Crescent", "text": "The end of the lunar cycle. The time for rest, clearing out and preparing for a new beginning; physical energy is lower." }
+  ],
+  "retro": {
+    "mercury": "Mercury retrograde disrupts communication, appointments, devices and travel. It is a time for review and rethinking; new contracts and big purchases are postponed, and people from the past return.",
+    "venus": "Venus retrograde reopens matters of love and money. Old relationships resurface, values in love are reviewed, and cosmetic procedures and big spending on appearance are postponed.",
+    "mars": "Mars retrograde slows energy and turns anger inward. New projects and confrontations stall; the right move is to finish what was started and settle old disputes.",
+    "jupiter": "Jupiter retrograde turns growth inward. Opportunities come from reviewing plans and beliefs, and outward expansion slows until it turns direct.",
+    "saturn": "Saturn retrograde brings back postponed responsibilities and lessons. Commitments are reviewed and weak structures are exposed; what was built on solid ground holds.",
+    "uranus": "Uranus retrograde makes change inner before it becomes outer. The wish for freedom ripens quietly, and sudden decisions are reconsidered.",
+    "neptune": "Neptune retrograde removes illusions and reveals the truth. Dreams are tested against reality, and intuition becomes clearer and truer.",
+    "pluto": "Pluto retrograde deepens inner transformation. What was buried surfaces to be healed, and power and control in relationships are reviewed.",
+    "chiron": "Chiron retrograde opens old wounds in order to heal them. The pain that has resurfaced carries its own path to healing."
+  },
+  "noRetro": "No planet is retrograde today. Energy moves forward clearly, and the time is right to start and advance.",
+  "aspects": {
+    "conjunction": "The two energies merge and act together with force.",
+    "trine": "Harmony and ease; things flow without resistance.",
+    "sextile": "An open opportunity that a small initiative is enough to seize.",
+    "square": "Tension and challenge that push towards action and change.",
+    "opposition": "A tug of war between two sides; balance is the answer."
+  }
+}

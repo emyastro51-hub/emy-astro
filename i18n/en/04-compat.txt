@@ -41,9 +41,61 @@
 => Do I need the time of birth?
 @@ لا. يمكنك اختيار «لا أعرف وقت الميلاد» لأي من الطرفين، وعندها يُحسب القمر عند الظهيرة ولا يُحسب الطالع. أما إذا عرفت الوقت ومكان الميلاد، فتدخل اتصالات الطالع في الحساب وتصبح النتيجة أدق.
 => No. You can choose “I don't know the birth time” for either person; the Moon is then taken at noon and the Ascendant is left out. If you know the time and place of birth, the Ascendant's aspects are included and the result is more precise.
-@@ هل النتيجة حكم نهائي على العلاقة؟
-=> Is the result a final verdict on the relationship?
-@@ لا. النسبة والتحليل قراءة فلكية عامة للانسجام بين الخريطتين، تساعدكما على فهم نقاط القوة والجوانب التي تحتاج إلى انتباه. ونجاح أي علاقة يعتمد في النهاية على الاحترام والتفاهم والجهد المشترك.
-=> No. The percentage and analysis are a general astrological reading of how the two charts get on, to help you understand your strengths and the areas that need attention. In the end, every relationship succeeds through respect, understanding and shared effort.
 @@ نعم، الحاسبة والتحليل مجانيان بالكامل. وتجري الحسابات داخل متصفحك، فلا تُرسل بياناتكما إلى أي مكان.
 => Yes, the calculator and the analysis are completely free. The calculations run in your browser, so your details are not sent anywhere.
+######## today.html (the sky today) and its menu link
+@@ خريطة اليوم
+=> Sky today
+@@ خريطة السماء اليوم
+=> Today's Sky
+@@ مواقع الكواكب اليوم، وبرج القمر وطوره، والكواكب المتراجعة وموعد استقامتها، واتصالات اليوم. تتحدث الصفحة تلقائياً كل يوم.
+=> Where the planets are today, the Moon's sign and phase, the retrograde planets and when they turn direct, and today's aspects. The page updates itself every day.
+@@ اليوم السابق
+=> Previous day
+@@ اليوم التالي
+=> Next day
+@@ العودة إلى اليوم
+=> Back to today
+@@ جارٍ حساب مواقع الكواكب…
+=> Calculating the planets' positions…
+@@ القمر اليوم
+=> The Moon today
+@@ الكواكب المتراجعة
+=> Retrograde planets
+@@ تراجعات قادمة
+=> Coming retrogrades
+@@ مواقع الكواكب
+=> Planet positions
+@@ اتصالات اليوم
+=> Today's aspects
+@@ تغيّر الأبراج اليوم
+=> Sign changes today
+@@ المحاق والبدر القادمان
+=> Next New Moon and Full Moon
+@@ عن خريطة السماء اليوم
+=> About today's sky
+@@ ما هي خريطة السماء اليوم؟
+=> What is today's sky?
+@@ هي صورة السماء في يومك: في أي برج يقع كل كوكب، وأين القمر وما طوره، وأي الكواكب متراجعة، وما الاتصالات الدقيقة بين الكواكب. تُحسب لحظة فتح الصفحة، فتتغير كل يوم.
+=> It is a picture of the sky on your day: the sign of every planet, where the Moon is and its phase, which planets are retrograde, and the exact aspects between the planets. It is calculated the moment you open the page, so it changes every day.
+@@ ما معنى تراجع الكوكب؟
+=> What does a retrograde planet mean?
+@@ التراجع حركة ظاهرية يبدو فيها الكوكب سائراً إلى الخلف عند رؤيته من الأرض. في فترة التراجع تتجه طاقة الكوكب إلى المراجعة وإعادة النظر، وتعود موضوعاته من الماضي، ثم يستقيم الكوكب ويعود إلى سيره الطبيعي.
+=> Retrograde is an apparent motion in which a planet seems to move backwards as seen from the Earth. During a retrograde the planet's energy turns to review and reconsideration and its themes return from the past; then the planet turns direct and resumes its normal course.
+@@ لماذا يهم برج القمر اليوم؟
+=> Why does today's Moon sign matter?
+@@ القمر أسرع الكواكب، يقطع البرج في يومين ونصف تقريباً، وهو الذي يصبغ مزاج اليوم وإيقاعه. ومعرفة برجه وطوره تساعد على اختيار الوقت المناسب للبدء والتواصل والراحة.
+=> The Moon is the fastest body, crossing a sign in about two and a half days, and it colours the mood and rhythm of the day. Knowing its sign and phase helps you choose the right time to start, to communicate and to rest.
+@@ هل تتحدث الصفحة تلقائياً؟
+=> Does the page update automatically?
+@@ نعم. تُحسب المواقع داخل متصفحك بتوقيت جهازك في كل مرة تفتح فيها الصفحة، ويمكنك التنقل إلى الأيام السابقة والقادمة بالأزرار أعلى الصفحة.
+=> Yes. The positions are calculated in your browser, in your device's time, every time you open the page, and you can move to earlier and later days with the buttons at the top of the page.
+@@ ماذا تعني نسبة التوافق؟
+=> What does the compatibility percentage mean?
+@@ النسبة تلخّص طبيعة الطاقة بين الخريطتين: كلما ارتفعت كان الانسجام بينكما أعمق وأسهل، وكلما انخفضت كانت العلاقة أحوج إلى جهد واعٍ. والتحليل تحتها يبيّن بالتفصيل أين تلتقيان وأين تختلفان.
+=> The percentage sums up the energy between the two charts: the higher it is, the deeper and easier your harmony; the lower it is, the more conscious effort the relationship needs. The analysis below shows in detail where you meet and where you differ.
+
+@@ بريد الدعم
+=> Support email
+@@ للدعم والاستفسارات عبر البريد الإلكتروني:
+=> For support and questions by email:

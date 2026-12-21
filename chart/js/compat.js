@@ -4,9 +4,11 @@
 import { t, getLang, nameOf, SIGNS } from './i18n.js';
 import { loadEngine, computeChart } from './astro.js';
 import { localToUtc } from './tz.js';
-import { searchCities, loadMeta, placeLabel, visitorCity } from './cities.js';
+import { loadMeta, visitorCity } from './cities.js';
 import { icon, pointColor, ASPECT_COLORS, SIGN_COLORS } from './wheel.js';
 import { synastry, signOf, CATS } from './synastry.js';
+import { personForm } from './person-form.js';
+import { setMe, bump } from './me.js';
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -22,7 +24,6 @@ const L = {
     best: (b, w) => `أقوى ما يجمعكما: ${b}، وأكثر ما يحتاج إلى انتباه: ${w}.`,
     noTime: (n) => `لم يُدخَل وقت ميلاد ${n}، لذلك حُسب موقع القمر عند الظهيرة وقد يختلف قليلاً، ولم يدخل الطالع في الحساب.`,
     moonMaybe: (n, a, b) => `وقد يكون قمر ${n} في برج ${a} أو في برج ${b}.`,
-    disclaimer: 'هذه قراءة فلكية عامة للتوافق بين الخريطتين، وهي للاستئناس وليست حكماً نهائياً على العلاقة.',
     share: 'مشاركة النتيجة', again: 'حساب جديد', copied: 'تم نسخ النتيجة والرابط',
     shareText: (a, b, n) => `نسبة التوافق الفلكي بين ${a} و${b}: ${n}% ✨ احسب توافقك مجاناً مع المحللة ايمي`,
     badDate: 'هذا التاريخ غير صحيح، يُرجى التأكد من اليوم والشهر.',
@@ -35,16 +36,38 @@ const L = {
     best: (b, w) => `Your strongest area: ${b}. The area that needs the most care: ${w}.`,
     noTime: (n) => `${n}'s birth time was not given, so the Moon was taken at noon and may be slightly off, and the Ascendant was left out.`,
     moonMaybe: (n, a, b) => `${n}'s Moon may be in ${a} or in ${b}.`,
-    disclaimer: 'This is a general astrological reading of how the two charts get on. It is a guide, not a final verdict on the relationship.',
     share: 'Share the result', again: 'New calculation', copied: 'Result and link copied',
     shareText: (a, b, n) => `Astrological compatibility between ${a} and ${b}: ${n}% ✨ Check yours for free with Emy Astro`,
     badDate: 'That date does not exist. Please check the day and month.',
     title: 'Compatibility',
   },
+  es: {
+    names: ['Persona 1', 'Persona 2'],
+    of: (planet, name) => `${planet} de ${name}`,
+    good: 'Armonía', hard: 'Desafío', mixed: 'Mixto',
+    best: (b, w) => `Vuestra área más fuerte: ${b}. El área que más cuidado necesita: ${w}.`,
+    noTime: (n) => `No se dio la hora de nacimiento de ${n}, así que la Luna se tomó a mediodía y puede variar un poco, y el Ascendente quedó fuera.`,
+    moonMaybe: (n, a, b) => `La Luna de ${n} puede estar en ${a} o en ${b}.`,
+    share: 'Compartir el resultado', again: 'Nuevo cálculo', copied: 'Resultado y enlace copiados',
+    shareText: (a, b, n) => `Compatibilidad astrológica entre ${a} y ${b}: ${n}% ✨ Calcula la tuya gratis con Emy Astro`,
+    badDate: 'Esa fecha no existe. Revisa el día y el mes.',
+    title: 'Compatibilidad',
+  },
+  fr: {
+    names: ['Personne 1', 'Personne 2'],
+    of: (planet, name) => `${planet} de ${name}`,
+    good: 'Harmonie', hard: 'Défi', mixed: 'Mixte',
+    best: (b, w) => `Votre point le plus fort : ${b}. Le point qui demande le plus d’attention : ${w}.`,
+    noTime: (n) => `L’heure de naissance de ${n} n’a pas été indiquée : la Lune a été prise à midi et peut varier légèrement, et l’Ascendant a été laissé de côté.`,
+    moonMaybe: (n, a, b) => `La Lune de ${n} peut être en ${a} ou en ${b}.`,
+    share: 'Partager le résultat', again: 'Nouveau calcul', copied: 'Résultat et lien copiés',
+    shareText: (a, b, n) => `Compatibilité astrologique entre ${a} et ${b} : ${n} % ✨ Calculez la vôtre gratuitement avec Emy Astro`,
+    badDate: 'Cette date n’existe pas. Vérifiez le jour et le mois.',
+    title: 'Compatibilité',
+  },
 };
 const W = L[lang] || L.en;
 
-const MONTHS_AR = ['كانون الثاني', 'شباط', 'آذار', 'نيسان', 'أيار', 'حزيران', 'تموز', 'آب', 'أيلول', 'تشرين الأول', 'تشرين الثاني', 'كانون الأول'];
 
 function toast(msg) {
   const el = $('#toast');
@@ -52,115 +75,6 @@ function toast(msg) {
   el.hidden = false;
   clearTimeout(toast.timer);
   toast.timer = setTimeout(() => { el.hidden = true; }, 2600);
-}
-
-// ---------- one person's form ----------
-
-function personForm(p) {
-  const el = (id) => document.getElementById(`${p}-${id}`);
-  const state = { city: null, results: [], active: -1, seq: 0 };
-
-  const opt = (value, label) => `<option value="${value}">${esc(label)}</option>`;
-  const loc = AR ? 'ar-IQ-u-nu-latn' : lang;
-  el('day').innerHTML = opt('', t('day')) + Array.from({ length: 31 }, (_, i) => opt(i + 1, i + 1)).join('');
-  const months = AR ? MONTHS_AR
-    : Array.from({ length: 12 }, (_, i) => new Intl.DateTimeFormat(loc, { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2001, i, 15)));
-  el('month').innerHTML = opt('', t('month')) + months.map((m, i) => opt(i + 1, `${i + 1} - ${m}`)).join('');
-  let years = '';
-  for (let y = new Date().getFullYear(); y >= 1900; y--) years += opt(y, y);
-  el('year').innerHTML = opt('', t('year')) + years;
-  const h12 = new Intl.DateTimeFormat(loc, { hour: 'numeric', hour12: true, timeZone: 'UTC' });
-  el('hour').innerHTML = opt('', t('hour')) + Array.from({ length: 24 }, (_, h) =>
-    opt(h, `${String(h).padStart(2, '0')}  (${h12.format(Date.UTC(2001, 0, 1, h))})`)).join('');
-  el('minute').innerHTML = opt('', t('minute')) + Array.from({ length: 60 }, (_, m) => opt(m, String(m).padStart(2, '0'))).join('');
-
-  const timeKnown = () => !el('unknown').checked;
-  const toggleTime = () => {
-    const off = !timeKnown();
-    el('hour').disabled = off;
-    el('minute').disabled = off;
-    el('time').classList.toggle('off', off);
-    el('city-hint').hidden = !off;
-    if (off) el('city-err').hidden = true;
-  };
-  el('unknown').addEventListener('change', toggleTime);
-
-  // city search, as on the chart page
-  const box = el('suggest');
-  const input = el('city');
-  const render = (list, msg) => {
-    state.results = list;
-    state.active = list.length ? 0 : -1;
-    if (!list.length && !msg) { box.hidden = true; input.setAttribute('aria-expanded', 'false'); return; }
-    box.innerHTML = list.length
-      ? list.map((c, i) => {
-        const main = (AR && c.nameAr) || c.name;
-        const rest = placeLabel(c, lang).slice(main.length).replace(/^[،,]\s*/, '');
-        return `<li role="option" id="${p}-opt-${i}" data-i="${i}" aria-selected="${i === 0}"><b>${esc(main)}</b> <span>${esc(rest)}</span></li>`;
-      }).join('')
-      : `<li class="empty">${esc(msg)}</li>`;
-    box.hidden = false;
-    input.setAttribute('aria-expanded', 'true');
-  };
-  const pick = (i) => {
-    const c = state.results[i];
-    if (!c) return;
-    state.city = c;
-    input.value = placeLabel(c, lang);
-    render([]);
-    el('city-err').hidden = true;
-  };
-  input.addEventListener('input', async () => {
-    state.city = null;
-    const seq = ++state.seq;
-    if (input.value.trim().length < 2) { render([]); return; }
-    try {
-      const list = await searchCities(input.value, 10);
-      if (seq === state.seq) render(list, list.length ? '' : t('noCity'));
-    } catch {
-      if (seq === state.seq) render([], t('noCity'));
-    }
-  });
-  input.addEventListener('keydown', (e) => {
-    if (box.hidden || !state.results.length) return;
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-      e.preventDefault();
-      state.active = (state.active + (e.key === 'ArrowDown' ? 1 : -1) + state.results.length) % state.results.length;
-      box.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === state.active)));
-      input.setAttribute('aria-activedescendant', `${p}-opt-${state.active}`);
-    } else if (e.key === 'Enter') {
-      e.preventDefault();
-      pick(state.active);
-    } else if (e.key === 'Escape') {
-      render([]);
-    }
-  });
-  input.addEventListener('focus', () => { loadMeta().catch(() => {}); });
-  input.addEventListener('blur', () => setTimeout(() => render([]), 180));
-  box.addEventListener('pointerdown', (e) => {
-    const li = e.target.closest('li[data-i]');
-    if (li) { e.preventDefault(); pick(Number(li.dataset.i)); }
-  });
-
-  return {
-    setCity(c) {
-      if (state.city || input.value) return;
-      state.city = c;
-      input.value = placeLabel(c, lang);
-    },
-    // -> the person's data, or an element to focus when something is missing
-    read() {
-      const n = (id) => (el(id).value === '' ? NaN : Number(el(id).value));
-      const v = { name: el('name').value.trim().slice(0, 40), y: n('year'), mo: n('month'), d: n('day'),
-        h: n('hour'), mi: n('minute'), timeKnown: timeKnown(), city: state.city };
-      const missing = ['day', 'month', 'year'].find((id) => el(id).value === '')
-        || (v.timeKnown ? ['hour', 'minute'].find((id) => el(id).value === '') : null);
-      if (missing) return { focus: el(missing) };
-      if (new Date(Date.UTC(v.y, v.mo - 1, v.d)).getUTCDate() !== v.d) return { focus: el('day'), msg: W.badDate };
-      if (v.timeKnown && !state.city) { el('city-err').hidden = false; return { focus: input }; }
-      return { value: v };
-    },
-  };
 }
 
 // ---------- calculation ----------
@@ -213,7 +127,8 @@ const heart = '<svg class="amp" viewBox="0 0 24 24" width="22" height="22" aria-
 function render(res, people, names, texts) {
   const N = names.map((n) => `<b>${esc(n)}</b>`);
   const fill = (s, p1, p2) => esc(s).replace(/\{p1\}/g, N[p1]).replace(/\{p2\}/g, N[p2]);
-  const planetOf = (id, who) => (AR ? `${W.of[id]} ${N[who]}` : `${N[who]}'s ${esc(nameOf(id))}`);
+  const planetOf = (id, who) => (AR ? `${W.of[id]} ${N[who]}`
+    : typeof W.of === 'function' ? W.of(esc(nameOf(id)), N[who]) : `${N[who]}'s ${esc(nameOf(id))}`);
   // a planet's glyph and label, kept together on one line
   const who = (id, w) => `<span class="c-who">${icon(id, pointColor(id))}<span>${planetOf(id, w)}</span></span>`;
   const signTag = (s) => `<span class="c-who">${icon(SIGNS[s], SIGN_COLORS[s % 4])}<span>${esc(nameOf(SIGNS[s]))}</span></span>`;
@@ -263,15 +178,16 @@ function render(res, people, names, texts) {
     html += '</article>';
   }
   html += `<div class="c-actions"><button type="button" id="c-share" class="draw">${esc(W.share)}</button>` +
-    `<button type="button" id="c-again" class="ghost">${esc(W.again)}</button></div>` +
-    `<p class="c-disclaimer">${esc(W.disclaimer)}</p>`;
+    `<button type="button" id="c-again" class="ghost">${esc(W.again)}</button></div>`;
+  // French elides "de" before a name that starts with a vowel or h: "d’Ahmed", not "de Ahmed"
+  if (lang === 'fr') html = html.replace(/\b([dD])e (<b>[aeiouyhâàéèêëîïôöûüœ])/gi, '$1’$2');
   return html;
 }
 
 // ---------- page ----------
 
 function init() {
-  const forms = { a: personForm('a'), b: personForm('b') };
+  const forms = { a: personForm('a', { badDate: W.badDate }), b: personForm('b', { badDate: W.badDate }) };
   let last = null;
 
   visitorCity().then((c) => forms.a.setCity(c)).catch(() => {});
@@ -292,6 +208,8 @@ function init() {
     $('#loading').hidden = false;
     try {
       const [people, texts] = await Promise.all([Promise.all([personChart(va), personChart(vb)]), loadTexts()]);
+      setMe(va);          // person 1 is the visitor ("you")
+      bump('compat');
       const names = [va.name || W.names[0], vb.name || W.names[1]];
       const res = synastry(people);
       last = { res, names };

@@ -7,6 +7,7 @@ import { searchCities, loadMeta, placeLabel, visitorCity, NEW_YORK } from './cit
 import { renderWheel } from './wheel.js';
 import { renderTables, describe } from './tables.js';
 import { loadReadings, renderReport } from './readings.js';
+import { setMe, bump } from './me.js';
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -37,13 +38,6 @@ function toast(msg) {
   toast.timer = setTimeout(() => { el.hidden = true; }, 2600);
 }
 
-function dms(v, pos, neg) {
-  const a = Math.abs(v);
-  const d = Math.floor(a);
-  const m = Math.round((a - d) * 60);
-  const [dd, mm] = m === 60 ? [d + 1, 0] : [d, m];
-  return `${dd}°${String(mm).padStart(2, '0')}′${v >= 0 ? pos : neg}`;
-}
 
 function wallDate(y, mo, d, h, mi) {
   const x = new Date(0);
@@ -122,7 +116,7 @@ function resolveTime(f) {
   return localToUtc(f.y, f.mo, f.d, h, mi, state.city.tz);
 }
 
-// the line under the city box: coordinates and time zone
+// the line under the city box: the city and its time zone
 function showPlace() {
   const box = $('#picked');
   if (!state.city && !state.manual) { box.hidden = true; return; }
@@ -137,7 +131,7 @@ function showPlace() {
     $('#picked-text').innerHTML = esc(t('manual'));
   } else {
     const c = state.city;
-    $('#picked-text').innerHTML = `<b>${esc(placeLabel(c, getLang()))}</b><br><bdi dir="ltr">${dms(c.lat, 'N', 'S')} ${dms(c.lon, 'E', 'W')}</bdi>${tz}`;
+    $('#picked-text').innerHTML = `<b>${esc(placeLabel(c, getLang()))}</b>${tz ? `<br>${tz.replace(/^ · /, '')}` : ''}`;
   }
 }
 
@@ -253,6 +247,7 @@ async function draw(p) {
     state.hsys = p.hs || 'P';
     $('#hsys').value = state.hsys;
     showChart();
+    $('#pro-box').hidden = !!p.sky;   // the readings offer follows the visitor's own chart, not the sky now
     $('#result').hidden = false;
     if (!p.sky) {
       writeUrl(p);
@@ -283,7 +278,8 @@ function headerHtml() {
   return `${title ? `<p class="h-name">${esc(title)}</p>` : ''}` +
     `<p class="h-date">${esc(dateTxt)}${timeTxt ? ` <bdi>${esc(timeTxt)}</bdi>` : ''}</p>` +
     `<p class="h-place">${esc(place)}</p>` +
-    `<p class="h-coord"><bdi dir="ltr">${dms(p.lon, 'E', 'W')} ; ${dms(p.lat, 'N', 'S')} / ${t('utc')}${formatOffset(p.offset)}</bdi>` +
+    // no latitude/longitude on the chart (owner, 2026-12-21): time zone and UT only
+    `<p class="h-coord"><bdi dir="ltr">${t('utc')}${formatOffset(p.offset)}</bdi>` +
     `${p.timeKnown ? `${lang === 'ar' ? '، ' : ', '}<bdi>${esc(ut)}</bdi> ${esc(t('ut'))}` : ''}</p>`;
 }
 
@@ -484,7 +480,7 @@ async function downloadImage() {
     .replace('<svg ', `<svg x="${(W - size) / 2}" y="${y + 4}" width="${size}" height="${size}" `);
   const brand = rtl ? 'المحللة ايـمـي' : 'Emy Astro';
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">` +
-    `<rect width="${W}" height="${H}" fill="#fff"/><rect x="34" y="28" width="${W - 68}" height="${y - 34}" rx="18" fill="#faf6ec" stroke="#e2cf9f"/>` +
+    `<rect width="${W}" height="${H}" fill="#fff"/><rect x="34" y="28" width="${W - 68}" height="${y - 34}" rx="8" fill="#faf6ec" stroke="#e2cf9f"/>` +
     text + wheel +
     `<text x="${W / 2}" y="${H - 34}" font-size="30" fill="#35528c" text-anchor="middle" font-family="Tahoma,Arial,sans-serif" font-weight="700">${brand}</text></svg>`;
   const img = new Image();
@@ -561,6 +557,9 @@ function init() {
       if (first) $(first).focus();
       return;
     }
+    // the first chart a visitor draws from the form is taken to be their own
+    if (p.city) setMe(p, { overwrite: false });
+    bump('chart');
     draw(p);
   });
 

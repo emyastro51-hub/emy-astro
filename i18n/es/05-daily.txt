@@ -1,0 +1,35 @@
+######## daily horoscope page, menu link and homepage banner
+@@ برجك اليوم
+=> Horóscopo de hoy
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Previsiones diarias calculadas sobre tu propia carta
+@@ توقعات برجك تنتظرك الان
+=> Tu horóscopo te espera ahora
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> Una previsión diaria corta calculada sobre tu propia carta: el cielo de hoy recorriendo las casas de tu carta natal.
+@@ معلومات ميلادك
+=> Tus datos de nacimiento
+@@ مرة وحدة بس. الموقع يحفظها على جهازك ويطلعلك برجك اليومي كل ما تفتح.
+=> Solo una vez. El sitio los guarda en tu dispositivo y te muestra tu horóscopo cada vez que vuelves.
+@@ اعرض توقعاتي
+=> Ver mi horóscopo
+@@ عن برجك اليوم
+=> Sobre el horóscopo de hoy
+@@ شلون تنحسب توقعات برجك اليوم؟
+=> ¿Cómo se calcula el horóscopo de hoy?
+@@ الموقع يحسب مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري بهذا اليوم، ويشوف بيا بيت من بيوت خريطتك الميلادية يمشي كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد الشغل والفلوس، والشمس موضوع الشهر، والمشتري وين حظك.
+=> El sitio calcula dónde están ese día la Luna, el Sol, Mercurio, Venus, Marte y Júpiter, y por qué casa de tu carta natal pasa cada uno. La Luna marca el ánimo del día; Venus, el amor; Marte y Mercurio, el trabajo y el dinero; el Sol, el tema del mes; y Júpiter, dónde está tu suerte.
+@@ ليش أحتاج وقت ميلادي؟
+=> ¿Por qué necesito mi hora de nacimiento?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. ويا الوقت تصير التوقعات على طالعك وأدق، وبدونه تنحسب على برج الشمس.
+=> La hora de nacimiento da tu Ascendente, y el Ascendente fija las casas de tu carta. Con la hora, la previsión se basa en tu Ascendente y es más precisa; sin ella, se basa en tu signo solar.
+@@ وين تنحفظ معلوماتي؟
+=> ¿Dónde se guardan mis datos?
+@@ معلوماتك تنحفظ على جهازك، داخل المتصفح. وإذا سجلت دخولك بكوكل تنحفظ بحسابك هم، حتى تشوفها على أي جهاز، ومحد غيرك يكدر يقراها. تكدر تعدلها أو تحذفها بأي وقت من الأزرار تحت التوقعات.
+=> Tus datos se guardan en tu dispositivo, en tu navegador. Si inicias sesión con Google, también se guardan en tu cuenta para que los veas en cualquier dispositivo, y nadie más puede leerlos. Puedes editarlos o borrarlos cuando quieras con los botones que hay debajo de la previsión.
+@@ احسب التوافق بين شخصين
+=> Compatibilidad entre dos personas
+
+######## zodiac signs section (menu)
+@@ الأبراج
+=> Signos del zodiaco

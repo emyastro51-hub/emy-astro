@@ -1,0 +1,299 @@
+######## charts.html
+@@ فوائد تحليل الخرائط | المحللة ايـمـي
+=> Pourquoi faire lire son thème | Emy Astro
+@@ فوائد تحليل الخرائط الميلادية والسنوية والشهرية والجغرافية والتوافقية والمركبة وخريطة الحدث
+=> Les bienfaits de la lecture du thème natal, de la révolution solaire, de la révolution lunaire, de l'astrocartographie, de la synastrie, du thème composite et du thème d'un événement
+@@ فوائد تحليل الخرائط
+=> Les bienfaits des lectures de thèmes
+@@ الخريطة الميلادية
+=> Thème natal
+@@ شنو الفايدة من تحليل الخريطة الميلادية؟ ✨
+=> À quoi sert une lecture du thème natal ? ✨
+@@ كم مرة سألت نفسك ليش دايما تتكرر معاي نفس المواقف حتى لو تغيروا الأشخاص؟ وليش في أشياء بحياتي تجيني بسهولة وأشياء ثانية مهما سعيت لها أحس إني أواجه صعوبات فيها؟
+=> Combien de fois vous êtes-vous demandé pourquoi les mêmes situations se répètent alors que les personnes changent ? Et pourquoi certaines choses vous viennent facilement tandis que d'autres restent difficiles malgré tous vos efforts ?
+@@ تحليل خريطتك الميلادية يساعدك تتعمق بذاتك أكثر وتشوف حياتك من زاوية مختلفة وتفهم الكثير من الأمور اللي كانت تشغل بالك
+=> La lecture de votre thème natal vous aide à regarder plus profondément en vous, à voir votre vie sous un autre angle et à comprendre beaucoup de choses qui vous préoccupent
+@@ تتعرف على نقاط قوتك وكيف تستغلها لصالحك وتكتشف نقاط ضعفك ومخاوفك والأشياء اللي تحتاج تشتغل عليها حتى تطور من نفسك وتحسن جودة حياتك
+=> Vous découvrez vos forces et la manière de les utiliser à votre avantage, ainsi que vos faiblesses, vos peurs et ce que vous devez travailler pour grandir et améliorer votre qualité de vie
+@@ يساعدك أيضا على فهم الآخرين ودوافعهم وطريقة تفكيرهم وليش يتصرفون معاك بطريقة معينة وتصير أكثر وعيا وحكمة في التعامل مع الأشخاص والمواقف اللي تمر فيها
+=> Elle vous aide aussi à comprendre les autres, leurs motivations, leur façon de penser et pourquoi ils se comportent ainsi avec vous, pour que vous soyez plus lucide et plus sage face aux personnes et aux situations
+@@ ومن أجمل فوائد التحليل إنك تكتشف وين تتركز دلالات الحظ والفرص عندك وأي الجوانب بحياتك تحتاج منك جهد وصبر أكبر حتى تعرف وين تحط طاقتك ومتى تسعى ومتى تتوقف عن استنزاف نفسك
+=> L'un des plus beaux bienfaits d'une lecture est de découvrir où se concentrent votre chance et vos opportunités, et quels domaines de votre vie demandent plus d'efforts et de patience, pour savoir où mettre votre énergie, quand avancer et quand cesser de vous épuiser
+@@ وتتعلم تتعامل بهدوء أكثر مع الظروف اللي تمر فيها لأنك تدرك إن بعض المشاعر والمراحل مؤقتة ومو كل شعور تحس فيه لازم تتخذ قرار بناء عليه
+=> Et vous apprenez à vivre plus sereinement ce que vous traversez, car vous comprenez que certains sentiments et certaines étapes sont passagers et que tout sentiment ne doit pas mener à une décision
+@@ شنو يشمل تحليل الخريطة الميلادية بالتفصيل؟
+=> Que comprend une lecture détaillée du thème natal ?
+@@ ١ | شخصيتك وأسرار ذاتك
+=> 1 | Votre personnalité et votre monde intérieur
+@@ صفاتك الإيجابية والسلبية ونقاط قوتك وضعفك ومخاوفك وطريقة تفكيرك والأشياء اللي تميزك عن غيرك والجوانب الخفية بشخصيتك اللي ممكن ما انتبهت إلها
+=> Vos traits positifs et négatifs, vos forces et faiblesses, vos peurs, votre façon de penser, ce qui vous distingue des autres et les facettes cachées de votre personnalité que vous n'avez peut-être pas remarquées
+@@ ٢ | مظهرك الخارجي وجاذبيتك
+=> 2 | Votre apparence et votre charme
+@@ كيف يشوفك الناس وشنو الانطباع الأول اللي تتركه عندهم وسر جاذبيتك وحضورك وذوقك بالملابس واهتمامك بمظهرك
+=> Comment les autres vous voient, la première impression que vous laissez, le secret de votre charme et de votre présence, vos goûts vestimentaires et la façon dont vous prenez soin de votre apparence
+@@ ٣ | الزواج وشريك الحياة
+=> 3 | Le mariage et votre partenaire de vie
+@@ صفات شريك الحياة الشكلية والشخصية وطبيعة العمل والوضع المادي وطريقة التعامل معاك ومكان وظروف اللقاء بينكم وهل دلالات الزواج عندك تميل للحب أو الزواج التقليدي ودلالات الزواج المبكر والمتأخر والفترات العمرية المحتملة للارتباط
+=> Le physique et la personnalité de votre partenaire, son travail et sa situation financière, sa manière de vous traiter, où et comment vous vous rencontrez, si votre thème indique un mariage d'amour ou un mariage traditionnel, les signes d'un mariage précoce ou tardif et les âges probables de l'engagement
+@@ ٤ | حياتك بعد الزواج
+=> 4 | Votre vie après le mariage
+@@ طبيعة حياتك الزوجية وعلاقتك بأهل الشريك ودلالات الاستقرار ونجاح الزواج والتحديات الزوجية ودلالات الانفصال واحتمالية تكرار الزواج للمرة الثانية والثالثة
+=> La nature de votre vie conjugale, votre relation avec la famille de votre partenaire, les signes de stabilité et d'un mariage réussi, les défis du mariage, les signes de séparation et la possibilité d'un deuxième ou d'un troisième mariage
+@@ ٥ | الحب والعلاقات العاطفية
+=> 5 | L'amour et les relations
+@@ طبيعتك بالعلاقات العاطفية ونوعية الأشخاص اللي تنجذب لهم واللي ينجذبون لك وسبب تكرار بعض التجارب العاطفية بحياتك واحتياجاتك العاطفية والأشياء اللي تخليك تتعلق بشخص معين
+=> Comment vous êtes en couple, le type de personnes qui vous attirent et que vous attirez, pourquoi certaines expériences amoureuses se répètent dans votre vie, vos besoins affectifs et ce qui vous attache à une personne en particulier
+@@ ٦ | التوافق العاطفي والجسدي
+=> 6 | Compatibilité affective et physique
+@@ مع أي زهرة تتوافق عاطفيا ومع أي مريخ يكون عندك انجذاب جسدي وشنو الصفات اللي تجذبك بالشريك وأكثر ثلاثة أبراج ممكن تواجه صعوبة بالتفاهم معاهم
+=> Avec quelle Vénus vous êtes compatible sur le plan affectif, quel Mars vous attire physiquement, les qualités qui vous séduisent chez un partenaire et les trois signes avec lesquels l'entente vous est la plus difficile
+@@ ٧ | لغة الحب والمشاعر
+=> 7 | Votre langage amoureux
+@@ شلون تعبر عن حبك ومشاعرك وشنو الطريقة اللي تحب الطرف الآخر يعبر لك فيها عن حبه وشنو اللي يمنحك الشعور بالأمان والاحتواء
+=> Comment vous exprimez votre amour et vos sentiments, comment vous aimez que votre partenaire vous exprime le sien, et ce qui vous donne un sentiment de sécurité et d'attention
+@@ ٨ | الدراسة والحياة الجامعية
+=> 8 | Les études et la vie universitaire
+@@ دلالات التفوق الدراسي بالمدرسة والجامعة وطريقة الدراسة المناسبة لك وطبيعة حياتك الجامعية وعلاقتك بزملائك وإمكانية التعرف على شريك حياتك بالجامعة ودلالات إكمال الدراسات العليا
+=> Les signes de réussite à l'école et à l'université, la méthode d'étude qui vous convient, votre vie universitaire et votre relation avec vos camarades, la possibilité de rencontrer votre partenaire à l'université et les signes d'études supérieures
+@@ ٩ | السفر والهجرة والاغتراب
+=> 9 | Voyages, émigration et vie à l'étranger
+@@ دلالات السفر المتكرر والهجرة والاستقرار خارج بلدك وأسباب السفر ومع من ممكن تسافر والفترات العمرية اللي يبرز فيها موضوع السفر بحياتك
+=> Les signes de voyages fréquents, d'émigration et d'installation hors de votre pays, les raisons des voyages, avec qui vous voyagez et les âges où les voyages prennent de la place dans votre vie
+@@ ١٠ | العمل والمسار المهني
+=> 10 | Le travail et la carrière
+@@ المجالات اللي تناسب شخصيتك والمهن اللي ممكن تبدع فيها ومواصفات بيئة العمل المناسبة لك وهل تميل للوظيفة أو العمل الحر والمشاريع الخاصة وكيف تستفيد من مواهبك
+=> Les domaines qui correspondent à votre personnalité, les métiers où vous pouvez exceller, l'environnement de travail qui vous convient, votre penchant pour le salariat ou pour le travail indépendant et vos propres projets, et la manière de tirer parti de vos talents
+@@ ١١ | المال والثراء
+=> 11 | L'argent et la richesse
+@@ دلالات الثراء بخريطتك ومصادر الأموال المحتملة عندك والطرق اللي ممكن تستفيد فيها من قدراتك لزيادة دخلك ودلالات الثراء المبكر والمتأخر والزواج من شخص ثري وعلاقتك بالصرف والادخار
+=> Les signes de richesse dans votre thème, vos sources probables d'argent, les moyens d'utiliser vos capacités pour augmenter vos revenus, les signes d'une richesse précoce ou tardive et d'un mariage avec une personne aisée, et votre rapport à la dépense et à l'épargne
+@@ ١٢ | الشهرة والمنصب والسلطة
+=> 12 | Célébrité, position et autorité
+@@ دلالات الشهرة والظهور الاجتماعي والمناصب القيادية والنفوذ والسمعة بين الناس والمجالات اللي ممكن يبرز فيها اسمك
+=> Les signes de célébrité et de visibilité publique, de postes de direction, d'influence et de réputation, et les domaines dans lesquels votre nom se fait connaître
+@@ ١٣ | العائلة والعلاقات الاجتماعية
+=> 13 | La famille et les relations sociales
+@@ علاقتك بالأم والأب والإخوة والأقارب والأصدقاء والجيران وطبيعة البيئة اللي نشأت فيها وتأثير طفولتك على شخصيتك وعلاقاتك الحالية
+=> Votre relation avec votre mère, votre père, vos frères et sœurs, vos proches, vos amis et vos voisins, le milieu dans lequel vous avez grandi et la façon dont votre enfance façonne votre personnalité et vos relations d'aujourd'hui
+@@ ١٤ | الإنجاب والأطفال
+=> 14 | Avoir des enfants
+@@ نظرتك للإنجاب وتكوين الأسرة وطبيعة علاقتك بأطفالك وأسلوبك بالتربية والمسؤوليات العائلية
+=> Votre vision de la parentalité et de la famille, votre relation avec vos enfants, votre style d'éducation et vos responsabilités familiales
+@@ ١٥ | الصحة والروتين اليومي
+=> 15 | La santé et le quotidien
+@@ طبيعة عاداتك اليومية وعلاقتك بالراحة والنوم والعمل وكيف تتعامل مع الضغوط والإرهاق والجوانب اللي تحتاج منك اهتمام أكبر بالعناية بنفسك
+=> Vos habitudes quotidiennes, votre rapport au repos, au sommeil et au travail, votre façon de gérer la pression et la fatigue, et les domaines où vous devez mieux prendre soin de vous
+@@ ١٦ | الحظ وتفعيل المشتري
+=> 16 | La chance et l'activation de Jupiter
+@@ وين يكمن حظك بخريطتك وشنو المجالات اللي يرمز لها المشتري عندك وكيف تفعل دلالاته وتستفيد من الفرص اللي تمر عليك بحياتك
+=> Où se trouve votre chance dans votre thème, les domaines que désigne votre Jupiter, et comment l'activer et profiter pleinement des opportunités qui se présentent
+@@ ١٧ | سهم السعادة
+=> 17 | La Part de Fortune
+@@ شنو الأشياء اللي تمنحك السعادة والرضا الداخلي وكيف تستفيد من موقع سهم سعادتك وتكتشف الأمور اللي تنسجم مع طبيعتك
+=> Ce qui vous apporte bonheur et contentement intérieur, comment tirer parti de votre Part de Fortune et découvrir ce qui est en harmonie avec votre nature
+@@ ١٨ | زحل ودروس الحياة
+=> 18 | Saturne et les leçons de vie
+@@ شنو الدروس اللي يرمز لها زحل بخريطتك ووين تواجه التأخير والتحديات وكيف تتعامل مع مخاوفك وتتجاوز العقبات وتطور نظرتك للسعي والنجاح
+=> Les leçons que Saturne indique dans votre thème, où vous rencontrez retards et défis, comment gérer vos peurs, surmonter les obstacles et faire évoluer votre vision de l'effort et de la réussite
+@@ ١٩ | الحدس والأحلام والروحانيات
+=> 19 | Intuition, rêves et spiritualité
+@@ طبيعة نومك وأحلامك وعالمك الداخلي ودلالات الحدس والحساسية الروحية وعلاقتك بالدين والمعتقدات ورحلتك الخاصة بالتطور الروحي
+=> Votre sommeil, vos rêves et votre monde intérieur, les signes d'intuition et de sensibilité spirituelle, votre rapport à la religion et aux croyances, et votre propre chemin de croissance spirituelle
+@@ ٢٠ | الكارما والدروس المتكررة
+=> 20 | Le karma et les leçons qui se répètent
+@@ دلالات الكارما بخريطتك والعلاقات اللي تحمل لك دروس معينة وليش تتكرر بعض التجارب بحياتك وكيف تتعامل مع أثر الأشخاص اللي آذوك وتكسر الأنماط اللي تستنزفك
+=> Les signes karmiques de votre thème, les relations qui portent des leçons particulières pour vous, pourquoi certaines expériences se répètent dans votre vie, comment gérer l'impact des personnes qui vous ont blessé(e) et comment briser les schémas qui vous épuisent
+@@ ٢١ | رسالتك بالحياة
+=> 21 | Votre mission de vie
+@@ تحليل العقدة الشمالية والجنوبية والأشياء اللي تحتاج تتجاوزها والصفات اللي تحتاج تطورها والاتجاهات اللي ممكن تساعدك على تحقيق طموحاتك والوصول لأفضل نسخة من نفسك
+=> Une lecture des Nœuds Nord et Sud, ce que vous devez dépasser, les qualités à développer et les directions qui vous aident à réaliser vos ambitions et à devenir la meilleure version de vous-même
+@@ كل شخص عنده رحلة مختلفة بالحياة وحتى الأشخاص اللي ينتمون لنفس البرج تختلف تفاصيل خرائطهم وتجاربهم
+=> Chacun a un parcours de vie différent, et même les personnes du même signe ont des thèmes et des expériences différents
+@@ والغاية من تحليل خريطتك إنك تفهم نفسك بعمق أكبر وتتصالح مع ذاتك وتعرف شلون تستفيد من مميزاتك وتشتغل على الجوانب اللي تعيق تقدمك وتختار طريقك بوعي أكبر
+=> Le but de la lecture de votre thème est de vous comprendre plus profondément, de faire la paix avec vous-même, de savoir utiliser vos forces, de travailler sur ce qui vous freine et de choisir votre chemin en conscience
+@@ خريطتك تحمل دلالات واحتمالات كثيرة والاختيار بالنهاية يبقى بيدك 🤍
+=> Votre thème contient de nombreuses indications et possibilités, et au final le choix vous appartient toujours 🤍
+@@ سعر الخريطة والحجز
+=> Prix et réservation
+@@ الخريطة السنوية
+=> Révolution solaire
+@@ شنو الفايدة من تحليل الخريطة السنوية؟ ✨
+=> À quoi sert une lecture de la révolution solaire ? ✨
+@@ الخريطة السنوية تتجدد مع كل عيد ميلاد لك وتستمر لحد عيد ميلادك القادم ومن خلالها تتعرف على أبرز التغيرات والفرص والتحديات المحتملة خلال سنتك
+=> Le thème de révolution solaire se renouvelle à chaque anniversaire et vaut jusqu'à l'anniversaire suivant. Il vous fait connaître les principaux changements, les opportunités et les défis de votre année
+@@ تساعدك تعرف وين تتركز حظوظك وأي الجوانب تحتاج منك جهد وصبر أكبر وكيف تستغل سنتك بأفضل طريقة
+=> Il vous aide à savoir où se concentre votre chance, quels domaines demandent plus d'efforts et de patience, et comment tirer le meilleur de votre année
+@@ شنو يشمل تحليل الخريطة السنوية؟
+=> Que comprend une lecture de la révolution solaire ?
+@@ ١ | أبرز أحداث سنتك والتغيرات بشخصيتك ومظهرك وجاذبيتك
+=> 1 | Les grands événements de votre année et les changements de votre personnalité, de votre apparence et de votre charme
+@@ ٢ | دخول علاقة عاطفية جديدة ورجوع أشخاص من الماضي
+=> 2 | Une nouvelle relation, et des personnes qui reviennent du passé
+@@ ٣ | دلالات الخطوبة والزواج والارتباط الرسمي والانفصال
+=> 3 | Signes de fiançailles, de mariage, d'engagement officiel et de séparation
+@@ ٤ | الحياة الزوجية والإنجاب والأطفال
+=> 4 | La vie de couple et les enfants
+@@ ٥ | النجاح الدراسي والتخرج والحياة الجامعية
+=> 5 | Réussite scolaire, diplôme et vie universitaire
+@@ ٦ | الوظيفة والترقية والمشاريع والنجاح المهني
+=> 6 | Emploi, promotion, projets et réussite professionnelle
+@@ ٧ | الوضع المادي ومصادر الأموال والمكاسب والمصاريف
+=> 7 | Finances, sources d'argent, gains et dépenses
+@@ ٨ | الشهرة والانتشار والمكانة الاجتماعية
+=> 8 | Célébrité, rayonnement et position sociale
+@@ ٩ | السفر والهجرة وتغيير مكان السكن
+=> 9 | Voyages, émigration et déménagement
+@@ ١٠ | علاقتك بالأهل والأصدقاء ودخول أشخاص جدد لحياتك
+=> 10 | Votre relation avec la famille et les amis, et les nouvelles personnes qui entrent dans votre vie
+@@ ١١ | حالتك النفسية وروتينك اليومي واهتمامك بصحتك
+=> 11 | Votre état d'esprit, votre quotidien et votre santé
+@@ ١٢ | الحدس والأحلام والتطور الروحي
+=> 12 | Intuition, rêves et croissance spirituelle
+@@ ١٣ | تفعيل المشتري السنوي ومعرفة مواضع الحظ والسعادة
+=> 13 | L'activation du Jupiter de l'année et les lieux de la chance et du bonheur
+@@ ١٤ | دروس زحل والتحديات وكيفية التعامل معاها
+=> 14 | Les leçons et défis de Saturne, et comment les aborder
+@@ ١٥ | دلالات تحقيق الأمنيات والأهداف وربط السنوية بالميلادية
+=> 15 | Les signes de vœux et d'objectifs qui se réalisent, et le lien entre la révolution solaire et le thème natal
+@@ كل سنة تحمل لك فرص وتجارب مختلفة ومعرفة دلالات سنتك تساعدك تستقبلها بوعي أكبر وتعرف وين توجه طاقتك وسعيك 🤍
+=> Chaque année vous apporte des opportunités et des expériences différentes, et savoir ce que réserve la vôtre vous aide à l'accueillir en conscience et à savoir où diriger votre énergie et vos efforts 🤍
+@@ الخريطة الشهرية
+=> Révolution lunaire
+@@ شنو الفايدة من تحليل الخريطة الشهرية؟ ✨
+=> À quoi sert une lecture de la révolution lunaire ? ✨
+@@ لاحظت إن بعض الشهور تكون مليانة أحداث وتغيرات وفرص وشهور ثانية تحس فيها بالهدوء أو الضغط والرغبة بالانعزال؟
+=> Avez-vous remarqué que certains mois sont remplis d'événements, de changements et d'opportunités, alors que d'autres vous apportent du calme, ou de la pression et l'envie de vous retirer ?
+@@ الخريطة الشهرية تتجدد مع كل عودة للقمر لموقعه بخريطتك الميلادية وتساعدك تتعرف على أبرز الدلالات والتغيرات المحتملة خلال الفترة القادمة اللي تستمر حوالي ٢٧ يوم
+=> Le thème de révolution lunaire se renouvelle chaque fois que la Lune revient à sa place dans votre thème natal et vous montre les principales indications et les changements de la période à venir, qui dure environ 27 jours
+@@ شنو يشمل تحليل الخريطة الشهرية؟
+=> Que comprend une lecture de la révolution lunaire ?
+@@ ١ | أبرز أحداث الشهر والجانب الأكثر بروزا بحياتك
+=> 1 | Les grands événements du mois et le domaine le plus marquant de votre vie
+@@ ٢ | حالتك النفسية والعاطفية وتقلبات مزاجك
+=> 2 | Votre état émotionnel et vos changements d'humeur
+@@ ٣ | دلالات دخول علاقة جديدة أو رجوع شخص من الماضي
+=> 3 | Signes d'une nouvelle relation ou d'un retour du passé
+@@ ٤ | تطورات علاقتك الحالية ودلالات الصلح والابتعاد
+=> 4 | L'évolution de votre relation actuelle, les signes de réconciliation ou d'éloignement
+@@ ٥ | الوضع المادي والمصاريف والمكاسب المحتملة
+=> 5 | Finances, dépenses et gains
+@@ ٦ | الدراسة والامتحانات والعمل والإنجازات
+=> 6 | Études, examens, travail et réussites
+@@ ٧ | السفر والتنقلات والمناسبات واللقاءات
+=> 7 | Voyages, sorties, occasions et rencontres
+@@ ٨ | التغيرات بالمظهر والجاذبية والاهتمام بالنفس
+=> 8 | Changements d'apparence, de charme et de soin de soi
+@@ ٩ | الفرص والحظوظ والتحديات خلال الشهر
+=> 9 | Opportunités, chance et défis du mois
+@@ ١٠ | علاقتك بالأهل والأصدقاء والمحيط الاجتماعي
+=> 10 | Votre relation avec la famille, les amis et votre entourage
+@@ الخريطة الشهرية تناسبك إذا تحب تتعمق بتفاصيل الفترة القريبة وتعرف شنو الجوانب اللي تستحق اهتمامك وتركيزك خلال هالشهر 🤍
+=> La révolution lunaire vous convient si vous aimez observer de près la période à venir et savoir quels domaines méritent votre attention ce mois-ci 🤍
+@@ الخريطة الجغرافية الفلكية
+=> Astrocartographie
+@@ شنو الفايدة من تحليل الخريطة الجغرافية الفلكية؟ ✨
+=> À quoi sert une lecture d'astrocartographie ? ✨
+@@ قد تساءلت ليش تحس بانجذاب غريب لدولة معينة رغم إنك ما زرتها من قبل؟ أو ليش تحس براحة وانتماء بمكان أكثر من غيره؟
+=> Vous êtes-vous déjà demandé pourquoi vous ressentez une étrange attirance pour un pays que vous n'avez jamais visité ? Ou pourquoi vous vous sentez plus à l'aise et chez vous dans un lieu plutôt qu'un autre ?
+@@ الخريطة الجغرافية تربط خريطتك الميلادية بخريطة العالم حتى تتعرف على دلالات خطوط كواكبك بمختلف الدول والمدن
+=> L'astrocartographie relie votre thème natal à la carte du monde pour vous faire connaître le sens de vos lignes planétaires dans différents pays et villes
+@@ شنو يشمل تحليل الخريطة الجغرافية؟
+=> Que comprend une lecture d'astrocartographie ?
+@@ ١ | الدول والمدن المرتبطة بدلالات الحظ والفرص
+=> 1 | Les pays et les villes liés à la chance et aux opportunités
+@@ ٢ | الأماكن اللي تبرز فيها دلالات الحب والزواج والتعرف على الشريك
+=> 2 | Les lieux où ressortent l'amour, le mariage et la rencontre d'un partenaire
+@@ ٣ | الدول المرتبطة بدلالات الثراء والعمل والنجاح المهني
+=> 3 | Les pays liés à la richesse, au travail et à la réussite professionnelle
+@@ ٤ | الأماكن المرتبطة بالراحة النفسية والاستقرار العائلي
+=> 4 | Les lieux liés à la paix intérieure et à la stabilité familiale
+@@ ٥ | دلالات السفر والهجرة والاغتراب
+=> 5 | Les signes de voyage, d'émigration et de vie à l'étranger
+@@ ٦ | الدول المرتبطة بالدراسة والتطور العلمي
+=> 6 | Les pays liés aux études et à l'évolution scolaire
+@@ ٧ | الأماكن اللي تبرز فيها دلالات الشهرة والجاذبية والانتشار
+=> 7 | Les lieux où ressortent la célébrité, le charme et le rayonnement
+@@ ٨ | المناطق المرتبطة بالتحديات والضغوط والمسؤوليات
+=> 8 | Les zones liées aux défis, à la pression et aux responsabilités
+@@ ٩ | تحليل خطوط الكواكب ومعنى مرورها بالدول اللي تهمك
+=> 9 | Vos lignes planétaires et leur sens dans les pays qui comptent pour vous
+@@ كل مكان بالعالم يحمل دلالات مختلفة بخريطتك الجغرافية وممكن تكتشف ارتباطات بأماكن ما كانت على بالك 🤍
+=> Chaque lieu du monde a un sens différent dans votre thème d'astrocartographie, et vous découvrirez des liens avec des lieux auxquels vous n'aviez jamais pensé 🤍
+@@ الخريطة التوافقية
+=> Synastrie
+@@ شنو الفايدة من تحليل الخريطة التوافقية؟ ✨
+=> À quoi sert une lecture de synastrie ? ✨
+@@ قد سألت نفسك ليش تنجذب لشخص معين بشكل قوي رغم اختلافكم؟ وليش بعض الأشخاص يصعب عليك نسيانهم حتى بعد مرور سنوات؟
+=> Vous êtes-vous demandé pourquoi une personne vous attire si fort malgré vos différences ? Et pourquoi certaines personnes sont difficiles à oublier même après des années ?
+@@ الخريطة التوافقية تجمع بين خريطتك الميلادية وخريطة الشخص الآخر حتى تتعمق بفهم طبيعة العلاقة بينكم وتأثير كل واحد منكم على الثاني
+=> La synastrie compare votre thème natal à celui de l'autre personne pour comprendre la nature de votre relation et l'effet que chacun a sur l'autre
+@@ شنو يشمل تحليل الخريطة التوافقية؟
+=> Que comprend une lecture de synastrie ?
+@@ ١ | طبيعة العلاقة وسبب الانجذاب بينكم
+=> 1 | La nature de la relation et la raison de votre attirance
+@@ ٢ | التوافق العاطفي والفكري والجسدي
+=> 2 | Compatibilité affective, intellectuelle et physique
+@@ ٣ | دلالات التعلق والغيرة والتملك
+=> 3 | Signes d'attachement, de jalousie et de possessivité
+@@ ٤ | نظرة كل طرف للآخر وتأثيره عليه
+=> 4 | Comment chacun voit l'autre, et votre effet l'un sur l'autre
+@@ ٥ | نقاط القوة والضعف بالعلاقة
+=> 5 | Les forces et les faiblesses de la relation
+@@ ٦ | أسباب المشاكل والخلافات وكيفية التعامل معاها
+=> 6 | Les causes des problèmes et des désaccords, et comment les gérer
+@@ ٧ | دلالات الحب والزواج والاستقرار والاستمرارية
+=> 7 | Signes d'amour, de mariage, de stabilité et de durée
+@@ ٨ | دلالات الانفصال وصعوبة النسيان
+=> 8 | Signes de séparation et de difficulté à oublier
+@@ ٩ | الروابط الكارمية والدروس المشتركة بينكم
+=> 9 | Les liens karmiques et les leçons que vous partagez
+@@ ١٠ | احتياجات كل طرف ولغة الحب الخاصة فيه
+=> 10 | Les besoins et le langage amoureux de chacun
+@@ التحليل يساعدك تفهم علاقتك بصورة أعمق وتعرف شلون تتعامل مع اختلافاتكم وتطور العلاقة بينكم 🤍
+=> La lecture vous aide à comprendre votre relation plus profondément, à gérer vos différences et à faire grandir la relation 🤍
+@@ الخريطة المركبة
+=> Thème composite
+@@ شنو الفايدة من تحليل الخريطة المركبة؟ ✨
+=> À quoi sert une lecture du thème composite ? ✨
+@@ قد تساءلت شنو سبب دخول شخص معين لحياتك وشنو الدرس اللي يجمعكم وليش علاقتكم مختلفة عن باقي العلاقات اللي مريت فيها؟
+=> Vous êtes-vous demandé pourquoi une personne est entrée dans votre vie, quelle leçon vous unit et pourquoi votre relation est différente de toutes les autres ?
+@@ الخريطة المركبة تمثل خريطة العلاقة نفسها وكأن العلاقة بينكم إلها شخصية خاصة فيها وصفات ونقاط قوة وضعف ودروس مشتركة
+=> Le thème composite est le thème de la relation elle-même, comme si votre relation avait sa propre personnalité, ses qualités, ses forces, ses faiblesses et ses leçons communes
+@@ بالتوافقية نحلل تأثير كل شخص على الثاني وبالمركبة نتعمق بطبيعة العلاقة اللي تجمعكم ككل
+=> En synastrie, nous lisons l'effet de chaque personne sur l'autre ; dans le thème composite, nous regardons en profondeur la relation qui vous unit dans son ensemble
+@@ شنو يشمل تحليل الخريطة المركبة؟
+=> Que comprend une lecture du thème composite ?
+@@ ١ | طبيعة العلاقة والهدف والمعنى المشترك بينكم
+=> 1 | La nature de la relation, son but et son sens communs
+@@ ٢ | دلالات الحب والانجذاب والارتباط العاطفي
+=> 2 | Signes d'amour, d'attirance et d'engagement affectif
+@@ ٣ | مدى الانسجام والراحة والأمان بالعلاقة
+=> 3 | Le degré d'harmonie, de confort et de sécurité de la relation
+@@ ٤ | دلالات الزواج والاستقرار والاستمرارية على المدى البعيد
+=> 4 | Signes de mariage, de stabilité et de durée sur le long terme
+@@ ٥ | أسباب التعلق وصعوبة الابتعاد عن بعض
+=> 5 | Pourquoi vous êtes si attachés et avez du mal à rester séparés
+@@ ٦ | دلالات العلاقات الكارمية والدروس المشتركة
+=> 6 | Signes d'une relation karmique et de leçons communes
+@@ ٧ | المشاكل المتكررة والعقبات اللي تواجه العلاقة
+=> 7 | Les problèmes qui se répètent et les obstacles que rencontre la relation
+@@ ٨ | نظرة الناس لعلاقتكم وصورتكم كطرفين أمام الآخرين
+=> 8 | Comment les autres voient votre relation et votre image de couple
+@@ ٩ | دلالات الغيرة والشك والسيطرة وعدم الوضوح
+=> 9 | Signes de jalousie, de méfiance, de contrôle et de manque de clarté
+@@ ١٠ | نقاط قوة العلاقة وضعفها وكيفية تطويرها
+=> 10 | Les forces et les faiblesses de la relation, et comment la faire évoluer
+@@ ١١ | تأثير العلاقة على حياتكم وتطوركم الشخصي
+=> 11 | L'effet de la relation sur vos vies et votre évolution personnelle
+@@ الخريطة المركبة تساعدك تفهم شنو اللي يجمعكم وشنو اللي يبعدكم عن بعض وليش علاقتكم تاخذ هالشكل تحديدا 🤍
+=> Le thème composite vous aide à comprendre ce qui vous unit, ce qui vous éloigne et pourquoi votre relation prend exactement cette forme 🤍
+@@ خريطة الحدث
+=> Thème d'un événement
+@@ شنو الفايدة من تحليل خريطة الحدث؟ ✨
+=> À quoi sert la lecture du thème d'un événement ? ✨
+@@ خريطة الحدث تعتمد على تاريخ ووقت ومكان وقوع الحدث لقراءة دلالاته واحتمالات تطوره
+=> Le thème d'un événement utilise la date, l'heure et le lieu d'un événement pour lire ce qu'il signifie et comment il évolue
+@@ تشمل الانفصال والرجوع وأول لقاء والرسالة أو الاتصال والاعتراف بالحب والبلوك والخلافات والخطوبة والزواج ومقابلة العمل أو بداية مشروع وأي موقف مهم
+=> Il s'applique à une rupture ou des retrouvailles, une première rencontre, un message ou un appel, une déclaration d'amour, un blocage, des disputes, des fiançailles ou un mariage, un entretien d'embauche ou le lancement d'un projet, et tout moment important
+@@ العودة للأسعار
+=> Retour aux tarifs

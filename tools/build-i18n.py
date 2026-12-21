@@ -26,15 +26,17 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', 'chart.html', 'compat.html', 'course.html', 'charts.html', 'booking.html']
+PAGES = ['index.html', 'chart.html', 'daily.html', 'compat.html', 'today.html', 'course.html', 'charts.html', 'booking.html', 'privacy.html']
 SCRIPTS = ['pricing.js', 'course.js', 'catalog.js', 'menu.js', 'guide.js', 'order.js',
            'currency.js', 'telegram-launch.js']
 # Every language that has pages on the site, in menu order. 'ar' is the original.
 LANGS = {
     'ar': {'name': 'العربية', 'dir': 'rtl', 'code': 'ع'},
     'en': {'name': 'English', 'dir': 'ltr', 'code': 'EN'},
+    'es': {'name': 'Español', 'dir': 'ltr', 'code': 'ES'},
+    'fr': {'name': 'Français', 'dir': 'ltr', 'code': 'FR'},
 }
-MENU_LABEL = {'ar': 'اللغة', 'en': 'Language'}
+MENU_LABEL = {'ar': 'اللغة', 'en': 'Language', 'es': 'Idioma', 'fr': 'Langue'}
 SITE = 'https://emyastro.com/'
 DEFAULT_LANG = 'en'   # for visitors whose language has no pages (x-default)
 
@@ -281,7 +283,8 @@ def seo_block(lang, page):
              f'<meta name="twitter:title" content="{esc(meta["title"])}">',
              f'<meta name="twitter:description" content="{esc(meta["description"])}">',
              f'<meta name="twitter:image" content="{image}">']
-    person = {'@type': 'Person', '@id': SITE + '#emy', 'name': site['person'], 'alternateName': [SEO['site'][c]['name'] for c in LANGS],
+    person = {'@type': 'Person', '@id': SITE + '#emy', 'name': site['person'], 'email': 'mailto:emyastro51@gmail.com',
+              'alternateName': sorted({SEO['site'][c]['name'] for c in LANGS} - {site['person']}),
               'jobTitle': site['job'], 'url': page_url(lang, 'index.html'), 'image': SITE + 'emy.jpeg', 'sameAs': SOCIAL}
     graph = [{'@type': 'WebSite', '@id': SITE + '#website', 'url': SITE, 'name': SEO['site']['ar']['name'],
               'alternateName': SEO['site']['en']['name'], 'inLanguage': list(LANGS), 'publisher': {'@id': SITE + '#emy'}},
@@ -302,8 +305,8 @@ def seo_block(lang, page):
         graph.append({'@type': 'Course', 'name': c['name'], 'description': meta['description'], 'teaches': c['teaches'],
                       'inLanguage': 'ar', 'educationalLevel': 'Beginner', 'url': url,
                       'provider': {'@type': 'Person', 'name': site['person'], 'url': page_url(lang, 'index.html')}})
-    if page in ('chart.html', 'compat.html'):
-        app = SEO['app' if page == 'chart.html' else 'compatApp'][lang]
+    if page in ('chart.html', 'daily.html', 'compat.html', 'today.html'):
+        app = SEO[{'chart.html': 'app', 'daily.html': 'dailyApp', 'compat.html': 'compatApp', 'today.html': 'todayApp'}[page]][lang]
         graph.append({'@type': 'WebApplication', 'name': app['name'], 'url': url, 'description': meta['description'],
                       'applicationCategory': 'LifestyleApplication', 'operatingSystem': 'Any', 'inLanguage': lang,
                       'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'},
@@ -406,17 +409,26 @@ def main():
             print(f'[{lang}] {where}: {text}')
         missing += len(d.missing)
         print(f'{lang}: {len(PAGES)} pages, {len(SCRIPTS)} scripts, {len(d.missing)} missing')
-    write_sitemap()
+    write_sitemap(PAGES + build_signs())
     sys.exit(1 if missing else 0)
 
 
-def write_sitemap():
+def build_signs():
+    """The zodiac sign pages (tools/build-signs.py), when their texts are present."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('build_signs', os.path.join(ROOT, 'tools', 'build-signs.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.build(sys.modules[__name__])
+
+
+def write_sitemap(pages):
     """sitemap.xml: every page in every language, each with its language alternates."""
     import datetime
     today = datetime.date.today().isoformat()
     rows = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for page in PAGES:
+    for page in pages:
         for lang in LANGS:
             rows.append(f'  <url><loc>{page_url(lang, page)}</loc><lastmod>{today}</lastmod>')
             for code in LANGS:
@@ -427,4 +439,5 @@ def write_sitemap():
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(rows) + '\n')
 
 
-main()
+if __name__ == '__main__':
+    main()
