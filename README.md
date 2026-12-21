@@ -43,7 +43,7 @@
 
 - chart/js/: كود الحاسبة: الحساب (astro.js)، العجلة (wheel.js)، الجداول (tables.js)، البحث عن المدن (cities.js)، فرق التوقيت (tz.js)، النصوص (i18n.js)، حساب التوافق (synastry.js) وصفحته (compat.js).
 - chart/vendor/swisseph-1.1.0/: مكتبة Swiss Ephemeris (رخصة AGPL).
-- chart/data/cities/: بيانات مدن العالم من GeoNames، مقسمة لملفات صغيرة، ومعها tz-city.json (مدينة لكل منطقة زمنية).
+- chart/data/cities/: بيانات مدن العالم من GeoNames، مجمّعة بحوالي 150 ملف (p/) حتى يكون رفع الموقع سريع، ومعها tz-city.json (مدينة لكل منطقة زمنية).
 - chart/data/compat/: نصوص تحليل التوافق (عربي وإنكليزي).
 - tools/: سكربتات تبني بيانات المدن ورموز الكواكب من جديد.
 - _headers: إعدادات التخزين المؤقت على Netlify.

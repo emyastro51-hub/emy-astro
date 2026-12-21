@@ -25,9 +25,10 @@ BY_HAND = {'Asia/Kuwait': 'Kuwait City', 'Asia/Bahrain': 'Manama', 'Asia/Aden': 
 def main():
     meta = json.load(open(os.path.join(DATA, 'meta.json'), encoding='utf-8'))
     cities = {}  # one entry per city
-    for f in glob.glob(os.path.join(DATA, 's', '*.json')):
-        for r in json.load(open(f, encoding='utf-8')):
-            cities[(r[1], r[4], r[5])] = r
+    for f in glob.glob(os.path.join(DATA, 'p', '*.json')):
+        for rows in json.load(open(f, encoding='utf-8')).values():
+            for r in rows:
+                cities[(r[1], r[4], r[5])] = r
     by_tz = {}
     for r in cities.values():
         by_tz.setdefault(meta['tz'][r[6]], []).append(r)

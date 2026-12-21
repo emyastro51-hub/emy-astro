@@ -35,7 +35,8 @@ look similar to astrotheme's, not identical.
   Porphyry, Regiomontanus or Campanus.
 - Theme: light, like astrotheme.
 - City search: autocomplete while typing, Arabic and English names, every
-  country, shows region and country (GeoNames data in small static shards).
+  country, shows region and country (GeoNames data in small shards, grouped
+  into ~150 pack files so the site uploads quickly from a phone).
   A province or state name (بابل, Dhi Qar, California) finds its biggest city.
   Time zone and historical DST worked out automatically (IANA tz), with a
   manual override and manual coordinates.

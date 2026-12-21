@@ -7,8 +7,12 @@ Input files (from https://download.geonames.org/export/dump/):
     unzip -p alternateNamesV2.zip alternateNamesV2.txt | awk -F'\t' '$3=="ar"' > ar_names.txt
 
 Output (in OUT_DIR):
-  meta.json      admin regions, time zones and the list of shard prefixes
-  s/<hex>.json   one shard per search prefix
+  meta.json      admin regions, time zones and the list of shard prefixes,
+                 each with the pack that holds it
+  p/<n>.json     packs: {prefix: rows} for neighbouring prefixes, about
+                 PACK_BYTES each, so the site has a few hundred files instead
+                 of thousands (much quicker to upload) while a search still
+                 downloads only one small pack
 
 Each shard row: [key, nameEn, nameAr, adminIdx, lat, lon, tzIdx, population].
 A prefix with too many rows is split into longer prefixes; its own file then
@@ -27,6 +31,7 @@ SRC, OUT_DIR = sys.argv[1], sys.argv[2]
 MIN_PREFIX = 2      # shortest search the page sends
 MAX_ROWS = 800      # split a prefix above this many rows
 TOP_ROWS = 60       # rows kept in a split prefix's own file
+PACK_BYTES = 120_000  # target size of one pack file (about 30-45 KB compressed)
 
 AR_MARKS = re.compile('[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]')
 AR_MAP = str.maketrans({'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ى': 'ي',
@@ -128,11 +133,7 @@ def main():
             buckets[k[:MIN_PREFIX]].append([k] + biggest[a])
             aliases += 1
 
-    os.makedirs(os.path.join(OUT_DIR, 's'), exist_ok=True)
-    prefixes = []
-
-    def fname(p):
-        return '-'.join(f'{ord(ch):x}' for ch in p)
+    shards = {}  # prefix -> (rows, split)
 
     def write(prefix, rows, split):
         rows.sort(key=lambda r: (-r[7], r[0]))
@@ -145,9 +146,7 @@ def main():
                 if len(top) == TOP_ROWS:
                     break
             rows = top
-        with open(os.path.join(OUT_DIR, 's', fname(prefix) + '.json'), 'w', encoding='utf-8') as f:
-            json.dump(rows, f, ensure_ascii=False, separators=(',', ':'))
-        prefixes.append([prefix, 1 if split else 0])
+        shards[prefix] = (rows, split)
 
     def place(prefix, rows):
         if len(rows) <= MAX_ROWS:
@@ -168,10 +167,33 @@ def main():
     for p, rows in buckets.items():
         place(p, rows)
 
-    meta = {'admins': admins, 'tz': tzs, 'prefixes': sorted(prefixes)}
+    # neighbouring prefixes share a pack, so typing on ("sa", "sal", "salm") usually
+    # stays in a pack that is already downloaded
+    os.makedirs(os.path.join(OUT_DIR, 'p'), exist_ok=True)
+    prefixes, pack, size, n = [], {}, 0, 0
+
+    def flush():
+        nonlocal pack, size, n
+        if pack:
+            with open(os.path.join(OUT_DIR, 'p', f'{n}.json'), 'w', encoding='utf-8') as f:
+                json.dump(pack, f, ensure_ascii=False, separators=(',', ':'))
+            n += 1
+        pack, size = {}, 0
+
+    for prefix in sorted(shards):
+        rows, split = shards[prefix]
+        bytes_ = len(json.dumps(rows, ensure_ascii=False, separators=(',', ':')).encode())
+        if pack and size + bytes_ > PACK_BYTES:
+            flush()
+        pack[prefix] = rows
+        size += bytes_
+        prefixes.append([prefix, 1 if split else 0, n])
+    flush()
+
+    meta = {'admins': admins, 'tz': tzs, 'prefixes': prefixes}
     with open(os.path.join(OUT_DIR, 'meta.json'), 'w', encoding='utf-8') as f:
         json.dump(meta, f, ensure_ascii=False, separators=(',', ':'))
-    print(len(prefixes), 'shards,', len(admins), 'regions,', len(tzs), 'time zones,', aliases, 'region names')
+    print(len(prefixes), 'shards in', n, 'packs,', len(admins), 'regions,', len(tzs), 'time zones,', aliases, 'region names')
 
 
 main()

@@ -1,5 +1,6 @@
 // City search over the static GeoNames shards built by tools/build-cities.py.
-// Only the shard for what the visitor has typed is downloaded.
+// Shards are grouped in packs (p/<n>.json); only the pack holding what the visitor
+// has typed is downloaded.
 
 const BASE = new URL('../data/cities/', import.meta.url);
 const MIN_PREFIX = 2;
@@ -14,6 +15,7 @@ export function loadMeta() {
       return r.json();
     }).then((m) => {
       m.prefixMap = new Map(m.prefixes.map(([p, split]) => [p, split]));
+      m.packOf = new Map(m.prefixes.map(([p, , pack]) => [p, pack]));
       return m;
     });
     metaPromise.catch(() => { metaPromise = null; });
@@ -21,16 +23,20 @@ export function loadMeta() {
   return metaPromise;
 }
 
-const fileName = (p) => [...p].map((c) => c.codePointAt(0).toString(16)).join('-');
-
-function loadShard(prefix) {
-  let p = shardCache.get(prefix);
+function loadPack(n) {
+  let p = shardCache.get(n);
   if (!p) {
-    p = fetch(new URL(`s/${fileName(prefix)}.json`, BASE)).then((r) => (r.ok ? r.json() : []));
-    p.catch(() => shardCache.delete(prefix));
-    shardCache.set(prefix, p);
+    p = fetch(new URL(`p/${n}.json`, BASE)).then((r) => (r.ok ? r.json() : {}));
+    p.catch(() => shardCache.delete(n));
+    shardCache.set(n, p);
   }
   return p;
+}
+
+async function loadShard(prefix, meta) {
+  const n = meta.packOf.get(prefix);
+  if (n === undefined) return [];
+  return (await loadPack(n))[prefix] || [];
 }
 
 // Same rules as norm() in tools/build-cities.py. Keep the two in step.
@@ -80,7 +86,7 @@ export async function searchCities(text, limit = 12) {
   const hits = [];
   for (const query of queries) {
     const files = shardsFor(query, meta.prefixMap);
-    const rows = (await Promise.all(files.map(loadShard))).flat();
+    const rows = (await Promise.all(files.map((f) => loadShard(f, meta)))).flat();
     for (const r of rows) {
       if (!r[0].startsWith(query)) continue;
       const id = r[1] + '|' + r[4] + '|' + r[5];
