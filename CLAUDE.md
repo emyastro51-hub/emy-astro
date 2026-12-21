@@ -23,7 +23,8 @@ look similar to astrotheme's, not identical.
   plus ASC and MC.
 - Wheel: Emy's own formal style on white (navy and gold, tinted element band),
   deliberately not a copy of astrotheme's look. Aspect lines inside (harmonious
-  blue, tense crimson, minor gold dashed).
+  blue, tense crimson, minor gold dashed; conjunctions as small green rings on the
+  aspect circle between the two planets, like astrotheme).
 - Clicking a planet shows only its position, e.g. "Mercury 27°17′ Scorpio,
   House IX", in a bar above the wheel.
 - Tables under the wheel, in this order: signs on the house cusps, planets in

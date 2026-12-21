@@ -104,8 +104,9 @@ function drawGlyph(p, x, y, size) {
 }
 
 export const SIGN_COLORS = ELEMENT;
+const CONJ = '#2f9455'; // conjunction green, a shade apart from astrotheme's
 export const ASPECT_COLORS = {
-  conjunction: GOLD, opposition: '#b4233a', square: '#b4233a', trine: '#2a4ea6',
+  conjunction: CONJ, opposition: '#b4233a', square: '#b4233a', trine: '#2a4ea6',
   sextile: '#5b8ed8', quincunx: '#3d8a5a', semisextile: GOLD, semisquare: GOLD, sesquiquadrate: GOLD,
 };
 export const pointColor = (id, kind) => COLORS[id] || COLORS[kind] || COLORS.minor;
@@ -237,8 +238,9 @@ export function renderWheel(chart, { selected = null } = {}) {
     const op = on ? 0.95 : 0.1;
     if (a.type === 'conjunction') {
       const mid = pa + ((norm360(pb - pa + 180) - 180) / 2);
-      const [cx, cy] = xy(R_ASP - 12, mid);
-      out.push(`<circle cx="${f1(cx)}" cy="${f1(cy)}" r="5.5" stroke="${GOLD}" stroke-width="1.8" opacity="${op}"/>`);
+      // like astrotheme: a small ring sitting on the aspect circle between the two planets
+      const [cx, cy] = xy(R_ASP, mid);
+      out.push(`<circle cx="${f1(cx)}" cy="${f1(cy)}" r="7.5" stroke="${CONJ}" stroke-width="2.2" opacity="${op}"/>`);
       continue;
     }
     const [x1, y1] = xy(R_ASP, pa);
