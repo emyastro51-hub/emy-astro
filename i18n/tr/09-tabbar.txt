@@ -1,0 +1,27 @@
+######## phone tab bar and its sheets
+@@ الأقسام
+=> Bölümler
+@@ التوافق
+=> Uyum
+@@ التوقعات
+=> Günlük
+@@ الخريطة
+=> Harita
+@@ الكتاب
+=> Kitap
+@@ اللغة
+=> Dil
+@@ تحليل الأبراج
+=> Burçlar
+@@ الحساب
+=> Hesap
+@@ المساعدة
+=> Yardım
+@@ تواصل عبر تلغرام
+=> Telegram’dan iletişim
+@@ استخراج الخريطة
+=> Doğum haritası
+@@ البحث
+=> Ara
+@@ الدورة
+=> Kurs

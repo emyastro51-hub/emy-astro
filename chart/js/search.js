@@ -6,7 +6,7 @@
 // The index is chart/data/search/<lang>.json, built by tools/build-search.py.
 
 const LANG = document.documentElement.lang || 'ar';
-const up = /\/(en|es|fr)\//.test(location.pathname) ? '../' : '';
+const up = /\/(en|es|fr|pt|de|tr)\//.test(location.pathname) ? '../' : '';
 const RECENT = 'emy-search';
 
 const TEXTS = {
@@ -26,6 +26,18 @@ const TEXTS = {
     clear: 'Effacer', popular: 'Les plus recherchés', none: 'Aucun résultat pour «\u00a0{q}\u00a0»', noneHint: 'Essayez un autre mot, ou demandez-nous directement\u00a0:',
     contact: 'Contact sur Telegram', mine: 'Votre signe\u00a0: {name}', mineSub: 'D’après votre date de naissance enregistrée',
     popularList: ['Horoscope', 'Thème natal', 'Compatibilité', 'Tarifs', 'Signes', 'Cours'] },
+  pt: { label: 'Buscar', placeholder: 'Busque: o seu signo, preços, compatibilidade…', cancel: 'Cancelar', recent: 'Buscas recentes',
+    clear: 'Limpar', popular: 'Mais buscados', none: 'Nenhum resultado para “{q}”', noneHint: 'Tente outra palavra ou pergunte direto para nós:',
+    contact: 'Contato pelo Telegram', mine: 'O seu signo: {name}', mineSub: 'Pela sua data de nascimento salva',
+    popularList: ['Horóscopo', 'Mapa astral', 'Compatibilidade', 'Preços', 'Signos', 'Curso'] },
+  de: { label: 'Suchen', placeholder: 'Suche: dein Sternzeichen, Preise, Kompatibilität…', cancel: 'Abbrechen', recent: 'Letzte Suchen',
+    clear: 'Löschen', popular: 'Oft gesucht', none: 'Keine Ergebnisse für „{q}“', noneHint: 'Versuch ein anderes Wort oder frag uns direkt:',
+    contact: 'Kontakt über Telegram', mine: 'Dein Sternzeichen: {name}', mineSub: 'Nach deinem gespeicherten Geburtsdatum',
+    popularList: ['Horoskop', 'Geburtshoroskop', 'Kompatibilität', 'Preise', 'Sternzeichen', 'Kurs'] },
+  tr: { label: 'Ara', placeholder: 'Ara: burcun, fiyatlar, uyum…', cancel: 'Vazgeç', recent: 'Son aramalar',
+    clear: 'Temizle', popular: 'En çok arananlar', none: '“{q}” için sonuç yok', noneHint: 'Başka bir kelime dene ya da bize doğrudan sor:',
+    contact: 'Telegram’dan iletişim', mine: 'Burcun: {name}', mineSub: 'Kayıtlı doğum tarihine göre',
+    popularList: ['Günlük burç', 'Doğum haritası', 'Uyum', 'Fiyatlar', 'Burçlar', 'Kurs'] },
 };
 const T = TEXTS[LANG] || TEXTS.en;
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

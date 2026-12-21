@@ -1,0 +1,35 @@
+######## daily horoscope page, menu link and homepage banner
+@@ برجك اليوم
+=> Horóscopo do dia
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Previsões diárias calculadas no seu próprio mapa
+@@ توقعات برجك تنتظرك الان
+=> O seu horóscopo está esperando por você agora
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> Uma previsão diária curta calculada no seu próprio mapa: o céu de hoje passando pelas casas do seu mapa natal.
+@@ معلومات ميلادك
+=> Os seus dados de nascimento
+@@ مرة واحدة فقط. يحفظها الموقع على جهازك ويعرض لك برجك اليومي كلما فتحته.
+=> Só uma vez. O site guarda os dados no seu aparelho e mostra o seu horóscopo do dia sempre que você voltar.
+@@ اعرض توقعاتي
+=> Ver o meu horóscopo
+@@ عن برجك اليوم
+=> Sobre o horóscopo do dia
+@@ كيف تُحسب توقعات برجك اليوم؟
+=> Como é calculado o horóscopo do dia?
+@@ يحسب الموقع مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري في هذا اليوم، ويرى في أي بيت من بيوت خريطتك الميلادية يمر كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد العمل والمال، والشمس موضوع الشهر، والمشتري أين حظك.
+=> O site calcula onde estão a Lua, o Sol, Mercúrio, Vênus, Marte e Júpiter no dia e por qual casa do seu mapa natal cada um está passando. A Lua define o humor do dia, Vênus o amor, Marte e Mercúrio o trabalho e o dinheiro, o Sol o tema do mês e Júpiter onde está a sua sorte.
+@@ لماذا أحتاج إلى وقت ميلادي؟
+=> Por que preciso da minha hora de nascimento?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. مع الوقت تُحسب التوقعات على طالعك وتكون أدق، ودونه تُحسب على برج الشمس.
+=> A hora de nascimento dá o seu Ascendente, e o Ascendente define as casas do seu mapa. Com a hora, a previsão se baseia no seu Ascendente e fica mais precisa; sem ela, se baseia no seu signo solar.
+@@ أين تُحفظ معلوماتي؟
+=> Onde ficam guardados os meus dados?
+@@ تُحفظ معلوماتك على جهازك، داخل المتصفح. وإذا سجّلت دخولك بحساب Google تُحفظ في حسابك أيضاً، لتراها على أي جهاز، ولا يستطيع أحد غيرك قراءتها. يمكنك تعديلها أو حذفها في أي وقت من الأزرار تحت التوقعات.
+=> Os seus dados ficam guardados no seu aparelho, no navegador. Se você entrar com o Google, eles também ficam guardados na sua conta para que você os veja em qualquer aparelho, e ninguém mais pode lê-los. Você pode editar ou apagar os dados a qualquer momento com os botões abaixo da previsão.
+@@ احسب التوافق بين شخصين
+=> Compatibilidade de duas pessoas
+
+######## zodiac signs section (menu)
+@@ الأبراج
+=> Signos do zodíaco

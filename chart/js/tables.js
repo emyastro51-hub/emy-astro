@@ -44,6 +44,12 @@ const GROUPS = {
     quincunx: 'Quincuncios', sesquiquadrate: 'Sesquicuadraturas', semisquare: 'Semicuadraturas', semisextile: 'Semisextiles' },
   fr: { conjunction: 'Conjonctions', opposition: 'Oppositions', trine: 'Trigones', square: 'Carrés', sextile: 'Sextiles',
     quincunx: 'Quinconces', sesquiquadrate: 'Sesqui-carrés', semisquare: 'Semi-carrés', semisextile: 'Semi-sextiles' },
+  pt: { conjunction: 'Conjunções', opposition: 'Oposições', trine: 'Trígonos', square: 'Quadraturas', sextile: 'Sextis',
+    quincunx: 'Quincúncios', sesquiquadrate: 'Sesquiquadraturas', semisquare: 'Semiquadraturas', semisextile: 'Semissextis' },
+  de: { conjunction: 'Konjunktionen', opposition: 'Oppositionen', trine: 'Trigone', square: 'Quadrate', sextile: 'Sextile',
+    quincunx: 'Quincunxe', sesquiquadrate: 'Anderthalbquadrate', semisquare: 'Halbquadrate', semisextile: 'Halbsextile' },
+  tr: { conjunction: 'Kavuşumlar', opposition: 'Karşıtlar', trine: 'Üçgenler', square: 'Kareler', sextile: 'Altmışlıklar',
+    quincunx: 'Quincunx açıları', sesquiquadrate: 'Bir buçuk kareler', semisquare: 'Yarım kareler', semisextile: 'Yarım altmışlıklar' },
 };
 
 function aspectList(chart) {

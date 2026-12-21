@@ -474,9 +474,9 @@ html:not([lang=ar]){--display:Georgia,'Times New Roman',serif}
   header .book{font-size:12.5px;padding:8px 6px}
   header .book svg{width:17px;height:17px}
 }
-/* Spanish and French booking labels are longer: let them take two short lines on phones */
+/* Booking labels in Spanish, French, Portuguese, German and Turkish are longer: let them take two short lines on phones */
 @media(max-width:430px){
-  html[lang=es] header .book,html[lang=fr] header .book{white-space:normal;line-height:1.15;max-width:132px;font-size:12.5px;padding:6px 8px;text-align:start}
+  html[lang=es] header .book,html[lang=fr] header .book,html[lang=pt] header .book,html[lang=de] header .book,html[lang=tr] header .book{white-space:normal;line-height:1.15;max-width:132px;font-size:12.5px;padding:6px 8px;text-align:start}
 }
 @media(min-width:701px){[dir=ltr] .promo .campaign{margin-left:auto}}
 .lang-note{order:5;flex-basis:100%;margin:2px 0 0;color:#5b6a84;font-size:15px}

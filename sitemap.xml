@@ -5,6 +5,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/"/>
   </url>
   <url><loc>https://emyastro.com/en/</loc><lastmod>2026-12-21</lastmod>
@@ -12,6 +15,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/"/>
   </url>
   <url><loc>https://emyastro.com/es/</loc><lastmod>2026-12-21</lastmod>
@@ -19,6 +25,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/"/>
   </url>
   <url><loc>https://emyastro.com/fr/</loc><lastmod>2026-12-21</lastmod>
@@ -26,6 +35,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/"/>
+  </url>
+  <url><loc>https://emyastro.com/de/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/"/>
   </url>
   <url><loc>https://emyastro.com/chart</loc><lastmod>2026-12-21</lastmod>
@@ -33,6 +75,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/chart"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/chart"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/chart"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/chart"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
   </url>
   <url><loc>https://emyastro.com/en/chart</loc><lastmod>2026-12-21</lastmod>
@@ -40,6 +85,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/chart"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/chart"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/chart"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/chart"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
   </url>
   <url><loc>https://emyastro.com/es/chart</loc><lastmod>2026-12-21</lastmod>
@@ -47,6 +95,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/chart"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/chart"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/chart"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/chart"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
   </url>
   <url><loc>https://emyastro.com/fr/chart</loc><lastmod>2026-12-21</lastmod>
@@ -54,6 +105,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/chart"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/chart"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/chart"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/chart"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/chart"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/chart</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/chart"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/chart"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/chart"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/chart"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/chart"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/chart"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
+  </url>
+  <url><loc>https://emyastro.com/de/chart</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/chart"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/chart"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/chart"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/chart"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/chart"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/chart"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/chart</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/chart"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/chart"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/chart"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/chart"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/chart"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/chart"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/chart"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/chart"/>
   </url>
   <url><loc>https://emyastro.com/daily</loc><lastmod>2026-12-21</lastmod>
@@ -61,6 +145,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/daily"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/daily"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/daily"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/daily"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/daily"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/daily"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/daily"/>
   </url>
   <url><loc>https://emyastro.com/en/daily</loc><lastmod>2026-12-21</lastmod>
@@ -68,6 +155,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/daily"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/daily"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/daily"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/daily"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/daily"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/daily"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/daily"/>
   </url>
   <url><loc>https://emyastro.com/es/daily</loc><lastmod>2026-12-21</lastmod>
@@ -75,6 +165,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/daily"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/daily"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/daily"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/daily"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/daily"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/daily"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/daily"/>
   </url>
   <url><loc>https://emyastro.com/fr/daily</loc><lastmod>2026-12-21</lastmod>
@@ -82,6 +175,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/daily"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/daily"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/daily"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/daily"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/daily"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/daily"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/daily"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/daily</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/daily"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/daily"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/daily"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/daily"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/daily"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/daily"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/daily"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/daily"/>
+  </url>
+  <url><loc>https://emyastro.com/de/daily</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/daily"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/daily"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/daily"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/daily"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/daily"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/daily"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/daily"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/daily"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/daily</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/daily"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/daily"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/daily"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/daily"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/daily"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/daily"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/daily"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/daily"/>
   </url>
   <url><loc>https://emyastro.com/compat</loc><lastmod>2026-12-21</lastmod>
@@ -89,6 +215,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/compat"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/compat"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/compat"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/compat"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/compat"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
   </url>
   <url><loc>https://emyastro.com/en/compat</loc><lastmod>2026-12-21</lastmod>
@@ -96,6 +225,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/compat"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/compat"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/compat"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/compat"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/compat"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
   </url>
   <url><loc>https://emyastro.com/es/compat</loc><lastmod>2026-12-21</lastmod>
@@ -103,6 +235,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/compat"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/compat"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/compat"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/compat"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/compat"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
   </url>
   <url><loc>https://emyastro.com/fr/compat</loc><lastmod>2026-12-21</lastmod>
@@ -110,6 +245,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/compat"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/compat"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/compat"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/compat"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/compat"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/compat</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/compat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/compat"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/compat"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/compat"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/compat"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/compat"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
+  </url>
+  <url><loc>https://emyastro.com/de/compat</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/compat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/compat"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/compat"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/compat"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/compat"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/compat"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/compat</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/compat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/compat"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/compat"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/compat"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/compat"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/compat"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/compat"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/compat"/>
   </url>
   <url><loc>https://emyastro.com/today</loc><lastmod>2026-12-21</lastmod>
@@ -117,6 +285,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/today"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/today"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/today"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/today"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/today"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/today"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/today"/>
   </url>
   <url><loc>https://emyastro.com/en/today</loc><lastmod>2026-12-21</lastmod>
@@ -124,6 +295,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/today"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/today"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/today"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/today"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/today"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/today"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/today"/>
   </url>
   <url><loc>https://emyastro.com/es/today</loc><lastmod>2026-12-21</lastmod>
@@ -131,6 +305,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/today"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/today"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/today"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/today"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/today"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/today"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/today"/>
   </url>
   <url><loc>https://emyastro.com/fr/today</loc><lastmod>2026-12-21</lastmod>
@@ -138,6 +315,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/today"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/today"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/today"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/today"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/today"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/today"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/today"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/today</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/today"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/today"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/today"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/today"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/today"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/today"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/today"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/today"/>
+  </url>
+  <url><loc>https://emyastro.com/de/today</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/today"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/today"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/today"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/today"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/today"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/today"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/today"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/today"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/today</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/today"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/today"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/today"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/today"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/today"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/today"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/today"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/today"/>
   </url>
   <url><loc>https://emyastro.com/course</loc><lastmod>2026-12-21</lastmod>
@@ -145,6 +355,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/course"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/course"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/course"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/course"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/course"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/course"/>
   </url>
   <url><loc>https://emyastro.com/en/course</loc><lastmod>2026-12-21</lastmod>
@@ -152,6 +365,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/course"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/course"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/course"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/course"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/course"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/course"/>
   </url>
   <url><loc>https://emyastro.com/es/course</loc><lastmod>2026-12-21</lastmod>
@@ -159,6 +375,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/course"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/course"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/course"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/course"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/course"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/course"/>
   </url>
   <url><loc>https://emyastro.com/fr/course</loc><lastmod>2026-12-21</lastmod>
@@ -166,6 +385,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/course"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/course"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/course"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/course"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/course"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/course"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/course</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/course"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/course"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/course"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/course"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/course"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/course"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/course"/>
+  </url>
+  <url><loc>https://emyastro.com/de/course</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/course"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/course"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/course"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/course"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/course"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/course"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/course"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/course</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/course"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/course"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/course"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/course"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/course"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/course"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/course"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/course"/>
   </url>
   <url><loc>https://emyastro.com/charts</loc><lastmod>2026-12-21</lastmod>
@@ -173,6 +425,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/charts"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/charts"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/charts"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/charts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/charts"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/charts"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/charts"/>
   </url>
   <url><loc>https://emyastro.com/en/charts</loc><lastmod>2026-12-21</lastmod>
@@ -180,6 +435,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/charts"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/charts"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/charts"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/charts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/charts"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/charts"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/charts"/>
   </url>
   <url><loc>https://emyastro.com/es/charts</loc><lastmod>2026-12-21</lastmod>
@@ -187,6 +445,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/charts"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/charts"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/charts"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/charts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/charts"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/charts"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/charts"/>
   </url>
   <url><loc>https://emyastro.com/fr/charts</loc><lastmod>2026-12-21</lastmod>
@@ -194,6 +455,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/charts"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/charts"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/charts"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/charts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/charts"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/charts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/charts"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/charts</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/charts"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/charts"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/charts"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/charts"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/charts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/charts"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/charts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/charts"/>
+  </url>
+  <url><loc>https://emyastro.com/de/charts</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/charts"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/charts"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/charts"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/charts"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/charts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/charts"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/charts"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/charts"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/charts</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/charts"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/charts"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/charts"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/charts"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/charts"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/charts"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/charts"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/charts"/>
   </url>
   <url><loc>https://emyastro.com/booking</loc><lastmod>2026-12-21</lastmod>
@@ -201,6 +495,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/booking"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/booking"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/booking"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/booking"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/booking"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/booking"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/booking"/>
   </url>
   <url><loc>https://emyastro.com/en/booking</loc><lastmod>2026-12-21</lastmod>
@@ -208,6 +505,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/booking"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/booking"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/booking"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/booking"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/booking"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/booking"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/booking"/>
   </url>
   <url><loc>https://emyastro.com/es/booking</loc><lastmod>2026-12-21</lastmod>
@@ -215,6 +515,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/booking"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/booking"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/booking"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/booking"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/booking"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/booking"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/booking"/>
   </url>
   <url><loc>https://emyastro.com/fr/booking</loc><lastmod>2026-12-21</lastmod>
@@ -222,6 +525,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/booking"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/booking"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/booking"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/booking"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/booking"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/booking"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/booking</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/booking"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/booking"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/booking"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/booking"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/booking"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/booking"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/booking"/>
+  </url>
+  <url><loc>https://emyastro.com/de/booking</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/booking"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/booking"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/booking"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/booking"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/booking"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/booking"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/booking"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/booking"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/booking</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/booking"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/booking"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/booking"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/booking"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/booking"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/booking"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/booking"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/booking"/>
   </url>
   <url><loc>https://emyastro.com/privacy</loc><lastmod>2026-12-21</lastmod>
@@ -229,6 +565,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
   </url>
   <url><loc>https://emyastro.com/en/privacy</loc><lastmod>2026-12-21</lastmod>
@@ -236,6 +575,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
   </url>
   <url><loc>https://emyastro.com/es/privacy</loc><lastmod>2026-12-21</lastmod>
@@ -243,6 +585,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
   </url>
   <url><loc>https://emyastro.com/fr/privacy</loc><lastmod>2026-12-21</lastmod>
@@ -250,6 +595,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/privacy"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/privacy"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/privacy</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
+  </url>
+  <url><loc>https://emyastro.com/de/privacy</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/privacy</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
   </url>
   <url><loc>https://emyastro.com/account</loc><lastmod>2026-12-21</lastmod>
@@ -257,6 +635,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/account"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/account"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
   </url>
   <url><loc>https://emyastro.com/en/account</loc><lastmod>2026-12-21</lastmod>
@@ -264,6 +645,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/account"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/account"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
   </url>
   <url><loc>https://emyastro.com/es/account</loc><lastmod>2026-12-21</lastmod>
@@ -271,6 +655,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/account"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/account"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
   </url>
   <url><loc>https://emyastro.com/fr/account</loc><lastmod>2026-12-21</lastmod>
@@ -278,6 +665,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/account"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/account"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/account</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/account"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/account"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
+  </url>
+  <url><loc>https://emyastro.com/de/account</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/account"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/account"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/account</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/account"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/account"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/account"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
   </url>
   <url><loc>https://emyastro.com/signs</loc><lastmod>2026-12-21</lastmod>
@@ -285,6 +705,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/signs"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/signs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/signs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/signs"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/signs"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/signs"/>
   </url>
   <url><loc>https://emyastro.com/en/signs</loc><lastmod>2026-12-21</lastmod>
@@ -292,6 +715,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/signs"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/signs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/signs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/signs"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/signs"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/signs"/>
   </url>
   <url><loc>https://emyastro.com/es/signs</loc><lastmod>2026-12-21</lastmod>
@@ -299,6 +725,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/signs"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/signs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/signs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/signs"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/signs"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/signs"/>
   </url>
   <url><loc>https://emyastro.com/fr/signs</loc><lastmod>2026-12-21</lastmod>
@@ -306,6 +735,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/signs"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/signs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/signs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/signs"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/signs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/signs"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/signs</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/signs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/signs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/signs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/signs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/signs"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/signs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/signs"/>
+  </url>
+  <url><loc>https://emyastro.com/de/signs</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/signs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/signs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/signs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/signs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/signs"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/signs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/signs"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/signs</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/signs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/signs"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/signs"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/signs"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/signs"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/signs"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/signs"/>
   </url>
   <url><loc>https://emyastro.com/sign-aries</loc><lastmod>2026-12-21</lastmod>
@@ -313,6 +775,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aries"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-aries</loc><lastmod>2026-12-21</lastmod>
@@ -320,6 +785,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aries"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-aries</loc><lastmod>2026-12-21</lastmod>
@@ -327,6 +795,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aries"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-aries</loc><lastmod>2026-12-21</lastmod>
@@ -334,6 +805,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aries"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-aries</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aries"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-aries</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aries"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-aries</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aries"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aries"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aries"/>
   </url>
   <url><loc>https://emyastro.com/sign-taurus</loc><lastmod>2026-12-21</lastmod>
@@ -341,6 +845,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-taurus"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-taurus</loc><lastmod>2026-12-21</lastmod>
@@ -348,6 +855,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-taurus"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-taurus</loc><lastmod>2026-12-21</lastmod>
@@ -355,6 +865,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-taurus"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-taurus</loc><lastmod>2026-12-21</lastmod>
@@ -362,6 +875,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-taurus"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-taurus</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-taurus"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-taurus</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-taurus"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-taurus</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-taurus"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-taurus"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-taurus"/>
   </url>
   <url><loc>https://emyastro.com/sign-gemini</loc><lastmod>2026-12-21</lastmod>
@@ -369,6 +915,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-gemini"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-gemini</loc><lastmod>2026-12-21</lastmod>
@@ -376,6 +925,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-gemini"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-gemini</loc><lastmod>2026-12-21</lastmod>
@@ -383,6 +935,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-gemini"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-gemini</loc><lastmod>2026-12-21</lastmod>
@@ -390,6 +945,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-gemini"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-gemini</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-gemini"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-gemini</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-gemini"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-gemini</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-gemini"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-gemini"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-gemini"/>
   </url>
   <url><loc>https://emyastro.com/sign-cancer</loc><lastmod>2026-12-21</lastmod>
@@ -397,6 +985,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-cancer"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-cancer</loc><lastmod>2026-12-21</lastmod>
@@ -404,6 +995,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-cancer"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-cancer</loc><lastmod>2026-12-21</lastmod>
@@ -411,6 +1005,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-cancer"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-cancer</loc><lastmod>2026-12-21</lastmod>
@@ -418,6 +1015,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-cancer"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-cancer</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-cancer"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-cancer</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-cancer"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-cancer</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-cancer"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-cancer"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-cancer"/>
   </url>
   <url><loc>https://emyastro.com/sign-leo</loc><lastmod>2026-12-21</lastmod>
@@ -425,6 +1055,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-leo"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-leo</loc><lastmod>2026-12-21</lastmod>
@@ -432,6 +1065,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-leo"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-leo</loc><lastmod>2026-12-21</lastmod>
@@ -439,6 +1075,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-leo"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-leo</loc><lastmod>2026-12-21</lastmod>
@@ -446,6 +1085,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-leo"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-leo</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-leo"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-leo</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-leo"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-leo</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-leo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-leo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-leo"/>
   </url>
   <url><loc>https://emyastro.com/sign-virgo</loc><lastmod>2026-12-21</lastmod>
@@ -453,6 +1125,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-virgo"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-virgo</loc><lastmod>2026-12-21</lastmod>
@@ -460,6 +1135,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-virgo"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-virgo</loc><lastmod>2026-12-21</lastmod>
@@ -467,6 +1145,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-virgo"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-virgo</loc><lastmod>2026-12-21</lastmod>
@@ -474,6 +1155,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-virgo"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-virgo</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-virgo"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-virgo</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-virgo"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-virgo</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-virgo"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-virgo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-virgo"/>
   </url>
   <url><loc>https://emyastro.com/sign-libra</loc><lastmod>2026-12-21</lastmod>
@@ -481,6 +1195,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-libra"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-libra</loc><lastmod>2026-12-21</lastmod>
@@ -488,6 +1205,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-libra"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-libra</loc><lastmod>2026-12-21</lastmod>
@@ -495,6 +1215,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-libra"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-libra</loc><lastmod>2026-12-21</lastmod>
@@ -502,6 +1225,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-libra"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-libra</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-libra"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-libra</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-libra"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-libra</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-libra"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-libra"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-libra"/>
   </url>
   <url><loc>https://emyastro.com/sign-scorpio</loc><lastmod>2026-12-21</lastmod>
@@ -509,6 +1265,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-scorpio"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-scorpio</loc><lastmod>2026-12-21</lastmod>
@@ -516,6 +1275,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-scorpio"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-scorpio</loc><lastmod>2026-12-21</lastmod>
@@ -523,6 +1285,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-scorpio"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-scorpio</loc><lastmod>2026-12-21</lastmod>
@@ -530,6 +1295,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-scorpio"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-scorpio</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-scorpio"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-scorpio</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-scorpio"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-scorpio</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-scorpio"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-scorpio"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-scorpio"/>
   </url>
   <url><loc>https://emyastro.com/sign-sagittarius</loc><lastmod>2026-12-21</lastmod>
@@ -537,6 +1335,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-sagittarius"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-sagittarius</loc><lastmod>2026-12-21</lastmod>
@@ -544,6 +1345,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-sagittarius"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-sagittarius</loc><lastmod>2026-12-21</lastmod>
@@ -551,6 +1355,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-sagittarius"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-sagittarius</loc><lastmod>2026-12-21</lastmod>
@@ -558,6 +1365,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-sagittarius"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-sagittarius</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-sagittarius"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-sagittarius</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-sagittarius"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-sagittarius</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-sagittarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-sagittarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-sagittarius"/>
   </url>
   <url><loc>https://emyastro.com/sign-capricorn</loc><lastmod>2026-12-21</lastmod>
@@ -565,6 +1405,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-capricorn"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-capricorn</loc><lastmod>2026-12-21</lastmod>
@@ -572,6 +1415,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-capricorn"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-capricorn</loc><lastmod>2026-12-21</lastmod>
@@ -579,6 +1425,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-capricorn"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-capricorn</loc><lastmod>2026-12-21</lastmod>
@@ -586,6 +1435,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-capricorn"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-capricorn</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-capricorn"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-capricorn</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-capricorn"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-capricorn</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-capricorn"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-capricorn"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-capricorn"/>
   </url>
   <url><loc>https://emyastro.com/sign-aquarius</loc><lastmod>2026-12-21</lastmod>
@@ -593,6 +1475,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aquarius"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-aquarius</loc><lastmod>2026-12-21</lastmod>
@@ -600,6 +1485,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aquarius"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-aquarius</loc><lastmod>2026-12-21</lastmod>
@@ -607,6 +1495,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aquarius"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-aquarius</loc><lastmod>2026-12-21</lastmod>
@@ -614,6 +1505,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aquarius"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-aquarius</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aquarius"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-aquarius</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aquarius"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-aquarius</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-aquarius"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-aquarius"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-aquarius"/>
   </url>
   <url><loc>https://emyastro.com/sign-pisces</loc><lastmod>2026-12-21</lastmod>
@@ -621,6 +1545,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-pisces"/>
   </url>
   <url><loc>https://emyastro.com/en/sign-pisces</loc><lastmod>2026-12-21</lastmod>
@@ -628,6 +1555,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-pisces"/>
   </url>
   <url><loc>https://emyastro.com/es/sign-pisces</loc><lastmod>2026-12-21</lastmod>
@@ -635,6 +1565,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-pisces"/>
   </url>
   <url><loc>https://emyastro.com/fr/sign-pisces</loc><lastmod>2026-12-21</lastmod>
@@ -642,6 +1575,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-pisces"/>
+  </url>
+  <url><loc>https://emyastro.com/pt/sign-pisces</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-pisces"/>
+  </url>
+  <url><loc>https://emyastro.com/de/sign-pisces</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-pisces"/>
+  </url>
+  <url><loc>https://emyastro.com/tr/sign-pisces</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://emyastro.com/pt/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://emyastro.com/de/sign-pisces"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://emyastro.com/tr/sign-pisces"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/sign-pisces"/>
   </url>
 </urlset>

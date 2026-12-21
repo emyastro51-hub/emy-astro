@@ -12,7 +12,7 @@ import { degText } from './tables.js';
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const lang = getLang();
-const LOCALES = { ar: 'ar-IQ-u-nu-latn', en: 'en-GB', es: 'es-ES', fr: 'fr-FR' };
+const LOCALES = { ar: 'ar-IQ-u-nu-latn', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', pt: 'pt-BR', de: 'de-DE', tr: 'tr-TR' };
 const locale = LOCALES[lang] || lang;
 
 // words only this page uses (the static page text is translated by tools/build-i18n.py)
@@ -84,6 +84,57 @@ const L = {
     nowAt: 'Le ciel en ce moment',
     noonAt: 'Le ciel à midi ce jour-là',
     later: 'dans plus de 7 mois',
+  },
+  pt: {
+    moonIn: (s) => `Lua em ${s}`,
+    lit: (n) => `${n}% iluminada`,
+    nextSign: (s, when) => `Entra em ${s}: ${when}`,
+    direct: (when) => `Volta ao movimento direto: ${when}`,
+    retroFrom: (when) => `Fica retrógrado: ${when}`,
+    inSign: (s) => `em ${s}`,
+    ingress: (p, s) => `${p} entra em ${s}`,
+    newMoon: (s) => `Lua Nova em ${s}`,
+    fullMoon: (s) => `Lua Cheia em ${s}`,
+    noAspects: 'Nenhum aspecto exato entre os planetas hoje.',
+    noIngress: 'Nenhum planeta muda de signo hoje.',
+    noSoon: 'Nenhum planeta fica retrógrado nas próximas seis semanas.',
+    nowAt: 'O céu agora',
+    noonAt: 'O céu ao meio-dia deste dia',
+    later: 'daqui a mais de 7 meses',
+  },
+  de: {
+    moonIn: (s) => `Mond in ${s}`,
+    lit: (n) => `zu ${n} % beleuchtet`,
+    nextSign: (s, when) => `Wechselt in ${s}: ${when}`,
+    direct: (when) => `Wird wieder direkt: ${when}`,
+    retroFrom: (when) => `Wird rückläufig: ${when}`,
+    inSign: (s) => `in ${s}`,
+    ingress: (p, s) => `${p} wechselt in ${s}`,
+    newMoon: (s) => `Neumond in ${s}`,
+    fullMoon: (s) => `Vollmond in ${s}`,
+    noAspects: 'Heute keine exakten Aspekte zwischen den Planeten.',
+    noIngress: 'Heute wechselt kein Planet das Zeichen.',
+    noSoon: 'In den nächsten sechs Wochen wird kein Planet rückläufig.',
+    nowAt: 'Der Himmel jetzt',
+    noonAt: 'Der Himmel an diesem Tag um 12 Uhr',
+    later: 'in mehr als 7 Monaten',
+  },
+  tr: {
+    moonIn: (s) => `Ay ${s} burcunda`,
+    lit: (n) => `%${n} aydınlık`,
+    nextSign: (s, when) => `${s} burcuna geçiş: ${when}`,
+    direct: (when) => `Düz harekete geçiş: ${when}`,
+    retroFrom: (when) => `Retro başlangıcı: ${when}`,
+    inSign: (s) => `${s} burcunda`,
+    ingress: (p, s) => `${p} ${s} burcuna geçiyor`,
+    newMoon: (s) => `${s} burcunda Yeni Ay`,
+    fullMoon: (s) => `${s} burcunda Dolunay`,
+    noAspects: 'Bugün gezegenler arasında tam açı yok.',
+    noIngress: 'Bugün hiçbir gezegen burç değiştirmiyor.',
+    noSoon: 'Önümüzdeki altı hafta içinde hiçbir gezegen retroya girmiyor.',
+    nowAt: 'Şu anki gökyüzü',
+    noonAt: 'Bu günün öğle saatindeki gökyüzü',
+    later: '7 aydan daha sonra',
   },
 };
 const W = L[lang] || L.en;

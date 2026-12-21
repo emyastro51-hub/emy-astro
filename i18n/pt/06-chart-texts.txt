@@ -1,0 +1,19 @@
+######## chart page: the owner’s texts (intro, city tip, Big Three, readings box)
+@@ استخرج خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
+=> Calcule o seu mapa astral e descubra o seu Ascendente, o seu signo solar e o seu signo lunar, também chamados de “Big Three”. O seu mapa revela os seus segredos e o seu caminho.
+@@ اكتب اسم مدينتك فقط. إذا كانت هناك مدن تحمل نفس الاسم، فاختر مدينتك من خلال التمرير عبر القائمة التي تظهر.
+=> Digite só o nome da sua cidade (nada mais, e nunca o país). Se houver cidades com o mesmo nome, escolha a sua rolando a lista que aparece.
+@@ الثلاثة الكبار: الطالع والشمس والقمر
+=> Os Big Three: Ascendente, Sol e Lua
+@@ الطالع هو علامة الأبراج التي ترتفع الى الشرق، في الوقت المحدد لميلادك، وبالتالي يتطلب حسابه أن تعرف الساعة الدقيقة لولادتك.
+=> O Ascendente é o signo do zodíaco que nasce no leste no momento exato do seu nascimento, por isso calculá-lo exige saber a hora precisa em que você nasceu.
+@@ يوفر الطالع معلومات حول مظهرك الخارجي وانطباع الناس عنك في اللقاء الاول، بالإضافة إلى سلوكك وردود أفعالك التلقائية.
+=> Ele mostra como os outros veem você e a primeira impressão que você causa. Também explica o seu comportamento natural e como você reage às coisas.
+@@ إنه الجزء من شخصيتك الذي يراه الناس. بينما يُظهر برجك الشمسي ذاتك الحقيقية الأعمق التي لا تشاركها إلا مع المقربين منك.
+=> É a parte da sua personalidade que as pessoas veem, enquanto o seu signo solar mostra o seu eu mais profundo e verdadeiro, que você só compartilha com quem é próximo.
+@@ يمثل برجك القمري مشاعرك وعالمك الداخلي. فهو يوضح كيف تتفاعل عاطفياً، وما تحتاجه لتشعر بالأمان، وما يجعلك تشعر بالراحة.
+=> O seu signo lunar representa os seus sentimentos e o seu mundo interior. Mostra como você reage emocionalmente, do que precisa para se sentir seguro e o que faz você se sentir à vontade.
+@@ يوفر موقع Emy Astro قراءات شاملة ومفصلة وذات جودة احترافية لتحليل خارطتك الفلكية.
+=> A Emy Astro oferece leituras completas, detalhadas e de qualidade profissional do seu mapa astral.
+@@ اضغط هنا للاشتراك
+=> Clique aqui para assinar

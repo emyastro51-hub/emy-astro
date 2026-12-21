@@ -1,0 +1,69 @@
+{
+  "moonSign": {
+    "aries": "Der Mond im Widder entfacht Begeisterung und treibt Menschen dazu, die Führung zu übernehmen. Heute ist ein Tag für schnelle Anfänge und mutige Entscheidungen; die Geduld ist kurz und die Gemüter erhitzen sich schnell.",
+    "taurus": "Der Mond im Stier, seinem Erhöhungszeichen, schenkt dem Tag Ruhe und Stabilität. Es ist ein Tag für Genuss, Erholung, Geld und Körper, und plötzliche Veränderungen sind unwillkommen.",
+    "gemini": "Der Mond in den Zwillingen füllt den Tag mit Bewegung, Gesprächen und Neuigkeiten. Nachrichten, Anrufe und kurze Treffen gelingen heute; sich auf eine Sache zu konzentrieren ist schwer.",
+    "cancer": "Der Mond im Krebs, seinem Domizil, verstärkt jedes Gefühl. Heute ist ein Tag für Familie, Zuhause und Erinnerungen, und ein verletzendes Wort hinterlässt tiefere Spuren als sonst.",
+    "leo": "Der Mond im Löwen macht die Herzen großzügig und den Wunsch zu glänzen deutlich. Heute ist ein Tag für Feiern, Kreativität und Liebe, und der Stolz ist stark spürbar.",
+    "virgo": "Der Mond in der Jungfrau lenkt die Energie auf Ordnung, Arbeit und Details. Heute ist ein Tag, um Aufgeschobenes zu erledigen und auf die Gesundheit zu achten; Kritik kommt leichter als Lob.",
+    "libra": "Der Mond in der Waage sucht Harmonie und Schönheit. Heute ist ein Tag für Beziehungen, Versöhnung und Vereinbarungen; feste Entscheidungen verzögern sich durch Zögern.",
+    "scorpio": "Der Mond im Skorpion, seinem Fallzeichen, vertieft die Gefühle und deckt Verborgenes auf. Heute ist ein Tag für Analyse, Forschung und schicksalhafte Entscheidungen; Eifersucht und Misstrauen erreichen ihren Höhepunkt.",
+    "sagittarius": "Der Mond im Schützen öffnet den Horizont und hebt den Optimismus. Heute ist ein Tag für Reisen, Lernen und langfristige Pläne; die Versprechen wachsen über die Fähigkeit hinaus, sie zu halten.",
+    "capricorn": "Der Mond im Steinbock macht den Tag ernst und geordnet. Es ist ein Tag für Arbeit, Verantwortung und langfristige Ziele, und Gefühle werden zurückgehalten statt ausgesprochen.",
+    "aquarius": "Der Mond im Wassermann gibt dem Tag einen unabhängigen, ungewöhnlichen Geist. Neue Ideen, Freunde und Teamarbeit stehen an erster Stelle, und Gefühle werden mit dem Verstand behandelt.",
+    "pisces": "Der Mond in den Fischen macht die Herzen weich und schärft die Intuition. Heute ist ein Tag für Spiritualität, Kunst und Mitgefühl; Grenzen lösen sich auf und der Schein trügt leichter."
+  },
+  "phases": [
+    {
+      "name": "Neumond",
+      "text": "Ein neuer Mondzyklus beginnt. Jetzt ist die Zeit für Absichten, Anfänge und das Säen von Ideen; die Energie ist still und nach innen gerichtet."
+    },
+    {
+      "name": "Zunehmende Sichel",
+      "text": "Die Energie wächst und die Ideen nehmen erste Gestalt an. Jetzt ist die Zeit für kleine, stetige Schritte und das Sammeln von Mitteln."
+    },
+    {
+      "name": "Erstes Viertel",
+      "text": "Der Moment, zu handeln und Hindernisse zu überwinden. Was beim Neumond begann, wird jetzt geprüft, und Entschlossenheit ist gefragt."
+    },
+    {
+      "name": "Zunehmender Mond",
+      "text": "Die Zeit, vor der Vollendung zu verfeinern und anzupassen. Die Mühe, die du jetzt aufwendest, macht den Unterschied im Ergebnis."
+    },
+    {
+      "name": "Vollmond",
+      "text": "Der Höhepunkt des Mondzyklus. Die Gefühle sind am stärksten, Wahrheiten kommen ans Licht, und was gesät wurde, zeigt seine Ernte."
+    },
+    {
+      "name": "Abnehmender Mond",
+      "text": "Die Zeit zum Teilen, für Dankbarkeit und um Erfahrung weiterzugeben. Das Erreichte wird genutzt und die Lektionen werden gesammelt."
+    },
+    {
+      "name": "Letztes Viertel",
+      "text": "Die Zeit zu überprüfen und loszulassen. Was nicht mehr dient, wird jetzt ohne Zögern losgelassen."
+    },
+    {
+      "name": "Abnehmende Sichel",
+      "text": "Das Ende des Mondzyklus. Die Zeit für Ruhe, Aufräumen und die Vorbereitung auf einen Neuanfang; die körperliche Energie ist geringer."
+    }
+  ],
+  "retro": {
+    "mercury": "Der rückläufige Merkur stört Kommunikation, Termine, Geräte und Reisen. Es ist eine Zeit zum Überprüfen und Umdenken; neue Verträge und große Anschaffungen werden verschoben, und Menschen aus der Vergangenheit kehren zurück.",
+    "venus": "Die rückläufige Venus öffnet Fragen von Liebe und Geld erneut. Alte Beziehungen tauchen wieder auf, die Werte in der Liebe werden überprüft, und Schönheitsbehandlungen und große Ausgaben für das Aussehen werden verschoben.",
+    "mars": "Der rückläufige Mars bremst die Energie und lenkt die Wut nach innen. Neue Projekte und Konfrontationen geraten ins Stocken; richtig ist, Begonnenes abzuschließen und alte Streitigkeiten beizulegen.",
+    "jupiter": "Der rückläufige Jupiter lenkt das Wachstum nach innen. Chancen entstehen aus dem Überprüfen von Plänen und Überzeugungen, und die äußere Ausdehnung verlangsamt sich, bis er wieder direkt wird.",
+    "saturn": "Der rückläufige Saturn bringt aufgeschobene Verantwortung und Lektionen zurück. Verpflichtungen werden überprüft und schwache Strukturen werden sichtbar; was auf festem Grund gebaut ist, hält.",
+    "uranus": "Der rückläufige Uranus macht die Veränderung innerlich, bevor sie äußerlich wird. Der Wunsch nach Freiheit reift still, und plötzliche Entscheidungen werden überdacht.",
+    "neptune": "Der rückläufige Neptun nimmt Illusionen und enthüllt die Wahrheit. Träume werden an der Wirklichkeit gemessen, und die Intuition wird klarer und wahrer.",
+    "pluto": "Der rückläufige Pluto vertieft die innere Wandlung. Was begraben war, kommt hoch, um zu heilen, und Macht und Kontrolle in Beziehungen werden überprüft.",
+    "chiron": "Der rückläufige Chiron öffnet alte Wunden, um sie zu heilen. Der Schmerz, der wieder aufgetaucht ist, trägt seinen eigenen Weg zur Heilung in sich."
+  },
+  "noRetro": "Heute ist kein Planet rückläufig. Die Energie bewegt sich klar nach vorn, und die Zeit ist richtig, um anzufangen und voranzukommen.",
+  "aspects": {
+    "conjunction": "Die beiden Energien verschmelzen und wirken mit Kraft zusammen.",
+    "trine": "Harmonie und Leichtigkeit; die Dinge fließen ohne Widerstand.",
+    "sextile": "Eine offene Chance, für die eine kleine Initiative genügt.",
+    "square": "Spannung und Herausforderung, die zu Handlung und Veränderung drängen.",
+    "opposition": "Ein Tauziehen zwischen zwei Seiten; das Gleichgewicht ist die Antwort."
+  }
+}

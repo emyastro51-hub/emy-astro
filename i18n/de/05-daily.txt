@@ -1,0 +1,35 @@
+######## daily horoscope page, menu link and homepage banner
+@@ برجك اليوم
+=> Tageshoroskop
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Tägliche Vorhersagen, berechnet auf dein eigenes Horoskop
+@@ توقعات برجك تنتظرك الان
+=> Dein Horoskop wartet jetzt auf dich
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> Eine kurze tägliche Vorhersage, berechnet auf dein eigenes Horoskop: der heutige Himmel auf seinem Weg durch die Häuser deines Geburtshoroskops.
+@@ معلومات ميلادك
+=> Deine Geburtsdaten
+@@ مرة واحدة فقط. يحفظها الموقع على جهازك ويعرض لك برجك اليومي كلما فتحته.
+=> Nur einmal. Die Website speichert sie auf deinem Gerät und zeigt dir dein Tageshoroskop jedes Mal, wenn du wiederkommst.
+@@ اعرض توقعاتي
+=> Mein Horoskop anzeigen
+@@ عن برجك اليوم
+=> Über das Tageshoroskop
+@@ كيف تُحسب توقعات برجك اليوم؟
+=> Wie wird das Tageshoroskop berechnet?
+@@ يحسب الموقع مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري في هذا اليوم، ويرى في أي بيت من بيوت خريطتك الميلادية يمر كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد العمل والمال، والشمس موضوع الشهر، والمشتري أين حظك.
+=> Die Website berechnet, wo Mond, Sonne, Merkur, Venus, Mars und Jupiter an dem Tag stehen und durch welches Haus deines Geburtshoroskops jeder von ihnen läuft. Der Mond bestimmt die Stimmung des Tages, Venus die Liebe, Mars und Merkur Arbeit und Geld, die Sonne das Thema des Monats und Jupiter, wo dein Glück liegt.
+@@ لماذا أحتاج إلى وقت ميلادي؟
+=> Warum brauche ich meine Geburtszeit?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. مع الوقت تُحسب التوقعات على طالعك وتكون أدق، ودونه تُحسب على برج الشمس.
+=> Deine Geburtszeit ergibt deinen Aszendenten, und der Aszendent legt die Häuser deines Horoskops fest. Mit der Zeit beruht die Vorhersage auf deinem Aszendenten und ist genauer; ohne sie beruht sie auf deinem Sonnenzeichen.
+@@ أين تُحفظ معلوماتي؟
+=> Wo werden meine Daten gespeichert?
+@@ تُحفظ معلوماتك على جهازك، داخل المتصفح. وإذا سجّلت دخولك بحساب Google تُحفظ في حسابك أيضاً، لتراها على أي جهاز، ولا يستطيع أحد غيرك قراءتها. يمكنك تعديلها أو حذفها في أي وقت من الأزرار تحت التوقعات.
+=> Deine Daten werden auf deinem Gerät gespeichert, in deinem Browser. Wenn du dich mit Google anmeldest, werden sie auch in deinem Konto gespeichert, damit du sie auf jedem Gerät sehen kannst, und niemand sonst kann sie lesen. Du kannst sie jederzeit mit den Tasten unter der Vorhersage bearbeiten oder löschen.
+@@ احسب التوافق بين شخصين
+=> Kompatibilität zweier Menschen
+
+######## zodiac signs section (menu)
+@@ الأبراج
+=> Sternzeichen

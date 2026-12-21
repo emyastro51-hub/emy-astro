@@ -1,0 +1,227 @@
+{
+  "cats": {
+    "emotion": {
+      "title": "Duygusal bağ",
+      "high": "Duygularınız birbirini kolayca anlıyor; ikiniz de birbirinizin yanında kendinizi güvende ve rahat hissediyorsunuz. Bu duygusal uyum ilişki için sağlam bir temel.",
+      "mid": "Aranızda iyi bir duygusal uyum var; duyguları ifade etme biçiminizde ve ihtiyaçlarınızda farklar bulunuyor. Dinlemek ve sabırlı olmak sizi yakınlaştırır.",
+      "low": "Şeyleri farklı biçimlerde hissediyor ve ifade ediyorsunuz; biriniz anlaşılmadığını hissediyor. İlişkinin bu yanı açık konuşma ve karşılıklı özen ister."
+    },
+    "love": {
+      "title": "Aşk ve çekim",
+      "high": "Aranızdaki çekim açık ve güçlü; sıcak duygular ve yakın olmak için içten bir istek var. Özen gösterildiğinde aşk burada kolayca büyür.",
+      "mid": "Aranızda gerçek bir çekim var, ama her biriniz farklı seviyor ve sevgisini farklı gösteriyor. Birbirinizin aşk dilini öğrendikçe ilişki ısınır.",
+      "low": "Aranızdaki çekim daha sessiz ya da daha değişken; ilişkiden farklı şeyler istiyorsunuz. Küçük ilgiler ve açıkça söylenen duygular büyük fark yaratır."
+    },
+    "mind": {
+      "title": "Anlayış ve iletişim",
+      "high": "Birbirinizi çabuk anlıyorsunuz; birlikte konuşmak kolay ve keyifli. Bu, anlaşmazlıkları sohbetle çözmenize ve birlikte plan yapmanıza yardım eder.",
+      "mid": "Aranızdaki iletişim çoğu zaman iyi; düşünme biçiminizde ya da karar verme hızınızda farklar var. Kendinizi açıklamak ve niyet varsaymamak yanlış anlamaları önler.",
+      "low": "Düşünme ve konuşma biçimleriniz farklı, bu yüzden yanlış anlamalar tekrarlanıyor. Konuşmak için doğru anı seçmek ve tartışmalarda sakin kalmak iletişimi çok iyileştirir."
+    },
+    "future": {
+      "title": "İstikrar ve gelecek",
+      "high": "Benzer hedefleriniz ve kalıcı bir şey kurma isteğiniz var. İkiniz de bağlı olduğunuzda bu ilişki dayanır ve zorlukları atlatır.",
+      "mid": "İstikrar için makul bir temeliniz var; önceliklerinizde ya da geleceği görme biçiminizde farklar bulunuyor. Ortak hedeflerde anlaşmak ilişkiyi güçlendirir.",
+      "low": "Bağlılığı ve geleceği farklı görüyorsunuz; biriniz diğerinden daha kısıtlanmış hissediyor. İlişki netlik, sabır ve her birinizin ne istediği konusunda anlaşma ister."
+    }
+  },
+  "overall": [
+    "Doğalarınız önemli noktalarda farklı, bu yüzden bu ilişki çoğundan daha fazla sabır ve anlayış ister. Farklılık başarısızlık demek değildir, ama farkındalık ve aranızda net anlaşmalar gerektirir.",
+    "Uyumunuz orta düzeyde: bazı şeyler sizi güçlü biçimde bağlıyor, bazıları ise bilinçli çaba istiyor. Buradaki başarı büyük ölçüde birbirinizi anlama isteğinize bağlı.",
+    "Uyumunuz iyi: ilişkinizde bazı doğal farkların yanında gerçek bir uyum var. Sohbet ve anlayış bu farkları bir denge kaynağına dönüştürür.",
+    "Uyumunuz güçlü; uyum noktaları farklılıklardan fazla. Zayıf alanlara biraz özen gösterildiğinde ilişki ikiniz için de rahat ve doyurucu olur.",
+    "Dikkat çekici derecede uyumlu bir enerji sizi bir araya getiriyor ve uyumunuz ilişkinin çoğu alanında görülüyor. Burada aşkı ve anlayışı kolaylaştıran doğal bir uyum var."
+  ],
+  "verdicts": [
+    "Emek isteyen bir uyum",
+    "Orta uyum",
+    "İyi uyum",
+    "Güçlü uyum",
+    "Olağanüstü uyum"
+  ],
+  "signs": {
+    "moon": [
+      "Duygusal ihtiyaçlarınız çok benzer, bu yüzden her biriniz uzun açıklamalara gerek kalmadan diğerini neyin rahatlattığını anlıyor.",
+      "Burçlar komşu, bu yüzden duygusal ihtiyaçlarınız farklı, ama zamanla onları anlayıp uyum sağlıyorsunuz.",
+      "Burçlar uyum içinde, bu yüzden birbirinize duygusal destek vermek ve rahatlık sağlamak kolay.",
+      "Burçlar mizaçta çatışıyor, bu yüzden biriniz diğerinin beklemediği şeye ihtiyaç duyuyor; bu da sabır ve anlayış ister.",
+      "Burçlar aynı elementten, duygusal uyumun en güzel işaretlerinden biri: şeyleri benzer biçimde hissediyor ve ifade ediyorsunuz.",
+      "Burçların ortak noktası az, bu yüzden güveni farklı yollarla buluyorsunuz; bu da sürekli anlayış ister.",
+      "Burçlar karşıt, bu yüzden duygusal olarak birbirinizi tamamlıyorsunuz: birinde eksik olan diğerinde var, biraz da çekişmeyle."
+    ],
+    "sun": [
+      "Doğalarınız ve hayat hedefleriniz benzer, bu yüzden aynı yönde ilerliyorsunuz; yalnızca her birinize parlayacak alan bırakın.",
+      "Burçlar komşu, bu yüzden doğalarınız farklı, ama her biriniz eksik olanı diğerinden öğreniyor.",
+      "Burçlar uyum içinde, bu yüzden her biriniz diğerinin hedeflerini destekliyor ve birlikte çalışmak kolay.",
+      "Burçlar mizaçta çatışıyor, bu yüzden hedeflerinizi farklı yollarla kovalıyorsunuz; bu da iki taraftan esneklik ister.",
+      "Burçlar aynı elementten, bu yüzden hayata benzer bakıyorsunuz ve ortak bir gelecek kurmak kolay.",
+      "Burçlar mizaçta ve tempoda farklı, bu yüzden birlikte ilerlemek için her birinizin diğerinin önceliklerini anlaması gerekiyor.",
+      "Burçlar karşıt, bu yüzden her biriniz diğerindeki farklılığa çekiliyor; bu farkı kabul ettiğinizde güzel bir dengeye ulaşıyorsunuz."
+    ],
+    "mercury": [
+      "Benzer düşünüyorsunuz, bu yüzden aynı dili konuşuyor ve birbirinizin fikirlerini yarıda anlıyorsunuz.",
+      "Burçlar komşu, bu yüzden farklı düşünüyorsunuz, ama sohbetleriniz her birinize yeni bir bakış açısı açıyor.",
+      "Burçlar uyum içinde, bu yüzden sohbet akıyor ve faydalı oluyor; fikir alışverişi kolay.",
+      "Düşünme biçimleriniz çatışıyor, bu yüzden şeylere tamamen farklı açılardan bakıyorsunuz; burada sakin konuşmak şart.",
+      "Burçlar aynı elementten, bu yüzden görüşlerinizde ve şeylerle başa çıkma biçiminizde sık sık anlaşıyorsunuz.",
+      "Düşünme tarzlarınız farklı, bu yüzden sözler yanlış anlaşılıyor; kendinizi açıklamak ilişkiyi küçük kavgalardan korur.",
+      "Burçlar karşıt, bu yüzden görüşleriniz sık sık ayrışıyor ve bu fark sohbetlerinizi zengin ve keyifli kılıyor."
+    ],
+    "venusmars": [
+      "Birinizin sevme biçimi diğerinin arzusunu gösterme biçimiyle örtüşüyor; güçlü ve doğrudan bir çekim.",
+      "Burçlar komşu, bu yüzden çekim var ama kendini göstermesi zaman alıyor.",
+      "Burçlar uyum içinde, bu yüzden aranızdaki çekim yumuşak ve kolay; her biriniz değer gördüğünü hissediyor.",
+      "Burçlar mizaçta çatışıyor, bu yüzden çekim güçlü ama gerilim ve ara sıra tartışmayla birlikte geliyor.",
+      "Burçlar aynı elementten, bu yüzden çekim doğal ve uyumlu hissettiriyor; arzularınız kolayca örtüşüyor.",
+      "Burçlar farklı, bu yüzden biriniz diğerini neyin çektiğini anlamıyor; birbirinizi daha derinden tanımanız gerekiyor.",
+      "Burçlar karşıt, en güçlü çekim türlerinden biri: her biriniz diğerini tamamlıyor ve kendine çekiyor."
+    ]
+  },
+  "pairs": {
+    "sun-sun": {
+      "c": "Kişilikleriniz ve hedefleriniz çok benzer, bu yüzden birbirinizin motivasyonlarını kolayca anlıyorsunuz. Yalnızca rekabete dikkat edin ve birbirinize alan tanıyın.",
+      "h": "Birbirinizin kişiliğine saygı duyuyorsunuz ve her biriniz diğerini kendisi olmaya yüreklendiriyor. Bu uyum ilişkiye güven ve rahatlık veriyor.",
+      "t": "Her birinizin güçlü bir iradesi ve farklı bir yaşam biçimi var, bu yüzden kararlarda ve kimin yöneteceği konusunda çatışıyorsunuz. Karşılıklı fedakârlık bu gerilimi güce dönüştürür."
+    },
+    "sun-moon": {
+      "c": "En güçlü uyum işaretlerinden biri: {p1} tarafındaki kişilik, {p2} tarafındaki duygularla aynı frekansta; her biriniz diğerine ihtiyaç duyduğu sıcaklığı ve güveni veriyor.",
+      "h": "{p1} tarafındaki kişilik ile {p2} tarafındaki duygular kolayca uyuşuyor, bu yüzden günlük hayatınız sakin ve her biriniz anlaşıldığını hissediyor.",
+      "t": "{p1} tarafındaki kişilik, {p2} tarafındaki duygusal ihtiyaçları olması gerektiği gibi karşılamıyor, bu yüzden biriniz değer görmediğini hissediyor. İhtiyaçlarınızı açıkça söylemek bu gerilimi azaltır."
+    },
+    "sun-mercury": {
+      "c": "{p2} tarafındaki zihin, {p1} tarafındaki hedefleri iyi anlıyor; sohbetleriniz cesaret verici ve birinizin fikirleri diğerinin planlarını destekliyor.",
+      "h": "Birlikte konuşmak kolay ve verimli: {p2} tarafındaki fikirler {p1} tarafındaki hırsları destekliyor; birlikte plan yapmada ve karar vermede iyisiniz.",
+      "t": "{p2} tarafındaki fikirler {p1} tarafındaki yaşam biçimini eleştiriyor ve biriniz dinlenmediğini hissediyor. Tartışmalarda sakin kalmak gereksiz kavgaları önler."
+    },
+    "sun-venus": {
+      "c": "Sıcak bir çekim ve açık bir sevgi: {p2} tarafındaki Venüs, {p1} tarafındaki kişiliğe hayran; ikiniz de değer görüp sevildiğinizi hissediyorsunuz, aşkın en güzel işaretlerinden biri.",
+      "h": "Aranızda sevgi ve karşılıklı hayranlık var: {p2}, {p1} için hayata incelik ve güzellik katıyor; iltifatlar ve sevgi dolu sözler kolayca geliyor.",
+      "t": "Hayranlık var, ama zevkleriniz ve sevgiyi gösterme biçimleriniz farklı, bu yüzden biriniz istediğinden az değer gördüğünü hissediyor. Küçük ayrıntılara özen bunu düzeltir."
+    },
+    "sun-mars": {
+      "c": "{p2} tarafındaki Mars, {p1} için coşku ve itici güç demek; aranızda çekim ve enerji var, çabuk kavgaya dönüşen bir keskinlikle birlikte.",
+      "h": "Birlikte coşkuyla çalışıyorsunuz: {p2} tarafındaki enerji {p1} tarafındaki hedefleri destekliyor; ortak etkinliklerde ve projelerde birlikte başarılısınız, sağlıklı bir çekimle.",
+      "t": "Coşkunuz inada ve irade savaşına dönüşüyor; {p2} tarafındaki dürtüsellik {p1} tarafındaki gururla karşılaşıyor. Birbirinize meydan okumaktan kaçının, rekabet yerine iş birliğini seçin."
+    },
+    "sun-jupiter": {
+      "c": "{p2} tarafındaki Jüpiter, {p1} için destek ve iyimserlik demek; ilişkinin büyümeye ve fırsatlara kapı açtığını hissediyorsunuz, aranızda cömertlik ve iyi niyet var.",
+      "h": "Birbirinizi cömertçe destekliyorsunuz: {p2}, {p1} için ufku genişletiyor ve özgüveni güçlendiriyor; ilişki size iyimserlik ve fırsat getiriyor.",
+      "t": "Aranızda iyimserlik ve sevgi var, ama biriniz fazla söz veriyor ya da fazla bekliyor ve bazı konularda değerleriniz farklı. Gerçekçi planlar bu güzel yanı korur."
+    },
+    "sun-saturn": {
+      "c": "Bağlılık ve sorumluluk içeren ciddi bir ilişki: {p2} tarafındaki Satürn ilişkiye istikrar veriyor, ama {p1} kendini kısıtlanmış ya da eleştirilmiş hissediyor. Suçlama yerine teşvik dengeyi korur.",
+      "h": "{p2} tarafındaki Satürn ilişkiye istikrar ve sabır veriyor ve {p1} için uzun vadeli hedeflere ulaşmayı kolaylaştırıyor. Bu, kalıcı bir ilişkinin işareti.",
+      "t": "Bir kısıtlanmışlık duygusu ve fazla eleştiri ilişkiye ağır geliyor; {p2} tarafındaki ciddiyet {p1} tarafındaki kendiliğindenliğe ağır geliyor. Karşılıklı takdir ve esneklik yükü hafifletir."
+    },
+    "moon-moon": {
+      "c": "Duygularınız çok yakın, bu yüzden aynı şeyleri aynı anda hissediyor ve ilişkide bir yuva ve güven buluyorsunuz. Yalnızca kötü bir ruh hâlinin aranızda ne kadar çabuk geçtiğine dikkat edin.",
+      "h": "Güzel bir duygusal uyum: birbirinizin ihtiyaçlarını kolayca anlıyorsunuz, günlük hayatınız sakin ve rahat.",
+      "t": "Duygusal ihtiyaçlarınız ve duygularla başa çıkma biçimleriniz farklı, bu yüzden zor anlarda yanlış anlamalar çıkıyor. Birbirinizin ruh hâline saygı göstermek sizi yakınlaştırır."
+    },
+    "moon-mercury": {
+      "c": "{p2} tarafındaki zihin, {p1} tarafındaki duyguları iyi anlıyor; en derin duygularınızı kolayca konuşuyorsunuz ve her biriniz dinlendiğini hissediyor.",
+      "h": "Sohbetleriniz kalbi rahatlatıyor: {p2} tarafındaki sözler {p1} için güven veriyor ve duygularınızı kelimelere dökmekte iyisiniz.",
+      "t": "{p2} tarafındaki sözler {p1} tarafındaki duygulara kuru ya da fazla mantıklı geliyor ve istemeden kırıyor. Sözleri incelikle seçmek fark yaratır."
+    },
+    "moon-venus": {
+      "c": "Şefkat ve içten sevgi: {p2} tarafındaki Venüs, {p1} tarafındaki duygulara sıcaklık ve incelik veriyor; bir ilişkide aşkın ve huzurun en güzel işaretlerinden biri.",
+      "h": "Aranızda nezaket ve şefkat var, bu yüzden birlikteyken rahatsınız ve ilişki sevgi ve özenle dolu.",
+      "t": "Sevgi var, ama birinizi duygusal olarak rahatlatan şey diğerinin zevkine ve sevme biçimine uymuyor. İhtiyaçlarınızı açıkça söylemek bu farkı ortadan kaldırır."
+    },
+    "moon-mars": {
+      "c": "Güçlü çekim ve yoğun duygular: {p2} tarafındaki Mars, {p1} tarafındaki duyguları güçlü biçimde harekete geçiriyor; ilişki canlı ve sıcak, çabuk öfke ise kırıcı.",
+      "h": "{p2} tarafındaki Mars, {p1} tarafındaki duyguları koruyor ve onlara cesaret veriyor; aranızda dengeli bir sıcaklık ve coşku var, birlikte güvenle ilerliyorsunuz.",
+      "t": "{p2} tarafındaki dürtüsellik {p1} tarafındaki hassasiyeti yaralıyor, bu yüzden duygusal kavgalar tekrarlanıyor. Cevap vermeden önce durmak ve sert sözlerden kaçınmak ilişkiyi korur."
+    },
+    "moon-jupiter": {
+      "c": "{p2} tarafındaki Jüpiter, {p1} tarafındaki duygulara güven ve iyimserlik veriyor; birlikte mutlu ve cömert hissediyorsunuz, ilişki sürekli bir destek kaynağı.",
+      "h": "Rahat ve iyimser bir ilişki: {p1} tarafındaki kalp {p2} yanında destek ve huzur buluyor; aranızda cömertlik ve hoşgörü hâkim.",
+      "t": "Aranızda nezaket ve cömertlik var, ama beklentileriniz farklı ve biriniz fazla veriyor ya da fazla istiyor. Vermek ile almak arasında denge kurmak uyumu korur."
+    },
+    "moon-saturn": {
+      "c": "Ciddi ve uzun vadeli bir bağ: {p2} tarafındaki Satürn, {p1} tarafındaki duygulara istikrar veriyor, ama soğuk ya da mesafeli görünüyor. İfadede sıcaklık bu ciddiyeti dengeler.",
+      "h": "{p2} tarafındaki Satürn ilişkiye istikrar ve sadakat veriyor; {p1} tarafındaki kalp bu ilişkinin güveni hak ettiğini biliyor. Bu, uzun bir bağlılığın işareti.",
+      "t": "{p2} tarafındaki ciddiyet {p1} tarafındaki duygulara sert ya da soğuk geliyor, bu yüzden biriniz ilişkinin içinde yalnız hissediyor. Günlük şefkat ve takdir bu duyguyu hafifletir."
+    },
+    "mercury-mercury": {
+      "c": "Düşünce biçimleriniz çok yakın, bu yüzden birbirinizin cümlelerini tamamlıyor, fikirleri yarıda anlıyor ve konuşacak konu hiç bitmiyor.",
+      "h": "Aranızdaki iletişim akıcı ve keyifli: fikir alışverişi kolay ve sorunlara ortak çözümler buluyorsunuz.",
+      "t": "Düşünme ve konuşma biçimleriniz farklı, bu yüzden tartışmalar kavgaya dönüşüyor. Cevap vermeden önce sonuna kadar dinlemek iletişimi çok iyileştirir."
+    },
+    "mercury-venus": {
+      "c": "Nazik sözler ve yumuşak bir anlayış: {p1} tarafındaki zihin, {p2} tarafındaki Venüs’te zevk ve güzellik buluyor; birlikte konuşmayı seviyorsunuz ve iltifatlar kolayca geliyor.",
+      "h": "Birbirinizle nazikçe konuşuyor ve kolayca anlaşıyorsunuz; ortak zevkiniz sohbetlerinizi ayrıca keyifli kılıyor.",
+      "t": "Birinizin söyledikleri diğerinin duymak istediklerinden farklı, bu yüzden sözler kuru ya da takdirsiz geliyor. Nazik bir söz aranızda büyük fark yaratır."
+    },
+    "mercury-mars": {
+      "c": "Canlı tartışmalar ve eyleme dönüşen fikirler: {p2} tarafındaki Mars, {p1} tarafındaki fikirleri uygulamaya itiyor; sohbetler çabuk keskinleşiyor.",
+      "h": "Birlikte etkin biçimde çalışıyorsunuz: {p1} tarafındaki fikirler {p2} yanında hayata geçirme coşkusunu buluyor; işte ve projelerde birlikte başarılısınız.",
+      "t": "Sohbetleriniz sert tartışmalara dönüşüyor, çünkü {p2} tarafındaki cevaplar {p1} için saldırgan geliyor. Öfkeliyken tartışmayı ertelemek pişman olacağınız sözlerden korur."
+    },
+    "mercury-jupiter": {
+      "c": "Geniş ufuklu sohbetler: {p2} tarafındaki Jüpiter, {p1} tarafındaki fikirleri genişletiyor; birbirinizden öğreniyor ve planlar ile hayaller hakkında konuşmayı seviyorsunuz.",
+      "h": "Bilgiyi ve fikirleri iyimserlikle paylaşıyorsunuz; her biriniz diğerinde cesaret ve şeylere daha geniş bir bakış buluyor.",
+      "t": "Görüşleriniz ilkelerde ayrışıyor; {p1} tarafındaki ayrıntılar {p2} tarafındaki geniş bakışın yanında küçük kalıyor. Diğer bakış açısına saygı sohbeti verimli kılar."
+    },
+    "mercury-saturn": {
+      "c": "Ciddi ve sorumlu sohbetler: {p2} tarafındaki Satürn, {p1} tarafındaki fikirlere derinlik ve düzen veriyor, ama eleştirel görünüyor.",
+      "h": "Ciddi konularda ve planlamada anlaşıyorsunuz; {p2} tarafındaki Satürn, {p1} tarafındaki fikirlerin gerçekçi ve sağlam olmasına yardım ediyor.",
+      "t": "{p2} tarafındaki yorumlar {p1} tarafındaki fikirlere eleştiri ya da ret gibi geliyor, bu yüzden daha az konuşuyorsunuz. Yorumlardan önce teşvik etmek sohbetin kapısını açar."
+    },
+    "venus-venus": {
+      "c": "Aşkta ve güzellikte zevkleriniz çok benzer, bu yüzden aynı şeylerden hoşlanıyor ve birbirinizi nasıl mutlu edeceğinizi biliyorsunuz.",
+      "h": "Zevkte ve sevgiyi ifade etme biçiminde anlaşıyorsunuz, bu yüzden ilişki güzel ortak anlarla dolu.",
+      "t": "Zevkleriniz ve sevme biçimleriniz farklı, bu yüzden biriniz sevgisini diğerinin fark etmediği bir biçimde gösteriyor. Birbirinizin aşk dilini öğrenmek aradaki mesafeyi kapatır."
+    },
+    "venus-mars": {
+      "c": "Güçlü ve açık bir çekim: {p1} tarafındaki Venüs’ün inceliği {p2} tarafındaki Mars’ın tutkusuyla buluşuyor; iki insan arasındaki çekimin ve aşkın en güçlü işaretlerinden biri.",
+      "h": "Uyumlu ve sıcak bir çekim: {p2} tarafındaki tutku {p1} tarafındaki inceliği tamamlıyor; yakın olma isteği ve şefkatle tutku arasında güzel bir denge var.",
+      "t": "Aranızdaki çekim güçlü ama gerilim ve çekişmeyle geliyor, bu yüzden ilişki tutku ile kavga arasında gidip geliyor. Sabır bu kıvılcımı kalıcı bir aşka dönüştürür."
+    },
+    "venus-jupiter": {
+      "c": "Cömert ve sevgi dolu bir ilişki: {p2} tarafındaki Jüpiter, {p1} tarafındaki aşkı ve neşeyi katlıyor; birlikte mutlu ve minnettar hissediyorsunuz.",
+      "h": "Sevgi, cömertlik ve iyimserlik sizi bir araya getiriyor; hayatın tadını birlikte çıkarıyorsunuz ve ilişki ikiniz için de bir neşe kaynağı.",
+      "t": "Aranızda aşk ve cömertlik var, ama biriniz fazla bekliyor ya da harcamada ve keyifte aşırıya kaçıyor. Ölçülü olmak ilişkinin bu güzel yanını korur."
+    },
+    "venus-saturn": {
+      "c": "Ciddi ve sadık bir aşk: {p2} tarafındaki Satürn, {p1} tarafındaki duygulara kararlılık ve bağlılık veriyor, ama sevgiyi göstermekte çekingen.",
+      "h": "Kalıcı aşkın işareti: {p2} tarafındaki Satürn ilişkiyi koruyor, ona sadakat ve istikrar veriyor; duygularınız zamanla olgunlaşıyor.",
+      "t": "İlişki soğuk ya da kısıtlı geliyor, çünkü {p2} tarafındaki sevgi gösterme biçimi {p1} tarafındaki Venüs’ün beklediğinden farklı. Sıcaklık ve iltifat bu soğukluğu kırar."
+    },
+    "mars-mars": {
+      "c": "Enerjiniz ve itici gücünüz benzer, bu yüzden hedeflerinize birlikte koşuyorsunuz; ikiniz de yönetmek istediğinizde inatlarınız çatışıyor.",
+      "h": "Aynı tempoda ilerliyorsunuz, bu yüzden birlikte etkin biçimde çalışıyor, ortak etkinliklerden keyif alıyor ve sağlıklı bir çekim paylaşıyorsunuz.",
+      "t": "Enerjileriniz kolayca çatışıyor, bu yüzden kavgalar çabuk alevleniyor ve geri adım atmak zor. Bu enerjiyi ortak bir işe ya da spora yönlendirmek gerilimi azaltır."
+    },
+    "mars-jupiter": {
+      "c": "Ortak hırs ve büyük coşku: {p2} tarafındaki Jüpiter, {p1} tarafındaki itici gücü büyütüyor; maceralarda ve projelerde birlikte başarılısınız.",
+      "h": "Birbirinizin hırslarını iyimserlik ve güvenle destekliyorsunuz; birlikte çalışmakta başarı ve keyif buluyorsunuz.",
+      "t": "Birbirinizi aşırılığa ve aceleci kararlara itiyorsunuz; inançlarınız da farklı. Sakin bir planlama coşkunuzu verimli kılar."
+    },
+    "mars-saturn": {
+      "c": "Sürtüşme ve ciddiyet içeren bir ilişki: {p2} tarafındaki Satürn, {p1} tarafındaki itici gücü frenliyor, bu yüzden biriniz hüsrana uğramış ya da kontrol ediliyor hissediyor. Rollerde anlaşmak bu baskıyı hafifletir.",
+      "h": "{p2} tarafındaki Satürn, {p1} tarafındaki coşkuya sabır ve yapı veriyor; birlikte büyük ve uzun vadeli şeyler başarıyorsunuz.",
+      "t": "İki harita arasındaki en zor temaslardan biri: {p1} tarafındaki itici güç {p2} tarafındaki sınırlara çarpıyor, bu yüzden özgürlük ve kontrol kavgaları tekrarlanıyor. Burada sabır ve karşılıklı saygı şart."
+    },
+    "sun-asc": {
+      "c": "Güçlü bir ilk izlenim ve açık bir yakınlık: {p1} tarafındaki kişilik {p2} tarafındaki Yükselen ile aynı frekansta; ikiniz de en baştan tanıdık hissediyorsunuz.",
+      "h": "{p1} tarafındaki kişilik {p2} tarafındaki Yükselen ile uyumlu; birlikte rahat hissediyorsunuz ve her biriniz diğerinin dışarıdaki imajını destekliyor.",
+      "t": "{p1} tarafındaki kişilik {p2} tarafındaki dış tavırla çatışıyor, bu yüzden başta uyum daha zor. Birbirinizi daha derinden tanımak bu farkı hafifletir."
+    },
+    "moon-asc": {
+      "c": "Hızlı bir yakınlık ve açık bir huzur: {p1} tarafındaki duygular {p2} tarafındaki Yükselen ile aynı frekansta; ilk buluşmadan itibaren ikiniz de güvende ve yakın hissediyorsunuz.",
+      "h": "Birlikte rahat ve huzurlu hissediyorsunuz, çünkü {p1} tarafındaki Ay {p2} tarafındaki Yükselen ile uyumlu; bu da ortak hayatı kolaylaştırıyor.",
+      "t": "{p1} tarafındaki duygular {p2} tarafındaki dış tavra uymuyor, bu yüzden tepkiler yanlış anlaşılıyor. Sabır ve birbirinizi tanımak sizi yakınlaştırır."
+    },
+    "venus-asc": {
+      "c": "En baştan açık bir hayranlık: {p1} tarafındaki Venüs {p2} tarafındaki Yükselen’in üzerine düşüyor; aranızda çekicilik, karşılıklı hayranlık ve kolay bir sevgi var.",
+      "h": "Aranızda hayranlık ve yumuşak bir çekim var, çünkü {p1} tarafındaki Venüs {p2} tarafındaki Yükselen ile uyumlu; iltifatlar ve yakınlık kolayca geliyor.",
+      "t": "Hayranlık var, ama {p1} tarafındaki zevk {p2} tarafındaki tavırla tam örtüşmüyor, bu yüzden ilişki farklı mizaçlarınızı anlamayı gerektiriyor."
+    },
+    "mars-asc": {
+      "c": "Güçlü çekim ve doğrudan coşku: {p1} tarafındaki Mars {p2} tarafındaki Yükselen’i güçlü biçimde harekete geçiriyor; aranızda enerji ve canlılık var, tavır ise keskin.",
+      "h": "{p1} tarafındaki Mars {p2} tarafındaki Yükselen’e coşku ve cesaret veriyor; birlikte etkinsiniz ve ilişkide kendinizi hayat dolu hissediyorsunuz.",
+      "t": "{p1} tarafındaki itici güç {p2} için rahatsız edici ya da saldırgan geliyor, bu yüzden küçük çatışmalar tekrarlanıyor. Daha yumuşak bir tavır bu sürtüşmeyi azaltır."
+    }
+  }
+}

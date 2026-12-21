@@ -1,0 +1,101 @@
+######## compat.html (compatibility calculator) and the menu link
+@@ حاسبة التوافق
+=> Uyum
+@@ حاسبة التوافق الفلكي
+=> Astrolojik Uyum Hesaplayıcı
+@@ أدخل بيانات ميلادك وبيانات الطرف الآخر لتعرف نسبة التوافق بينكما، واقرأ تحليلاً مجانياً للعلاقة.
+=> Uyum yüzdeni öğrenmek ve ilişkinin ücretsiz analizini okumak için kendi doğum bilgilerini ve partnerininkileri gir.
+@@ الطرف الأول (أنت)
+=> 1. kişi (sen)
+@@ الطرف الثاني
+=> 2. kişi
+@@ تاريخ الميلاد
+=> Doğum tarihi
+@@ وقت الميلاد
+=> Doğum saati
+@@ لا أعرف وقت الميلاد
+=> Doğum saatini bilmiyorum
+@@ مكان الميلاد
+=> Doğum yeri
+@@ اكتب اسم المدينة، مثل: بغداد
+=> Şehir adını yaz, ör. İstanbul
+@@ يُرجى اختيار مدينة الميلاد من القائمة.
+=> Lütfen doğum şehrini listeden seç.
+@@ مكان الميلاد اختياري عندما يكون وقت الميلاد غير معروف.
+=> Doğum saati bilinmiyorsa doğum yeri isteğe bağlıdır.
+@@ احسب التوافق
+=> Uyumu hesapla
+@@ جارٍ تجهيز الحسابات…
+=> Hesaplamalar hazırlanıyor…
+@@ عن حاسبة التوافق الفلكي
+=> Uyum hesaplayıcı hakkında
+@@ ما هي حاسبة التوافق الفلكي؟
+=> Astrolojik uyum hesaplayıcı nedir?
+@@ تقارن الحاسبة بين خريطتي الميلاد لشخصين: تنظر في الاتصالات بين كواكب أحدهما وكواكب الآخر، وفي العلاقة بين أبراج الشمس والقمر وعطارد والزهرة والمريخ عند كل منهما، ثم تعطي نسبة توافق عامة وأربع نسب فرعية مع تحليل مكتوب.
+=> Hesaplayıcı iki kişinin doğum haritalarını karşılaştırır: bir kişinin gezegenleriyle diğerininkiler arasındaki açılara ve Güneş, Ay, Merkür, Venüs ve Mars burçlarının nasıl anlaştığına bakar, sonra genel bir uyum yüzdesi ve yazılı analizle birlikte dört bölüm puanı verir.
+@@ كيف تُحسب نسبة التوافق؟
+=> Uyum yüzdesi nasıl hesaplanır?
+@@ لكل اتصال بين كوكبين وزنٌ بحسب نوعه (اقتران أو تثليث أو تسديس أو تربيع أو تقابل) وبحسب قربه من الدرجة الدقيقة، ويُضاف إليه انسجام الأبراج. تُجمع النتائج في أربعة جوانب: العاطفة والانسجام، والحب والانجذاب، والتفاهم والتواصل، والاستقرار والمستقبل، ثم تُحسب النسبة العامة منها.
+=> İki gezegen arasındaki her açı türüne (kavuşum, üçgen, altmışlık, kare veya karşıt) ve tam açıya ne kadar yakın olduğuna göre ağırlıklandırılır ve burçlar arasındaki uyum eklenir. Sonuçlar dört alanda toplanır: duygusal bağ, aşk ve çekim, anlayış ve iletişim, istikrar ve gelecek; genel yüzde bunlardan hesaplanır.
+@@ هل أحتاج إلى وقت الميلاد؟
+=> Doğum saatine ihtiyacım var mı?
+@@ لا. يمكنك اختيار «لا أعرف وقت الميلاد» لأي من الطرفين، وعندها يُحسب القمر عند الظهيرة ولا يُحسب الطالع. أما إذا عرفت الوقت ومكان الميلاد، فتدخل اتصالات الطالع في الحساب وتصبح النتيجة أدق.
+=> Hayır. Kişilerden herhangi biri için “Doğum saatini bilmiyorum” seçeneğini işaretleyebilirsin; bu durumda Ay öğle saatine göre alınır ve Yükselen hesaba katılmaz. Doğum saatini ve yerini biliyorsan Yükselen’in açıları da eklenir ve sonuç daha hassas olur.
+@@ نعم، الحاسبة والتحليل مجانيان بالكامل. وتجري الحسابات داخل متصفحك، فلا تُرسل بياناتكما إلى أي مكان.
+=> Evet, hesaplayıcı ve analiz tamamen ücretsiz. Hesaplamalar tarayıcında yapılır, yani bilgilerin hiçbir yere gönderilmez.
+######## today.html (the sky today) and its menu link
+@@ خريطة اليوم
+=> Bugünün göğü
+@@ خريطة السماء اليوم
+=> Bugünün göğü
+@@ مواقع الكواكب اليوم، وبرج القمر وطوره، والكواكب المتراجعة وموعد استقامتها، واتصالات اليوم. تتحدث الصفحة تلقائياً كل يوم.
+=> Gezegenler bugün nerede, Ay’ın burcu ve evresi, retro gezegenler ve ne zaman düzelecekleri, ve günün açıları. Sayfa her gün kendiliğinden güncellenir.
+@@ اليوم السابق
+=> Önceki gün
+@@ اليوم التالي
+=> Sonraki gün
+@@ العودة إلى اليوم
+=> Bugüne dön
+@@ جارٍ حساب مواقع الكواكب…
+=> Gezegen konumları hesaplanıyor…
+@@ القمر اليوم
+=> Bugün Ay
+@@ الكواكب المتراجعة
+=> Retro gezegenler
+@@ تراجعات قادمة
+=> Yaklaşan retrolar
+@@ مواقع الكواكب
+=> Gezegen konumları
+@@ اتصالات اليوم
+=> Bugünün açıları
+@@ تغيّر الأبراج اليوم
+=> Bugünkü burç değişimleri
+@@ المحاق والبدر القادمان
+=> Sonraki Yeni Ay ve Dolunay
+@@ عن خريطة السماء اليوم
+=> Bugünün göğü hakkında
+@@ ما هي خريطة السماء اليوم؟
+=> Bugünün göğü nedir?
+@@ هي صورة السماء في يومك: في أي برج يقع كل كوكب، وأين القمر وما طوره، وأي الكواكب متراجعة، وما الاتصالات الدقيقة بين الكواكب. تُحسب لحظة فتح الصفحة، فتتغير كل يوم.
+=> Gününün gökyüzü resmidir: her gezegenin burcu, Ay’ın nerede olduğu ve evresi, hangi gezegenlerin retro olduğu ve gezegenler arasındaki tam açılar. Sayfayı açtığın anda hesaplanır, bu yüzden her gün değişir.
+@@ ما معنى تراجع الكوكب؟
+=> Retro gezegen ne demek?
+@@ التراجع حركة ظاهرية يبدو فيها الكوكب سائراً إلى الخلف عند رؤيته من الأرض. في فترة التراجع تتجه طاقة الكوكب إلى المراجعة وإعادة النظر، وتعود موضوعاته من الماضي، ثم يستقيم الكوكب ويعود إلى سيره الطبيعي.
+=> Retro, bir gezegenin Dünya’dan bakıldığında geriye gidiyormuş gibi göründüğü görünür bir harekettir. Retro sırasında gezegenin enerjisi gözden geçirmeye ve yeniden değerlendirmeye döner ve konuları geçmişten geri gelir; sonra gezegen düzelir ve normal yoluna devam eder.
+@@ لماذا يهم برج القمر اليوم؟
+=> Bugünün Ay burcu neden önemli?
+@@ القمر أسرع الكواكب، يقطع البرج في يومين ونصف تقريباً، وهو الذي يصبغ مزاج اليوم وإيقاعه. ومعرفة برجه وطوره تساعد على اختيار الوقت المناسب للبدء والتواصل والراحة.
+=> Ay en hızlı gök cismidir, bir burcu yaklaşık iki buçuk günde geçer ve günün ruh hâline ve ritmine rengini verir. Burcunu ve evresini bilmek, başlamak, iletişim kurmak ve dinlenmek için doğru zamanı seçmene yardım eder.
+@@ هل تتحدث الصفحة تلقائياً؟
+=> Sayfa otomatik olarak güncellenir mi?
+@@ نعم. تُحسب المواقع داخل متصفحك بتوقيت جهازك في كل مرة تفتح فيها الصفحة، ويمكنك التنقل إلى الأيام السابقة والقادمة بالأزرار أعلى الصفحة.
+=> Evet. Konumlar sayfayı her açtığında tarayıcında, cihazının saatine göre hesaplanır ve sayfanın üstündeki düğmelerle önceki ve sonraki günlere geçebilirsin.
+@@ ماذا تعني نسبة التوافق؟
+=> Uyum yüzdesi ne anlama gelir?
+@@ النسبة تلخّص طبيعة الطاقة بين الخريطتين: كلما ارتفعت كان الانسجام بينكما أعمق وأسهل، وكلما انخفضت كانت العلاقة أحوج إلى جهد واعٍ. والتحليل تحتها يبيّن بالتفصيل أين تلتقيان وأين تختلفان.
+=> Yüzde, iki harita arasındaki enerjiyi özetler: ne kadar yüksekse uyumunuz o kadar derin ve kolaydır; ne kadar düşükse ilişki o kadar bilinçli çaba ister. Aşağıdaki analiz nerede buluştuğunuzu ve nerede ayrıştığınızı ayrıntılı olarak gösterir.
+
+@@ بريد الدعم
+=> Destek e-postası
+@@ للدعم والاستفسارات عبر البريد الإلكتروني:
+=> Destek ve sorular için e-posta:

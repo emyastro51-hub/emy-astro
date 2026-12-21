@@ -15,7 +15,7 @@ import { getMe, setMe, clearMe, bump, ranked } from './me.js';
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const lang = getLang();
-const LOCALES = { ar: 'ar-IQ-u-nu-latn', en: 'en-GB', es: 'es-ES', fr: 'fr-FR' };
+const LOCALES = { ar: 'ar-IQ-u-nu-latn', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', pt: 'pt-BR', de: 'de-DE', tr: 'tr-TR' };
 const locale = LOCALES[lang] || lang;
 const TELEGRAM = 'https://t.me/iplan4';
 

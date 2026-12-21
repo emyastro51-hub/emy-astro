@@ -35,8 +35,11 @@ LANGS = {
     'en': {'name': 'English', 'dir': 'ltr', 'code': 'EN'},
     'es': {'name': 'Español', 'dir': 'ltr', 'code': 'ES'},
     'fr': {'name': 'Français', 'dir': 'ltr', 'code': 'FR'},
+    'pt': {'name': 'Português', 'dir': 'ltr', 'code': 'PT'},
+    'de': {'name': 'Deutsch', 'dir': 'ltr', 'code': 'DE'},
+    'tr': {'name': 'Türkçe', 'dir': 'ltr', 'code': 'TR'},
 }
-MENU_LABEL = {'ar': 'اللغة', 'en': 'Language', 'es': 'Idioma', 'fr': 'Langue'}
+MENU_LABEL = {'ar': 'اللغة', 'en': 'Language', 'es': 'Idioma', 'fr': 'Langue', 'pt': 'Idioma', 'de': 'Sprache', 'tr': 'Dil'}
 SITE = 'https://emyastro.com/'
 DEFAULT_LANG = 'en'   # for visitors whose language has no pages (x-default)
 
@@ -265,7 +268,9 @@ def esc(t):
 def seo_block(lang, page):
     """Title, description, social cards and structured data (schema.org) for one page."""
     meta, site = SEO['pages'][page][lang], SEO['site'][lang]
-    url, image = page_url(lang, page), SITE + f'og/{lang}.jpg'
+    # share image in the page language, or the English one until a translated image exists
+    og = lang if os.path.exists(os.path.join(ROOT, 'og', f'{lang}.jpg')) else 'en'
+    url, image = page_url(lang, page), SITE + f'og/{og}.jpg'
     tags = [f'<title>{esc(meta["title"])}</title>',
             f'<meta name="description" content="{esc(meta["description"])}">',
             '<meta name="robots" content="index,follow,max-image-preview:large">',

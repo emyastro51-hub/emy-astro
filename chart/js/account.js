@@ -63,9 +63,45 @@ const TEXTS = {
     inApp: 'La connexion Google n’est pas disponible dans le navigateur de TikTok ou d’Instagram. Ouvrez cette page dans Safari ou Chrome.',
     copy: 'Copier le lien', copied: 'Lien copié.', loading: 'Chargement…',
   },
+  pt: {
+    account: 'Minha conta', title: 'Entrar', google: 'Continuar com o Google', privacy: 'Política de privacidade',
+    signOut: 'Sair', delete: 'Excluir a conta',
+    confirmDelete: 'Excluir de vez a sua conta e todos os seus dados?',
+    deleted: 'A sua conta foi excluída.', signedOut: 'Você saiu da conta.', welcome: 'Você entrou na conta.',
+    error: 'Não foi possível entrar. Tente de novo.',
+    popup: 'O navegador bloqueou a janela de login. Permita pop-ups e tente de novo.',
+    again: 'Toque em “Continuar com o Google” de novo.',
+    offline: 'Falha na conexão. Verifique a internet e tente de novo.',
+    inApp: 'O login com o Google não está disponível no navegador do TikTok ou do Instagram. Abra esta página no Safari ou no Chrome.',
+    copy: 'Copiar o link', copied: 'Link copiado.', loading: 'Carregando…',
+  },
+  de: {
+    account: 'Mein Konto', title: 'Anmelden', google: 'Weiter mit Google', privacy: 'Datenschutzerklärung',
+    signOut: 'Abmelden', delete: 'Konto löschen',
+    confirmDelete: 'Dein Konto und alle deine Daten endgültig löschen?',
+    deleted: 'Dein Konto wurde gelöscht.', signedOut: 'Du bist abgemeldet.', welcome: 'Du bist angemeldet.',
+    error: 'Die Anmeldung ist fehlgeschlagen. Versuch es noch einmal.',
+    popup: 'Dein Browser hat das Anmeldefenster blockiert. Erlaube Pop-ups und versuch es noch einmal.',
+    again: 'Tippe noch einmal auf „Weiter mit Google“.',
+    offline: 'Keine Verbindung. Prüfe dein Internet und versuch es noch einmal.',
+    inApp: 'Die Anmeldung mit Google ist im Browser von TikTok oder Instagram nicht möglich. Öffne diese Seite in Safari oder Chrome.',
+    copy: 'Link kopieren', copied: 'Link kopiert.', loading: 'Wird geladen…',
+  },
+  tr: {
+    account: 'Hesabım', title: 'Giriş yap', google: 'Google ile devam et', privacy: 'Gizlilik politikası',
+    signOut: 'Çıkış yap', delete: 'Hesabı sil',
+    confirmDelete: 'Hesabın ve tüm verilerin kalıcı olarak silinsin mi?',
+    deleted: 'Hesabın silindi.', signedOut: 'Çıkış yaptın.', welcome: 'Giriş yaptın.',
+    error: 'Giriş yapılamadı. Tekrar dene.',
+    popup: 'Tarayıcın giriş penceresini engelledi. Açılır pencerelere izin verip tekrar dene.',
+    again: '“Google ile devam et” düğmesine tekrar dokun.',
+    offline: 'Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.',
+    inApp: 'Google ile giriş TikTok veya Instagram tarayıcısında kullanılamıyor. Bu sayfayı Safari veya Chrome’da aç.',
+    copy: 'Bağlantıyı kopyala', copied: 'Bağlantı kopyalandı.', loading: 'Yükleniyor…',
+  },
 };
 const T = TEXTS[LANG] || TEXTS.en;
-const up = /\/(en|es|fr)\//.test(location.pathname) ? '../' : '';
+const up = /\/(en|es|fr|pt|de|tr)\//.test(location.pathname) ? '../' : '';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const readFlag = () => { try { return JSON.parse(localStorage.getItem(FLAG)); } catch { return null; } };

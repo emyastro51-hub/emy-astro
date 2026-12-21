@@ -1,0 +1,63 @@
+######## privacy page, account button, privacy link in the footer
+@@ حسابي
+=> Hesabım
+@@ سياسة الخصوصية
+=> Gizlilik politikası
+@@ آخر تحديث: 21 كانون الأول 2026
+=> Son güncelleme: 21 Aralık 2026
+@@ موقع Emy Astro (emyastro.com) تديره المحللة ايمي. توضح هذه الصفحة ما يحفظه الموقع عنك، وأين يحفظه، وكيف تحذفه.
+=> Emy Astro (emyastro.com), astrolog Emy tarafından yürütülür. Bu sayfa sitenin senin hakkında neyi sakladığını, nerede sakladığını ve nasıl silebileceğini açıklar.
+@@ ما يُحفظ على جهازك
+=> Cihazında saklananlar
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «استخرج خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+=> Günlük burç yorumu, Uyum veya Doğum haritası sayfalarına doğum bilgilerini (isim, tarih, saat ve şehir) girdiğinde site bunları yalnızca tarayıcında saklar; böylece her seferinde yazman gerekmez. En çok okuduğun bölümleri de önce göstermek için saklar. Bu bilgiler bize gönderilmez.
+@@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
+=> Bunları Günlük burç yorumu sayfasının altındaki “Sil” düğmesiyle ya da tarayıcında bu sitenin verilerini temizleyerek silebilirsin.
+@@ الحسابات الفلكية تتم على جهازك
+=> Astroloji hesaplamaları cihazında yapılır
+@@ الخريطة الفلكية والتوافق وتوقعات اليوم تُحسب داخل متصفحك، ولا تُرسل معلومات ميلادك إلى أي خادم لإجراء هذه الحسابات.
+=> Doğum haritaları, uyum ve günün öngörüleri tarayıcının içinde hesaplanır; doğum bilgilerin bu hesaplamalar için hiçbir sunucuya gönderilmez.
+@@ تسجيل الدخول بحساب Google
+=> Google ile giriş
+@@ تسجيل الدخول اختياري. إذا سجلت دخولك بحساب Google:
+=> Giriş yapmak isteğe bağlıdır. Google hesabınla giriş yaparsan:
+@@ نستلم من Google اسمك وبريدك الإلكتروني وصورة حسابك فقط، ولا نرى كلمة السر أبداً.
+=> Google’dan yalnızca adını, e-posta adresini ve profil fotoğrafını alırız; şifreni asla görmeyiz.
+@@ نحفظ معلومات ميلادك في حسابك حتى تظهر لك على أي جهاز تسجل منه.
+=> Doğum bilgilerini, giriş yaptığın her cihazda görünmesi için hesabına kaydederiz.
+@@ الحسابات يديرها Firebase Authentication من Google، والمعلومات محفوظة في Cloud Firestore على خوادم في أوروبا.
+=> Hesaplar Google’ın Firebase Authentication hizmetiyle yönetilir, veriler Avrupa’daki sunucularda Cloud Firestore’da saklanır.
+@@ لا يستطيع أحد غيرك قراءة المعلومات المحفوظة في حسابك.
+=> Hesabında saklanan verileri senden başka kimse okuyamaz.
+@@ تحذف حسابك وكل معلوماتك نهائياً من زر «حسابي» أعلى الصفحة، ثم «حذف حسابي ومعلوماتي».
+=> Hesabını ve tüm verilerini sayfanın üstündeki “Hesabım” düğmesinden “Hesabımı ve verilerimi sil” seçeneğiyle kalıcı olarak silebilirsin.
+@@ الإعلانات وملفات تعريف الارتباط
+=> Reklamlar ve çerezler
+@@ يعرض الموقع إعلانات من Google AdSense. تستخدم Google وشركاؤها ملفات تعريف الارتباط (الكوكيز) لعرض إعلانات تناسب زياراتك السابقة لهذا الموقع ولمواقع أخرى.
+=> Site Google AdSense reklamları gösterir. Google ve iş ortakları, bu siteye ve diğer sitelere önceki ziyaretlerine göre reklam göstermek için çerez kullanır.
+@@ تقدر توقف الإعلانات المخصصة من
+=> Kişiselleştirilmiş reklamları kapatmak için:
+@@ مركز الإعلانات في Google
+=> Google Reklam Merkezim
+@@ ، وتقرأ كيف تستخدم Google هذه المعلومات في
+=> ; Google’ın bu bilgileri nasıl kullandığı için:
+@@ صفحة Google عن مواقع الشركاء
+=> Google’ın iş ortağı siteler sayfası
+@@ التواصل والحجز
+=> İletişim ve rezervasyonlar
+@@ عندما تتواصل معنا عبر تلغرام أو البريد الإلكتروني لحجز قراءة، نستخدم المعلومات التي ترسلها فقط لتقديم القراءة التي طلبتها.
+=> Bir yorum ayırtmak için bize Telegram’dan ya da e-postayla ulaştığında, gönderdiğin bilgileri yalnızca istediğin yorumu hazırlamak için kullanırız.
+@@ ما لا نفعله
+=> Yapmadıklarımız
+@@ لا نبيع معلوماتك ولا نشاركها مع أي جهة لأغراض تسويقية.
+=> Bilgilerini satmayız ve pazarlama için kimseyle paylaşmayız.
+@@ لا نرسل لك رسائل بريد إلكتروني إلا إذا طلبت ذلك.
+=> Sen istemedikçe sana e-posta göndermeyiz.
+@@ الأطفال
+=> Çocuklar
+@@ الموقع غير موجه لمن هم دون 13 عاماً، ولا يُسمح لهم بإنشاء حساب.
+=> Site 13 yaşından küçük çocuklar için değildir ve çocuklar hesap açamaz.
+@@ تواصل معنا
+=> Bize ulaş
+@@ لأي سؤال عن خصوصيتك أو لطلب حذف معلوماتك، راسلنا على
+=> Gizliliğinle ilgili her soru için ya da verilerini silmemizi istemek için yaz:

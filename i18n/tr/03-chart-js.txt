@@ -1,0 +1,591 @@
+######## chart.html
+@@ خريطتك الفلكية المجانية | المحللة ايـمـي
+=> Ücretsiz Doğum Haritası Hesaplayıcı | Emy Astro
+@@ استخرج خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
+=> Doğum haritanı ücretsiz ve yüksek hassasiyetle hesapla: gezegenler, asteroitler, evler ve açılar, yerleşimlerinin ücretsiz yorumuyla birlikte.
+@@ استخرج خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
+=> Doğum haritanı yüksek hassasiyetle hesapla: gezegenler, evler ve açılar.
+@@ استخرج خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
+=> Natal haritanı yüksek hassasiyetle hesapla ve yerleşimlerinin yorumunu oku.
+@@ الاسم
+=> İsim
+@@ اختياري
+=> İsteğe bağlı
+@@ تاريخ الولادة
+=> Doğum tarihi
+@@ اليوم
+=> Gün
+@@ الشهر
+=> Ay
+@@ السنة
+=> Yıl
+@@ ساعة الولادة
+=> Doğum saati
+@@ الساعة
+=> Saat
+@@ الدقيقة
+=> Dakika
+@@ ما أعرف ساعة الولادة
+=> Doğum saatimi bilmiyorum
+@@ مكان الولادة
+=> Doğum yeri
+@@ اكتب اسم المدينة، مثلاً: بغداد
+=> Bir şehir yaz, ör. İstanbul
+@@ اختر مدينة الولادة من القائمة
+=> Doğduğun şehri listeden seç
+@@ إدخال يدوي
+=> Elle gir
+@@ خط العرض
+=> Enlem
+@@ خط الطول
+=> Boylam
+@@ فرق التوقيت عن غرينتش (ساعات)
+=> UTC farkı (saat)
+@@ ارسم الخريطة
+=> Haritayı çiz
+@@ خرائطي المحفوظة
+=> Kayıtlı haritalarım
+@@ جاري تجهيز الحسابات…
+=> Hesaplamalar hazırlanıyor…
+@@ نظام البيوت
+=> Ev sistemi
+@@ حفظ
+=> Kaydet
+@@ مشاركة
+=> Paylaş
+@@ تنزيل صورة
+=> Resmi indir
+@@ خريطة جديدة
+=> Yeni harita
+@@ الحسابات بواسطة Swiss Ephemeris من Astrodienst (رخصة AGPL)، وبيانات المدن من GeoNames.
+=> Hesaplamalar Astrodienst’in Swiss Ephemeris kütüphanesiyle (AGPL lisansı); şehir verileri GeoNames’ten.
+@@ الكود المصدري للموقع
+=> Bu sitenin kaynak kodu
+
+######## pricing.js
+@@  د.ع
+=>  IQD
+@@ باقة بداية 2027
+=> 2027 Başlangıç Paketi
+@@ تحليل سهم السعادة
+=> Şans Noktası yorumu
+@@ تفعيل المشتري
+=> Jüpiter aktivasyonu
+@@ باقة الحب والعلاقات
+=> Aşk ve İlişkiler Paketi
+@@ تحليل الزواج والعلاقات
+=> Evlilik ve ilişkiler yorumu
+@@ تحليل ليليث وجونو
+=> Lilith ve Juno yorumu
+@@ اكتشاف مستقبلك المهني
+=> Kariyer Geleceğini Keşfet
+@@ تحليل العمل والثراء
+=> İş ve servet yorumu
+@@ كسر نحس زحل
+=> Satürn’ün zorluklarını hafifletmek
+@@ الباقة الذهبية 2027
+=> Altın Paket 2027
+@@ اكتشاف العلاقة
+=> İlişkiyi Keşfet
+@@ قراءة ثلاثة أشهر
+=> Üç aylık yorum
+@@ اختياراتك الخاصة
+=> Kendi seçimlerin
+@@ تفعيل الزهرة
+=> Venüs aktivasyonu
+@@ عرض الأصدقاء للخريطة الميلادية
+=> Arkadaşlara doğum haritası teklifi
+@@ الباقة العاطفية مع التوافق
+=> Uyumlu aşk paketi
+@@ البكج العاطفي
+=> Aşk yorumu paketi
+@@ التوافق والتذبذبات بين شخصين
+=> İki kişi arasındaki uyum ve enerji
+@@ باقة بداية السنة الجديدة
+=> Yeni Yıl Başlangıçları Paketi
+@@ قراءة الاستبصار الشاملة
+=> Tam durugörü yorumu
+@@ أربعة أسئلة بالتفصيل
+=> Dört ayrıntılı soru
+@@ رسالة حدسية سريعة
+=> Kısa sezgisel mesaj
+@@ باقة الأصدقاء للقراءات
+=> Arkadaşlara yorum paketi
+@@ تحليل فردي بقيمة
+=> Ücretsiz tekli yorum, değeri:
+@@  مجاناً
+=>
+@@ تحليل نقطتين فلكيتين مجاناً
+=> İki harita noktasının ücretsiz yorumu
+@@ قراءة سؤال واحد مجاناً
+=> Ücretsiz bir soru
+@@ كتاب
+=> Kitap
+@@ حدس
+=> Sezgi
+
+######## course.js
+@@ الاستفسار عن الدورة
+=> Kursu sor
+@@ مرحبا ايـمـي أريد أستفسر عن الاشتراك بدورة تعليم الخرائط الفلكية
+=> Merhaba Emy, astroloji haritası kursuna katılmak hakkında bilgi almak istiyorum
+@@  بسعر
+=> , fiyatı:
+@@  مع هديتي الكتاب وتحليل جانبين من اختياري
+=> , hediyelerimle birlikte: kitap ve seçtiğim iki konunun yorumu
+
+######## catalog.js
+@@ الباقات الفلكية
+=> Astroloji paketleri
+@@ الخريطة السنوية وتحليل سهم السعادة وتفعيل المشتري
+=> Güneş dönüşü haritası, Şans Noktası yorumu ve Jüpiter aktivasyonu
+@@ الخريطة التوافقية وتحليل الزواج والعلاقات وليليث وجونو
+=> Sinastri haritası, evlilik ve ilişkiler yorumu, Lilith ve Juno
+@@ الخريطة السنوية وتحليل العمل والثراء وتفعيل المشتري وتحليل زحل
+=> Güneş dönüşü haritası, iş ve servet yorumu, Jüpiter aktivasyonu ve Satürn yorumu
+@@ الخريطة الميلادية والخريطة السنوية
+=> Doğum haritası ve güneş dönüşü haritası
+@@ الخريطة التوافقية والخريطة المركبة
+=> Sinastri haritası ve kompozit harita
+@@ تحليل الخرائط الشهرية لشهور يناير وفبراير ومارس. يمكن زيادة عدد الأشهر مع خصم قوي
+=> Ocak, şubat ve mart için ay dönüşü yorumları. Büyük indirimle daha fazla ay eklenebilir
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5 دولارات للتحليل الواحد
+=> 5 $ seviyesinden üç harita yorumu seç
+@@ السفر والاغتراب
+=> Seyahat ve yurt dışında yaşam
+@@ تحليل بيوت السفر والهجرة والسفر والاغتراب
+=> Seyahat ve göç evlerinin yorumu: seyahat ve yurt dışında yaşam
+@@ تحليل خريطتين ميلاديتين لشخصين بالسعر الإجمالي
+=> İki kişi için iki doğum haritası yorumu, toplam fiyat
+@@ التحليلات الفردية
+=> Tekli yorumlar
+@@ ثلاث نقاط فلكية من اختيارك
+=> Seçtiğin üç harita noktası
+@@ تحليل الزواج والعمل معاً
+=> Evlilik ve iş yorumları birlikte
+@@ الحدس والاستبصار
+=> Sezgi ve durugörü
+@@ قراءة حدسية لمشاعر الشريك ونواياه والجانب الحميمي وتحديات العلاقة ودروسها ومسارها المحتمل
+=> Partnerinin duygu ve niyetlerinin, mahrem tarafın, ilişkinin zorluk ve derslerinin ve olası gidişatının sezgisel yorumu
+@@ الجوانب العاطفية والعملية والنفسية والصحية مع قراءة للطاقة الحالية وإرشاد للفترة المقبلة
+=> Aşk, iş, duygusal ve sağlık konuları; şu anki enerjinin yorumu ve önümüzdeki dönem için rehberlik
+@@ عن أي موضوع ببالك
+=> Aklındaki her şey hakkında
+@@ المواضيع اللي تهمك من اختيارك
+=> Senin için önemli olan konular, senin seçimin
+@@ سؤالان مفصلان وسؤال بنعم أو لا
+=> İki ayrıntılı soru ve bir evet-hayır sorusu
+@@ كشف البلوك أو العرقلة الطاقية
+=> Bir enerji blokajını ortaya çıkarmak
+@@ قراءة حول العوائق والتأخيرات
+=> Engeller ve gecikmeler üzerine bir yorum
+@@ قراءة للتوافق ومسار العلاقة المحتمل
+=> Uyumun ve ilişkinin olası gidişatının yorumu
+@@ كشف عميق لموضوع أو علاقة واحدة
+=> Tek bir konunun ya da ilişkinin derin yorumu
+@@ قراءة مفصلة لحدث أو علاقة أو موضوع يشغل بالك
+=> Aklındaki bir olayın, ilişkinin ya da konunun ayrıntılı yorumu
+@@ باقات القراءات
+=> Yorum paketleri
+@@ تهكير مشاعر الشريك وكشف التوافق بين شخصين
+=> Partnerinin duygularının ve iki kişi arasındaki uyumun yorumu
+@@ الاستبصار الشامل وأربعة أسئلة من اختيارك ورسالة حدسية
+=> Tam durugörü, seçtiğin dört soru ve sezgisel bir mesaj
+@@ أربعة أسئلة لكل شخص
+=> Her kişi için dört soru
+@@ إغلاق صفحة 2026
+=> 2026 sayfasını kapatmak
+@@ دروس السنة الماضية والأنماط المتكررة بحياتك وعلاقاتك والأمور اللي تحتاج لتجاوزها وأولويات السنة الجديدة
+=> Geçen yılın dersleri, hayatında ve ilişkilerinde tekrar eden kalıplar, aşman gerekenler ve yeni yıl için önceliklerin
+@@ مفترق الطرق
+=> Yol ayrımında
+@@ مقارنة خيارين بالعمل أو الدراسة أو العلاقات من حيث الإيجابيات والسلبيات والفرص والتحديات
+=> İş, okul ya da ilişkilerde iki seçeneğin karşılaştırması: artılar, eksiler, fırsatlar ve zorluklar
+@@ اكتشاف الذات
+=> Kendini keşif
+@@ نقاط القوة والاحتياجات العاطفية والمخاوف الداخلية وأنماط العلاقات وإرشادات لتطوير الذات
+=> Güçlü yönler, duygusal ihtiyaçlar, içsel korkular, ilişki kalıpları ve kişisel gelişim için rehberlik
+@@ اشتراك القراءات الشهرية
+=> Aylık yorum aboneliği
+@@ أربع قراءات خلال شهر واحد بواقع قراءة كل أسبوع عن موضوع من اختيارك
+=> Bir ayda dört yorum, her hafta bir tane, seçtiğin bir konuda
+@@ الدمج بين الفلك والحدس
+=> Astroloji ve sezgi bir arada
+@@ تحليل جانب واحد من الخريطة الفلكية مع قراءة حدسية لنفس الموضوع مثل العلاقات أو العمل أو تطوير الذات
+=> Haritanın bir alanının yorumu ve aynı konuda sezgisel bir yorum; ilişkiler, iş ya da kişisel gelişim gibi
+@@ الهدايا
+=> Hediyeler
+@@ بطاقة هدية رأس السنة
+=> Yılbaşı hediye kartı
+@@ إهداء قراءة مع بطاقة إلكترونية بالاسم ورسالة من اختيارك. للاستفسار عن السعر عبر تلغرام
+=> Seçtiğin isim ve mesajın yer aldığı bir e-kartla bir yorumu hediye et. Fiyatı Telegram’dan sor
+@@ الهدية المجهولة
+=> Sürpriz hediye
+@@ سؤال إضافي مجاني من اختيارك عند حجز قراءات حدس بقيمة 10 دولارات أو أكثر
+=> 10 $ ve üzeri sezgisel yorum rezervasyonunda seçtiğin ekstra bir ücretsiz soru
+@@ هدايا الحجز
+=> Rezervasyon hediyeleri
+@@ من <bdi dir=\"ltr\">$15</bdi> قراءة سؤال واحد مجاناً<br>من <bdi dir=\"ltr\">$30</bdi> تحليل نقطتين فلكيتين مجاناً<br>من <bdi dir=\"ltr\">$50</bdi> تحليل فردي بقيمة 10$ مجاناً<br>هدية واحدة لكل حجز حسب قيمته
+=> <bdi dir=\"ltr\">$15</bdi> ve üzeri: ücretsiz bir soru<br><bdi dir=\"ltr\">$30</bdi> ve üzeri: iki harita noktasının ücretsiz yorumu<br><bdi dir=\"ltr\">$50</bdi> ve üzeri: 10 $ değerinde ücretsiz tekli yorum<br>Değerine göre rezervasyon başına bir hediye
+@@ تحليل الخرائط الفلكية
+=> Harita yorumları
+@@ خريطة حدث
+=> Olay haritası yorumu
+@@ الباقات المتخصصة
+=> Özel paketler
+@@ باقة اكتشاف الذات الفلكية
+=> Astrolojik Kendini Keşif Paketi
+@@ تحليل سهم السعادة وتفعيل الزهرة وتحليل العقدتين الشمالية والجنوبية
+=> Şans Noktası yorumu, Venüs aktivasyonu ve Kuzey ve Güney Ay Düğümleri
+@@ باقة الطموح والمسار المهني
+=> Hırs ve Kariyer Paketi
+@@ تحليل العمل والثراء وتفعيل المشتري وكسر نحس زحل
+=> İş ve servet yorumu, Jüpiter aktivasyonu ve Satürn’ün zorluklarını hafifletmek
+@@ باقة الحب والجاذبية
+=> Aşk ve Çekim Paketi
+@@ تحليل الزواج والعلاقات وتحليل ليليث وجونو
+=> Evlilik ve ilişkiler yorumu, Lilith ve Juno
+@@ الحزمة الشاملة
+=> Tam Paket
+@@ قراءة المشتري وزحل والزهرة وسهم السعادة وكايرون والعقدتين الشمالية والجنوبية
+=> Jüpiter, Satürn, Venüs, Şans Noktası, Kiron ve Kuzey ve Güney Ay Düğümlerinin yorumu
+@@ تفعيل وتحليل نقاط مهمة
+=> Önemli noktaların aktivasyonu ve yorumu
+@@ طرق تحقيق السعادة الحقيقية
+=> Gerçek mutluluğa giden yollar
+@@ دلالات الحظ والفرص
+=> Şans ve fırsat işaretleri
+@@ دلالات الجاذبية
+=> Çekim işaretleri
+@@ دروس زحل والتحديات
+=> Satürn’ün dersleri ve zorlukları
+@@ تحليل العقدتين الشمالية والجنوبية
+=> Kuzey ve Güney Ay Düğümleri yorumu
+@@ العوائق والراحة الداخلية
+=> Engeller ve iç huzur
+@@ الأسئلة والاتصالات
+=> Sorular ve görüşmeler
+@@ قراءة سؤال واحد
+=> Bir soru
+@@ اتصال الأسئلة لمدة ساعة
+=> Bir saatlik soru görüşmesi
+@@ للنساء فقط · أي سؤال من اختيارك
+=> Yalnızca kadınlar · istediğin her soru
+@@ اتصال الأسئلة لمدة ساعتين
+=> İki saatlik soru görüşmesi
+@@ الكتب الفلكية
+=> Astroloji kitapları
+@@ دليلك لتحليل الخرائط الفلكية
+=> Astroloji Haritalarını Okuma Rehberin
+@@ دليلك الشامل لتحليل الخرائط الفلكية بنفسك من الصفر بأسلوب مبسط ومفصل يجمع لك أهم المعلومات الفلكية في كتاب واحد مكون من 145 صفحة
+=> Astroloji haritalarını sıfırdan kendin okuman için eksiksiz rehberin; en önemli astroloji bilgilerini 145 sayfalık tek bir kitapta toplayan sade ve ayrıntılı bir anlatım, Arapça ve İngilizce olarak mevcut
+@@ فلك وحدس
+=> Astroloji ve sezgi
+@@ فلك
+=> Astroloji
+
+######## menu.js
+@@ حجز
+=> Rezervasyon
+@@ استفسار
+=> Sor
+@@ 📚 145 صفحة
+=> 📚 145 sayfa, Arapça ve İngilizce olarak mevcut
+@@ 📩 نسخة إلكترونية PDF تبقى عندكم مدى الحياة
+=> 📩 Ömür boyu senin olan elektronik PDF kopya
+@@ 🎁 مجاناً لمشتركي دورة تعليم الخرائط الفلكية
+=> 🎁 Astroloji haritası kursu öğrencilerine ücretsiz
+@@ تفاصيل الكتاب ومحتوياته
+=> Kitabın ayrıntıları ve içeriği
+@@ كتاب يحتوي على تحليل جميع المواقع الفلكية (الكواكب والبيوت والأوتاد والطوالع وحكام البيوت والكويكبات والاتصالات ودلالات الزواج والهجرة والطلاق وغيرها)
+=> Haritadaki her yerleşimi yorumlayan bir kitap (gezegenler, evler, açılar ekseni, yükselenler, ev yöneticileri, asteroitler, açılar ile evlilik, göç, boşanma ve daha fazlasının işaretleri)
+@@ شنو راح تتعلمون من خلال الكتاب؟
+=> Kitaptan neler öğreneceksin?
+@@ أساسيات قراءة الخريطة الفلكية وفهم رموزها
+=> Bir haritayı okumanın temelleri ve sembollerinin anlamı
+@@ تحليل الأبراج الـ12 في جميع البيوت الفلكية بالتفصيل
+=> Her evdeki 12 burç, ayrıntılı
+@@ تحليل حكام البيوت وتأثير مواقعهم بالتفصيل
+=> Ev yöneticileri ve yerleşimlerinin etkisi, ayrıntılı
+@@ تحليل جميع الكواكب في الأبراج والبيوت
+=> Burçlarda ve evlerde her gezegen
+@@ فهم تراجعات الكواكب وتأثيراتها ومعالجتها بالتفصيل
+=> Retro gezegenleri, etkilerini ve onlarla nasıl çalışılacağını anlamak, ayrıntılı
+@@ تحليل جميع الكويكبات والعقد القمرية وسهم السعادة وليليث بالتفصيل
+=> Tüm asteroitler, Ay düğümleri, Şans Noktası ve Lilith, ayrıntılı
+@@ شرح الاتصالات الفلكية الإيجابية والسلبية بالتفصيل
+=> Uyumlu ve zorlayıcı açıların ayrıntılı açıklaması
+@@ دلالات الزواج عن حب والطلاق وطريقة اللقاء بالشريك
+=> Aşk evliliğinin, boşanmanın ve partnerinle nasıl tanışacağının işaretleri
+@@ دلالات الذكاء والعبقرية
+=> Zekâ ve dehanın işaretleri
+@@ دلالات الثراء والحصول على المال
+=> Zenginliğin ve para kazanmanın işaretleri
+@@ دلالات الشهرة بأنواعها
+=> Her türlü şöhretin işaretleri
+@@ والكثير من التفاصيل والدلالات الفلكية الأخرى اللي تساعدكم على فهم خرائطكم وتحليل خرائط الأشخاص المحيطين بيكم أو عملائكم
+=> Ve kendi haritanı anlamana, çevrendekilerin ya da danışanlarının haritalarını okumana yardımcı olan daha birçok ayrıntı ve işaret
+@@ الكتاب مناسب لجميع الفئات سواء للمبتدئين أو المحترفين وللي عندهم معرفة سابقة ويرغبون بتطوير مهاراتهم بالتحليل
+=> Kitap herkese uygun: yeni başlayanlar, profesyoneller ve biraz bilgisi olup yorumunu geliştirmek isteyenler
+@@ تأليف المحللة الفلكية ايـمـي 🪐
+=> Astrolog Emy tarafından yazıldı 🪐
+@@ الكل
+=> Tümü
+@@ العروض السابقة
+=> Geçmiş teklifler
+
+######## guide.js
+@@ الزواج وشريك الحياة
+=> Evlilik ve hayat arkadaşı
+@@ لفهم صفات شريك الحياة وطبيعة الارتباط بخريطتك
+=> Partnerinin özelliklerini ve haritandaki bağlılığın doğasını anlamak için
+@@ إذا ببالك أسئلة محددة عن الارتباط من اختيارك
+=> Bağlılık hakkında belirli soruların varsa
+@@ إذا ببالك شخص معين والجمع بين توافقكم وتحليل الزواج يهمك
+=> Aklında belirli biri varsa ve evlilik yorumuyla birlikte uyumunuzu istiyorsan
+@@ الحب والعلاقات
+=> Aşk ve ilişkiler
+@@ لقراءة دلالات الحب والارتباط بخريطتك
+=> Haritandaki aşk ve bağlılık işaretlerini okumak için
+@@ للتأمل بالتجارب المتكررة والاحتياجات العاطفية
+=> Tekrar eden deneyimler ve duygusal ihtiyaçlar üzerine düşünmek için
+@@ لقراءة نفس الجانب العاطفي من زاويتين
+=> Aynı duygusal alanı iki açıdan okumak için
+@@ مشاعر شخص تجاهي
+=> Birinin bana karşı duyguları
+@@ للتأمل بالإشارات المحيّرة وتحديات التواصل بينكم
+=> Kafa karıştıran sinyaller ve aranızdaki iletişim zorlukları üzerine düşünmek için
+@@ إذا ببالك موقف واحد أو سؤال قصير عن علاقتكم
+=> İlişkin hakkında tek bir durumun ya da kısa bir sorun varsa
+@@ لقراءة دلالات الانجذاب والتوافق بين خريطتين
+=> İki harita arasındaki çekimi ve uyumu okumak için
+@@ الرجوع بعد الانفصال
+=> Barışmak
+@@ لمراجعة شنو صار بعلاقة محددة بعد الانفصال
+=> Ayrılıktan sonra belirli bir ilişkide ne olduğuna bakmak için
+@@ لمراجعة نمط علاقاتك واحتياجاتك من أي ارتباط
+=> İlişki kalıbına ve herhangi bir bağlılıktan neye ihtiyaç duyduğuna bakmak için
+@@ لفهم نقاط الاتفاق والاختلاف بينكم عند توفر بيانات الخريطتين
+=> İki haritanın bilgileri mevcutken nerede anlaştığınızı ve ayrıştığınızı anlamak için
+@@ العمل والثراء
+=> İş ve servet
+@@ إذا اهتمامك بجانب الشغل والمال بخريطتك بشكل خاص
+=> Haritanda özellikle iş ve parayla ilgileniyorsan
+@@ إذا عندك حيرة بين وظيفتين أو بين مشروع ووظيفة
+=> İki iş arasında ya da bir proje ile bir iş arasında kararsızsan
+@@ لقراءة سنوية تجمع العمل والمال مع المشتري وزحل
+=> İşi ve parayı Jüpiter ve Satürn ile birleştiren yıllık bir yorum için
+@@ السفر والهجرة
+=> Seyahat ve göç
+@@ إذا اهتمامك ببيوت السفر ودلالات الهجرة والاستقرار خارج البلد
+=> Seyahat evleri ve göç edip yurt dışına yerleşme işaretleriyle ilgileniyorsan
+@@ إذا عندك أسئلة محددة عن تجربة الغربة أو التغيير
+=> Yurt dışında yaşamak ya da bir değişiklik hakkında belirli soruların varsa
+@@ لمقارنة دلالات البلدان والمدن اللي ببالك السفر إلها
+=> Taşınmayı düşündüğün ülke ve şehirlerin senin için ne anlama geldiğini karşılaştırmak için
+@@ الدراسة والجامعة
+=> Eğitim ve üniversite
+@@ إذا عندك حيرة بين تخصصين أو جامعتين لمقارنة الخيارين
+=> İki bölüm ya da iki üniversite arasında kararsızsan ve onları karşılaştırmak istiyorsan
+@@ لقراءة دلالات الدراسة بالميلادية والسنوية سوا
+=> Doğum haritası ve güneş dönüşündeki eğitim işaretlerini birlikte okumak için
+@@ للتركيز على أسئلتك عن الدراسة والحياة الجامعية
+=> Eğitim ve üniversite hayatı hakkındaki sorularına odaklanmak için
+@@ لفهم نقاط القوة والمخاوف والاحتياجات العاطفية
+=> Güçlü yönlerini, korkularını ve duygusal ihtiyaçlarını anlamak için
+@@ للتعمق بثلاث نقاط محددة بخريطتك
+=> Haritandaki üç belirli noktaya derinlemesine bakmak için
+@@ لقراءة ملامح شخصيتك بالميلادية ومقارنتها بمواضيع سنتك
+=> Doğum haritandaki kişiliğini okuyup yılının temalarıyla karşılaştırmak için
+@@ أحداث السنة القادمة
+=> Önümüzdeki yıl
+@@ لخريطة سنوية ويا تحليل سهم السعادة وتفعيل المشتري
+=> Şans Noktası yorumu ve Jüpiter aktivasyonuyla bir güneş dönüşü haritası için
+@@ لتفصيل شهري ليناير وفبراير ومارس
+=> Ocak, şubat ve mart için ay ay bir yorum için
+@@ لقراءة حدسية شاملة ويا أربعة أسئلة ورسالة
+=> Dört soru ve bir mesajla eksiksiz bir sezgisel yorum için
+@@ التوافق بين شخصين
+=> İki kişi arasındaki uyum
+@@ لمقارنة الخريطتين وقراءة العلاقة ككل بالخريطة المركبة
+=> İki haritayı karşılaştırıp tüm ilişkiyi kompozit harita üzerinden okumak için
+@@ لقراءة حدسية تركز على التوافق وفترات القرب والبعد
+=> Uyuma, yakınlık ve uzaklık zamanlarına odaklanan sezgisel bir yorum için
+@@ إذا اهتمامك بالتوافق مع دلالات الزواج وليليث وجونو
+=> Uyumu evlilik işaretleri, Lilith ve Juno ile birlikte istiyorsan
+@@ الحظ والفرص
+=> Şans ve fırsat
+@@ لقراءة دلالات المشتري وسهم السعادة ويا السنوية
+=> Jüpiter ve Şans Noktası’nı güneş dönüşüyle birlikte okumak için
+@@ للتأمل بإيجابيات وتحديات كل فرصة من فرصتين
+=> İki fırsatın artılarını ve zorluklarını tartmak için
+@@ إذا اهتمامك بثلاث نقاط محددة مثل المشتري وسهم السعادة وزحل
+=> Jüpiter, Şans Noktası ve Satürn gibi üç belirli noktayla ilgileniyorsan
+@@ تحليل حدث معين
+=> Belirli bir olayın yorumu
+@@ لقراءة مفصلة لموقف واحد يشغل بالك
+=> Aklındaki bir durumun ayrıntılı yorumu için
+@@ إذا عندك سؤال قصير عن الحدث
+=> Olay hakkında kısa bir sorun varsa
+@@ لقراءة دلالات الموقف الفلكية عند توفر تاريخه ووقته ومكانه
+=> Tarihi, saati ve yeri bilinen bir anın astrolojisini okumak için
+@@ تحليل شامل لحياتي
+=> Hayatımın eksiksiz yorumu
+@@ لفهم شخصيتك ونقاط قوتك ودلالات العلاقات والعمل بحياتك
+=> Kişiliğini, güçlü yönlerini ve hayatındaki ilişki ve iş işaretlerini anlamak için
+@@ لقراءة حدسية عن أكثر من جانب بحياتك بنفس الوقت
+=> Hayatının birçok alanının aynı anda sezgisel yorumu için
+@@ إذا أكثر شي يهمك بحياتك هو الارتباط والمسار المهني
+=> Senin için en önemlisi bağlılık ve kariyerinse
+@@ شنو الموضوع اللي يهمك؟
+=> Hangi konu senin için önemli?
+@@ استفسار عن
+=> Sor:
+@@ حجز
+=> Rezervasyon
+@@re ^صورة من آراء الزبائن (\d+)$
+=> Müşteri yorumu görseli \1
+@@ تكبير صورة الرأي
+=> Yorum görselini büyüt
+@@ جاري تحميل الصورة...
+=> Görsel yükleniyor...
+@@ اضغط لإعادة تحميل الصورة
+=> Görseli yeniden yüklemek için dokun
+@@  من
+=>  /
+
+######## order.js
+@@ دليلك لتحليل الخرائط الفلكية جميعها
+=> Tüm Astroloji Haritalarını Okuma Rehberin
+@@ أول ثلاثة أشهر من 2027
+=> 2027’nin ilk üç ayı
+@@ عرض الصديقات للخريطة الميلادية
+=> Kız arkadaşlara doğum haritası teklifi
+@@ باقة الصديقات للقراءات
+=> Kız arkadaşlara yorum paketi
+@@ ثلاث نقاط فلكية من اختيارج
+=> Seçtiğin üç harita noktası
+@@ مضاف
+=> Eklendi
+@@ إضافة
+=> Ekle
+@@ حذف من الطلب
+=> Siparişten çıkar:
+@@ إضافة للطلب
+=> Siparişe ekle:
+@@ تم الحذف من السلة
+=> Sepetten çıkarıldı
+@@ تمت الإضافة إلى السلة ✓
+=> Sepete eklendi ✓
+@@ تم نسخ السلة. يمكن لصق النص بمحادثة @iplan4
+=> Sepet kopyalandı. Metni @iplan4 ile bir sohbete yapıştırabilirsin
+@@ يمكن تحديد النص ونسخه إلى محادثة @iplan4
+=> Metni seç ve @iplan4 ile bir sohbete kopyala
+@@ <span>السلة (
+=> <span>Sepet (
+@@ </bdi><button type="button" class="remove" aria-label="حذف
+=> </bdi><button type="button" class="remove" aria-label="Çıkar
+@@ هدية الطلب ·
+=> Sipariş hediyesi ·
+@@ مرحبا ايـمـي أريد أطلب الكتاب
+=> Merhaba Emy, kitabı sipariş etmek istiyorum
+@@ مرحبا ايـمـي أريد أثبّت حجزي
+=> Merhaba Emy, rezervasyonumu onaylamak istiyorum
+@@ الخصم
+=> İndirim
+@@ المجموع
+=> Toplam
+@@ ممكن تأكيد توفّر الحجز وطريقة الدفع؟
+=> Uygunluğu ve ödeme yöntemini onaylayabilir misin? (Türkçe siteden gönderildi.)
+@@ شراء
+=> Satın al
+@@ شراء
+=> Satın al
+@@  عبر تلغرام
+=>  Telegram’da
+@@ تكبير صورة الكتاب
+=> Kitap görselini büyüt
+@@ غلاف دليلك لتحليل الخرائط الفلكية
+=> Astroloji Haritalarını Okuma Rehberin kapağı
+
+######## currency.js
+@@ عملة الأسعار
+=> Fiyat para birimi
+@@ دولار $
+=> ABD doları $
+@@ دينار عراقي
+=> Irak dinarı
+@@  class="component-price" title="مجموع أسعار الخدمات منفردة"
+=>  class="component-price" title="Hizmetlerin ayrı fiyatlarının toplamı"
+@@ منفردة
+=> ayrı ayrı
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5,000 د.ع للتحليل الواحد
+=> 5.000 IQD seviyesinden üç harita yorumu seç
+@@ مرحبا ايـمـي أريد
+=> Merhaba Emy,
+@@ أشتري
+=> satın almak istiyorum:
+@@ أحجز
+=> rezerve etmek istiyorum:
+@@ \nهدية الطلب ·
+=> \nSipariş hediyesi ·
+@@ تُحسب الهدايا حسب أسعار الخدمات بالدولار
+=> Hediyeler, hizmetlerin ABD doları fiyatlarına göre hesaplanır
+
+######## telegram-launch.js
+@@ فتح تليكرام
+=> Telegram’ı aç
+@@ جاري محاولة فتح تطبيق تليكرام
+=> Telegram uygulaması açılmaya çalışılıyor
+@@ الحجز مع
+=> Rezervasyon:
+@@ فتح تطبيق تليكرام
+=> Telegram uygulamasını aç
+@@ فتح الرابط بالمتصفح
+=> Bağlantıyı tarayıcıda aç
+@@ استخدام Telegram Web
+=> Telegram Web’i kullan
+@@ نسخ معرف الحجز
+=> Rezervasyon kullanıcı adını kopyala
+@@ تفاصيل الحجز للنسخ
+=> Kopyalanacak rezervasyon bilgileri
+@@ إذا ما فتح التطبيق، استخدم أحد الخيارات أدناه
+=> Uygulama açılmazsa aşağıdaki seçeneklerden birini kullan
+@@ نسخ تفاصيل الطلب والمعرف
+=> Sipariş bilgilerini ve kullanıcı adını kopyala
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح أو انسخ تفاصيل الطلب
+=> Uygulama açılmazsa bağlantıyı tarayıcıda kullan ya da sipariş bilgilerini kopyala
+@@ تعذر فتح التطبيق. يمكنك فتح الرابط بالمتصفح أو استخدام Telegram Web
+=> Uygulama açılamadı. Bağlantıyı tarayıcıda açabilir ya da Telegram Web’i kullanabilirsin
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح
+=> Uygulama açılmazsa bağlantıyı tarayıcıda kullan
+@@ تم النسخ. ابحث عن @iplan4 وألصق تفاصيل الطلب
+=> Kopyalandı. @iplan4 adını ara ve sipariş bilgilerini yapıştır
+@@ تم نسخ معرف الحجز @iplan4
+=> Rezervasyon kullanıcı adı @iplan4 kopyalandı
+@@ حدد النص وانسخه يدوياً
+=> Metni seç ve elle kopyala
+
+######## chart.html: about the calculator
+@@ عن حاسبة الخريطة الفلكية
+=> Doğum haritası hesaplayıcı hakkında
+@@ ما هي الخريطة الفلكية الميلادية؟
+=> Doğum haritası nedir?
+@@ الخريطة الفلكية الميلادية صورة للسماء لحظة ولادتك كما تُرى من مكان الولادة: مواقع الشمس والقمر والكواكب والكويكبات في الأبراج الاثني عشر، والطالع ووسط السماء، وتوزيع البيوت الفلكية، والاتصالات بين الكواكب.
+=> Doğum haritası, doğduğun andaki gökyüzünün doğduğun yerden görülen resmidir: Güneş, Ay, gezegenler ve asteroitlerin on iki burçtaki konumları, Yükselen ve Tepe Noktası (MC), evler ve gezegenler arasındaki açılar.
+@@ لماذا أحتاج إلى وقت الولادة الدقيق؟
+=> Neden tam doğum saatime ihtiyacım var?
+@@ يتغير الطالع درجةً واحدة كل أربع دقائق تقريباً، ومعه تتغير البيوت الفلكية. لذلك يعطي الوقت الدقيق نتيجة أصح. وإذا لم تعرف وقت الولادة فاختر «لا أعرف وقت الميلاد»، وستُحسب مواقع الكواكب في الأبراج من دون الطالع والبيوت.
+=> Yükselen her dört dakikada yaklaşık bir derece ilerler ve evler de onunla birlikte hareket eder; bu yüzden tam saat daha doğru bir sonuç verir. Doğum saatini bilmiyorsan “Doğum saatimi bilmiyorum” seçeneğini işaretle; gezegenler Yükselen ve evler olmadan burçlarında hesaplanır.
+@@ ما مدى دقة الحسابات؟
+=> Hesaplamalar ne kadar doğru?
+@@ تعتمد الحاسبة على Swiss Ephemeris، وهي من أدق مكتبات الحساب الفلكي، وتعمل داخل متصفحك مباشرة. ويُحسب فرق التوقيت والتوقيت الصيفي تلقائياً حسب تاريخ الولادة ومدينتها، مع إمكانية إدخال الإحداثيات وفرق التوقيت يدوياً.
+=> Hesaplayıcı, en hassas astronomi kütüphanelerinden biri olan Swiss Ephemeris’i doğrudan tarayıcında çalıştırır. Saat dilimleri ve yaz saati, doğum tarihinden ve şehrinden otomatik olarak bulunur; koordinatları ve saat farkını elle de girebilirsin.
+@@ ما نظام البيوت المستخدم؟
+=> Hangi ev sistemi kullanılıyor?
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
+=> Varsayılan Placidus’tur. Haritanın altındaki “Ev sistemi” menüsünden Whole Sign, Equal, Koch, Porphyry, Regiomontanus veya Campanus sistemine geçebilirsin.
+@@ هل الحاسبة مجانية؟
+=> Hesaplayıcı ücretsiz mi?
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
+=> Evet. Hesaplayıcı ve yerleşimlerinin kısa yorumu tamamen ücretsiz. Haritalarını tarayıcında kaydedebilir, bir bağlantıyla paylaşabilir ve resim olarak indirebilirsin.

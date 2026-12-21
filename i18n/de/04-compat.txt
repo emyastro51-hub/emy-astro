@@ -1,0 +1,101 @@
+######## compat.html (compatibility calculator) and the menu link
+@@ حاسبة التوافق
+=> Kompatibilität
+@@ حاسبة التوافق الفلكي
+=> Astrologischer Partnerschaftsrechner
+@@ أدخل بيانات ميلادك وبيانات الطرف الآخر لتعرف نسبة التوافق بينكما، واقرأ تحليلاً مجانياً للعلاقة.
+=> Gib deine Geburtsdaten und die deines Partners ein, um euren Kompatibilitätswert zu erfahren und eine kostenlose Analyse eurer Beziehung zu lesen.
+@@ الطرف الأول (أنت)
+=> Person 1 (du)
+@@ الطرف الثاني
+=> Person 2
+@@ تاريخ الميلاد
+=> Geburtsdatum
+@@ وقت الميلاد
+=> Geburtszeit
+@@ لا أعرف وقت الميلاد
+=> Ich kenne die Geburtszeit nicht
+@@ مكان الميلاد
+=> Geburtsort
+@@ اكتب اسم المدينة، مثل: بغداد
+=> Stadtname eingeben, z. B. Berlin
+@@ يُرجى اختيار مدينة الميلاد من القائمة.
+=> Bitte wähle die Geburtsstadt aus der Liste.
+@@ مكان الميلاد اختياري عندما يكون وقت الميلاد غير معروف.
+=> Der Geburtsort ist optional, wenn die Geburtszeit unbekannt ist.
+@@ احسب التوافق
+=> Kompatibilität berechnen
+@@ جارٍ تجهيز الحسابات…
+=> Berechnungen werden vorbereitet…
+@@ عن حاسبة التوافق الفلكي
+=> Über den Partnerschaftsrechner
+@@ ما هي حاسبة التوافق الفلكي؟
+=> Was ist der astrologische Partnerschaftsrechner?
+@@ تقارن الحاسبة بين خريطتي الميلاد لشخصين: تنظر في الاتصالات بين كواكب أحدهما وكواكب الآخر، وفي العلاقة بين أبراج الشمس والقمر وعطارد والزهرة والمريخ عند كل منهما، ثم تعطي نسبة توافق عامة وأربع نسب فرعية مع تحليل مكتوب.
+=> Der Rechner vergleicht die Geburtshoroskope zweier Menschen: Er betrachtet die Aspekte zwischen den Planeten der einen Person und denen der anderen und wie ihre Sonnen-, Mond-, Merkur-, Venus- und Marszeichen zusammenpassen, und gibt dann einen Gesamtwert und vier Teilwerte mit einer schriftlichen Analyse.
+@@ كيف تُحسب نسبة التوافق؟
+=> Wie wird der Kompatibilitätswert berechnet?
+@@ لكل اتصال بين كوكبين وزنٌ بحسب نوعه (اقتران أو تثليث أو تسديس أو تربيع أو تقابل) وبحسب قربه من الدرجة الدقيقة، ويُضاف إليه انسجام الأبراج. تُجمع النتائج في أربعة جوانب: العاطفة والانسجام، والحب والانجذاب، والتفاهم والتواصل، والاستقرار والمستقبل، ثم تُحسب النسبة العامة منها.
+=> Jeder Aspekt zwischen zwei Planeten wird nach seiner Art (Konjunktion, Trigon, Sextil, Quadrat oder Opposition) und danach gewichtet, wie genau er ist, und die Harmonie zwischen den Zeichen kommt hinzu. Die Ergebnisse werden in vier Bereiche gruppiert: emotionale Bindung, Liebe und Anziehung, Verständnis und Kommunikation sowie Stabilität und Zukunft, und daraus wird der Gesamtwert berechnet.
+@@ هل أحتاج إلى وقت الميلاد؟
+=> Brauche ich die Geburtszeit?
+@@ لا. يمكنك اختيار «لا أعرف وقت الميلاد» لأي من الطرفين، وعندها يُحسب القمر عند الظهيرة ولا يُحسب الطالع. أما إذا عرفت الوقت ومكان الميلاد، فتدخل اتصالات الطالع في الحساب وتصبح النتيجة أدق.
+=> Nein. Du kannst für jede Person „Ich kenne die Geburtszeit nicht“ wählen; der Mond wird dann für 12 Uhr mittags berechnet und der Aszendent weggelassen. Wenn du Geburtszeit und -ort kennst, fließen die Aspekte des Aszendenten ein und das Ergebnis wird genauer.
+@@ نعم، الحاسبة والتحليل مجانيان بالكامل. وتجري الحسابات داخل متصفحك، فلا تُرسل بياناتكما إلى أي مكان.
+=> Ja, der Rechner und die Analyse sind völlig kostenlos. Die Berechnungen laufen in deinem Browser, deine Daten werden also nirgendwohin gesendet.
+######## today.html (the sky today) and its menu link
+@@ خريطة اليوم
+=> Himmel heute
+@@ خريطة السماء اليوم
+=> Der Himmel heute
+@@ مواقع الكواكب اليوم، وبرج القمر وطوره، والكواكب المتراجعة وموعد استقامتها، واتصالات اليوم. تتحدث الصفحة تلقائياً كل يوم.
+=> Wo die Planeten heute stehen, Zeichen und Phase des Mondes, die rückläufigen Planeten und wann sie wieder direkt werden, und die Aspekte des Tages. Die Seite aktualisiert sich jeden Tag von selbst.
+@@ اليوم السابق
+=> Vorheriger Tag
+@@ اليوم التالي
+=> Nächster Tag
+@@ العودة إلى اليوم
+=> Zurück zu heute
+@@ جارٍ حساب مواقع الكواكب…
+=> Planetenstände werden berechnet…
+@@ القمر اليوم
+=> Der Mond heute
+@@ الكواكب المتراجعة
+=> Rückläufige Planeten
+@@ تراجعات قادمة
+=> Kommende Rückläufigkeiten
+@@ مواقع الكواكب
+=> Planetenstände
+@@ اتصالات اليوم
+=> Aspekte des Tages
+@@ تغيّر الأبراج اليوم
+=> Zeichenwechsel heute
+@@ المحاق والبدر القادمان
+=> Nächster Neumond und Vollmond
+@@ عن خريطة السماء اليوم
+=> Über den Himmel heute
+@@ ما هي خريطة السماء اليوم؟
+=> Was ist der Himmel heute?
+@@ هي صورة السماء في يومك: في أي برج يقع كل كوكب، وأين القمر وما طوره، وأي الكواكب متراجعة، وما الاتصالات الدقيقة بين الكواكب. تُحسب لحظة فتح الصفحة، فتتغير كل يوم.
+=> Es ist ein Bild des Himmels an deinem Tag: das Zeichen jedes Planeten, wo der Mond steht und seine Phase, welche Planeten rückläufig sind und die exakten Aspekte zwischen den Planeten. Er wird in dem Moment berechnet, in dem du die Seite öffnest, und ändert sich daher jeden Tag.
+@@ ما معنى تراجع الكوكب؟
+=> Was bedeutet ein rückläufiger Planet?
+@@ التراجع حركة ظاهرية يبدو فيها الكوكب سائراً إلى الخلف عند رؤيته من الأرض. في فترة التراجع تتجه طاقة الكوكب إلى المراجعة وإعادة النظر، وتعود موضوعاته من الماضي، ثم يستقيم الكوكب ويعود إلى سيره الطبيعي.
+=> Rückläufigkeit ist eine scheinbare Bewegung, bei der sich ein Planet von der Erde aus gesehen rückwärts zu bewegen scheint. Während der Rückläufigkeit richtet sich die Energie des Planeten auf Überprüfung und Neubewertung, und seine Themen kehren aus der Vergangenheit zurück; danach wird der Planet wieder direkt und nimmt seinen normalen Lauf auf.
+@@ لماذا يهم برج القمر اليوم؟
+=> Warum ist das heutige Mondzeichen wichtig?
+@@ القمر أسرع الكواكب، يقطع البرج في يومين ونصف تقريباً، وهو الذي يصبغ مزاج اليوم وإيقاعه. ومعرفة برجه وطوره تساعد على اختيار الوقت المناسب للبدء والتواصل والراحة.
+=> Der Mond ist der schnellste Himmelskörper, er durchquert ein Zeichen in etwa zweieinhalb Tagen und prägt Stimmung und Rhythmus des Tages. Wenn du sein Zeichen und seine Phase kennst, findest du leichter den richtigen Zeitpunkt zum Anfangen, zum Reden und zum Ausruhen.
+@@ هل تتحدث الصفحة تلقائياً؟
+=> Aktualisiert sich die Seite automatisch?
+@@ نعم. تُحسب المواقع داخل متصفحك بتوقيت جهازك في كل مرة تفتح فيها الصفحة، ويمكنك التنقل إلى الأيام السابقة والقادمة بالأزرار أعلى الصفحة.
+=> Ja. Die Stände werden jedes Mal, wenn du die Seite öffnest, in deinem Browser und in der Zeit deines Geräts berechnet, und mit den Tasten oben auf der Seite kannst du zu früheren und späteren Tagen wechseln.
+@@ ماذا تعني نسبة التوافق؟
+=> Was bedeutet der Kompatibilitätswert?
+@@ النسبة تلخّص طبيعة الطاقة بين الخريطتين: كلما ارتفعت كان الانسجام بينكما أعمق وأسهل، وكلما انخفضت كانت العلاقة أحوج إلى جهد واعٍ. والتحليل تحتها يبيّن بالتفصيل أين تلتقيان وأين تختلفان.
+=> Der Wert fasst die Energie zwischen den beiden Horoskopen zusammen: Je höher er ist, desto tiefer und leichter ist eure Harmonie; je niedriger, desto mehr bewusste Arbeit braucht die Beziehung. Die Analyse unten zeigt im Detail, wo ihr zusammenkommt und wo ihr euch unterscheidet.
+
+@@ بريد الدعم
+=> Support-E-Mail
+@@ للدعم والاستفسارات عبر البريد الإلكتروني:
+=> Für Support und Fragen per E-Mail:

@@ -1,0 +1,227 @@
+{
+  "cats": {
+    "emotion": {
+      "title": "Vínculo emocional",
+      "high": "Os seus sentimentos se entendem com facilidade, e cada um se sente seguro e à vontade com o outro. Essa harmonia emocional é uma base sólida para o relacionamento.",
+      "mid": "Há uma boa dose de harmonia emocional entre vocês, com diferenças na forma de expressar os sentimentos e no que cada um precisa. Ouvir e ter paciência aproximam vocês.",
+      "low": "Vocês sentem e expressam as coisas de formas diferentes, e um dos dois se sente incompreendido. Esse lado do relacionamento pede conversa aberta e cuidado mútuo."
+    },
+    "love": {
+      "title": "Amor e atração",
+      "high": "A atração entre vocês é clara e forte, com sentimentos calorosos e um desejo sincero de estar perto. Aqui o amor cresce com facilidade quando é cuidado.",
+      "mid": "Existe uma atração real entre vocês, mas cada um ama e demonstra amor de um jeito. Quanto mais aprendem a linguagem do amor um do outro, mais calorosa fica a relação.",
+      "low": "A atração entre vocês é mais discreta ou mais instável, e vocês querem coisas diferentes do relacionamento. Pequenas atenções e sentimentos ditos com clareza fazem uma grande diferença."
+    },
+    "mind": {
+      "title": "Entendimento e comunicação",
+      "high": "Vocês se entendem rápido, e conversar juntos é fácil e gostoso. Isso ajuda a resolver desentendimentos pelo diálogo e a planejar juntos.",
+      "mid": "A comunicação entre vocês é boa na maior parte do tempo, com diferenças no jeito de pensar ou na rapidez para decidir. Explicar-se e não supor intenções evita mal-entendidos.",
+      "low": "Os seus jeitos de pensar e de falar são diferentes, então os mal-entendidos se repetem. Escolher o momento certo para conversar e manter a calma nas discussões melhora muito a comunicação."
+    },
+    "future": {
+      "title": "Estabilidade e futuro",
+      "high": "Vocês têm objetivos parecidos e o desejo de construir algo duradouro. Este relacionamento resiste e atravessa as dificuldades quando os dois estão comprometidos.",
+      "mid": "Vocês têm uma base razoável de estabilidade, com diferenças de prioridades ou na forma como cada um vê o futuro. Combinar objetivos em comum fortalece o relacionamento.",
+      "low": "Vocês veem o compromisso e o futuro de formas diferentes, e um se sente mais preso que o outro. O relacionamento precisa de clareza, paciência e acordo sobre o que cada um quer."
+    }
+  },
+  "overall": [
+    "As suas naturezas diferem em pontos importantes, então este relacionamento pede mais paciência e compreensão que a maioria. Diferença não significa fracasso, mas exige consciência e acordos claros entre vocês.",
+    "A sua compatibilidade é moderada: algumas coisas unem vocês com força, enquanto outras pedem esforço consciente. O sucesso aqui depende muito da vontade de se entenderem.",
+    "A sua compatibilidade é boa: há uma harmonia real no relacionamento ao lado de algumas diferenças naturais. Conversa e compreensão transformam essas diferenças em fonte de equilíbrio.",
+    "A sua compatibilidade é forte, com mais pontos de harmonia que de diferença. Com um pouco de cuidado nas áreas mais frágeis, o relacionamento é confortável e gratificante para os dois.",
+    "Uma energia notavelmente harmoniosa une vocês, e a compatibilidade aparece na maioria das áreas do relacionamento. Existe aqui uma harmonia natural que torna o amor e o entendimento fáceis."
+  ],
+  "verdicts": [
+    "Uma combinação que pede esforço",
+    "Combinação moderada",
+    "Boa combinação",
+    "Combinação forte",
+    "Combinação excepcional"
+  ],
+  "signs": {
+    "moon": [
+      "As suas necessidades emocionais são muito parecidas, então cada um entende o que conforta o outro sem longas explicações.",
+      "Os signos são vizinhos, então as suas necessidades emocionais diferem, mas com o tempo vocês as entendem e se adaptam.",
+      "Os signos estão em harmonia, então é fácil um apoiar o outro emocionalmente e trazer conforto.",
+      "Os signos se chocam no temperamento, então um precisa do que o outro não espera, e isso pede paciência e compreensão.",
+      "Os signos são do mesmo elemento, um dos sinais mais bonitos de harmonia emocional: vocês sentem e expressam as coisas de modo parecido.",
+      "Os signos têm pouco em comum, então vocês encontram segurança de formas diferentes, e isso pede compreensão constante.",
+      "Os signos são opostos, então vocês se completam emocionalmente: o que falta a um o outro tem, com algum vaivém."
+    ],
+    "sun": [
+      "As suas naturezas e metas de vida são parecidas, então vocês seguem na mesma direção; só deixem espaço para cada um brilhar.",
+      "Os signos são vizinhos, então as naturezas diferem, mas cada um aprende com o outro o que lhe falta.",
+      "Os signos estão em harmonia, então cada um incentiva as metas do outro, e trabalhar juntos é fácil.",
+      "Os signos se chocam no temperamento, então vocês buscam metas de formas diferentes, o que pede flexibilidade dos dois lados.",
+      "Os signos são do mesmo elemento, então vocês veem a vida de modo parecido e construir um futuro juntos é fácil.",
+      "Os signos diferem no temperamento e no ritmo, então cada um precisa entender as prioridades do outro para avançarem juntos.",
+      "Os signos são opostos, então cada um se sente atraído pelo que é diferente no outro, e vocês chegam a um belo equilíbrio quando aceitam essa diferença."
+    ],
+    "mercury": [
+      "Vocês pensam parecido, então falam a mesma língua e entendem as ideias um do outro pela metade.",
+      "Os signos são vizinhos, então vocês pensam diferente, mas as conversas abrem um novo ângulo para cada um.",
+      "Os signos estão em harmonia, então a conversa flui e é útil, e vocês trocam ideias com facilidade.",
+      "Os seus jeitos de pensar se chocam, então vocês veem as coisas por ângulos totalmente diferentes; aqui a conversa calma é essencial.",
+      "Os signos são do mesmo elemento, então vocês costumam concordar nas opiniões e na forma de lidar com as coisas.",
+      "Os seus estilos de pensar diferem, então as palavras são mal interpretadas; explicar-se protege o relacionamento de pequenas brigas.",
+      "Os signos são opostos, então as suas opiniões costumam divergir, e essa diferença deixa as conversas ricas e gostosas."
+    ],
+    "venusmars": [
+      "Um de vocês ama de um jeito que combina com a forma como o outro expressa o desejo, uma atração forte e direta.",
+      "Os signos são vizinhos, então a atração existe, mas leva tempo para aparecer.",
+      "Os signos estão em harmonia, então a atração entre vocês é suave e fácil, e cada um se sente valorizado.",
+      "Os signos se chocam no temperamento, então a atração é forte, mas vem com tensão e brigas de vez em quando.",
+      "Os signos são do mesmo elemento, então a atração parece natural e harmoniosa, e os desejos combinam com facilidade.",
+      "Os signos diferem, então um não entende o que atrai o outro, e vocês precisam se conhecer mais a fundo.",
+      "Os signos são opostos, um dos tipos mais fortes de atração: cada um completa o outro e o puxa para perto."
+    ]
+  },
+  "pairs": {
+    "sun-sun": {
+      "c": "As suas personalidades e metas são muito parecidas, então vocês entendem com facilidade os motivos um do outro. Só cuidado com a rivalidade, e deem espaço um ao outro.",
+      "h": "Vocês respeitam a personalidade um do outro, e cada um incentiva o outro a ser quem é. Essa harmonia dá confiança e leveza ao relacionamento.",
+      "t": "Cada um tem uma vontade forte e um jeito diferente de viver, então vocês batem de frente nas decisões e em quem lidera. Ceder dos dois lados transforma essa tensão em força."
+    },
+    "sun-moon": {
+      "c": "Um dos sinais mais fortes de compatibilidade: a personalidade de {p1} está em sintonia com os sentimentos de {p2}, e cada um dá ao outro o calor e a confiança de que precisa.",
+      "h": "A personalidade de {p1} e os sentimentos de {p2} se encaixam com facilidade, então o dia a dia entre vocês é calmo, e cada um se sente compreendido.",
+      "t": "A personalidade de {p1} não atende às necessidades emocionais de {p2} como deveria, então um dos dois se sente pouco valorizado. Dizer abertamente do que precisam alivia essa tensão."
+    },
+    "sun-mercury": {
+      "c": "A mente de {p2} entende bem as metas de {p1}, então as conversas de vocês são encorajadoras, e um tem ideias que apoiam os planos do outro.",
+      "h": "Conversar juntos é fácil e produtivo: as ideias de {p2} apoiam as ambições de {p1}, e vocês planejam e decidem bem juntos.",
+      "t": "As ideias de {p2} criticam o jeito de viver de {p1}, e um dos dois se sente não ouvido. Manter a calma nas discussões evita brigas desnecessárias."
+    },
+    "sun-venus": {
+      "c": "Atração calorosa e carinho evidente: a Vênus de {p2} admira a personalidade de {p1}, então os dois se sentem valorizados e amados, um dos sinais mais bonitos de amor.",
+      "h": "Há carinho e admiração mútua entre vocês: {p2} traz delicadeza e beleza para a vida de {p1}, e elogios e palavras de amor saem com facilidade.",
+      "t": "A admiração existe, mas os gostos e as formas de demonstrar amor diferem, então um se sente menos valorizado do que gostaria. Atenção aos pequenos detalhes resolve isso."
+    },
+    "sun-mars": {
+      "c": "O Marte de {p2} enche {p1} de entusiasmo e impulso, então há atração e energia entre vocês, com uma intensidade que leva a brigas rápidas.",
+      "h": "Vocês trabalham juntos com entusiasmo: a energia de {p2} apoia as metas de {p1}, e vocês têm sucesso juntos em atividades e projetos em comum, com uma atração saudável.",
+      "t": "O entusiasmo de vocês vira teimosia e queda de braço, quando a impulsividade de {p2} encontra o orgulho de {p1}. Evitem desafiar um ao outro e escolham a cooperação em vez da competição."
+    },
+    "sun-jupiter": {
+      "c": "O Júpiter de {p2} dá apoio e otimismo a {p1}, então vocês sentem que o relacionamento abre portas para crescimento e oportunidades, com generosidade e boa-fé entre vocês.",
+      "h": "Vocês se apoiam com generosidade: {p2} amplia os horizontes de {p1} e fortalece a sua confiança, e o relacionamento traz otimismo e oportunidades.",
+      "t": "Há otimismo e carinho entre vocês, mas um promete demais ou espera demais, e os seus valores diferem em algumas coisas. Planos realistas protegem esse lado bonito."
+    },
+    "sun-saturn": {
+      "c": "Um relacionamento sério, com compromisso e responsabilidade: o Saturno de {p2} dá estabilidade, mas faz {p1} se sentir preso ou criticado. Incentivo em vez de cobrança mantém o equilíbrio.",
+      "h": "O Saturno de {p2} dá ao relacionamento estabilidade e paciência e ajuda {p1} a alcançar metas de longo prazo. Esta é a marca de um relacionamento que dura.",
+      "t": "Uma sensação de aperto e excesso de críticas pesa no relacionamento, porque a seriedade de {p2} soa pesada para a espontaneidade de {p1}. Valorização mútua e flexibilidade aliviam o peso."
+    },
+    "moon-moon": {
+      "c": "Os seus sentimentos são muito próximos, então vocês sentem as mesmas coisas ao mesmo tempo e encontram no relacionamento um lar e segurança. Só cuidado com a rapidez com que o mau humor passa de um para o outro.",
+      "h": "Uma bela harmonia emocional: vocês entendem as necessidades um do outro com facilidade, e o dia a dia entre vocês é calmo e confortável.",
+      "t": "As suas necessidades emocionais e as formas de lidar com os sentimentos diferem, então surgem mal-entendidos nos momentos difíceis. Respeitar o humor um do outro aproxima vocês."
+    },
+    "moon-mercury": {
+      "c": "A mente de {p2} entende bem os sentimentos de {p1}, então vocês falam das emoções mais profundas com facilidade, e cada um se sente ouvido.",
+      "h": "As conversas de vocês confortam o coração: as palavras de {p2} tranquilizam {p1}, e vocês sabem pôr os sentimentos em palavras.",
+      "t": "As palavras de {p2} soam secas ou lógicas demais para os sentimentos de {p1}, causando mágoas sem querer. Escolher as palavras com delicadeza faz diferença."
+    },
+    "moon-venus": {
+      "c": "Ternura e carinho sincero: a Vênus de {p2} dá calor e delicadeza aos sentimentos de {p1}, um dos sinais mais bonitos de amor e conforto num relacionamento.",
+      "h": "Há gentileza e ternura entre vocês, então vocês se sentem à vontade juntos, e o relacionamento é cheio de carinho e cuidado.",
+      "t": "O carinho existe, mas o que conforta um emocionalmente não combina com o gosto e o jeito de amar do outro. Dizer com clareza do que precisam elimina essa diferença."
+    },
+    "moon-mars": {
+      "c": "Atração forte e sentimentos intensos: o Marte de {p2} mexe com força com os sentimentos de {p1}, então o relacionamento é vivo e caloroso, e a impaciência machuca.",
+      "h": "O Marte de {p2} protege os sentimentos de {p1} e lhe dá coragem, então há calor e entusiasmo equilibrados entre vocês, e vocês avançam juntos com confiança.",
+      "t": "A impulsividade de {p2} fere a sensibilidade de {p1}, então as brigas emocionais se repetem. Fazer uma pausa antes de responder e evitar palavras duras protegem o relacionamento."
+    },
+    "moon-jupiter": {
+      "c": "O Júpiter de {p2} dá segurança e otimismo aos sentimentos de {p1}, então vocês se sentem felizes e generosos juntos, e o relacionamento é uma fonte constante de apoio.",
+      "h": "Um relacionamento confortável e otimista: o coração de {p1} encontra apoio e tranquilidade em {p2}, e a generosidade e a tolerância prevalecem entre vocês.",
+      "t": "Há gentileza e generosidade entre vocês, mas as expectativas diferem e um dá ou pede demais. Equilibrar o dar e o receber mantém a harmonia."
+    },
+    "moon-saturn": {
+      "c": "Um vínculo sério e de longo prazo: o Saturno de {p2} dá estabilidade aos sentimentos de {p1}, mas parece frio ou reservado. Calor na forma de se expressar equilibra essa seriedade.",
+      "h": "O Saturno de {p2} dá ao relacionamento estabilidade e lealdade, e o coração de {p1} sabe que este relacionamento merece confiança. Esta é a marca de um compromisso longo.",
+      "t": "A seriedade de {p2} parece dura ou fria para os sentimentos de {p1}, então um se sente sozinho dentro do relacionamento. Ternura e valorização no dia a dia aliviam esse sentimento."
+    },
+    "mercury-mercury": {
+      "c": "O seu jeito de pensar é muito próximo, então vocês terminam as frases um do outro, entendem as ideias pela metade e nunca ficam sem assunto.",
+      "h": "A comunicação entre vocês é fluida e gostosa: vocês trocam ideias com facilidade e encontram soluções em comum para os problemas.",
+      "t": "Os seus jeitos de pensar e de falar diferem, então as discussões viram brigas. Ouvir até o fim antes de responder melhora muito a comunicação."
+    },
+    "mercury-venus": {
+      "c": "Palavras gentis e compreensão delicada: a mente de {p1} encontra gosto e beleza na Vênus de {p2}, então vocês adoram conversar, e os elogios saem com facilidade.",
+      "h": "Vocês falam com gentileza e se entendem com facilidade, e o gosto em comum deixa as conversas especialmente agradáveis.",
+      "t": "O que um diz é diferente do que o outro quer ouvir, então as palavras soam secas ou sem valorização. Uma palavra gentil faz uma grande diferença entre vocês."
+    },
+    "mercury-mars": {
+      "c": "Discussões animadas e ideias que viram ação: o Marte de {p2} leva as ideias de {p1} à prática, e as conversas esquentam rápido.",
+      "h": "Vocês trabalham juntos com energia: as ideias de {p1} encontram em {p2} o entusiasmo para realizá-las, e vocês têm sucesso juntos no trabalho e em projetos.",
+      "t": "As conversas viram discussões acaloradas, porque as respostas de {p2} soam agressivas para {p1}. Adiar as conversas quando estão com raiva poupa palavras de que se arrependeriam."
+    },
+    "mercury-jupiter": {
+      "c": "Conversas de mente aberta: o Júpiter de {p2} amplia as ideias de {p1}, então vocês aprendem um com o outro e adoram falar de planos e sonhos.",
+      "h": "Vocês compartilham conhecimento e ideias com otimismo, e cada um encontra no outro incentivo e uma visão mais ampla das coisas.",
+      "t": "As suas opiniões diferem nos princípios, e os detalhes de {p1} parecem pequenos diante da visão ampla de {p2}. Respeitar o outro ponto de vista torna a conversa produtiva."
+    },
+    "mercury-saturn": {
+      "c": "Conversas sérias e responsáveis: o Saturno de {p2} dá profundidade e ordem às ideias de {p1}, e soa crítico.",
+      "h": "Vocês se entendem em assuntos sérios e no planejamento, e o Saturno de {p2} ajuda as ideias de {p1} a se tornarem realistas e sólidas.",
+      "t": "Os comentários de {p2} soam como crítica ou rejeição às ideias de {p1}, então vocês conversam menos. Incentivo antes dos comentários abre a porta para o diálogo."
+    },
+    "venus-venus": {
+      "c": "Os seus gostos no amor e na beleza são muito parecidos, então vocês gostam das mesmas coisas e sabem como fazer o outro feliz.",
+      "h": "Vocês combinam no gosto e na forma de expressar o amor, então o relacionamento é cheio de belos momentos compartilhados.",
+      "t": "Os seus gostos e jeitos de amar diferem, então um demonstra amor de um jeito que o outro não percebe. Aprender a linguagem do amor um do outro diminui a distância."
+    },
+    "venus-mars": {
+      "c": "Atração forte e evidente: a delicadeza da Vênus de {p1} encontra a paixão do Marte de {p2}, um dos sinais mais fortes de atração e amor entre duas pessoas.",
+      "h": "Atração harmoniosa e calorosa: a paixão de {p2} completa a delicadeza de {p1}, então há o desejo de estar perto e um belo equilíbrio entre ternura e paixão.",
+      "t": "A atração entre vocês é forte, mas vem com tensão e vaivém, então o relacionamento oscila entre paixão e brigas. A paciência transforma essa faísca num amor duradouro."
+    },
+    "venus-jupiter": {
+      "c": "Um relacionamento generoso e carinhoso: o Júpiter de {p2} multiplica o amor e a alegria de {p1}, então vocês se sentem felizes e gratos juntos.",
+      "h": "Carinho, generosidade e otimismo unem vocês, então vocês aproveitam a vida juntos, e o relacionamento é uma fonte de alegria para os dois.",
+      "t": "Há amor e generosidade entre vocês, mas um espera demais ou exagera nos gastos e nos prazeres. A moderação preserva esse lado bonito do relacionamento."
+    },
+    "venus-saturn": {
+      "c": "Amor sério e fiel: o Saturno de {p2} dá firmeza e compromisso aos sentimentos de {p1}, mas é reservado ao demonstrar amor.",
+      "h": "Um sinal de amor duradouro: o Saturno de {p2} protege o relacionamento e lhe dá lealdade e estabilidade, e os sentimentos amadurecem com o tempo.",
+      "t": "O relacionamento parece frio ou restrito, porque o jeito de {p2} demonstrar amor difere do que a Vênus de {p1} espera. Calor e elogios quebram essa frieza."
+    },
+    "mars-mars": {
+      "c": "A sua energia e o seu impulso são parecidos, então vocês correm juntos atrás das metas, e a teimosia se choca quando os dois querem liderar.",
+      "h": "Vocês andam no mesmo ritmo, então trabalham juntos com energia, curtem atividades em comum e têm uma atração saudável.",
+      "t": "As suas energias se chocam com facilidade, então as brigas explodem rápido e recuar é difícil. Canalizar essa energia para um trabalho ou esporte em comum alivia a tensão."
+    },
+    "mars-jupiter": {
+      "c": "Ambição compartilhada e grande entusiasmo: o Júpiter de {p2} amplia o impulso de {p1}, então vocês têm sucesso juntos em aventuras e projetos.",
+      "h": "Vocês apoiam as ambições um do outro com otimismo e confiança, e encontram sucesso e prazer em trabalhar juntos.",
+      "t": "Vocês empurram um ao outro para o excesso e para decisões apressadas, e as suas convicções diferem. Um planejamento calmo torna o entusiasmo produtivo."
+    },
+    "mars-saturn": {
+      "c": "Um relacionamento com atrito e seriedade: o Saturno de {p2} segura o impulso de {p1}, então um se sente frustrado ou controlado. Combinar os papéis alivia essa pressão.",
+      "h": "O Saturno de {p2} dá paciência e estrutura ao entusiasmo de {p1}, então juntos vocês realizam coisas grandes e de longo prazo.",
+      "t": "Um dos contatos mais difíceis entre dois mapas: o impulso de {p1} bate nos limites de {p2}, então as brigas por liberdade e controle se repetem. Paciência e respeito mútuo são essenciais aqui."
+    },
+    "sun-asc": {
+      "c": "Uma primeira impressão forte e proximidade evidente: a personalidade de {p1} está em sintonia com o Ascendente de {p2}, então os dois se sentem familiares desde o início.",
+      "h": "A personalidade de {p1} se harmoniza com o Ascendente de {p2}, então vocês se sentem à vontade juntos, e cada um apoia a imagem do outro em público.",
+      "t": "A personalidade de {p1} se choca com o jeito exterior de {p2}, então a harmonia é mais difícil no começo. Conhecer-se mais a fundo alivia essa diferença."
+    },
+    "moon-asc": {
+      "c": "Familiaridade rápida e conforto evidente: os sentimentos de {p1} estão em sintonia com o Ascendente de {p2}, então os dois se sentem seguros e próximos desde o primeiro encontro.",
+      "h": "Os dois se sentem confortáveis e tranquilos juntos, porque a Lua de {p1} se harmoniza com o Ascendente de {p2}, o que torna a vida a dois fácil.",
+      "t": "Os sentimentos de {p1} não combinam com o jeito exterior de {p2}, então as reações são mal interpretadas. Paciência e conhecer-se melhor aproximam vocês."
+    },
+    "venus-asc": {
+      "c": "Admiração evidente desde o início: a Vênus de {p1} cai sobre o Ascendente de {p2}, então há charme, admiração mútua e carinho fácil entre vocês.",
+      "h": "Há admiração e uma atração suave entre vocês, porque a Vênus de {p1} se harmoniza com o Ascendente de {p2}, e elogios e proximidade vêm com facilidade.",
+      "t": "A admiração existe, mas o gosto de {p1} não combina totalmente com o jeito de {p2}, então o relacionamento pede compreensão dos temperamentos diferentes."
+    },
+    "mars-asc": {
+      "c": "Atração forte e entusiasmo direto: o Marte de {p1} mexe com força com o Ascendente de {p2}, então há energia e vitalidade entre vocês, e o jeito é intenso.",
+      "h": "O Marte de {p1} dá entusiasmo e coragem ao Ascendente de {p2}, então vocês são ativos juntos e se sentem cheios de vida no relacionamento.",
+      "t": "O impulso de {p1} soa irritante ou agressivo para {p2}, então pequenos confrontos se repetem. Um jeito mais suave alivia esse atrito."
+    }
+  }
+}

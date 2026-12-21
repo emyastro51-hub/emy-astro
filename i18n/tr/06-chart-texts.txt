@@ -1,0 +1,19 @@
+######## chart page: the owner’s texts (intro, city tip, Big Three, readings box)
+@@ استخرج خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
+=> Astroloji haritanı hesapla ve “Büyük Üçlü” olarak da bilinen Yükselen’ini, Güneş burcunu ve Ay burcunu keşfet. Haritan sırlarını ve yolunu ortaya koyar.
+@@ اكتب اسم مدينتك فقط. إذا كانت هناك مدن تحمل نفس الاسم، فاختر مدينتك من خلال التمرير عبر القائمة التي تظهر.
+=> Sadece şehrinin adını yaz (başka bir şey değil, ülkeyi asla). Aynı adlı şehirler varsa çıkan listeyi kaydırarak kendi şehrini seç.
+@@ الثلاثة الكبار: الطالع والشمس والقمر
+=> Büyük Üçlü: Yükselen, Güneş ve Ay
+@@ الطالع هو علامة الأبراج التي ترتفع الى الشرق، في الوقت المحدد لميلادك، وبالتالي يتطلب حسابه أن تعرف الساعة الدقيقة لولادتك.
+=> Yükselen, doğduğun tam anda doğu ufkunda yükselen burçtur; bu yüzden hesaplanması için doğum saatini tam olarak bilmek gerekir.
+@@ يوفر الطالع معلومات حول مظهرك الخارجي وانطباع الناس عنك في اللقاء الاول، بالإضافة إلى سلوكك وردود أفعالك التلقائية.
+=> Başkalarının seni nasıl gördüğünü ve bıraktığın ilk izlenimi gösterir. Ayrıca doğal davranışını ve olaylara nasıl tepki verdiğini açıklar.
+@@ إنه الجزء من شخصيتك الذي يراه الناس. بينما يُظهر برجك الشمسي ذاتك الحقيقية الأعمق التي لا تشاركها إلا مع المقربين منك.
+=> Kişiliğinin insanların gördüğü kısmıdır; Güneş burcun ise yalnızca yakınlarınla paylaştığın daha derin, gerçek benliğini gösterir.
+@@ يمثل برجك القمري مشاعرك وعالمك الداخلي. فهو يوضح كيف تتفاعل عاطفياً، وما تحتاجه لتشعر بالأمان، وما يجعلك تشعر بالراحة.
+=> Ay burcun duygularını ve iç dünyanı temsil eder. Duygusal olarak nasıl tepki verdiğini, kendini güvende hissetmek için neye ihtiyaç duyduğunu ve seni neyin rahatlattığını gösterir.
+@@ يوفر موقع Emy Astro قراءات شاملة ومفصلة وذات جودة احترافية لتحليل خارطتك الفلكية.
+=> Emy Astro, astroloji haritanın kapsamlı, ayrıntılı ve profesyonel kalitede yorumlarını sunar.
+@@ اضغط هنا للاشتراك
+=> Abone olmak için tıkla

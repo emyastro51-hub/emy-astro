@@ -1,0 +1,69 @@
+{
+  "moonSign": {
+    "aries": "Koç burcundaki Ay coşkuyu ateşler ve insanları öne çıkmaya iter. Bugün hızlı başlangıçların ve cesur kararların günü; sabır kısa, öfke çabuk parlıyor.",
+    "taurus": "Yüceldiği burç olan Boğa’daki Ay güne sakinlik ve istikrar verir. Keyif, dinlenme, para ve beden günü; ani değişiklikler hoş karşılanmaz.",
+    "gemini": "İkizler burcundaki Ay günü hareket, sohbet ve haberlerle doldurur. Mesajlar, aramalar ve kısa buluşmalar bugün başarılı olur; tek bir şeye odaklanmak zordur.",
+    "cancer": "Kendi burcu olan Yengeç’teki Ay her duyguyu yoğunlaştırır. Bugün aile, ev ve anılar günü; kırıcı bir söz her zamankinden derin iz bırakır.",
+    "leo": "Aslan burcundaki Ay kalpleri cömert, parlama isteğini belirgin kılar. Bugün kutlama, yaratıcılık ve aşk günü; gurur çok güçlü.",
+    "virgo": "Başak burcundaki Ay enerjiyi düzene, işe ve ayrıntıya yöneltir. Bugün ertelenen işleri bitirme ve sağlığa bakma günü; eleştiri övgüden kolay çıkar.",
+    "libra": "Terazi burcundaki Ay uyum ve güzellik arar. Bugün ilişkiler, barışma ve anlaşmalar günü; net kararlar kararsızlık yüzünden gecikir.",
+    "scorpio": "Düştüğü burç olan Akrep’teki Ay duyguları derinleştirir ve gizli olanı ortaya çıkarır. Bugün analiz, araştırma ve kader belirleyen kararlar günü; kıskançlık ve şüphe zirvede.",
+    "sagittarius": "Yay burcundaki Ay ufku açar ve iyimserliği yükseltir. Bugün seyahat, öğrenme ve uzun vadeli planlar günü; vaatler tutulabilecek olandan büyük olur.",
+    "capricorn": "Oğlak burcundaki Ay günü ciddi ve düzenli kılar. İş, sorumluluk ve uzun vadeli hedefler günü; duygular söylenmek yerine içte tutulur.",
+    "aquarius": "Kova burcundaki Ay güne bağımsız ve sıra dışı bir ruh verir. Yeni fikirler, arkadaşlar ve takım çalışması önce gelir; duygular akılla ele alınır.",
+    "pisces": "Balık burcundaki Ay kalpleri yumuşatır ve sezgiyi keskinleştirir. Bugün maneviyat, sanat ve şefkat günü; sınırlar erir ve görünüşler daha kolay aldatır."
+  },
+  "phases": [
+    {
+      "name": "Yeni Ay",
+      "text": "Yeni bir ay döngüsü başlıyor. Niyetlerin, başlangıçların ve fikir ekmenin zamanı; enerji sakin ve içe dönük."
+    },
+    {
+      "name": "Büyüyen Hilal",
+      "text": "Enerji büyüyor ve fikirler ilk biçimini alıyor. Küçük, sağlam adımların ve kaynak toplamanın zamanı."
+    },
+    {
+      "name": "İlk Dördün",
+      "text": "Harekete geçme ve engelleri aşma anı. Yeni Ay’da başlayan şey şimdi sınanıyor ve kararlılık gerekiyor."
+    },
+    {
+      "name": "Büyüyen Ay",
+      "text": "Tamamlanmadan önce inceltme ve düzeltme zamanı. Şimdi gösterilen çaba sonuçta farkı yaratır."
+    },
+    {
+      "name": "Dolunay",
+      "text": "Ay döngüsünün zirvesi. Duygular en yüksekte, gerçekler ortaya çıkıyor ve ekilen şey hasadını gösteriyor."
+    },
+    {
+      "name": "Küçülen Ay",
+      "text": "Paylaşma, şükran ve deneyimi aktarma zamanı. Elde edilen kullanılır ve dersler toplanır."
+    },
+    {
+      "name": "Son Dördün",
+      "text": "Gözden geçirme ve bırakma zamanı. Artık işe yaramayan şey şimdi tereddütsüz bırakılır."
+    },
+    {
+      "name": "Küçülen Hilal",
+      "text": "Ay döngüsünün sonu. Dinlenme, arınma ve yeni bir başlangıca hazırlanma zamanı; beden enerjisi daha düşük."
+    }
+  ],
+  "retro": {
+    "mercury": "Merkür retrosu iletişimi, randevuları, cihazları ve yolculukları aksatır. Gözden geçirme ve yeniden düşünme zamanı; yeni sözleşmeler ve büyük alışverişler ertelenir, geçmişten insanlar geri döner.",
+    "venus": "Venüs retrosu aşk ve para konularını yeniden açar. Eski ilişkiler yeniden ortaya çıkar, aşktaki değerler gözden geçirilir; estetik işlemler ve görünüş için büyük harcamalar ertelenir.",
+    "mars": "Mars retrosu enerjiyi yavaşlatır ve öfkeyi içe çevirir. Yeni projeler ve çatışmalar tıkanır; doğrusu başlananı bitirmek ve eski anlaşmazlıkları çözmektir.",
+    "jupiter": "Jüpiter retrosu büyümeyi içe çevirir. Fırsatlar planları ve inançları gözden geçirmekten gelir; dışa doğru genişleme Jüpiter düzelene kadar yavaşlar.",
+    "saturn": "Satürn retrosu ertelenen sorumlulukları ve dersleri geri getirir. Taahhütler gözden geçirilir ve zayıf yapılar açığa çıkar; sağlam zemine kurulan ayakta kalır.",
+    "uranus": "Uranüs retrosu değişimi dışa yansımadan önce içte yaşatır. Özgürlük isteği sessizce olgunlaşır, ani kararlar yeniden düşünülür.",
+    "neptune": "Neptün retrosu yanılsamaları kaldırır ve gerçeği gösterir. Hayaller gerçeklikle sınanır, sezgi daha net ve daha doğru olur.",
+    "pluto": "Plüton retrosu içsel dönüşümü derinleştirir. Gömülü olan iyileşmek için yüzeye çıkar, ilişkilerdeki güç ve kontrol gözden geçirilir.",
+    "chiron": "Kiron retrosu eski yaraları iyileştirmek için açar. Yüzeye çıkan acı, kendi iyileşme yolunu da beraberinde getirir."
+  },
+  "noRetro": "Bugün hiçbir gezegen retro değil. Enerji net bir şekilde ileri akıyor; başlamak ve ilerlemek için doğru zaman.",
+  "aspects": {
+    "conjunction": "İki enerji birleşir ve güçle birlikte hareket eder.",
+    "trine": "Uyum ve kolaylık; işler dirençsiz akar.",
+    "sextile": "Küçük bir girişimin yakalamaya yettiği açık bir fırsat.",
+    "square": "Harekete ve değişime iten gerilim ve zorluk.",
+    "opposition": "İki taraf arasında bir halat çekme; cevap dengedir."
+  }
+}

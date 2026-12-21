@@ -22,9 +22,9 @@ MODES = ['cardinal', 'fixed', 'mutable']
 RULER = {'aries': 'mars', 'taurus': 'venus', 'gemini': 'mercury', 'cancer': 'moon', 'leo': 'sun',
          'virgo': 'mercury', 'libra': 'venus', 'scorpio': 'pluto', 'sagittarius': 'jupiter',
          'capricorn': 'saturn', 'aquarius': 'uranus', 'pisces': 'neptune'}
-CSS = 'chart/css/signs.css?v=3'
+CSS = 'chart/css/signs.css?v=4'
 TG = 'https://t.me/iplan4'
-QUOTES = {'en': ('“', '”'), 'fr': ('«\u00a0', '\u00a0»')}
+QUOTES = {'en': ('“', '”'), 'fr': ('«\u00a0', '\u00a0»'), 'pt': ('“', '”'), 'de': ('„', '“'), 'tr': ('“', '”')}
 
 
 def element(i):
@@ -88,9 +88,10 @@ def template(bi, lang, page):
 def circle(data, i, up, cls=''):
     """One sign as a round badge: glyph and name inside the circle (no dates, owner 2026-12-21)."""
     s = data['signs'][i]
+    long = ' class="long"' if len(s['name']) >= 10 else ''   # Capricórnio, Wassermann: smaller type
     return (f'<li><a class="sign-circle{cls}" href="sign-{i}.html">'
             f'<span class="sign-disc"><img src="{up}signs/{i}.webp" alt="" width="256" height="256" loading="lazy" decoding="async">'
-            f'<b>{h(s["name"])}</b></span></a></li>')
+            f'<b{long}>{h(s["name"])}</b></span></a></li>')
 
 
 def index_main(bi, lang, data, up):

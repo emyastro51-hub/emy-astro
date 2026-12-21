@@ -31,6 +31,30 @@
    "home": "Accueil",
    "locale": "fr_FR",
    "imageAlt": "Emy Astro : lectures de thèmes astraux"
+  },
+  "pt": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Astróloga",
+   "home": "Início",
+   "locale": "pt_BR",
+   "imageAlt": "Emy Astro: leituras de mapas astrais"
+  },
+  "de": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Astrologin",
+   "home": "Startseite",
+   "locale": "de_DE",
+   "imageAlt": "Emy Astro: Horoskopdeutungen"
+  },
+  "tr": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "Astrolog",
+   "home": "Ana sayfa",
+   "locale": "tr_TR",
+   "imageAlt": "Emy Astro: astroloji haritası yorumları"
   }
  },
  "pages": {
@@ -50,6 +74,18 @@
    "fr": {
     "title": "Emy Astro | Lectures de thèmes astraux, voyance et cours d'astrologie",
     "description": "Réservez une lecture astrologique personnelle avec l'astrologue Emy : thème natal, révolution solaire, synastrie et thème composite, lectures intuitives, un cours d'astrologie et son livre d'interprétation des thèmes."
+   },
+   "pt": {
+    "title": "Emy Astro | Leituras de mapas astrais, leituras intuitivas e curso de astrologia",
+    "description": "Reserve uma leitura astrológica pessoal com a astróloga Emy: mapa natal, revolução solar, sinastria e mapa composto, leituras intuitivas, um curso de astrologia e o seu livro de interpretação de mapas."
+   },
+   "de": {
+    "title": "Emy Astro | Horoskopdeutungen, intuitive Deutungen und Astrologie-Kurs",
+    "description": "Buche eine persönliche astrologische Deutung bei der Astrologin Emy: Geburtshoroskop, Solarhoroskop, Synastrie und Composit, intuitive Deutungen, ein Astrologie-Kurs und ihr Buch zur Horoskopdeutung."
+   },
+   "tr": {
+    "title": "Emy Astro | Astroloji haritası yorumları, sezgisel yorumlar ve astroloji kursu",
+    "description": "Astrolog Emy ile kişisel bir astroloji yorumu ayırt: doğum haritası, güneş dönüşü, sinastri ve kompozit harita, sezgisel yorumlar, bir astroloji kursu ve harita yorumlama kitabı."
    }
   },
   "chart.html": {
@@ -68,6 +104,18 @@
    "fr": {
     "title": "Thème astral gratuit avec interprétation | Emy Astro",
     "description": "Calculez gratuitement votre thème natal avec la précision de la Swiss Ephemeris : Ascendant, planètes, astéroïdes, maisons et aspects, avec une interprétation gratuite de vos positions. Toutes les villes du monde."
+   },
+   "pt": {
+    "title": "Mapa astral grátis com interpretação | Emy Astro",
+    "description": "Calcule o seu mapa natal grátis com a precisão do Swiss Ephemeris: Ascendente, planetas, asteroides, casas e aspectos, com uma interpretação gratuita das suas posições. Todas as cidades do mundo."
+   },
+   "de": {
+    "title": "Kostenloses Geburtshoroskop mit Deutung | Emy Astro",
+    "description": "Berechne dein Geburtshoroskop kostenlos mit der Genauigkeit der Swiss Ephemeris: Aszendent, Planeten, Asteroiden, Häuser und Aspekte, mit einer kostenlosen Deutung deiner Stellungen. Alle Städte der Welt."
+   },
+   "tr": {
+    "title": "Yorumlu ücretsiz doğum haritası | Emy Astro",
+    "description": "Doğum haritanı Swiss Ephemeris hassasiyetiyle ücretsiz hesapla: Yükselen, gezegenler, asteroitler, evler ve açılar, yerleşimlerinin ücretsiz yorumuyla. Dünyadaki tüm şehirler."
    }
   },
   "course.html": {
@@ -86,6 +134,18 @@
    "fr": {
     "title": "Cours d'astrologie : apprendre à lire le thème natal | Emy Astro",
     "description": "Apprenez à lire le thème natal depuis le début avec les systèmes Placidus et Whole Sign : planètes, maisons, astéroïdes, aspects et indications de mariage, d'émigration et de richesse. Cours en arabe."
+   },
+   "pt": {
+    "title": "Curso de astrologia: aprenda a ler o mapa natal | Emy Astro",
+    "description": "Aprenda a ler o mapa natal do zero com os sistemas Placidus e Whole Sign: planetas, casas, asteroides, aspectos e os sinais de casamento, emigração e riqueza. Aulas em árabe."
+   },
+   "de": {
+    "title": "Astrologie-Kurs: Lerne, das Geburtshoroskop zu deuten | Emy Astro",
+    "description": "Lerne von Grund auf, das Geburtshoroskop mit den Systemen Placidus und Whole Sign zu deuten: Planeten, Häuser, Asteroiden, Aspekte und die Anzeichen für Ehe, Auswanderung und Wohlstand. Unterricht auf Arabisch."
+   },
+   "tr": {
+    "title": "Astroloji kursu: Doğum haritasını okumayı öğren | Emy Astro",
+    "description": "Placidus ve Whole Sign sistemleriyle doğum haritasını sıfırdan okumayı öğren: gezegenler, evler, asteroitler, açılar ve evlilik, göç ve servet işaretleri. Dersler Arapça."
    }
   },
   "charts.html": {
@@ -104,6 +164,18 @@
    "fr": {
     "title": "Lectures de thèmes : thème natal, révolution solaire, synastrie et plus | Emy Astro",
     "description": "Ce que peut vous révéler la lecture d'un thème natal, d'une révolution solaire ou lunaire, d'une astrocartographie, d'une synastrie, d'un thème composite ou d'un événement, et ce que comprend chaque lecture avec l'astrologue Emy."
+   },
+   "pt": {
+    "title": "Leituras de mapas: mapa natal, revolução solar, sinastria e mais | Emy Astro",
+    "description": "O que uma leitura de mapa natal, revolução solar, revolução lunar, astrocartografia, sinastria, mapa composto ou mapa de evento pode mostrar, e o que cada leitura com a astróloga Emy inclui."
+   },
+   "de": {
+    "title": "Horoskopdeutungen: Geburtshoroskop, Solarhoroskop, Synastrie und mehr | Emy Astro",
+    "description": "Was eine Deutung von Geburtshoroskop, Solar, Lunar, Astrokartografie, Synastrie, Composit oder Ereignishoroskop dir zeigen kann und was jede Deutung bei der Astrologin Emy umfasst."
+   },
+   "tr": {
+    "title": "Harita yorumları: doğum haritası, güneş dönüşü, sinastri ve dahası | Emy Astro",
+    "description": "Doğum haritası, güneş dönüşü, ay dönüşü, astrokartografi, sinastri, kompozit veya olay haritası yorumunun sana neler gösterebileceği ve astrolog Emy ile her yorumun neleri kapsadığı."
    }
   },
   "booking.html": {
@@ -122,6 +194,18 @@
    "fr": {
     "title": "Comment réserver une lecture astrologique | Emy Astro",
     "description": "Ce qu'il faut pour réserver une lecture de thème : votre prénom, votre date, heure et lieu de naissance. Livraison sous 7 à 10 jours ; paiement possible depuis tous les pays."
+   },
+   "pt": {
+    "title": "Como reservar uma leitura astrológica | Emy Astro",
+    "description": "O que você precisa para reservar uma leitura de mapa: o seu nome e a sua data, hora e local de nascimento. Entrega em 7 a 10 dias; é possível pagar de qualquer país."
+   },
+   "de": {
+    "title": "So buchst du eine astrologische Deutung | Emy Astro",
+    "description": "Was du für die Buchung einer Horoskopdeutung brauchst: deinen Namen sowie Datum, Uhrzeit und Ort deiner Geburt. Lieferung in 7 bis 10 Tagen; Zahlung aus jedem Land möglich."
+   },
+   "tr": {
+    "title": "Astroloji yorumu nasıl ayırtılır | Emy Astro",
+    "description": "Bir harita yorumu ayırtmak için gerekenler: adın ve doğum tarihin, saatin ve yerin. Teslim 7 ila 10 gün içinde; her ülkeden ödeme yapılabilir."
    }
   },
   "compat.html": {
@@ -140,6 +224,18 @@
    "fr": {
     "title": "Compatibilité amoureuse gratuite par date de naissance | Emy Astro",
     "description": "Découvrez gratuitement votre pourcentage de compatibilité astrologique avec votre partenaire à partir de vos dates de naissance, avec une analyse des émotions, de l'amour, de la communication et de la stabilité. Fonctionne même sans heure de naissance."
+   },
+   "pt": {
+    "title": "Calculadora de compatibilidade amorosa grátis pela data de nascimento | Emy Astro",
+    "description": "Descubra grátis a sua porcentagem de compatibilidade astrológica com o seu parceiro pelas datas de nascimento, com uma análise de emoções, amor, comunicação e estabilidade. Funciona mesmo sem a hora de nascimento."
+   },
+   "de": {
+    "title": "Kostenloser Partnerschaftsrechner nach Geburtsdatum | Emy Astro",
+    "description": "Finde kostenlos euren astrologischen Kompatibilitätswert anhand eurer Geburtsdaten, mit einer Analyse von Gefühlen, Liebe, Kommunikation und Stabilität. Funktioniert auch ohne Geburtszeit."
+   },
+   "tr": {
+    "title": "Doğum tarihine göre ücretsiz aşk uyumu hesaplayıcı | Emy Astro",
+    "description": "Doğum tarihlerinizden partnerinle astrolojik uyum yüzdeni ücretsiz öğren; duygular, aşk, iletişim ve istikrar analiziyle. Doğum saati olmadan da çalışır."
    }
   },
   "today.html": {
@@ -158,6 +254,18 @@
    "fr": {
     "title": "Le ciel du jour : positions des planètes, signe lunaire et rétrogrades | Emy Astro",
     "description": "Où sont les planètes aujourd'hui, le signe et la phase de la Lune, les planètes rétrogrades et la date de leur retour direct, les aspects du jour et les prochaines Nouvelle et Pleine Lune. Mis à jour automatiquement chaque jour."
+   },
+   "pt": {
+    "title": "O céu de hoje: posições dos planetas, signo da Lua e retrógrados | Emy Astro",
+    "description": "Onde estão os planetas hoje, o signo e a fase da Lua, quais planetas estão retrógrados e quando voltam ao movimento direto, os aspectos do dia e a próxima Lua Nova e Cheia. Atualizado automaticamente todos os dias."
+   },
+   "de": {
+    "title": "Der Himmel heute: Planetenstände, Mondzeichen und Rückläufigkeiten | Emy Astro",
+    "description": "Wo die Planeten heute stehen, Mondzeichen und Mondphase, welche Planeten rückläufig sind und wann sie direkt werden, die Aspekte des Tages und der nächste Neu- und Vollmond. Jeden Tag automatisch aktualisiert."
+   },
+   "tr": {
+    "title": "Bugünün göğü: gezegen konumları, Ay burcu ve retrolar | Emy Astro",
+    "description": "Gezegenler bugün nerede, Ay’ın burcu ve evresi, hangi gezegenler retro ve ne zaman düzelecekleri, günün açıları ve sonraki Yeni Ay ile Dolunay. Her gün otomatik güncellenir."
    }
   },
   "daily.html": {
@@ -176,6 +284,18 @@
    "fr": {
     "title": "Horoscope du jour selon votre thème natal | Emy Astro",
     "description": "Votre horoscope du jour gratuit calculé sur votre propre thème natal : amour, travail et argent, humeur du jour, thème du mois et où se trouve votre chance. Mis à jour chaque jour."
+   },
+   "pt": {
+    "title": "Horóscopo do dia pelo seu mapa natal | Emy Astro",
+    "description": "O seu horóscopo do dia grátis, calculado no seu próprio mapa natal: amor, trabalho e dinheiro, o seu humor de hoje, o tema do mês e onde está a sua sorte. Atualizado todos os dias."
+   },
+   "de": {
+    "title": "Tageshoroskop nach deinem Geburtshoroskop | Emy Astro",
+    "description": "Dein kostenloses Tageshoroskop, berechnet auf dein eigenes Geburtshoroskop: Liebe, Arbeit und Geld, deine Stimmung heute, das Thema des Monats und wo dein Glück liegt. Jeden Tag neu."
+   },
+   "tr": {
+    "title": "Doğum haritana göre günlük burç yorumu | Emy Astro",
+    "description": "Kendi doğum haritana göre hesaplanan ücretsiz günlük burç yorumun: aşk, iş ve para, bugünkü ruh hâlin, ayın teması ve şansının nerede olduğu. Her gün güncellenir."
    }
   },
   "privacy.html": {
@@ -194,6 +314,18 @@
    "fr": {
     "title": "Politique de confidentialité | Emy Astro",
     "description": "Ce qu’Emy Astro conserve à votre sujet, où et comment le supprimer : données de naissance sur votre appareil, connexion Google et publicités."
+   },
+   "pt": {
+    "title": "Política de privacidade | Emy Astro",
+    "description": "O que a Emy Astro guarda sobre você, onde guarda e como apagar: dados de nascimento no seu aparelho, login com o Google e anúncios."
+   },
+   "de": {
+    "title": "Datenschutzerklärung | Emy Astro",
+    "description": "Was Emy Astro über dich speichert, wo es gespeichert wird und wie du es löschst: Geburtsdaten auf deinem Gerät, Google-Anmeldung und Werbung."
+   },
+   "tr": {
+    "title": "Gizlilik politikası | Emy Astro",
+    "description": "Emy Astro’nun senin hakkında neyi, nerede sakladığı ve nasıl silebileceğin: cihazındaki doğum bilgileri, Google ile giriş ve reklamlar."
    }
   },
   "account.html": {
@@ -212,6 +344,18 @@
    "fr": {
     "title": "Mon compte | Emy Astro",
     "description": "Connectez-vous avec Google, choisissez la langue du site et contactez Emy Astro."
+   },
+   "pt": {
+    "title": "Minha conta | Emy Astro",
+    "description": "Entre com o Google, escolha o idioma do site e fale com a Emy Astro."
+   },
+   "de": {
+    "title": "Mein Konto | Emy Astro",
+    "description": "Melde dich mit Google an, wähle die Sprache der Website und nimm Kontakt mit Emy Astro auf."
+   },
+   "tr": {
+    "title": "Hesabım | Emy Astro",
+    "description": "Google ile giriş yap, sitenin dilini seç ve Emy Astro ile iletişime geç."
    }
   }
  },
@@ -255,6 +399,36 @@
    "Lecture du thème composite",
    "Lecture du thème d'un événement",
    "Lectures intuitives et voyance"
+  ],
+  "pt": [
+   "Leitura de mapa natal",
+   "Leitura de revolução solar",
+   "Leitura de revolução lunar",
+   "Leitura de astrocartografia",
+   "Leitura de sinastria",
+   "Leitura de mapa composto",
+   "Leitura de mapa de evento",
+   "Leituras intuitivas e de clarividência"
+  ],
+  "de": [
+   "Geburtshoroskop-Deutung",
+   "Solarhoroskop-Deutung",
+   "Lunarhoroskop-Deutung",
+   "Astrokartografie-Deutung",
+   "Synastrie-Deutung",
+   "Composit-Deutung",
+   "Ereignishoroskop-Deutung",
+   "Intuitive und hellseherische Deutungen"
+  ],
+  "tr": [
+   "Doğum haritası yorumu",
+   "Güneş dönüşü yorumu",
+   "Ay dönüşü yorumu",
+   "Astrokartografi yorumu",
+   "Sinastri yorumu",
+   "Kompozit harita yorumu",
+   "Olay haritası yorumu",
+   "Sezgisel ve durugörü yorumları"
   ]
  },
  "course": {
@@ -273,6 +447,18 @@
   "fr": {
    "name": "Cours de thèmes astraux",
    "teaches": "Lecture du thème natal avec les systèmes de maisons Placidus et Whole Sign"
+  },
+  "pt": {
+   "name": "Curso de mapas astrais",
+   "teaches": "Leitura do mapa natal com os sistemas de casas Placidus e Whole Sign"
+  },
+  "de": {
+   "name": "Kurs für Horoskopdeutung",
+   "teaches": "Deutung des Geburtshoroskops mit den Häusersystemen Placidus und Whole Sign"
+  },
+  "tr": {
+   "name": "Astroloji Haritası Kursu",
+   "teaches": "Placidus ve Whole Sign ev sistemleriyle doğum haritası okuma"
   }
  },
  "book": {
@@ -291,6 +477,18 @@
   "fr": {
    "name": "Votre guide pour lire les thèmes astraux",
    "description": "Un livre qui interprète toutes les positions du thème : planètes, maisons, ascendants, maîtres des maisons, astéroïdes, aspects, et les indications de mariage et d'émigration."
+  },
+  "pt": {
+   "name": "O seu guia para ler mapas astrais",
+   "description": "Um livro que interpreta cada posição do mapa: planetas, casas, ascendentes, regentes das casas, asteroides, aspectos e os sinais de casamento e emigração."
+  },
+  "de": {
+   "name": "Dein Leitfaden zur Deutung von Horoskopen",
+   "description": "Ein Buch, das jede Horoskopstellung deutet: Planeten, Häuser, Aszendenten, Häuserherrscher, Asteroiden, Aspekte sowie die Anzeichen für Ehe und Auswanderung."
+  },
+  "tr": {
+   "name": "Astroloji Haritalarını Okuma Rehberin",
+   "description": "Haritadaki her yerleşimi yorumlayan bir kitap: gezegenler, evler, yükselenler, ev yöneticileri, asteroitler, açılar ile evlilik ve göç işaretleri."
   }
  },
  "app": {
@@ -305,6 +503,15 @@
   },
   "fr": {
    "name": "Calcul gratuit du thème natal"
+  },
+  "pt": {
+   "name": "Calculadora de mapa astral grátis"
+  },
+  "de": {
+   "name": "Kostenloser Geburtshoroskop-Rechner"
+  },
+  "tr": {
+   "name": "Ücretsiz doğum haritası hesaplayıcı"
   }
  },
  "compatApp": {
@@ -319,6 +526,15 @@
   },
   "fr": {
    "name": "Calculateur gratuit de compatibilité astrologique"
+  },
+  "pt": {
+   "name": "Calculadora de compatibilidade astrológica grátis"
+  },
+  "de": {
+   "name": "Kostenloser astrologischer Partnerschaftsrechner"
+  },
+  "tr": {
+   "name": "Ücretsiz astrolojik uyum hesaplayıcı"
   }
  },
  "todayApp": {
@@ -333,6 +549,15 @@
   },
   "fr": {
    "name": "Le ciel du jour"
+  },
+  "pt": {
+   "name": "O céu de hoje"
+  },
+  "de": {
+   "name": "Der Himmel heute"
+  },
+  "tr": {
+   "name": "Bugünün göğü"
   }
  },
  "dailyApp": {
@@ -347,6 +572,15 @@
   },
   "fr": {
    "name": "Horoscope du jour"
+  },
+  "pt": {
+   "name": "Horóscopo do dia"
+  },
+  "de": {
+   "name": "Tageshoroskop"
+  },
+  "tr": {
+   "name": "Günlük burç yorumu"
   }
  }
 }

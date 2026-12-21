@@ -1,0 +1,19 @@
+######## chart page: the owner’s texts (intro, city tip, Big Three, readings box)
+@@ استخرج خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
+=> Berechne dein Horoskop und entdecke deinen Aszendenten, dein Sonnenzeichen und dein Mondzeichen, auch „Big Three“ genannt. Dein Horoskop enthüllt deine Geheimnisse und deinen Weg.
+@@ اكتب اسم مدينتك فقط. إذا كانت هناك مدن تحمل نفس الاسم، فاختر مدينتك من خلال التمرير عبر القائمة التي تظهر.
+=> Gib nur den Namen deiner Stadt ein (nichts anderes und niemals das Land). Gibt es Städte mit demselben Namen, wähle deine aus, indem du durch die erscheinende Liste scrollst.
+@@ الثلاثة الكبار: الطالع والشمس والقمر
+=> Die Big Three: Aszendent, Sonne und Mond
+@@ الطالع هو علامة الأبراج التي ترتفع الى الشرق، في الوقت المحدد لميلادك، وبالتالي يتطلب حسابه أن تعرف الساعة الدقيقة لولادتك.
+=> Der Aszendent ist das Tierkreiszeichen, das im genauen Moment deiner Geburt im Osten aufgeht, deshalb braucht man für seine Berechnung die genaue Geburtszeit.
+@@ يوفر الطالع معلومات حول مظهرك الخارجي وانطباع الناس عنك في اللقاء الاول، بالإضافة إلى سلوكك وردود أفعالك التلقائية.
+=> Er zeigt, wie andere dich sehen und welchen ersten Eindruck du machst. Er erklärt auch dein natürliches Verhalten und wie du auf Dinge reagierst.
+@@ إنه الجزء من شخصيتك الذي يراه الناس. بينما يُظهر برجك الشمسي ذاتك الحقيقية الأعمق التي لا تشاركها إلا مع المقربين منك.
+=> Er ist der Teil deiner Persönlichkeit, den die Menschen sehen, während dein Sonnenzeichen dein tieferes, wahres Selbst zeigt, das du nur mit Menschen teilst, die dir nahestehen.
+@@ يمثل برجك القمري مشاعرك وعالمك الداخلي. فهو يوضح كيف تتفاعل عاطفياً، وما تحتاجه لتشعر بالأمان، وما يجعلك تشعر بالراحة.
+=> Dein Mondzeichen steht für deine Gefühle und deine innere Welt. Es zeigt, wie du emotional reagierst, was du brauchst, um dich sicher zu fühlen, und was dir guttut.
+@@ يوفر موقع Emy Astro قراءات شاملة ومفصلة وذات جودة احترافية لتحليل خارطتك الفلكية.
+=> Emy Astro bietet umfassende, ausführliche und professionelle Deutungen deines Horoskops.
+@@ اضغط هنا للاشتراك
+=> Hier klicken zum Abonnieren

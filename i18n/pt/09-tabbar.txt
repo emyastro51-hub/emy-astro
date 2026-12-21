@@ -1,0 +1,27 @@
+######## phone tab bar and its sheets
+@@ الأقسام
+=> Seções
+@@ التوافق
+=> Afinidade
+@@ التوقعات
+=> Horóscopo
+@@ الخريطة
+=> Mapa
+@@ الكتاب
+=> O livro
+@@ اللغة
+=> Idioma
+@@ تحليل الأبراج
+=> Signos do zodíaco
+@@ الحساب
+=> Conta
+@@ المساعدة
+=> Ajuda
+@@ تواصل عبر تلغرام
+=> Contato pelo Telegram
+@@ استخراج الخريطة
+=> Mapa astral
+@@ البحث
+=> Buscar
+@@ الدورة
+=> Curso

@@ -1,0 +1,69 @@
+{
+  "moonSign": {
+    "aries": "A Lua em Áries acende o entusiasmo e leva as pessoas a tomar a frente. Hoje é dia de começos rápidos e decisões ousadas; a paciência é curta e os ânimos se exaltam depressa.",
+    "taurus": "A Lua em Touro, o seu signo de exaltação, dá ao dia calma e estabilidade. É um dia de prazer, descanso, dinheiro e corpo, e mudanças repentinas não são bem-vindas.",
+    "gemini": "A Lua em Gêmeos enche o dia de movimento, conversa e notícias. Mensagens, ligações e encontros curtos dão certo hoje; focar numa coisa só é difícil.",
+    "cancer": "A Lua em Câncer, o seu signo de domicílio, intensifica todos os sentimentos. Hoje é dia de família, casa e lembranças, e uma palavra dura deixa uma marca mais funda que o normal.",
+    "leo": "A Lua em Leão deixa os corações generosos e a vontade de brilhar evidente. Hoje é dia de celebração, criatividade e amor, e o orgulho está muito presente.",
+    "virgo": "A Lua em Virgem leva a energia para a ordem, o trabalho e os detalhes. Hoje é dia de terminar tarefas adiadas e cuidar da saúde; a crítica sai mais fácil que o elogio.",
+    "libra": "A Lua em Libra busca harmonia e beleza. Hoje é dia de relacionamentos, reconciliação e acordos; decisões firmes atrasam por causa da hesitação.",
+    "scorpio": "A Lua em Escorpião, o seu signo de queda, aprofunda as emoções e revela o que estava escondido. Hoje é dia de análise, pesquisa e decisões decisivas; ciúme e desconfiança chegam ao auge.",
+    "sagittarius": "A Lua em Sagitário abre o horizonte e eleva o otimismo. Hoje é dia de viagens, estudo e planos de longo prazo; as promessas superam a capacidade de cumpri-las.",
+    "capricorn": "A Lua em Capricórnio deixa o dia sério e organizado. É um dia de trabalho, responsabilidade e metas de longo prazo, e os sentimentos são contidos em vez de ditos.",
+    "aquarius": "A Lua em Aquário dá ao dia um espírito independente e diferente. Ideias novas, amigos e trabalho em equipe vêm primeiro, e os sentimentos passam pela razão.",
+    "pisces": "A Lua em Peixes amolece os corações e aguça a intuição. Hoje é dia de espiritualidade, arte e compaixão; os limites se dissolvem e as aparências enganam com mais facilidade."
+  },
+  "phases": [
+    {
+      "name": "Lua Nova",
+      "text": "Começa um novo ciclo lunar. É a hora das intenções, dos começos e de plantar ideias; a energia é calma e voltada para dentro."
+    },
+    {
+      "name": "Lua Crescente",
+      "text": "A energia cresce e as ideias ganham a primeira forma. É a hora de passos pequenos e firmes e de reunir recursos."
+    },
+    {
+      "name": "Quarto Crescente",
+      "text": "O momento de agir e superar obstáculos. O que começou na Lua Nova é posto à prova agora, e é preciso decisão."
+    },
+    {
+      "name": "Crescente Gibosa",
+      "text": "A hora de refinar e ajustar antes da conclusão. O esforço feito agora faz a diferença no resultado."
+    },
+    {
+      "name": "Lua Cheia",
+      "text": "O auge do ciclo lunar. As emoções estão no máximo, verdades vêm à tona e o que foi plantado mostra a sua colheita."
+    },
+    {
+      "name": "Minguante Gibosa",
+      "text": "A hora de partilhar, agradecer e passar a experiência adiante. O que foi conquistado é aproveitado e as lições são reunidas."
+    },
+    {
+      "name": "Quarto Minguante",
+      "text": "A hora de revisar e deixar ir. O que já não serve é liberado agora, sem hesitação."
+    },
+    {
+      "name": "Lua Minguante",
+      "text": "O fim do ciclo lunar. A hora de descansar, limpar e se preparar para um novo começo; a energia física está mais baixa."
+    }
+  ],
+  "retro": {
+    "mercury": "Mercúrio retrógrado atrapalha a comunicação, os compromissos, os aparelhos e as viagens. É tempo de revisar e repensar; novos contratos e grandes compras ficam para depois, e pessoas do passado voltam.",
+    "venus": "Vênus retrógrado reabre questões de amor e dinheiro. Relacionamentos antigos reaparecem, os valores no amor são revistos, e procedimentos estéticos e grandes gastos com a aparência ficam para depois.",
+    "mars": "Marte retrógrado desacelera a energia e volta a raiva para dentro. Projetos novos e confrontos travam; o certo é terminar o que foi começado e resolver disputas antigas.",
+    "jupiter": "Júpiter retrógrado volta o crescimento para dentro. As oportunidades vêm da revisão de planos e crenças, e a expansão para fora desacelera até ele ficar direto.",
+    "saturn": "Saturno retrógrado traz de volta responsabilidades e lições adiadas. Os compromissos são revistos e as estruturas frágeis ficam expostas; o que foi construído em terreno firme se mantém.",
+    "uranus": "Urano retrógrado faz a mudança acontecer por dentro antes de aparecer por fora. O desejo de liberdade amadurece em silêncio, e decisões repentinas são reconsideradas.",
+    "neptune": "Netuno retrógrado tira as ilusões e revela a verdade. Os sonhos são testados contra a realidade, e a intuição fica mais clara e verdadeira.",
+    "pluto": "Plutão retrógrado aprofunda a transformação interior. O que estava enterrado vem à tona para ser curado, e o poder e o controle nos relacionamentos são revistos.",
+    "chiron": "Quíron retrógrado abre feridas antigas para curá-las. A dor que voltou à superfície traz consigo o seu próprio caminho de cura."
+  },
+  "noRetro": "Nenhum planeta está retrógrado hoje. A energia segue em frente com clareza, e é o momento certo para começar e avançar.",
+  "aspects": {
+    "conjunction": "As duas energias se fundem e agem juntas com força.",
+    "trine": "Harmonia e facilidade; as coisas fluem sem resistência.",
+    "sextile": "Uma oportunidade aberta que basta uma pequena iniciativa para agarrar.",
+    "square": "Tensão e desafio que empurram para a ação e a mudança.",
+    "opposition": "Um cabo de guerra entre dois lados; o equilíbrio é a resposta."
+  }
+}
