@@ -1,0 +1,591 @@
+######## chart.html
+@@ خريطتك الفلكية المجانية | المحللة ايـمـي
+=> Kalkulator Peta Kelahiran Gratis | Emy Astro
+@@ استخرج خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
+=> Hitung peta kelahiranmu secara gratis dengan presisi tinggi: planet, asteroid, rumah, dan aspek, dengan tafsiran gratis untuk posisi-posisimu.
+@@ استخرج خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
+=> Hitung peta kelahiranmu dengan presisi tinggi: planet, rumah, dan aspek.
+@@ استخرج خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
+=> Hitung peta kelahiranmu dengan presisi tinggi dan baca tafsiran posisi-posisimu.
+@@ الاسم
+=> Nama
+@@ اختياري
+=> Opsional
+@@ تاريخ الولادة
+=> Tanggal lahir
+@@ اليوم
+=> Tanggal
+@@ الشهر
+=> Bulan
+@@ السنة
+=> Tahun
+@@ ساعة الولادة
+=> Jam lahir
+@@ الساعة
+=> Jam
+@@ الدقيقة
+=> Menit
+@@ ما أعرف ساعة الولادة
+=> Aku tidak tahu jam lahirku
+@@ مكان الولادة
+=> Tempat lahir
+@@ اكتب اسم المدينة، مثلاً: بغداد
+=> Ketik kota, mis. Jakarta
+@@ اختر مدينة الولادة من القائمة
+=> Pilih kota kelahiranmu dari daftar
+@@ إدخال يدوي
+=> Isi manual
+@@ خط العرض
+=> Lintang
+@@ خط الطول
+=> Bujur
+@@ فرق التوقيت عن غرينتش (ساعات)
+=> Selisih dari UTC (jam)
+@@ ارسم الخريطة
+=> Buat peta
+@@ خرائطي المحفوظة
+=> Peta yang kusimpan
+@@ جاري تجهيز الحسابات…
+=> Menyiapkan perhitungan…
+@@ نظام البيوت
+=> Sistem rumah
+@@ حفظ
+=> Simpan
+@@ مشاركة
+=> Bagikan
+@@ تنزيل صورة
+=> Unduh gambar
+@@ خريطة جديدة
+=> Peta baru
+@@ الحسابات بواسطة Swiss Ephemeris من Astrodienst (رخصة AGPL)، وبيانات المدن من GeoNames.
+=> Perhitungan memakai Swiss Ephemeris dari Astrodienst (lisensi AGPL); data kota dari GeoNames.
+@@ الكود المصدري للموقع
+=> Kode sumber situs ini
+
+######## pricing.js
+@@  د.ع
+=>  IQD
+@@ باقة بداية 2027
+=> Paket Awal 2027
+@@ تحليل سهم السعادة
+=> Pembacaan Part of Fortune
+@@ تفعيل المشتري
+=> Mengaktifkan Jupiter
+@@ باقة الحب والعلاقات
+=> Paket Cinta dan Hubungan
+@@ تحليل الزواج والعلاقات
+=> Pembacaan pernikahan dan hubungan
+@@ تحليل ليليث وجونو
+=> Pembacaan Lilith dan Juno
+@@ اكتشاف مستقبلك المهني
+=> Temukan Masa Depan Kariermu
+@@ تحليل العمل والثراء
+=> Pembacaan pekerjaan dan kekayaan
+@@ كسر نحس زحل
+=> Meringankan kesulitan Saturnus
+@@ الباقة الذهبية 2027
+=> Paket Emas 2027
+@@ اكتشاف العلاقة
+=> Kenali Hubunganmu
+@@ قراءة ثلاثة أشهر
+=> Pembacaan tiga bulan
+@@ اختياراتك الخاصة
+=> Pilihanmu sendiri
+@@ تفعيل الزهرة
+=> Mengaktifkan Venus
+@@ عرض الأصدقاء للخريطة الميلادية
+=> Promo peta kelahiran untuk sahabat
+@@ الباقة العاطفية مع التوافق
+=> Paket cinta dengan kecocokan
+@@ البكج العاطفي
+=> Paket pembacaan cinta
+@@ التوافق والتذبذبات بين شخصين
+=> Kecocokan dan energi antara dua orang
+@@ باقة بداية السنة الجديدة
+=> Paket Awal Tahun Baru
+@@ قراءة الاستبصار الشاملة
+=> Pembacaan kewaskitaan lengkap
+@@ أربعة أسئلة بالتفصيل
+=> Empat pertanyaan mendetail
+@@ رسالة حدسية سريعة
+=> Pesan intuitif singkat
+@@ باقة الأصدقاء للقراءات
+=> Paket pembacaan untuk sahabat
+@@ تحليل فردي بقيمة
+=> Satu pembacaan gratis senilai
+@@  مجاناً
+=>
+@@ تحليل نقطتين فلكيتين مجاناً
+=> Pembacaan gratis dua titik peta
+@@ قراءة سؤال واحد مجاناً
+=> Satu pertanyaan gratis
+@@ كتاب
+=> Pesan
+@@ حدس
+=> Intuisi
+
+######## course.js
+@@ الاستفسار عن الدورة
+=> Tanya tentang kursus
+@@ مرحبا ايـمـي أريد أستفسر عن الاشتراك بدورة تعليم الخرائط الفلكية
+=> Halo Emy, aku ingin bertanya tentang ikut kursus astrologi
+@@  بسعر
+=>  dengan harga
+@@  مع هديتي الكتاب وتحليل جانبين من اختياري
+=>  dengan hadiahku: buku dan pembacaan dua topik pilihanku
+
+######## catalog.js
+@@ الباقات الفلكية
+=> Paket astrologi
+@@ الخريطة السنوية وتحليل سهم السعادة وتفعيل المشتري
+=> Peta solar return, pembacaan Part of Fortune, dan mengaktifkan Jupiter
+@@ الخريطة التوافقية وتحليل الزواج والعلاقات وليليث وجونو
+=> Peta sinastri, pembacaan pernikahan dan hubungan, serta Lilith dan Juno
+@@ الخريطة السنوية وتحليل العمل والثراء وتفعيل المشتري وتحليل زحل
+=> Peta solar return, pembacaan pekerjaan dan kekayaan, mengaktifkan Jupiter, dan pembacaan Saturnus
+@@ الخريطة الميلادية والخريطة السنوية
+=> Peta kelahiran dan peta solar return
+@@ الخريطة التوافقية والخريطة المركبة
+=> Peta sinastri dan peta komposit
+@@ تحليل الخرائط الشهرية لشهور يناير وفبراير ومارس. يمكن زيادة عدد الأشهر مع خصم قوي
+=> Pembacaan lunar return untuk Januari, Februari, dan Maret. Bulan lain bisa ditambahkan dengan diskon besar
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5 دولارات للتحليل الواحد
+=> Pilih tiga pembacaan peta dari kelompok $5
+@@ السفر والاغتراب
+=> Perjalanan dan tinggal di luar negeri
+@@ تحليل بيوت السفر والهجرة والسفر والاغتراب
+=> Pembacaan rumah-rumah perjalanan dan merantau, perjalanan, dan hidup di luar negeri
+@@ تحليل خريطتين ميلاديتين لشخصين بالسعر الإجمالي
+=> Dua pembacaan peta kelahiran untuk dua orang, harga total
+@@ التحليلات الفردية
+=> Pembacaan satuan
+@@ ثلاث نقاط فلكية من اختيارك
+=> Tiga titik peta pilihanmu
+@@ تحليل الزواج والعمل معاً
+=> Pembacaan pernikahan dan pekerjaan sekaligus
+@@ الحدس والاستبصار
+=> Intuisi dan kewaskitaan
+@@ قراءة حدسية لمشاعر الشريك ونواياه والجانب الحميمي وتحديات العلاقة ودروسها ومسارها المحتمل
+=> Pembacaan intuitif tentang perasaan dan niat pasanganmu, sisi intim, tantangan dan pelajaran hubungan, serta kemungkinan arahnya
+@@ الجوانب العاطفية والعملية والنفسية والصحية مع قراءة للطاقة الحالية وإرشاد للفترة المقبلة
+=> Cinta, pekerjaan, urusan perasaan dan kesehatan, dengan pembacaan energimu saat ini dan arahan untuk periode ke depan
+@@ عن أي موضوع ببالك
+=> Tentang apa pun yang ada di pikiranmu
+@@ المواضيع اللي تهمك من اختيارك
+=> Topik yang penting bagimu, sesuai pilihanmu
+@@ سؤالان مفصلان وسؤال بنعم أو لا
+=> Dua pertanyaan mendetail dan satu pertanyaan ya atau tidak
+@@ كشف البلوك أو العرقلة الطاقية
+=> Mengungkap sumbatan energi
+@@ قراءة حول العوائق والتأخيرات
+=> Pembacaan tentang hambatan dan penundaan
+@@ قراءة للتوافق ومسار العلاقة المحتمل
+=> Pembacaan kecocokan dan kemungkinan arah hubungan
+@@ كشف عميق لموضوع أو علاقة واحدة
+=> Pembacaan mendalam satu topik atau satu hubungan
+@@ قراءة مفصلة لحدث أو علاقة أو موضوع يشغل بالك
+=> Pembacaan mendetail tentang suatu peristiwa, hubungan, atau topik yang ada di pikiranmu
+@@ باقات القراءات
+=> Paket pembacaan
+@@ تهكير مشاعر الشريك وكشف التوافق بين شخصين
+=> Membaca perasaan pasanganmu dan kecocokan dua orang
+@@ الاستبصار الشامل وأربعة أسئلة من اختيارك ورسالة حدسية
+=> Kewaskitaan lengkap, empat pertanyaan pilihanmu, dan pesan intuitif
+@@ أربعة أسئلة لكل شخص
+=> Empat pertanyaan untuk setiap orang
+@@ إغلاق صفحة 2026
+=> Menutup bab 2026
+@@ دروس السنة الماضية والأنماط المتكررة بحياتك وعلاقاتك والأمور اللي تحتاج لتجاوزها وأولويات السنة الجديدة
+=> Pelajaran tahun lalu, pola yang berulang dalam hidup dan hubunganmu, hal yang perlu kamu lewati, dan prioritasmu untuk tahun baru
+@@ مفترق الطرق
+=> Di persimpangan jalan
+@@ مقارنة خيارين بالعمل أو الدراسة أو العلاقات من حيث الإيجابيات والسلبيات والفرص والتحديات
+=> Membandingkan dua pilihan dalam pekerjaan, studi, atau hubungan: kelebihan, kekurangan, peluang, dan tantangan
+@@ اكتشاف الذات
+=> Mengenal diri
+@@ نقاط القوة والاحتياجات العاطفية والمخاوف الداخلية وأنماط العلاقات وإرشادات لتطوير الذات
+=> Kekuatan, kebutuhan emosional, ketakutan batin, pola hubungan, dan arahan untuk pertumbuhan pribadi
+@@ اشتراك القراءات الشهرية
+=> Langganan pembacaan bulanan
+@@ أربع قراءات خلال شهر واحد بواقع قراءة كل أسبوع عن موضوع من اختيارك
+=> Empat pembacaan dalam sebulan, satu tiap minggu, tentang topik pilihanmu
+@@ الدمج بين الفلك والحدس
+=> Astrologi dan intuisi sekaligus
+@@ تحليل جانب واحد من الخريطة الفلكية مع قراءة حدسية لنفس الموضوع مثل العلاقات أو العمل أو تطوير الذات
+=> Pembacaan satu bidang di petamu dengan pembacaan intuitif tentang topik yang sama, seperti hubungan, pekerjaan, atau pertumbuhan pribadi
+@@ الهدايا
+=> Hadiah
+@@ بطاقة هدية رأس السنة
+=> Kartu hadiah Tahun Baru
+@@ إهداء قراءة مع بطاقة إلكترونية بالاسم ورسالة من اختيارك. للاستفسار عن السعر عبر تلغرام
+=> Hadiahkan pembacaan dengan kartu elektronik berisi nama dan pesan pilihanmu. Tanyakan harganya lewat Telegram
+@@ الهدية المجهولة
+=> Hadiah misteri
+@@ سؤال إضافي مجاني من اختيارك عند حجز قراءات حدس بقيمة 10 دولارات أو أكثر
+=> Satu pertanyaan tambahan gratis pilihanmu saat kamu memesan pembacaan intuitif senilai $10 atau lebih
+@@ هدايا الحجز
+=> Hadiah pemesanan
+@@ من <bdi dir=\"ltr\">$15</bdi> قراءة سؤال واحد مجاناً<br>من <bdi dir=\"ltr\">$30</bdi> تحليل نقطتين فلكيتين مجاناً<br>من <bdi dir=\"ltr\">$50</bdi> تحليل فردي بقيمة 10$ مجاناً<br>هدية واحدة لكل حجز حسب قيمته
+=> Mulai <bdi dir=\"ltr\">$15</bdi>: satu pertanyaan gratis<br>Mulai <bdi dir=\"ltr\">$30</bdi>: pembacaan gratis dua titik peta<br>Mulai <bdi dir=\"ltr\">$50</bdi>: satu pembacaan gratis senilai $10<br>Satu hadiah per pemesanan, sesuai nilainya
+@@ تحليل الخرائط الفلكية
+=> Pembacaan peta
+@@ خريطة حدث
+=> Pembacaan peta peristiwa
+@@ الباقات المتخصصة
+=> Paket spesial
+@@ باقة اكتشاف الذات الفلكية
+=> Paket Mengenal Diri Lewat Astrologi
+@@ تحليل سهم السعادة وتفعيل الزهرة وتحليل العقدتين الشمالية والجنوبية
+=> Pembacaan Part of Fortune, mengaktifkan Venus, dan North Node serta South Node
+@@ باقة الطموح والمسار المهني
+=> Paket Ambisi dan Karier
+@@ تحليل العمل والثراء وتفعيل المشتري وكسر نحس زحل
+=> Pembacaan pekerjaan dan kekayaan, mengaktifkan Jupiter, dan meringankan kesulitan Saturnus
+@@ باقة الحب والجاذبية
+=> Paket Cinta dan Daya Tarik
+@@ تحليل الزواج والعلاقات وتحليل ليليث وجونو
+=> Pembacaan pernikahan dan hubungan, serta Lilith dan Juno
+@@ الحزمة الشاملة
+=> Paket Lengkap
+@@ قراءة المشتري وزحل والزهرة وسهم السعادة وكايرون والعقدتين الشمالية والجنوبية
+=> Pembacaan Jupiter, Saturnus, Venus, Part of Fortune, Chiron, dan North Node serta South Node
+@@ تفعيل وتحليل نقاط مهمة
+=> Mengaktifkan dan membaca titik-titik kunci
+@@ طرق تحقيق السعادة الحقيقية
+=> Jalan menuju kebahagiaan sejati
+@@ دلالات الحظ والفرص
+=> Tanda keberuntungan dan peluang
+@@ دلالات الجاذبية
+=> Tanda daya tarik
+@@ دروس زحل والتحديات
+=> Pelajaran dan tantangan Saturnus
+@@ تحليل العقدتين الشمالية والجنوبية
+=> Pembacaan North Node dan South Node
+@@ العوائق والراحة الداخلية
+=> Hambatan dan kedamaian batin
+@@ الأسئلة والاتصالات
+=> Pertanyaan dan panggilan
+@@ قراءة سؤال واحد
+=> Satu pertanyaan
+@@ اتصال الأسئلة لمدة ساعة
+=> Panggilan tanya jawab satu jam
+@@ للنساء فقط · أي سؤال من اختيارك
+=> Khusus perempuan · pertanyaan apa saja
+@@ اتصال الأسئلة لمدة ساعتين
+=> Panggilan tanya jawab dua jam
+@@ الكتب الفلكية
+=> Buku astrologi
+@@ دليلك لتحليل الخرائط الفلكية
+=> Panduanmu Membaca Peta Astrologi
+@@ دليلك الشامل لتحليل الخرائط الفلكية بنفسك من الصفر بأسلوب مبسط ومفصل يجمع لك أهم المعلومات الفلكية في كتاب واحد مكون من 145 صفحة
+=> Panduan lengkapmu untuk membaca peta astrologi sendiri dari nol, dengan gaya sederhana dan mendetail yang merangkum pengetahuan astrologi terpenting dalam satu buku setebal 145 halaman, tersedia dalam bahasa Arab dan Inggris
+@@ فلك وحدس
+=> Astrologi dan intuisi
+@@ فلك
+=> Astrologi
+
+######## menu.js
+@@ حجز
+=> Buku
+@@ استفسار
+=> Tanya
+@@ 📚 145 صفحة
+=> 📚 145 halaman, tersedia dalam bahasa Arab dan Inggris
+@@ 📩 نسخة إلكترونية PDF تبقى عندكم مدى الحياة
+=> 📩 Salinan elektronik PDF yang menjadi milikmu selamanya
+@@ 🎁 مجاناً لمشتركي دورة تعليم الخرائط الفلكية
+=> 🎁 Gratis untuk peserta kursus astrologi
+@@ تفاصيل الكتاب ومحتوياته
+=> Detail dan isi buku
+@@ كتاب يحتوي على تحليل جميع المواقع الفلكية (الكواكب والبيوت والأوتاد والطوالع وحكام البيوت والكويكبات والاتصالات ودلالات الزواج والهجرة والطلاق وغيرها)
+=> Buku yang menafsirkan setiap posisi di peta (planet, rumah, sudut, ascendant, penguasa rumah, asteroid, aspek, serta tanda pernikahan, merantau, perceraian, dan lainnya)
+@@ شنو راح تتعلمون من خلال الكتاب؟
+=> Apa yang akan kamu pelajari dari buku ini?
+@@ أساسيات قراءة الخريطة الفلكية وفهم رموزها
+=> Dasar-dasar membaca peta dan memahami simbolnya
+@@ تحليل الأبراج الـ12 في جميع البيوت الفلكية بالتفصيل
+=> 12 zodiak di setiap rumah, secara rinci
+@@ تحليل حكام البيوت وتأثير مواقعهم بالتفصيل
+=> Penguasa rumah dan pengaruh posisinya, secara rinci
+@@ تحليل جميع الكواكب في الأبراج والبيوت
+=> Setiap planet di zodiak dan rumah
+@@ فهم تراجعات الكواكب وتأثيراتها ومعالجتها بالتفصيل
+=> Memahami planet retrograde, pengaruhnya, dan cara menghadapinya, secara rinci
+@@ تحليل جميع الكويكبات والعقد القمرية وسهم السعادة وليليث بالتفصيل
+=> Semua asteroid, simpul bulan, Part of Fortune, dan Lilith, secara rinci
+@@ شرح الاتصالات الفلكية الإيجابية والسلبية بالتفصيل
+=> Aspek harmonis dan aspek menantang dijelaskan secara rinci
+@@ دلالات الزواج عن حب والطلاق وطريقة اللقاء بالشريك
+=> Tanda pernikahan karena cinta, perceraian, dan caramu bertemu pasangan
+@@ دلالات الذكاء والعبقرية
+=> Tanda kecerdasan dan kejeniusan
+@@ دلالات الثراء والحصول على المال
+=> Tanda kekayaan dan memperoleh uang
+@@ دلالات الشهرة بأنواعها
+=> Tanda segala jenis ketenaran
+@@ والكثير من التفاصيل والدلالات الفلكية الأخرى اللي تساعدكم على فهم خرائطكم وتحليل خرائط الأشخاص المحيطين بيكم أو عملائكم
+=> Dan banyak detail serta tanda lain yang membantumu memahami petamu sendiri dan membaca peta orang-orang di sekitarmu atau klienmu
+@@ الكتاب مناسب لجميع الفئات سواء للمبتدئين أو المحترفين وللي عندهم معرفة سابقة ويرغبون بتطوير مهاراتهم بالتحليل
+=> Buku ini cocok untuk semua orang: pemula, profesional, dan yang sudah punya sedikit pengetahuan dan ingin mengasah kemampuan membaca
+@@ تأليف المحللة الفلكية ايـمـي 🪐
+=> Ditulis oleh astrolog Emy 🪐
+@@ الكل
+=> Semua
+@@ العروض السابقة
+=> Promo sebelumnya
+
+######## guide.js
+@@ الزواج وشريك الحياة
+=> Pernikahan dan pasangan hidup
+@@ لفهم صفات شريك الحياة وطبيعة الارتباط بخريطتك
+=> Untuk memahami sifat pasanganmu dan sifat komitmen di petamu
+@@ إذا ببالك أسئلة محددة عن الارتباط من اختيارك
+=> Kalau kamu punya pertanyaan khusus tentang komitmen
+@@ إذا ببالك شخص معين والجمع بين توافقكم وتحليل الزواج يهمك
+=> Kalau kamu memikirkan orang tertentu dan ingin tahu kecocokan kalian beserta pembacaan pernikahan
+@@ الحب والعلاقات
+=> Cinta dan hubungan
+@@ لقراءة دلالات الحب والارتباط بخريطتك
+=> Untuk membaca tanda cinta dan komitmen di petamu
+@@ للتأمل بالتجارب المتكررة والاحتياجات العاطفية
+=> Untuk merenungkan pengalaman yang berulang dan kebutuhan emosional
+@@ لقراءة نفس الجانب العاطفي من زاويتين
+=> Untuk membaca bidang perasaan yang sama dari dua sudut
+@@ مشاعر شخص تجاهي
+=> Perasaan seseorang kepadaku
+@@ للتأمل بالإشارات المحيّرة وتحديات التواصل بينكم
+=> Untuk merenungkan sinyal yang membingungkan dan tantangan komunikasi di antara kalian
+@@ إذا ببالك موقف واحد أو سؤال قصير عن علاقتكم
+=> Kalau kamu punya satu situasi atau pertanyaan singkat tentang hubunganmu
+@@ لقراءة دلالات الانجذاب والتوافق بين خريطتين
+=> Untuk membaca ketertarikan dan kecocokan dua peta
+@@ الرجوع بعد الانفصال
+=> Balikan
+@@ لمراجعة شنو صار بعلاقة محددة بعد الانفصال
+=> Untuk melihat apa yang terjadi dalam suatu hubungan setelah putus
+@@ لمراجعة نمط علاقاتك واحتياجاتك من أي ارتباط
+=> Untuk melihat pola hubunganmu dan apa yang kamu butuhkan dari setiap komitmen
+@@ لفهم نقاط الاتفاق والاختلاف بينكم عند توفر بيانات الخريطتين
+=> Untuk memahami di mana kalian sejalan dan berbeda, kalau data kedua peta tersedia
+@@ العمل والثراء
+=> Pekerjaan dan kekayaan
+@@ إذا اهتمامك بجانب الشغل والمال بخريطتك بشكل خاص
+=> Kalau kamu sangat tertarik pada pekerjaan dan uang di petamu
+@@ إذا عندك حيرة بين وظيفتين أو بين مشروع ووظيفة
+=> Kalau kamu bimbang antara dua pekerjaan, atau antara usaha dan pekerjaan
+@@ لقراءة سنوية تجمع العمل والمال مع المشتري وزحل
+=> Untuk pembacaan tahunan yang menggabungkan pekerjaan dan uang dengan Jupiter dan Saturnus
+@@ السفر والهجرة
+=> Perjalanan dan merantau
+@@ إذا اهتمامك ببيوت السفر ودلالات الهجرة والاستقرار خارج البلد
+=> Kalau kamu tertarik pada rumah-rumah perjalanan dan tanda merantau serta menetap di luar negeri
+@@ إذا عندك أسئلة محددة عن تجربة الغربة أو التغيير
+=> Kalau kamu punya pertanyaan khusus tentang hidup di luar negeri atau sebuah perubahan
+@@ لمقارنة دلالات البلدان والمدن اللي ببالك السفر إلها
+=> Untuk membandingkan arti negara dan kota yang ingin kamu tuju bagimu
+@@ الدراسة والجامعة
+=> Studi dan kuliah
+@@ إذا عندك حيرة بين تخصصين أو جامعتين لمقارنة الخيارين
+=> Kalau kamu bimbang antara dua jurusan atau dua kampus dan ingin membandingkannya
+@@ لقراءة دلالات الدراسة بالميلادية والسنوية سوا
+=> Untuk membaca tanda studi di peta kelahiran dan solar return sekaligus
+@@ للتركيز على أسئلتك عن الدراسة والحياة الجامعية
+=> Untuk fokus pada pertanyaanmu tentang studi dan kehidupan kampus
+@@ لفهم نقاط القوة والمخاوف والاحتياجات العاطفية
+=> Untuk memahami kekuatan, ketakutan, dan kebutuhan emosionalmu
+@@ للتعمق بثلاث نقاط محددة بخريطتك
+=> Untuk melihat secara mendalam tiga titik tertentu di petamu
+@@ لقراءة ملامح شخصيتك بالميلادية ومقارنتها بمواضيع سنتك
+=> Untuk membaca kepribadianmu di peta kelahiran dan membandingkannya dengan tema tahunmu
+@@ أحداث السنة القادمة
+=> Tahun ke depan
+@@ لخريطة سنوية ويا تحليل سهم السعادة وتفعيل المشتري
+=> Untuk peta solar return dengan pembacaan Part of Fortune dan mengaktifkan Jupiter
+@@ لتفصيل شهري ليناير وفبراير ومارس
+=> Untuk pembacaan per bulan Januari, Februari, dan Maret
+@@ لقراءة حدسية شاملة ويا أربعة أسئلة ورسالة
+=> Untuk pembacaan intuitif lengkap dengan empat pertanyaan dan satu pesan
+@@ التوافق بين شخصين
+=> Kecocokan dua orang
+@@ لمقارنة الخريطتين وقراءة العلاقة ككل بالخريطة المركبة
+=> Untuk membandingkan dua peta dan membaca seluruh hubungan lewat peta komposit
+@@ لقراءة حدسية تركز على التوافق وفترات القرب والبعد
+=> Untuk pembacaan intuitif yang berfokus pada kecocokan dan masa-masa dekat dan jauh
+@@ إذا اهتمامك بالتوافق مع دلالات الزواج وليليث وجونو
+=> Kalau kamu ingin kecocokan beserta tanda pernikahan, Lilith, dan Juno
+@@ الحظ والفرص
+=> Keberuntungan dan peluang
+@@ لقراءة دلالات المشتري وسهم السعادة ويا السنوية
+=> Untuk membaca Jupiter dan Part of Fortune bersama solar return
+@@ للتأمل بإيجابيات وتحديات كل فرصة من فرصتين
+=> Untuk menimbang kelebihan dan tantangan dua peluang
+@@ إذا اهتمامك بثلاث نقاط محددة مثل المشتري وسهم السعادة وزحل
+=> Kalau kamu tertarik pada tiga titik tertentu, seperti Jupiter, Part of Fortune, dan Saturnus
+@@ تحليل حدث معين
+=> Membaca suatu peristiwa
+@@ لقراءة مفصلة لموقف واحد يشغل بالك
+=> Untuk pembacaan mendetail tentang satu situasi yang ada di pikiranmu
+@@ إذا عندك سؤال قصير عن الحدث
+=> Kalau kamu punya pertanyaan singkat tentang peristiwa itu
+@@ لقراءة دلالات الموقف الفلكية عند توفر تاريخه ووقته ومكانه
+=> Untuk membaca astrologi suatu momen kalau tanggal, jam, dan tempatnya diketahui
+@@ تحليل شامل لحياتي
+=> Pembacaan lengkap hidupku
+@@ لفهم شخصيتك ونقاط قوتك ودلالات العلاقات والعمل بحياتك
+=> Untuk memahami kepribadianmu, kekuatanmu, serta tanda hubungan dan pekerjaan dalam hidupmu
+@@ لقراءة حدسية عن أكثر من جانب بحياتك بنفس الوقت
+=> Untuk pembacaan intuitif beberapa bidang hidupmu sekaligus
+@@ إذا أكثر شي يهمك بحياتك هو الارتباط والمسار المهني
+=> Kalau yang paling penting bagimu adalah komitmen dan kariermu
+@@ شنو الموضوع اللي يهمك؟
+=> Topik mana yang penting bagimu?
+@@ استفسار عن
+=> Tanya tentang
+@@ حجز
+=> Pesan
+@@re ^صورة من آراء الزبائن (\d+)$
+=> Gambar ulasan klien \1
+@@ تكبير صورة الرأي
+=> Perbesar gambar ulasan
+@@ جاري تحميل الصورة...
+=> Memuat gambar...
+@@ اضغط لإعادة تحميل الصورة
+=> Ketuk untuk memuat ulang gambar
+@@  من
+=>  dari
+
+######## order.js
+@@ دليلك لتحليل الخرائط الفلكية جميعها
+=> Panduanmu Membaca Semua Peta Astrologi
+@@ أول ثلاثة أشهر من 2027
+=> Tiga bulan pertama 2027
+@@ عرض الصديقات للخريطة الميلادية
+=> Promo peta kelahiran untuk sahabat
+@@ باقة الصديقات للقراءات
+=> Paket pembacaan untuk sahabat
+@@ ثلاث نقاط فلكية من اختيارج
+=> Tiga titik peta pilihanmu
+@@ مضاف
+=> Ditambahkan
+@@ إضافة
+=> Tambah
+@@ حذف من الطلب
+=> Hapus dari pesanan:
+@@ إضافة للطلب
+=> Tambah ke pesanan:
+@@ تم الحذف من السلة
+=> Dihapus dari keranjang
+@@ تمت الإضافة إلى السلة ✓
+=> Ditambahkan ke keranjang ✓
+@@ تم نسخ السلة. يمكن لصق النص بمحادثة @iplan4
+=> Keranjang disalin. Kamu bisa menempelkan teksnya di chat dengan @iplan4
+@@ يمكن تحديد النص ونسخه إلى محادثة @iplan4
+=> Pilih teksnya dan salin ke chat dengan @iplan4
+@@ <span>السلة (
+=> <span>Keranjang (
+@@ </bdi><button type="button" class="remove" aria-label="حذف
+=> </bdi><button type="button" class="remove" aria-label="Hapus
+@@ هدية الطلب ·
+=> Hadiah pesanan ·
+@@ مرحبا ايـمـي أريد أطلب الكتاب
+=> Halo Emy, aku ingin memesan bukunya
+@@ مرحبا ايـمـي أريد أثبّت حجزي
+=> Halo Emy, aku ingin mengonfirmasi pemesananku
+@@ الخصم
+=> Diskon
+@@ المجموع
+=> Total
+@@ ممكن تأكيد توفّر الحجز وطريقة الدفع؟
+=> Bisakah kamu mengonfirmasi ketersediaan dan cara pembayarannya? (Dikirim dari situs berbahasa Indonesia.)
+@@ شراء
+=> Beli
+@@ شراء
+=> Beli
+@@  عبر تلغرام
+=>  lewat Telegram
+@@ تكبير صورة الكتاب
+=> Perbesar gambar buku
+@@ غلاف دليلك لتحليل الخرائط الفلكية
+=> Sampul Panduanmu Membaca Peta Astrologi
+
+######## currency.js
+@@ عملة الأسعار
+=> Mata uang harga
+@@ دولار $
+=> Dolar AS $
+@@ دينار عراقي
+=> Dinar Irak
+@@  class="component-price" title="مجموع أسعار الخدمات منفردة"
+=>  class="component-price" title="Jumlah harga layanan jika dibeli terpisah"
+@@ منفردة
+=> terpisah
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5,000 د.ع للتحليل الواحد
+=> Pilih tiga pembacaan peta dari kelompok 5.000 IQD
+@@ مرحبا ايـمـي أريد
+=> Halo Emy, aku ingin
+@@ أشتري
+=> membeli
+@@ أحجز
+=> memesan
+@@ \nهدية الطلب ·
+=> \nHadiah pesanan ·
+@@ تُحسب الهدايا حسب أسعار الخدمات بالدولار
+=> Hadiah dihitung dari harga layanan dalam dolar AS
+
+######## telegram-launch.js
+@@ فتح تليكرام
+=> Buka Telegram
+@@ جاري محاولة فتح تطبيق تليكرام
+=> Mencoba membuka aplikasi Telegram
+@@ الحجز مع
+=> Pesan lewat
+@@ فتح تطبيق تليكرام
+=> Buka aplikasi Telegram
+@@ فتح الرابط بالمتصفح
+=> Buka tautan di browser
+@@ استخدام Telegram Web
+=> Pakai Telegram Web
+@@ نسخ معرف الحجز
+=> Salin username pemesanan
+@@ تفاصيل الحجز للنسخ
+=> Detail pemesanan untuk disalin
+@@ إذا ما فتح التطبيق، استخدم أحد الخيارات أدناه
+=> Kalau aplikasinya tidak terbuka, pakai salah satu pilihan di bawah
+@@ نسخ تفاصيل الطلب والمعرف
+=> Salin detail pesanan dan username
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح أو انسخ تفاصيل الطلب
+=> Kalau aplikasinya tidak terbuka, pakai tautan di browser atau salin detail pesanan
+@@ تعذر فتح التطبيق. يمكنك فتح الرابط بالمتصفح أو استخدام Telegram Web
+=> Aplikasi tidak bisa dibuka. Kamu bisa membuka tautan di browser atau memakai Telegram Web
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح
+=> Kalau aplikasinya tidak terbuka, pakai tautan di browser
+@@ تم النسخ. ابحث عن @iplan4 وألصق تفاصيل الطلب
+=> Sudah disalin. Cari @iplan4 lalu tempel detail pesanan
+@@ تم نسخ معرف الحجز @iplan4
+=> Username pemesanan @iplan4 sudah disalin
+@@ حدد النص وانسخه يدوياً
+=> Pilih teksnya dan salin secara manual
+
+######## chart.html: about the calculator
+@@ عن حاسبة الخريطة الفلكية
+=> Tentang kalkulator peta kelahiran
+@@ ما هي الخريطة الفلكية الميلادية؟
+=> Apa itu peta kelahiran?
+@@ الخريطة الفلكية الميلادية صورة للسماء لحظة ولادتك كما تُرى من مكان الولادة: مواقع الشمس والقمر والكواكب والكويكبات في الأبراج الاثني عشر، والطالع ووسط السماء، وتوزيع البيوت الفلكية، والاتصالات بين الكواكب.
+=> Peta kelahiran adalah gambaran langit pada saat kamu lahir, dilihat dari tempat lahirmu: posisi Matahari, Bulan, planet, dan asteroid di dua belas zodiak, Ascendant dan Midheaven, rumah-rumah, serta aspek antarplanet.
+@@ لماذا أحتاج إلى وقت الولادة الدقيق؟
+=> Kenapa aku perlu jam lahir yang tepat?
+@@ يتغير الطالع درجةً واحدة كل أربع دقائق تقريباً، ومعه تتغير البيوت الفلكية. لذلك يعطي الوقت الدقيق نتيجة أصح. وإذا لم تعرف وقت الولادة فاختر «لا أعرف وقت الميلاد»، وستُحسب مواقع الكواكب في الأبراج من دون الطالع والبيوت.
+=> Ascendant bergeser sekitar satu derajat setiap empat menit, dan rumah-rumah ikut bergeser, jadi jam yang tepat memberi hasil yang lebih akurat. Kalau kamu tidak tahu jam lahirmu, pilih “Aku tidak tahu jam lahirku” dan planet-planet akan dihitung di zodiaknya tanpa Ascendant dan rumah.
+@@ ما مدى دقة الحسابات؟
+=> Seberapa akurat perhitungannya?
+@@ تعتمد الحاسبة على Swiss Ephemeris، وهي من أدق مكتبات الحساب الفلكي، وتعمل داخل متصفحك مباشرة. ويُحسب فرق التوقيت والتوقيت الصيفي تلقائياً حسب تاريخ الولادة ومدينتها، مع إمكانية إدخال الإحداثيات وفرق التوقيت يدوياً.
+=> Kalkulator ini memakai Swiss Ephemeris, salah satu pustaka astronomi paling presisi, yang berjalan langsung di browser-mu. Zona waktu dan waktu musim panas dihitung otomatis dari tanggal dan kota kelahiranmu, dan kamu juga bisa mengisi koordinat dan selisih waktu secara manual.
+@@ ما نظام البيوت المستخدم؟
+=> Sistem rumah apa yang dipakai?
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
+=> Placidus adalah bawaannya. Kamu bisa beralih ke Whole Sign, Equal, Koch, Porphyry, Regiomontanus, atau Campanus dari menu “Sistem rumah” di bawah peta.
+@@ هل الحاسبة مجانية؟
+=> Apakah kalkulator ini gratis?
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
+=> Ya. Kalkulator dan tafsiran singkat posisi-posisimu sepenuhnya gratis. Kamu bisa menyimpan petamu di browser, membagikannya lewat tautan, dan mengunduhnya sebagai gambar.
