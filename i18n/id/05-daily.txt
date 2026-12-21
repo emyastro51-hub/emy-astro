@@ -1,0 +1,35 @@
+######## daily horoscope page, menu link and homepage banner
+@@ برجك اليوم
+=> Ramalan zodiak harian
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Ramalan harian yang dihitung dari peta kelahiranmu sendiri
+@@ توقعات برجك تنتظرك الان
+=> Ramalan zodiakmu sudah menunggu
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> Ramalan harian singkat yang dihitung dari peta kelahiranmu sendiri: langit hari ini yang melintasi rumah-rumah di peta kelahiranmu.
+@@ معلومات ميلادك
+=> Data kelahiranmu
+@@ مرة واحدة فقط. يحفظها الموقع على جهازك ويعرض لك برجك اليومي كلما فتحته.
+=> Cukup sekali. Situs menyimpannya di perangkatmu dan menampilkan ramalan harianmu setiap kali kamu kembali.
+@@ اعرض توقعاتي
+=> Tampilkan ramalanku
+@@ عن برجك اليوم
+=> Tentang ramalan harian
+@@ كيف تُحسب توقعات برجك اليوم؟
+=> Bagaimana ramalan harian dihitung?
+@@ يحسب الموقع مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري في هذا اليوم، ويرى في أي بيت من بيوت خريطتك الميلادية يمر كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد العمل والمال، والشمس موضوع الشهر، والمشتري أين حظك.
+=> Situs menghitung posisi Bulan, Matahari, Merkurius, Venus, Mars, dan Jupiter pada hari itu, lalu melihat rumah mana di peta kelahiranmu yang sedang dilewati masing-masing. Bulan menentukan suasana hati hari itu, Venus cinta, Mars dan Merkurius pekerjaan dan uang, Matahari tema bulan ini, dan Jupiter letak keberuntunganmu.
+@@ لماذا أحتاج إلى وقت ميلادي؟
+=> Kenapa aku perlu jam lahir?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. مع الوقت تُحسب التوقعات على طالعك وتكون أدق، ودونه تُحسب على برج الشمس.
+=> Jam lahir menentukan Ascendant-mu, dan Ascendant menentukan rumah-rumah di peta kelahiranmu. Dengan jam lahir, ramalan dihitung dari Ascendant-mu dan lebih tepat; tanpanya, ramalan dihitung dari zodiak Matahari.
+@@ أين تُحفظ معلوماتي؟
+=> Di mana dataku disimpan?
+@@ تُحفظ معلوماتك على جهازك، داخل المتصفح. وإذا سجّلت دخولك بحساب Google تُحفظ في حسابك أيضاً، لتراها على أي جهاز، ولا يستطيع أحد غيرك قراءتها. يمكنك تعديلها أو حذفها في أي وقت من الأزرار تحت التوقعات.
+=> Datamu disimpan di perangkatmu, di dalam browser. Kalau kamu masuk dengan Google, data juga disimpan di akunmu agar bisa kamu lihat di perangkat mana pun, dan tidak ada orang lain yang bisa membacanya. Kamu bisa mengubah atau menghapusnya kapan saja lewat tombol di bawah ramalan.
+@@ احسب التوافق بين شخصين
+=> Kecocokan dua orang
+
+######## zodiac signs section (menu)
+@@ الأبراج
+=> Zodiak

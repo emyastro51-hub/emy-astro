@@ -1,0 +1,63 @@
+######## privacy page, account button, privacy link in the footer
+@@ حسابي
+=> Akunku
+@@ سياسة الخصوصية
+=> Kebijakan privasi
+@@ آخر تحديث: 21 كانون الأول 2026
+=> Terakhir diperbarui: 21 Desember 2026
+@@ موقع Emy Astro (emyastro.com) تديره المحللة ايمي. توضح هذه الصفحة ما يحفظه الموقع عنك، وأين يحفظه، وكيف تحذفه.
+=> Emy Astro (emyastro.com) dikelola oleh astrolog Emy. Halaman ini menjelaskan apa yang disimpan situs tentang kamu, di mana disimpan, dan cara menghapusnya.
+@@ ما يُحفظ على جهازك
+=> Apa yang disimpan di perangkatmu
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «استخرج خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+=> Saat kamu mengisi data kelahiran (nama, tanggal, jam, dan kota) di halaman Ramalan zodiak harian, Kecocokan, atau Peta kelahiran, situs hanya menyimpannya di browser-mu agar kamu tidak perlu mengetiknya setiap kali, bersama bagian yang paling sering kamu baca agar bisa ditampilkan lebih dulu. Informasi ini tidak dikirim kepada kami.
+@@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
+=> Kamu bisa menghapusnya dengan tombol “Hapus” di bagian bawah halaman Ramalan zodiak harian, atau dengan menghapus data situs ini di browser-mu.
+@@ الحسابات الفلكية تتم على جهازك
+=> Perhitungan astrologi berjalan di perangkatmu
+@@ الخريطة الفلكية والتوافق وتوقعات اليوم تُحسب داخل متصفحك، ولا تُرسل معلومات ميلادك إلى أي خادم لإجراء هذه الحسابات.
+=> Peta kelahiran, kecocokan, dan ramalan hari ini dihitung di dalam browser-mu; data kelahiranmu tidak dikirim ke server mana pun untuk perhitungan ini.
+@@ تسجيل الدخول بحساب Google
+=> Masuk dengan Google
+@@ تسجيل الدخول اختياري. إذا سجلت دخولك بحساب Google:
+=> Masuk itu opsional. Kalau kamu masuk dengan akun Google:
+@@ نستلم من Google اسمك وبريدك الإلكتروني وصورة حسابك فقط، ولا نرى كلمة السر أبداً.
+=> Dari Google kami hanya menerima nama, alamat email, dan foto profilmu, dan kami tidak pernah melihat kata sandimu.
+@@ نحفظ معلومات ميلادك في حسابك حتى تظهر لك على أي جهاز تسجل منه.
+=> Kami menyimpan data kelahiranmu di akunmu agar muncul di perangkat mana pun tempat kamu masuk.
+@@ الحسابات يديرها Firebase Authentication من Google، والمعلومات محفوظة في Cloud Firestore على خوادم في أوروبا.
+=> Akun dikelola oleh Firebase Authentication dari Google, dan datanya disimpan di Cloud Firestore pada server di Eropa.
+@@ لا يستطيع أحد غيرك قراءة المعلومات المحفوظة في حسابك.
+=> Tidak ada orang lain selain kamu yang bisa membaca data yang tersimpan di akunmu.
+@@ تحذف حسابك وكل معلوماتك نهائياً من زر «حسابي» أعلى الصفحة، ثم «حذف حسابي ومعلوماتي».
+=> Kamu bisa menghapus akun dan semua datamu untuk selamanya lewat tombol “Akunku” di bagian atas halaman, lalu “Hapus akun dan data”.
+@@ الإعلانات وملفات تعريف الارتباط
+=> Iklan dan cookie
+@@ يعرض الموقع إعلانات من Google AdSense. تستخدم Google وشركاؤها ملفات تعريف الارتباط (الكوكيز) لعرض إعلانات تناسب زياراتك السابقة لهذا الموقع ولمواقع أخرى.
+=> Situs ini menampilkan iklan dari Google AdSense. Google dan mitranya memakai cookie untuk menampilkan iklan berdasarkan kunjunganmu sebelumnya ke situs ini dan situs lain.
+@@ تقدر توقف الإعلانات المخصصة من
+=> Kamu bisa mematikan iklan yang dipersonalisasi di
+@@ مركز الإعلانات في Google
+=> Pusat Iklan Saya dari Google
+@@ ، وتقرأ كيف تستخدم Google هذه المعلومات في
+=> , dan membaca cara Google memakai informasi ini di
+@@ صفحة Google عن مواقع الشركاء
+=> halaman Google tentang situs mitra
+@@ التواصل والحجز
+=> Kontak dan pemesanan
+@@ عندما تتواصل معنا عبر تلغرام أو البريد الإلكتروني لحجز قراءة، نستخدم المعلومات التي ترسلها فقط لتقديم القراءة التي طلبتها.
+=> Saat kamu menghubungi kami lewat Telegram atau email untuk memesan pembacaan, kami memakai informasi yang kamu kirim hanya untuk memberikan pembacaan yang kamu minta.
+@@ ما لا نفعله
+=> Yang tidak kami lakukan
+@@ لا نبيع معلوماتك ولا نشاركها مع أي جهة لأغراض تسويقية.
+=> Kami tidak menjual informasimu atau membagikannya kepada siapa pun untuk pemasaran.
+@@ لا نرسل لك رسائل بريد إلكتروني إلا إذا طلبت ذلك.
+=> Kami tidak mengirimimu email kecuali kamu memintanya.
+@@ الأطفال
+=> Anak-anak
+@@ الموقع غير موجه لمن هم دون 13 عاماً، ولا يُسمح لهم بإنشاء حساب.
+=> Situs ini tidak ditujukan untuk anak di bawah 13 tahun, dan mereka tidak boleh membuat akun.
+@@ تواصل معنا
+=> Hubungi kami
+@@ لأي سؤال عن خصوصيتك أو لطلب حذف معلوماتك، راسلنا على
+=> Untuk pertanyaan apa pun tentang privasimu, atau untuk meminta kami menghapus datamu, tulis ke

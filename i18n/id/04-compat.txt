@@ -1,0 +1,101 @@
+######## compat.html (compatibility calculator) and the menu link
+@@ حاسبة التوافق
+=> Kecocokan
+@@ حاسبة التوافق الفلكي
+=> Kalkulator kecocokan astrologi
+@@ أدخل بيانات ميلادك وبيانات الطرف الآخر لتعرف نسبة التوافق بينكما، واقرأ تحليلاً مجانياً للعلاقة.
+=> Isi data kelahiranmu dan pasanganmu untuk mengetahui persentase kecocokan kalian dan membaca analisis gratis tentang hubungan kalian.
+@@ الطرف الأول (أنت)
+=> Orang 1 (kamu)
+@@ الطرف الثاني
+=> Orang 2
+@@ تاريخ الميلاد
+=> Tanggal lahir
+@@ وقت الميلاد
+=> Jam lahir
+@@ لا أعرف وقت الميلاد
+=> Aku tidak tahu jam lahirnya
+@@ مكان الميلاد
+=> Tempat lahir
+@@ اكتب اسم المدينة، مثل: بغداد
+=> Ketik nama kota, mis. Jakarta
+@@ يُرجى اختيار مدينة الميلاد من القائمة.
+=> Pilih kota kelahiran dari daftar.
+@@ مكان الميلاد اختياري عندما يكون وقت الميلاد غير معروف.
+=> Tempat lahir boleh dikosongkan kalau jam lahirnya tidak diketahui.
+@@ احسب التوافق
+=> Hitung kecocokan
+@@ جارٍ تجهيز الحسابات…
+=> Menyiapkan perhitungan…
+@@ عن حاسبة التوافق الفلكي
+=> Tentang kalkulator kecocokan
+@@ ما هي حاسبة التوافق الفلكي؟
+=> Apa itu kalkulator kecocokan astrologi?
+@@ تقارن الحاسبة بين خريطتي الميلاد لشخصين: تنظر في الاتصالات بين كواكب أحدهما وكواكب الآخر، وفي العلاقة بين أبراج الشمس والقمر وعطارد والزهرة والمريخ عند كل منهما، ثم تعطي نسبة توافق عامة وأربع نسب فرعية مع تحليل مكتوب.
+=> Kalkulator ini membandingkan peta kelahiran dua orang: ia melihat aspek antara planet-planet satu orang dan planet-planet orang lainnya, serta seberapa cocok zodiak Matahari, Bulan, Merkurius, Venus, dan Mars mereka, lalu memberikan persentase kecocokan keseluruhan dan empat skor bagian beserta analisis tertulis.
+@@ كيف تُحسب نسبة التوافق؟
+=> Bagaimana persentase kecocokan dihitung?
+@@ لكل اتصال بين كوكبين وزنٌ بحسب نوعه (اقتران أو تثليث أو تسديس أو تربيع أو تقابل) وبحسب قربه من الدرجة الدقيقة، ويُضاف إليه انسجام الأبراج. تُجمع النتائج في أربعة جوانب: العاطفة والانسجام، والحب والانجذاب، والتفاهم والتواصل، والاستقرار والمستقبل، ثم تُحسب النسبة العامة منها.
+=> Setiap aspek antara dua planet diberi bobot sesuai jenisnya (konjungsi, trigon, sekstil, kuadratur, atau oposisi) dan seberapa dekat ia dengan titik tepat, lalu ditambah keharmonisan antarzodiak. Hasilnya dikelompokkan ke dalam empat bidang: ikatan emosional, cinta dan ketertarikan, pengertian dan komunikasi, serta kestabilan dan masa depan, dan dari situ persentase keseluruhan dihitung.
+@@ هل أحتاج إلى وقت الميلاد؟
+=> Apakah jam lahir diperlukan?
+@@ لا. يمكنك اختيار «لا أعرف وقت الميلاد» لأي من الطرفين، وعندها يُحسب القمر عند الظهيرة ولا يُحسب الطالع. أما إذا عرفت الوقت ومكان الميلاد، فتدخل اتصالات الطالع في الحساب وتصبح النتيجة أدق.
+=> Tidak. Kamu bisa memilih “Aku tidak tahu jam lahirnya” untuk siapa pun; Bulan lalu dihitung pada pukul 12 siang dan Ascendant tidak dipakai. Kalau kamu tahu jam dan tempat lahirnya, aspek Ascendant ikut dihitung dan hasilnya lebih tepat.
+@@ نعم، الحاسبة والتحليل مجانيان بالكامل. وتجري الحسابات داخل متصفحك، فلا تُرسل بياناتكما إلى أي مكان.
+=> Ya, kalkulator dan analisisnya sepenuhnya gratis. Perhitungan berjalan di browser-mu, jadi datamu tidak dikirim ke mana pun.
+######## today.html (the sky today) and its menu link
+@@ خريطة اليوم
+=> Langit hari ini
+@@ خريطة السماء اليوم
+=> Langit Hari Ini
+@@ مواقع الكواكب اليوم، وبرج القمر وطوره، والكواكب المتراجعة وموعد استقامتها، واتصالات اليوم. تتحدث الصفحة تلقائياً كل يوم.
+=> Posisi planet hari ini, zodiak dan fase Bulan, planet yang sedang retrograde dan kapan kembali direct, serta aspek hari ini. Halaman ini diperbarui sendiri setiap hari.
+@@ اليوم السابق
+=> Hari sebelumnya
+@@ اليوم التالي
+=> Hari berikutnya
+@@ العودة إلى اليوم
+=> Kembali ke hari ini
+@@ جارٍ حساب مواقع الكواكب…
+=> Menghitung posisi planet…
+@@ القمر اليوم
+=> Bulan hari ini
+@@ الكواكب المتراجعة
+=> Planet retrograde
+@@ تراجعات قادمة
+=> Retrograde berikutnya
+@@ مواقع الكواكب
+=> Posisi planet
+@@ اتصالات اليوم
+=> Aspek hari ini
+@@ تغيّر الأبراج اليوم
+=> Perpindahan zodiak hari ini
+@@ المحاق والبدر القادمان
+=> Bulan Baru dan Bulan Purnama berikutnya
+@@ عن خريطة السماء اليوم
+=> Tentang langit hari ini
+@@ ما هي خريطة السماء اليوم؟
+=> Apa itu langit hari ini?
+@@ هي صورة السماء في يومك: في أي برج يقع كل كوكب، وأين القمر وما طوره، وأي الكواكب متراجعة، وما الاتصالات الدقيقة بين الكواكب. تُحسب لحظة فتح الصفحة، فتتغير كل يوم.
+=> Ini gambaran langit pada harimu: zodiak tiap planet, posisi Bulan dan fasenya, planet mana yang retrograde, dan aspek tepat antarplanet. Semuanya dihitung saat kamu membuka halaman, jadi berubah setiap hari.
+@@ ما معنى تراجع الكوكب؟
+=> Apa arti planet retrograde?
+@@ التراجع حركة ظاهرية يبدو فيها الكوكب سائراً إلى الخلف عند رؤيته من الأرض. في فترة التراجع تتجه طاقة الكوكب إلى المراجعة وإعادة النظر، وتعود موضوعاته من الماضي، ثم يستقيم الكوكب ويعود إلى سيره الطبيعي.
+=> Retrograde adalah gerak semu ketika sebuah planet tampak bergerak mundur jika dilihat dari Bumi. Selama retrograde, energi planet itu beralih ke meninjau ulang dan menimbang kembali, dan tema-temanya kembali dari masa lalu; lalu planet itu kembali direct dan melanjutkan jalannya seperti biasa.
+@@ لماذا يهم برج القمر اليوم؟
+=> Kenapa zodiak Bulan hari ini penting?
+@@ القمر أسرع الكواكب، يقطع البرج في يومين ونصف تقريباً، وهو الذي يصبغ مزاج اليوم وإيقاعه. ومعرفة برجه وطوره تساعد على اختيار الوقت المناسب للبدء والتواصل والراحة.
+=> Bulan adalah benda langit tercepat: ia melewati satu zodiak dalam sekitar dua setengah hari dan mewarnai suasana hati serta ritme hari itu. Mengetahui zodiak dan fasenya membantumu memilih waktu yang tepat untuk memulai, berkomunikasi, dan beristirahat.
+@@ هل تتحدث الصفحة تلقائياً؟
+=> Apakah halaman ini diperbarui otomatis?
+@@ نعم. تُحسب المواقع داخل متصفحك بتوقيت جهازك في كل مرة تفتح فيها الصفحة، ويمكنك التنقل إلى الأيام السابقة والقادمة بالأزرار أعلى الصفحة.
+=> Ya. Posisi dihitung di browser-mu, sesuai jam perangkatmu, setiap kali kamu membuka halaman, dan kamu bisa pindah ke hari sebelum dan sesudahnya dengan tombol di bagian atas halaman.
+@@ ماذا تعني نسبة التوافق؟
+=> Apa arti persentase kecocokan?
+@@ النسبة تلخّص طبيعة الطاقة بين الخريطتين: كلما ارتفعت كان الانسجام بينكما أعمق وأسهل، وكلما انخفضت كانت العلاقة أحوج إلى جهد واعٍ. والتحليل تحتها يبيّن بالتفصيل أين تلتقيان وأين تختلفان.
+=> Persentase ini merangkum energi di antara dua peta: makin tinggi, makin dalam dan mudah keharmonisan kalian; makin rendah, makin banyak usaha sadar yang dibutuhkan hubungan ini. Analisis di bawah menunjukkan dengan rinci di mana kalian bertemu dan di mana kalian berbeda.
+
+@@ بريد الدعم
+=> Email bantuan
+@@ للدعم والاستفسارات عبر البريد الإلكتروني:
+=> Untuk bantuan dan pertanyaan lewat email:

@@ -1,0 +1,19 @@
+######## chart page: the owner’s texts (intro, city tip, Big Three, readings box)
+@@ استخرج خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
+=> Calcola il tuo tema astrale e scopri il tuo Ascendente, il tuo segno solare e il tuo segno lunare, noti anche come i tuoi “Big Three”. Il tuo tema rivela i tuoi segreti e la tua strada.
+@@ اكتب اسم مدينتك فقط. إذا كانت هناك مدن تحمل نفس الاسم، فاختر مدينتك من خلال التمرير عبر القائمة التي تظهر.
+=> Scrivi solo il nome della tua città (nient’altro, e mai il paese). Se non la trovi, prova il nome in inglese (Rome, Milan, Naples). Se ci sono città con lo stesso nome, scegli la tua scorrendo l’elenco che appare.
+@@ الثلاثة الكبار: الطالع والشمس والقمر
+=> I Big Three: Ascendente, Sole e Luna
+@@ الطالع هو علامة الأبراج التي ترتفع الى الشرق، في الوقت المحدد لميلادك، وبالتالي يتطلب حسابه أن تعرف الساعة الدقيقة لولادتك.
+=> L’Ascendente è il segno zodiacale che sorge a est nel momento esatto della tua nascita, quindi per calcolarlo serve conoscere l’ora precisa della tua nascita.
+@@ يوفر الطالع معلومات حول مظهرك الخارجي وانطباع الناس عنك في اللقاء الاول، بالإضافة إلى سلوكك وردود أفعالك التلقائية.
+=> Mostra come ti vedono gli altri e la prima impressione che dai. Spiega anche il tuo comportamento spontaneo e come reagisci alle cose.
+@@ إنه الجزء من شخصيتك الذي يراه الناس. بينما يُظهر برجك الشمسي ذاتك الحقيقية الأعمق التي لا تشاركها إلا مع المقربين منك.
+=> È la parte della tua personalità che la gente vede, mentre il tuo segno solare mostra il tuo io più profondo e vero, che condividi solo con le persone a te vicine.
+@@ يمثل برجك القمري مشاعرك وعالمك الداخلي. فهو يوضح كيف تتفاعل عاطفياً، وما تحتاجه لتشعر بالأمان، وما يجعلك تشعر بالراحة.
+=> Il tuo segno lunare rappresenta i tuoi sentimenti e il tuo mondo interiore. Mostra come reagisci emotivamente, di cosa hai bisogno per sentirti al sicuro e che cosa ti fa stare bene.
+@@ يوفر موقع Emy Astro قراءات شاملة ومفصلة وذات جودة احترافية لتحليل خارطتك الفلكية.
+=> Emy Astro offre letture complete, dettagliate e di qualità professionale del tuo tema astrale.
+@@ اضغط هنا للاشتراك
+=> Clicca qui per abbonarti

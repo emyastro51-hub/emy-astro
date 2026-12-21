@@ -1,0 +1,19 @@
+######## chart page: the owner’s texts (intro, city tip, Big Three, readings box)
+@@ استخرج خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
+=> Hitung peta astrologimu dan temukan Ascendant, zodiak Matahari, dan zodiak Bulanmu, yang juga dikenal sebagai “Big Three”. Peta kelahiranmu mengungkap rahasia dan arah hidupmu.
+@@ اكتب اسم مدينتك فقط. إذا كانت هناك مدن تحمل نفس الاسم، فاختر مدينتك من خلال التمرير عبر القائمة التي تظهر.
+=> Ketik nama kotamu saja (jangan yang lain, dan jangan nama negaranya). Kalau ada beberapa kota dengan nama yang sama, pilih kotamu dengan menggulir daftar yang muncul.
+@@ الثلاثة الكبار: الطالع والشمس والقمر
+=> Big Three: Ascendant, Matahari, dan Bulan
+@@ الطالع هو علامة الأبراج التي ترتفع الى الشرق، في الوقت المحدد لميلادك، وبالتالي يتطلب حسابه أن تعرف الساعة الدقيقة لولادتك.
+=> Ascendant adalah zodiak yang terbit di timur tepat pada saat kamu lahir, jadi untuk menghitungnya kamu perlu tahu jam kelahiranmu dengan tepat.
+@@ يوفر الطالع معلومات حول مظهرك الخارجي وانطباع الناس عنك في اللقاء الاول، بالإضافة إلى سلوكك وردود أفعالك التلقائية.
+=> Ascendant menunjukkan bagaimana orang lain melihatmu dan kesan pertama yang kamu berikan. Ia juga menjelaskan sikap alamimu dan caramu bereaksi terhadap berbagai hal.
+@@ إنه الجزء من شخصيتك الذي يراه الناس. بينما يُظهر برجك الشمسي ذاتك الحقيقية الأعمق التي لا تشاركها إلا مع المقربين منك.
+=> Ini bagian kepribadianmu yang dilihat orang, sedangkan zodiak Matahari menunjukkan dirimu yang lebih dalam dan sejati, yang hanya kamu bagikan dengan orang-orang terdekat.
+@@ يمثل برجك القمري مشاعرك وعالمك الداخلي. فهو يوضح كيف تتفاعل عاطفياً، وما تحتاجه لتشعر بالأمان، وما يجعلك تشعر بالراحة.
+=> Zodiak Bulan menggambarkan perasaan dan dunia batinmu. Ia menunjukkan caramu bereaksi secara emosional, apa yang kamu butuhkan agar merasa aman, dan apa yang membuatmu nyaman.
+@@ يوفر موقع Emy Astro قراءات شاملة ومفصلة وذات جودة احترافية لتحليل خارطتك الفلكية.
+=> Emy Astro menyediakan pembacaan peta astrologi yang lengkap, mendetail, dan berkualitas profesional.
+@@ اضغط هنا للاشتراك
+=> Klik di sini untuk berlangganan

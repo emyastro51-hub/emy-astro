@@ -1,0 +1,240 @@
+######## index.html
+@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
+=> <span>Promo berakhir <bdi dir="ltr">30/12</bdi>, waktu Baghdad</span>
+@@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
+=> <p class="send-hint">Kirim pesan ke <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> dan tunggu balasan Emy untuk mengonfirmasi pemesananmu</p>
+@@ الأسعار والباقات | المحللة ايـمـي
+=> Harga dan Paket | Emy Astro
+@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Promo Natal dan Tahun Baru 2027 untuk kursus astrologi dan pembacaan, serta pemesanan dengan astrolog Emy
+@@ المحللة ايـمـي
+=> Emy Astro
+@@ صفحات الموقع
+=> Halaman situs
+@@ الأسعار
+=> Harga
+@@ استخرج خريطتك
+=> Peta kelahiran
+@@ دورة تعليم الخرائط الفلكية
+=> Kursus astrologi
+@@ فوائد الخرائط
+=> Pembacaan
+@@ دليل الحجز
+=> Cara memesan
+@@ آراء الزبائن
+=> Ulasan
+@@ الحجز عبر تلغرام
+=> Pesan lewat Telegram
+@@ شرح الخريطة الفلكية على التابلت
+=> Peta kelahiran yang dijelaskan di tablet
+@@ تكبير غلاف الكتاب
+=> Perbesar sampul buku
+@@ غلاف الدليل الشامل لتحليل جميع المواقع الفلكية
+=> Sampul panduan lengkap menafsirkan setiap posisi di peta
+@@ الخصم
+=> Diskon
+@@ عرض الكريسماس لفترة محدودة
+=> Promo Natal untuk waktu terbatas
+@@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
+=> Belajar membaca peta kelahiran dengan sistem rumah Placidus dan Whole Sign (diajarkan dalam bahasa Arab)
+@@ هديتين مع الدورة
+=> Dua hadiah bersama kursus
+@@ كتاب «دليلك لتحليل الخرائط الفلكية»
+=> Buku “Panduanmu Membaca Peta Astrologi”
+@@ تحليل جانبين من اختيارك
+=> Pembacaan dua topik pilihanmu
+@@ المقاعد محدودة
+=> Tempat terbatas
+@@ الاشتراك بالدورة
+=> Ikuti kursus
+@@ تفاصيل الدورة
+=> Detail kursus
+@@ الأسعار والباقات
+=> Harga dan paket
+@@ شنو التحليل المناسب لي؟
+=> Pembacaan mana yang cocok untukku?
+@@ نوع القائمة
+=> Jenis menu
+@@ عروض رأس السنة
+=> Promo Tahun Baru
+@@ القراءات الاساسية
+=> Pembacaan utama
+@@ انتهت عروض رأس السنة 2027. الأسعار في هذا القسم سابقة
+=> Promo Tahun Baru 2027 sudah berakhir. Harga di bagian ini adalah harga lama
+@@ أقسام الأسعار
+=> Bagian harga
+@@ عروض رأس السنة 2027
+=> Promo Tahun Baru 2027
+@@ أستقبل عدد محدد سارعوا بالحجز
+=> Aku hanya menerima pemesanan dalam jumlah terbatas, jadi pesan segera
+@@ إغلاق
+=> Tutup
+@@ اختيار موضوع واحد يعرض ٣ خيارات من الفلك والحدس
+=> Pilih satu topik untuk melihat 3 pilihan dari astrologi dan intuisi
+@@ تغيير الموضوع
+=> Ganti topik
+@@ مشاركة السلة عبر تلغرام
+=> Kirim keranjang lewat Telegram
+@@ مشاركة السلة
+=> Kirim keranjang
+@@ تفاصيل السلة
+=> Detail keranjang
+@@ المجموع
+=> Total
+@@ نسخ تفاصيل السلة
+=> Salin detail keranjang
+@@ فتح تطبيق تلغرام
+=> Buka aplikasi Telegram
+@@ نص السلة للنسخ
+=> Teks keranjang untuk disalin
+@@ إضافة خدمات أخرى
+=> Tambah layanan lain
+@@ من تجارب الزبائن مع المحللة ايـمـي
+=> Dari pengalaman klien bersama astrolog Emy
+@@ صورة من الآراء
+=> gambar ulasan
+@@ صور آراء الزبائن، اسحب يميناً أو يساراً
+=> Gambar ulasan klien, geser ke kanan atau ke kiri
+@@ السابق
+=> Sebelumnya
+@@ 1 من 147
+=> 1 dari 147
+@@ التالي
+=> Berikutnya
+@@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
+=> Geser ke kanan atau ke kiri, dan ketuk gambar untuk memperbesarnya.
+@@ الصور من رسائل الآراء كما أُرسلت وبموافقة أصحابها.
+=> Gambar-gambar ini adalah pesan ulasan apa adanya, dibagikan dengan izin pengirimnya. Sebagian besar dalam bahasa Arab.
+@@ عرض صورة الرأي
+=> Gambar ulasan
+@@ إغلاق الصورة
+=> Tutup gambar
+@@ غلاف الكتاب
+=> Sampul buku
+@@ إغلاق الغلاف
+=> Tutup sampul
+@@ الدليل الشامل لتحليل جميع المواقع الفلكية — الخريطة الميلادية
+=> Panduan lengkap menafsirkan setiap posisi di peta: peta kelahiran
+@@ خريطتك الفلكية
+=> Peta kelahiranmu
+@@ فائدة تحليل الخرائط
+=> Kenapa perlu membaca peta
+@@ الحجز والدفع
+=> Pemesanan dan pembayaran
+@@ تليكرام
+=> Telegram
+@@ تيك توك
+=> TikTok
+@@ جميع الحقوق محفوظة للمحللة ايـمـي
+=> Hak cipta dilindungi © Emy Astro
+
+@@ <h2 id="menu-heading">الأسعار والباقات</h2>
+=> <h2 id="menu-heading">Harga dan paket</h2><p class="lang-note">Pembacaan ditulis dalam bahasa Inggris atau Arab, sesuai pilihanmu.</p>
+
+######## course.html
+@@ دورة تعليم الخرائط الفلكية | المحللة ايـمـي
+=> Kursus Astrologi | Emy Astro
+@@ تفاصيل دورة تعليم الخرائط الفلكية لتحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل وطريقة الاشتراك
+=> Detail kursus astrologi membaca peta kelahiran dengan sistem Placidus dan Whole Sign, dan cara bergabung
+@@ الرئيسية
+=> Beranda
+@@ محتوى الدورة
+=> Isi kursus
+@@ دورة تعليم الخرائط الفلكية 🪐
+=> Kursus Astrologi 🪐
+@@ تتضمن الدورة شرح من الصفر حتى اللي ما عدهم معرفة بالخريطة الفلكية راح يحترفون تحليلها بهذه الدورة
+=> Kursus ini menjelaskan semuanya dari nol, jadi bahkan yang belum tahu apa pun tentang peta kelahiran akan mahir membacanya
+@@ راح تتعلمون شلون تربطون معلومة بمعلومة وتستنتجون الكلام
+=> Kamu akan belajar menghubungkan satu informasi dengan informasi lain dan menarik kesimpulanmu sendiri
+@@ راح تتعلمون شلون تحللون دلالات الماضي والحاضر والمستقبل بالخريطة
+=> Kamu akan belajar membaca tanda-tanda masa lalu, masa kini, dan masa depan di peta
+@@ راح تخرجون من هذه الدورة بخبرة قوية بتحليل الخرائط
+=> Kamu akan menyelesaikan kursus ini dengan pengalaman yang kuat dalam membaca peta
+@@ لان الدورة تتضمن اسلوب يوصل المعلومة بسرعة وبشكل متسلسل اسلوب متعوب عليه اختاريت الكم افضل اسلوب يعتمدوه الدكاترة في اوربا في توصيل المعلومة للطلاب والطالبات ويتضمن اختبارات كثيرة راح تغنيكم عن كثير مصادر وتگدرون تسألوني بالخاص عن أي سؤال يخص الدورة
+=> Kursus ini memakai metode yang disusun dengan cermat, yang menyampaikan informasi dengan cepat dan berurutan secara logis. Aku memilihkan untukmu metode terbaik yang dipakai dosen universitas di Eropa untuk mengajar mahasiswanya, dan di dalamnya ada banyak tes yang membuatmu tidak perlu banyak sumber lain. Kamu juga bisa mengirimiku pesan pribadi untuk pertanyaan apa pun tentang kursus ini
+@@ يعني حرفيا ما امدحلكم بالدورة بس متاكدة كلكم حتجون وتمدحولي بيها اني واثقة من هالشي وگد مسؤولية الفلوس الي تدفعوها
+=> Aku tidak sekadar memuji kursusku sendiri: aku yakin kalian semua akan kembali dan memujinya sendiri. Aku yakin akan hal ini, dan aku bertanggung jawab penuh atas uang yang kalian bayarkan
+@@ الدورة تشمل فقط تحليل الخريطة الميلادية
+=> Kursus ini hanya membahas peta kelahiran, dan diajarkan dalam bahasa Arab
+@@ الدورة تعلمكم تحليل نظام بلاسيدوس (الاسهم) ونظام البرج الكامل (البيوت) وتختارون أي نظام يناسب طبيعتكم لان واحد يختلف عن الثاني واكو محللين يحبون هذا واكو يحبون هذا وثنينهم صحيح لكن يختلفون ببعض الامور تتوضح بالدورة
+=> Kursus ini mengajarkan sistem Placidus (cusp) dan sistem Whole Sign (rumah utuh), dan kamu memilih yang cocok untukmu, karena keduanya berbeda. Sebagian astrolog lebih suka yang satu dan sebagian lagi yang lain; keduanya benar, tetapi berbeda dalam beberapa hal yang dijelaskan di kursus
+@@ محتويات دورة تعليم الخرائط الفلكية 🪐
+=> Isi kursus astrologi 🪐
+@@ شرح جميع الأساسيات بأسلوب احترافي
+=> Semua dasar, dijelaskan secara profesional
+@@ تحليل جميع الكواكب بالأبراج وجميع الكواكب بالبيوت، كل موقع بفيديو واحد قصير
+=> Setiap planet di setiap zodiak dan setiap rumah, tiap posisi dalam satu video singkat
+@@ محاضرة شرح الكويكبات بمحاضرة وحدة
+=> Satu kuliah tentang asteroid
+@@ محاضرة شرح الاتصالات بمحاضرة وحدة (جزئين)
+=> Satu kuliah tentang aspek (dalam dua bagian)
+@@ محاضرة شرح حكام جميع البيوت (جزئين أو 3)
+=> Kuliah tentang penguasa semua rumah (dalam dua atau tiga bagian)
+@@ محاضرة شرح كيف نحلل بيت الزواج بالتفصيل وجميع دلالات الزواج
+=> Kuliah membaca rumah pernikahan secara rinci, dengan semua tanda pernikahan
+@@ محاضرة شرح كيف نستخرج ونحلل دلالات الهجرة بالخريطة
+=> Kuliah tentang menemukan dan membaca tanda-tanda merantau ke luar negeri di peta
+@@ محاضرة شرح العمل والمهنة ودلالات الثراء
+=> Kuliah tentang pekerjaan, karier, dan tanda-tanda kekayaan
+@@ محاضرة شرح كيف نحلل العبور الفلكي
+=> Kuliah tentang membaca transit
+@@ وما ننسى اختبار ورة كل محاضرة واختبار تحليل لكل كوكب
+=> Dan tentu saja tes setelah setiap kuliah dan tes membaca untuk setiap planet
+@@ والدورة حتضل موجودة عدكم ترجعولها شوكت ما تريدون ❤️
+=> Kursus ini tetap jadi milikmu, jadi kamu bisa kembali kapan saja ❤️
+@@ طريقة الدفع
+=> Metode pembayaran
+@@ ماستر كارد او رصيد اسيا او بايننس او ويسترن يونيون
+=> Mastercard, pulsa Asiacell, Binance, atau Western Union
+@@ 🤩 معرف الحجز تلكرام
+=> 🤩 Kontak pemesanan lewat Telegram
+
+######## booking.html
+@@ دليل الحجز | المحللة ايـمـي
+=> Panduan Pemesanan | Emy Astro
+@@ متطلبات حجز تحليل الخريطة ومدة التسليم وطرق الدفع والتعريف بالمحللة ايـمـي وآڤي
+=> Yang kamu perlukan untuk memesan pembacaan peta, waktu pengiriman, metode pembayaran, dan perkenalan astrolog Emy dan Avi
+@@ شنو المطلوب لحجز تحليل الخريطة؟
+=> Apa yang kuperlukan untuk memesan pembacaan peta?
+@@ اسمك
+=> Namamu
+@@ تاريخ ميلادك الكامل باليوم والشهر والسنة
+=> Tanggal lahir lengkapmu: tanggal, bulan, dan tahun
+@@ محافظة الولادة
+=> Tempat lahir (kota)
+@@ ساعة الولادة بالضبط
+=> Jam lahir yang tepat
+@@ حالتك الاجتماعية حالياً وسابقاً (العزوبية أو الخطوبة أو الزواج)
+=> Status hubunganmu sekarang dan dulu (lajang, bertunangan, atau menikah)
+@@ مدة التسليم
+=> Waktu pengiriman
+@@ استلام التحليل خلال
+=> Kamu menerima pembacaanmu dalam
+@@ 7 إلى 10 أيام
+=> 7 sampai 10 hari
+@@ طرق الدفع
+=> Metode pembayaran
+@@ الدفع متاح من جميع دول العالم
+=> Pembayaran bisa dari negara mana pun
+@@ ماستر كارد · رصيد آسيا · زين كاش · بايننس · ويسترن يونيون
+=> Mastercard · pulsa Asiacell · Zain Cash · Binance · Western Union
+@@ من نكون؟
+=> Siapa kami?
+@@ ايـمـي
+=> Emy
+@@ محللة وخبيرة فلكية من 10 سنين
+=> Astrolog dan pembaca peta selama 10 tahun
+@@ آڤي
+=> Avi
+@@ تتميز بحدس واستبصار قويين جداً
+=> Dikenal dengan intuisi dan kewaskitaan yang sangat kuat
+@@ الحجز والاستفسار
+=> Pemesanan dan pertanyaan
+@@ <div class="reading"><p>استلام التحليل خلال <strong>7 إلى 10 أيام</strong></p></div>
+=> <div class="reading"><p>Kamu menerima pembacaanmu dalam <strong>7 sampai 10 hari</strong></p><p>Pembacaan ditulis dalam bahasa Inggris atau Arab, sesuai pilihanmu.</p></div>
+
+######## app (manifest.webmanifest and home-screen title)
+@@ المحللة ايمي
+=> Emy Astro
+@@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
+=> Hitung peta kelahiranmu dan pesan pembacaanmu dengan astrolog Emy

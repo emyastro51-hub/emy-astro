@@ -1,0 +1,27 @@
+######## phone tab bar and its sheets
+@@ الأقسام
+=> Bagian
+@@ التوافق
+=> Kecocokan
+@@ التوقعات
+=> Ramalan
+@@ الخريطة
+=> Peta
+@@ الكتاب
+=> Buku
+@@ اللغة
+=> Bahasa
+@@ تحليل الأبراج
+=> Zodiak
+@@ الحساب
+=> Akun
+@@ المساعدة
+=> Bantuan
+@@ تواصل عبر تلغرام
+=> Hubungi lewat Telegram
+@@ استخراج الخريطة
+=> Peta kelahiran
+@@ البحث
+=> Cari
+@@ الدورة
+=> Kursus
