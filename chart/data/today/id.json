@@ -1,0 +1,69 @@
+{
+  "moonSign": {
+    "aries": "Bulan di Aries menyalakan semangat dan mendorong orang untuk memimpin. Hari ini untuk memulai dengan cepat dan mengambil keputusan berani; kesabaran tipis dan emosi cepat tersulut.",
+    "taurus": "Bulan di Taurus, zodiak eksaltasinya, memberi hari ini ketenangan dan kestabilan. Ini hari untuk kesenangan, istirahat, uang, dan tubuh, dan perubahan mendadak tidak disukai.",
+    "gemini": "Bulan di Gemini mengisi hari dengan gerak, obrolan, dan kabar. Pesan, telepon, dan pertemuan singkat berhasil hari ini; fokus pada satu hal itu sulit.",
+    "cancer": "Bulan di Cancer, rumahnya sendiri, memperkuat setiap perasaan. Hari ini untuk keluarga, rumah, dan kenangan, dan kata-kata yang menyakitkan meninggalkan bekas lebih dalam dari biasanya.",
+    "leo": "Bulan di Leo membuat hati murah hati dan keinginan untuk bersinar terlihat jelas. Hari ini untuk perayaan, kreativitas, dan cinta, dan gengsi sangat terasa.",
+    "virgo": "Bulan di Virgo mengarahkan energi ke keteraturan, pekerjaan, dan detail. Hari ini untuk menyelesaikan tugas yang tertunda dan menjaga kesehatan; kritik lebih mudah keluar daripada pujian.",
+    "libra": "Bulan di Libra mencari keharmonisan dan keindahan. Hari ini untuk hubungan, berdamai, dan kesepakatan; keputusan tegas tertunda karena ragu.",
+    "scorpio": "Bulan di Scorpio, zodiak kejatuhannya, memperdalam emosi dan membuka yang tersembunyi. Hari ini untuk analisis, penelitian, dan keputusan yang menentukan; cemburu dan curiga mencapai puncaknya.",
+    "sagittarius": "Bulan di Sagitarius membuka cakrawala dan menaikkan optimisme. Hari ini untuk perjalanan, belajar, dan rencana jangka panjang; janji melampaui kemampuan untuk menepatinya.",
+    "capricorn": "Bulan di Capricorn membuat hari ini serius dan teratur. Ini hari untuk kerja, tanggung jawab, dan tujuan jangka panjang, dan perasaan ditahan alih-alih diungkapkan.",
+    "aquarius": "Bulan di Aquarius memberi hari ini semangat mandiri dan tidak biasa. Ide baru, teman, dan kerja tim didahulukan, dan perasaan diurus oleh pikiran.",
+    "pisces": "Bulan di Pisces melembutkan hati dan menajamkan intuisi. Hari ini untuk spiritualitas, seni, dan welas asih; batas-batas melebur dan penampilan lebih mudah menipu."
+  },
+  "phases": [
+    {
+      "name": "Bulan Baru",
+      "text": "Siklus bulan yang baru dimulai. Ini waktunya niat, permulaan, dan menanam ide; energinya tenang dan mengarah ke dalam."
+    },
+    {
+      "name": "Bulan Sabit Awal",
+      "text": "Energi tumbuh dan ide mulai berbentuk. Ini waktunya langkah kecil yang mantap dan mengumpulkan sumber daya."
+    },
+    {
+      "name": "Kuartal Pertama",
+      "text": "Saatnya bertindak dan mengatasi rintangan. Apa yang dimulai saat Bulan Baru diuji sekarang, dan ketegasan dibutuhkan."
+    },
+    {
+      "name": "Bulan Cembung Awal",
+      "text": "Waktunya memoles dan menyesuaikan sebelum selesai. Usaha yang dilakukan sekarang menentukan hasilnya."
+    },
+    {
+      "name": "Bulan Purnama",
+      "text": "Puncak siklus bulan. Emosi paling tinggi, kebenaran terungkap, dan apa yang ditanam menunjukkan hasil panennya."
+    },
+    {
+      "name": "Bulan Cembung Akhir",
+      "text": "Waktunya berbagi, bersyukur, dan menurunkan pengalaman. Apa yang sudah dicapai dimanfaatkan dan pelajarannya dikumpulkan."
+    },
+    {
+      "name": "Kuartal Terakhir",
+      "text": "Waktunya meninjau dan melepaskan. Apa pun yang tidak lagi berguna dilepaskan sekarang, tanpa ragu."
+    },
+    {
+      "name": "Bulan Sabit Akhir",
+      "text": "Akhir siklus bulan. Waktunya istirahat, bersih-bersih, dan bersiap untuk awal yang baru; energi fisik lebih rendah."
+    }
+  ],
+  "retro": {
+    "mercury": "Merkurius retrograde mengacaukan komunikasi, janji temu, perangkat, dan perjalanan. Ini waktunya meninjau dan memikirkan ulang; kontrak baru dan pembelian besar ditunda, dan orang-orang dari masa lalu kembali.",
+    "venus": "Venus retrograde membuka kembali urusan cinta dan uang. Hubungan lama muncul lagi, nilai-nilai dalam cinta ditinjau ulang, dan perawatan kecantikan serta belanja besar untuk penampilan ditunda.",
+    "mars": "Mars retrograde memperlambat energi dan membalikkan amarah ke dalam. Proyek baru dan konfrontasi tersendat; langkah yang tepat adalah menyelesaikan yang sudah dimulai dan menuntaskan perselisihan lama.",
+    "jupiter": "Jupiter retrograde membalikkan pertumbuhan ke dalam. Peluang datang dari meninjau ulang rencana dan keyakinan, dan ekspansi keluar melambat sampai ia kembali direct.",
+    "saturn": "Saturnus retrograde membawa kembali tanggung jawab dan pelajaran yang tertunda. Komitmen ditinjau ulang dan struktur yang lemah terungkap; yang dibangun di atas dasar kuat tetap berdiri.",
+    "uranus": "Uranus retrograde membuat perubahan terjadi di dalam dulu sebelum tampak di luar. Keinginan untuk bebas matang diam-diam, dan keputusan mendadak dipertimbangkan ulang.",
+    "neptune": "Neptunus retrograde menghapus ilusi dan mengungkap kebenaran. Mimpi diuji oleh kenyataan, dan intuisi menjadi lebih jernih dan lebih benar.",
+    "pluto": "Pluto retrograde memperdalam transformasi batin. Yang terkubur muncul ke permukaan untuk disembuhkan, dan kekuasaan serta kendali dalam hubungan ditinjau ulang.",
+    "chiron": "Chiron retrograde membuka luka lama untuk menyembuhkannya. Rasa sakit yang muncul kembali membawa jalan penyembuhannya sendiri."
+  },
+  "noRetro": "Hari ini tidak ada planet yang retrograde. Energi bergerak maju dengan jelas, dan ini waktu yang tepat untuk memulai dan melangkah.",
+  "aspects": {
+    "conjunction": "Dua energi menyatu dan bekerja bersama dengan kuat.",
+    "trine": "Harmonis dan mudah; semuanya mengalir tanpa hambatan.",
+    "sextile": "Peluang terbuka yang cukup diraih dengan sedikit inisiatif.",
+    "square": "Ketegangan dan tantangan yang mendorong untuk bertindak dan berubah.",
+    "opposition": "Tarik-menarik antara dua sisi; jawabannya adalah keseimbangan."
+  }
+}

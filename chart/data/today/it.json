@@ -1,0 +1,69 @@
+{
+  "moonSign": {
+    "aries": "La Luna in Ariete accende l’entusiasmo e spinge a prendere l’iniziativa. Oggi è il giorno delle partenze rapide e delle decisioni coraggiose; la pazienza è poca e gli animi si scaldano in fretta.",
+    "taurus": "La Luna in Toro, il suo segno di esaltazione, dà alla giornata calma e stabilità. È un giorno per il piacere, il riposo, i soldi e il corpo, e i cambiamenti improvvisi non sono graditi.",
+    "gemini": "La Luna in Gemelli riempie la giornata di movimento, chiacchiere e notizie. Oggi riescono messaggi, chiamate e incontri brevi; concentrarsi su una cosa sola è difficile.",
+    "cancer": "La Luna in Cancro, il suo domicilio, amplifica ogni sentimento. Oggi è il giorno della famiglia, della casa e dei ricordi, e una parola che ferisce lascia un segno più profondo del solito.",
+    "leo": "La Luna in Leone rende i cuori generosi e il desiderio di brillare evidente. Oggi è il giorno della festa, della creatività e dell’amore, e l’orgoglio è molto presente.",
+    "virgo": "La Luna in Vergine dirige l’energia verso l’ordine, il lavoro e i dettagli. Oggi è il giorno per finire i compiti rimandati e curare la salute; la critica viene più facile della lode.",
+    "libra": "La Luna in Bilancia cerca armonia e bellezza. Oggi è il giorno delle relazioni, delle riconciliazioni e degli accordi; le decisioni ferme vengono rimandate dall’esitazione.",
+    "scorpio": "La Luna in Scorpione, il suo segno di caduta, rende più profonde le emozioni e scopre ciò che era nascosto. Oggi è il giorno dell’analisi, della ricerca e delle decisioni decisive; gelosia e sospetto toccano il massimo.",
+    "sagittarius": "La Luna in Sagittario apre l’orizzonte e alza l’ottimismo. Oggi è il giorno dei viaggi, dello studio e dei progetti a lungo termine; le promesse superano la capacità di mantenerle.",
+    "capricorn": "La Luna in Capricorno rende la giornata seria e organizzata. È un giorno per il lavoro, le responsabilità e gli obiettivi a lungo termine, e i sentimenti si trattengono invece di esprimerli.",
+    "aquarius": "La Luna in Acquario dà alla giornata uno spirito indipendente e insolito. Idee nuove, amici e lavoro di squadra vengono prima di tutto, e i sentimenti passano per la testa.",
+    "pisces": "La Luna in Pesci addolcisce i cuori e affina l’intuito. Oggi è il giorno della spiritualità, dell’arte e della compassione; i confini si sciolgono e le apparenze ingannano più facilmente."
+  },
+  "phases": [
+    {
+      "name": "Luna Nuova",
+      "text": "Comincia un nuovo ciclo lunare. È il momento delle intenzioni, degli inizi e delle idee da seminare; l’energia è quieta e rivolta all’interno."
+    },
+    {
+      "name": "Luna Crescente",
+      "text": "L’energia cresce e le idee prendono la prima forma. È il momento dei passi piccoli e costanti e di raccogliere le risorse."
+    },
+    {
+      "name": "Primo Quarto",
+      "text": "Il momento di agire e superare gli ostacoli. Ciò che è cominciato con la Luna Nuova viene messo alla prova ora, e serve decisione."
+    },
+    {
+      "name": "Gibbosa Crescente",
+      "text": "Il momento di rifinire e aggiustare prima del compimento. L’impegno messo adesso fa la differenza nel risultato."
+    },
+    {
+      "name": "Luna Piena",
+      "text": "Il culmine del ciclo lunare. Le emozioni sono al massimo, le verità vengono a galla e ciò che è stato seminato mostra il suo raccolto."
+    },
+    {
+      "name": "Gibbosa Calante",
+      "text": "Il momento della condivisione, della gratitudine e del passaggio dell’esperienza. Ciò che è stato ottenuto viene messo a frutto e si raccolgono le lezioni."
+    },
+    {
+      "name": "Ultimo Quarto",
+      "text": "Il momento di rivedere e lasciar andare. Ciò che non serve più si lascia andare ora, senza esitazione."
+    },
+    {
+      "name": "Luna Calante",
+      "text": "La fine del ciclo lunare. Il momento del riposo, del fare spazio e del prepararsi a un nuovo inizio; l’energia fisica è più bassa."
+    }
+  ],
+  "retro": {
+    "mercury": "Mercurio retrogrado disturba la comunicazione, gli appuntamenti, i dispositivi e i viaggi. È il tempo di rivedere e ripensare; nuovi contratti e grandi acquisti si rimandano, e tornano persone dal passato.",
+    "venus": "Venere retrograda riapre le questioni d’amore e di soldi. Riaffiorano vecchie relazioni, si rivedono i valori in amore, e i trattamenti estetici e le grandi spese per l’aspetto si rimandano.",
+    "mars": "Marte retrogrado rallenta l’energia e rivolge la rabbia all’interno. Nuovi progetti e scontri si bloccano; la mossa giusta è finire ciò che è cominciato e chiudere le vecchie dispute.",
+    "jupiter": "Giove retrogrado rivolge la crescita all’interno. Le opportunità arrivano dal rivedere piani e convinzioni, e l’espansione verso l’esterno rallenta finché non torna diretto.",
+    "saturn": "Saturno retrogrado riporta responsabilità e lezioni rimandate. Gli impegni si rivedono e le strutture deboli vengono allo scoperto; ciò che è stato costruito su basi solide regge.",
+    "uranus": "Urano retrogrado rende il cambiamento interiore prima che diventi esteriore. Il desiderio di libertà matura in silenzio, e le decisioni improvvise vengono riconsiderate.",
+    "neptune": "Nettuno retrogrado toglie le illusioni e rivela la verità. I sogni vengono messi alla prova dalla realtà, e l’intuito diventa più chiaro e più vero.",
+    "pluto": "Plutone retrogrado approfondisce la trasformazione interiore. Ciò che era sepolto riaffiora per guarire, e potere e controllo nelle relazioni vengono rivisti.",
+    "chiron": "Chirone retrogrado riapre vecchie ferite per guarirle. Il dolore riemerso porta con sé la sua strada di guarigione."
+  },
+  "noRetro": "Oggi nessun pianeta è retrogrado. L’energia va avanti con chiarezza, ed è il momento giusto per iniziare e avanzare.",
+  "aspects": {
+    "conjunction": "Le due energie si fondono e agiscono insieme con forza.",
+    "trine": "Armonia e facilità; le cose scorrono senza resistenze.",
+    "sextile": "Un’opportunità aperta che basta una piccola iniziativa a cogliere.",
+    "square": "Tensione e sfida che spingono all’azione e al cambiamento.",
+    "opposition": "Un tiro alla fune tra due parti; la risposta è l’equilibrio."
+  }
+}
