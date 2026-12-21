@@ -120,7 +120,7 @@ export function icon(id, color) {
 // Space between two neighbouring labels, in degrees, so that none of their three rows
 // (glyph, degrees, minutes) touch. Text is horizontal, so near the top and bottom of the
 // wheel the width of a label counts, near the sides its height does.
-const LABEL_PAD = 16;
+const LABEL_PAD = 24;
 // drawn widths of the glyphs (measured), so narrow glyphs do not take extra room
 const GLYPH_W = {
   sun: 40, moon: 30, mercury: 24, venus: 28, mars: 42, jupiter: 37, saturn: 29, uranus: 42, neptune: 41,
