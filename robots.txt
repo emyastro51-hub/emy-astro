@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# data files used by the birth chart calculator are not pages
+Disallow: /chart/data/
+
+Sitemap: https://emyastro.com/sitemap.xml

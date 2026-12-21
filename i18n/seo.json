@@ -1,0 +1,88 @@
+{
+  "site": {
+    "ar": {
+      "name": "المحللة ايمي",
+      "person": "ايمي",
+      "job": "محللة فلكية",
+      "home": "الرئيسية",
+      "locale": "ar_IQ",
+      "imageAlt": "المحللة ايمي: تحليل الخرائط الفلكية"
+    },
+    "en": {
+      "name": "Emy Astro",
+      "person": "Emy",
+      "job": "Astrologer",
+      "home": "Home",
+      "locale": "en_US",
+      "imageAlt": "Emy Astro: astrology chart readings"
+    }
+  },
+  "pages": {
+    "index.html": {
+      "ar": {
+        "title": "المحللة ايمي | تحليل الخريطة الفلكية والقراءات ودورة تعليم الفلك",
+        "description": "احجز تحليل خريطتك الفلكية مع المحللة ايمي: الخريطة الميلادية والسنوية والتوافقية والمركبة، قراءات الحدس والاستبصار، ودورة تعليم الخرائط الفلكية وكتاب تحليل المواقع الفلكية."
+      },
+      "en": {
+        "title": "Emy Astro | Astrology Chart Readings, Intuitive Readings and Astrology Course",
+        "description": "Book a personal astrology reading with astrologer Emy: birth chart, solar return, synastry and composite charts, intuitive readings, an astrology course and her chart interpretation book."
+      }
+    },
+    "chart.html": {
+      "ar": {
+        "title": "احسب خريطتك الفلكية مجاناً مع التفسير | المحللة ايمي",
+        "description": "احسب خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الطالع والكواكب والكويكبات والبيوت والاتصالات، مع تفسير مجاني لمواقعك الفلكية. لكل مدن العالم."
+      },
+      "en": {
+        "title": "Free Birth Chart Calculator with Interpretation | Emy Astro",
+        "description": "Calculate your natal chart for free with Swiss Ephemeris precision: Ascendant, planets, asteroids, houses and aspects, with a free interpretation of your placements. Every city in the world."
+      }
+    },
+    "course.html": {
+      "ar": {
+        "title": "دورة تعليم الخرائط الفلكية من الصفر | المحللة ايمي",
+        "description": "دورة تعليم تحليل الخريطة الفلكية الميلادية من الصفر بنظامي بلاسيدوس والبرج الكامل: الكواكب والبيوت والكويكبات والاتصالات ودلالات الزواج والهجرة والمال، مع اختبارات وكتاب هدية."
+      },
+      "en": {
+        "title": "Astrology Course: Learn to Read the Birth Chart | Emy Astro",
+        "description": "Learn to read the birth chart from scratch with the Placidus and Whole Sign systems: planets, houses, asteroids, aspects, and the indications of marriage, emigration and wealth. Taught in Arabic."
+      }
+    },
+    "charts.html": {
+      "ar": {
+        "title": "فوائد تحليل الخريطة الفلكية الميلادية والسنوية والتوافقية | المحللة ايمي",
+        "description": "تعرف على فوائد تحليل الخريطة الميلادية والسنوية والشهرية والجغرافية والتوافقية والمركبة وخريطة الحدث، وماذا يشمل كل تحليل مع المحللة ايمي."
+      },
+      "en": {
+        "title": "Chart Readings: Birth Chart, Solar Return, Synastry and More | Emy Astro",
+        "description": "What a birth chart, solar return, lunar return, astrocartography, synastry, composite or event chart reading can show you, and what each reading with astrologer Emy includes."
+      }
+    },
+    "booking.html": {
+      "ar": {
+        "title": "طريقة حجز تحليل الخريطة الفلكية والدفع | المحللة ايمي",
+        "description": "ما تحتاجه لحجز تحليل خريطتك الفلكية: الاسم وتاريخ ووقت ومكان الولادة. التسليم خلال 7 إلى 10 أيام، والدفع متاح من جميع دول العالم."
+      },
+      "en": {
+        "title": "How to Book an Astrology Reading | Emy Astro",
+        "description": "What you need to book a chart reading: your name and your date, time and place of birth. Delivered within 7 to 10 days; payment is available from every country."
+      }
+    }
+  },
+  "services": {
+    "ar": ["تحليل الخريطة الميلادية", "تحليل الخريطة السنوية", "تحليل الخريطة الشهرية", "الخريطة الجغرافية الفلكية", "الخريطة التوافقية", "الخريطة المركبة", "خريطة الحدث", "قراءات الحدس والاستبصار"],
+    "en": ["Birth chart reading", "Solar return reading", "Lunar return reading", "Astrocartography reading", "Synastry reading", "Composite chart reading", "Event chart reading", "Intuitive and clairvoyant readings"]
+  },
+  "course": {
+    "ar": {"name": "دورة تعليم الخرائط الفلكية", "teaches": "تحليل الخريطة الفلكية الميلادية بنظامي بلاسيدوس والبرج الكامل"},
+    "en": {"name": "Astrology Chart Course", "teaches": "Reading the birth chart with the Placidus and Whole Sign house systems"}
+  },
+  "book": {
+    "ar": {"name": "دليلك لتحليل الخرائط الفلكية", "description": "كتاب يحتوي على تحليل جميع المواقع الفلكية: الكواكب والبيوت والطوالع وحكام البيوت والكويكبات والاتصالات ودلالات الزواج والهجرة."},
+    "en": {"name": "Your Guide to Reading Astrology Charts", "description": "A book that interprets every chart placement: planets, houses, ascendants, house rulers, asteroids, aspects, and the indications of marriage and emigration."}
+  },
+  "app": {
+    "ar": {"name": "حاسبة الخريطة الفلكية المجانية"},
+    "en": {"name": "Free Birth Chart Calculator"}
+  }
+}

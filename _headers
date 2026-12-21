@@ -6,3 +6,11 @@
 # City search data: one day, so a rebuilt index reaches visitors quickly.
 /chart/data/*
   Cache-Control: public, max-age=86400
+
+# Calculator data and the interpretation texts are not pages: keep them out of search results.
+/chart/data/*
+  X-Robots-Tag: noindex
+
+# Share images
+/og/*
+  Cache-Control: public, max-age=604800

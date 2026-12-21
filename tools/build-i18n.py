@@ -246,6 +246,74 @@ def lang_menu(lang, page):
 
 LANG_BLOCK = re.compile(r'<!--lang-->.*?<!--/lang-->', re.S)
 ALT_BLOCK = re.compile(r'<!--alt-->.*?<!--/alt-->', re.S)
+SEO_BLOCK = re.compile(r'<!--seo-->.*?<!--/seo-->', re.S)
+SEO = json.load(open(os.path.join(ROOT, 'i18n', 'seo.json'), encoding='utf-8'))
+SOCIAL = ['https://www.tiktok.com/@7.7ue', 'https://t.me/iplan4']
+
+
+def page_url(lang, page):
+    name = '' if page == 'index.html' else page[:-5]
+    return SITE + ('' if lang == 'ar' else lang + '/') + name
+
+
+def esc(t):
+    return t.replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;')
+
+
+def seo_block(lang, page):
+    """Title, description, social cards and structured data (schema.org) for one page."""
+    meta, site = SEO['pages'][page][lang], SEO['site'][lang]
+    url, image = page_url(lang, page), SITE + f'og/{lang}.jpg'
+    tags = [f'<title>{esc(meta["title"])}</title>',
+            f'<meta name="description" content="{esc(meta["description"])}">',
+            '<meta name="robots" content="index,follow,max-image-preview:large">',
+            '<meta property="og:type" content="website">',
+            f'<meta property="og:site_name" content="{esc(site["name"])}">',
+            f'<meta property="og:locale" content="{site["locale"]}">']
+    tags += [f'<meta property="og:locale:alternate" content="{SEO["site"][c]["locale"]}">' for c in LANGS if c != lang]
+    tags += [f'<meta property="og:url" content="{url}">',
+             f'<meta property="og:title" content="{esc(meta["title"])}">',
+             f'<meta property="og:description" content="{esc(meta["description"])}">',
+             f'<meta property="og:image" content="{image}">',
+             '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
+             f'<meta property="og:image:alt" content="{esc(site["imageAlt"])}">',
+             '<meta name="twitter:card" content="summary_large_image">',
+             f'<meta name="twitter:title" content="{esc(meta["title"])}">',
+             f'<meta name="twitter:description" content="{esc(meta["description"])}">',
+             f'<meta name="twitter:image" content="{image}">']
+    person = {'@type': 'Person', '@id': SITE + '#emy', 'name': site['person'], 'alternateName': [SEO['site'][c]['name'] for c in LANGS],
+              'jobTitle': site['job'], 'url': page_url(lang, 'index.html'), 'image': SITE + 'emy.jpeg', 'sameAs': SOCIAL}
+    graph = [{'@type': 'WebSite', '@id': SITE + '#website', 'url': SITE, 'name': SEO['site']['ar']['name'],
+              'alternateName': SEO['site']['en']['name'], 'inLanguage': list(LANGS), 'publisher': {'@id': SITE + '#emy'}},
+             person,
+             {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': meta['title'], 'description': meta['description'],
+              'inLanguage': lang, 'isPartOf': {'@id': SITE + '#website'}, 'about': {'@id': SITE + '#emy'},
+              'primaryImageOfPage': image}]
+    if page in ('index.html', 'charts.html'):
+        person['hasOfferCatalog'] = {'@type': 'OfferCatalog', 'name': SEO['pages']['charts.html'][lang]['title'].split(' | ')[0],
+                                     'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': n,
+                                                          'provider': {'@id': SITE + '#emy'}}} for n in SEO['services'][lang]]}
+    if page == 'index.html':
+        b = SEO['book'][lang]
+        graph.append({'@type': 'Book', 'name': b['name'], 'description': b['description'], 'author': {'@id': SITE + '#emy'},
+                      'numberOfPages': 145, 'bookFormat': 'https://schema.org/EBook', 'inLanguage': ['ar', 'en'], 'url': url})
+    if page == 'course.html':
+        c = SEO['course'][lang]
+        graph.append({'@type': 'Course', 'name': c['name'], 'description': meta['description'], 'teaches': c['teaches'],
+                      'inLanguage': 'ar', 'educationalLevel': 'Beginner', 'url': url,
+                      'provider': {'@type': 'Person', 'name': site['person'], 'url': page_url(lang, 'index.html')}})
+    if page == 'chart.html':
+        graph.append({'@type': 'WebApplication', 'name': SEO['app'][lang]['name'], 'url': url, 'description': meta['description'],
+                      'applicationCategory': 'LifestyleApplication', 'operatingSystem': 'Any', 'inLanguage': lang,
+                      'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'},
+                      'author': {'@id': SITE + '#emy'}})
+    if page != 'index.html':
+        graph.append({'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': site['home'], 'item': page_url(lang, 'index.html')},
+            {'@type': 'ListItem', 'position': 2, 'name': meta['title'].split(' | ')[0], 'item': url}]})
+    ld = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, separators=(',', ':'))
+    tags.append('<script type="application/ld+json">' + ld.replace('</', '<\\/') + '</script>')
+    return '<!--seo-->' + '\n'.join(tags) + '<!--/seo-->'
 
 
 def alt_links(lang, page):
@@ -273,12 +341,13 @@ def build_page(page, lang, d):
     src = open(os.path.join(ROOT, page), encoding='utf-8').read()
     src = LANG_BLOCK.sub(lambda m: lang_menu(lang, page), src)
     src = ALT_BLOCK.sub(lambda m: alt_links(lang, page), src)
+    src = SEO_BLOCK.sub(lambda m: seo_block(lang, page), src)
     for k, v in d.fragments:
         src = src.replace(k, v)
     src = re.sub(r'<html lang="ar" dir="rtl">', f'<html lang="{lang}" dir="{LANGS[lang]["dir"]}">', src)
     fix = page_fix_path(set(SCRIPTS) | {'manifest.webmanifest'})
     out, pos = [], 0
-    for m in re.finditer(r'(<script\b[^>]*>)(.*?)(</script>)|(<style\b[^>]*>.*?</style>)|<!--lang-->.*?<!--/lang-->|<!--alt-->.*?<!--/alt-->', src, re.S):
+    for m in re.finditer(r'(<script\b[^>]*>)(.*?)(</script>)|(<style\b[^>]*>.*?</style>)|<!--lang-->.*?<!--/lang-->|<!--alt-->.*?<!--/alt-->|<!--seo-->.*?<!--/seo-->', src, re.S):
         out.append(translate_markup(src[pos:m.start()], d, page, fix))
         if m.group(1):
             out.append(translate_tag(m.group(1), d, page, fix))
@@ -298,6 +367,7 @@ def main():
         src = open(path, encoding='utf-8').read()
         new = LANG_BLOCK.sub(lambda m: lang_menu('ar', page), src)
         new = ALT_BLOCK.sub(lambda m: alt_links('ar', page), new)
+        new = SEO_BLOCK.sub(lambda m: seo_block('ar', page), new)
         if new != src:
             open(path, 'w', encoding='utf-8').write(new)
     missing = 0
@@ -327,7 +397,7 @@ def main():
             open(os.path.join(ROOT, lang, script), 'w', encoding='utf-8').write(js)
         # anything Arabic left outside the language menu is a missing translation
         for f in PAGES + SCRIPTS:
-            text = LANG_BLOCK.sub('', open(os.path.join(ROOT, lang, f), encoding='utf-8').read())
+            text = SEO_BLOCK.sub('', LANG_BLOCK.sub('', open(os.path.join(ROOT, lang, f), encoding='utf-8').read()))
             for line in text.split('\n'):
                 if AR.search(line):
                     d.need(re.sub(r'\s+', ' ', line.strip())[:140], f + ' (left in output)')
@@ -335,7 +405,25 @@ def main():
             print(f'[{lang}] {where}: {text}')
         missing += len(d.missing)
         print(f'{lang}: {len(PAGES)} pages, {len(SCRIPTS)} scripts, {len(d.missing)} missing')
+    write_sitemap()
     sys.exit(1 if missing else 0)
+
+
+def write_sitemap():
+    """sitemap.xml: every page in every language, each with its language alternates."""
+    import datetime
+    today = datetime.date.today().isoformat()
+    rows = ['<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for page in PAGES:
+        for lang in LANGS:
+            rows.append(f'  <url><loc>{page_url(lang, page)}</loc><lastmod>{today}</lastmod>')
+            for code in LANGS:
+                rows.append(f'    <xhtml:link rel="alternate" hreflang="{code}" href="{page_url(code, page)}"/>')
+            rows.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{page_url(DEFAULT_LANG, page)}"/>')
+            rows.append('  </url>')
+    rows.append('</urlset>')
+    open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(rows) + '\n')
 
 
 main()

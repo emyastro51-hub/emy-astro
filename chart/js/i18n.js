@@ -11,7 +11,7 @@ const AR_ORDINAL = ['', 'الأول', 'الثاني', 'الثالث', 'الرا�
 const T = {
   ar: {
     dir: 'rtl', locale: 'ar-IQ-u-nu-latn',
-    title: 'خريطتك الفلكية', titleTag: 'احسب خريطتك الفلكية مجاناً | المحللة ايـمـي',
+    title: 'خريطتك الفلكية', titleTag: 'احسب خريطتك الفلكية مجاناً مع التفسير | المحللة ايمي',
     intro: 'احسب خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.',
     name: 'الاسم', namePh: 'اختياري',
     date: 'تاريخ الميلاد', day: 'اليوم', month: 'الشهر', year: 'السنة',
@@ -54,7 +54,7 @@ const T = {
   },
   en: {
     dir: 'ltr', locale: 'en-US',
-    title: 'Your Birth Chart', titleTag: 'Free Birth Chart Calculator | Emy Astro',
+    title: 'Your Birth Chart', titleTag: 'Free Birth Chart Calculator with Interpretation | Emy Astro',
     intro: 'Calculate your natal chart with high precision and read the interpretation of your placements.',
     name: 'Name', namePh: 'Optional',
     date: 'Date of birth', day: 'Day', month: 'Month', year: 'Year',

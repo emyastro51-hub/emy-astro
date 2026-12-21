@@ -565,3 +565,27 @@
 => Booking username @iplan4 copied
 @@ حدد النص وانسخه يدوياً
 => Select the text and copy it manually
+
+######## chart.html: about the calculator
+@@ عن حاسبة الخريطة الفلكية
+=> About the birth chart calculator
+@@ ما هي الخريطة الفلكية الميلادية؟
+=> What is a birth chart?
+@@ الخريطة الفلكية الميلادية صورة للسماء لحظة ولادتك كما تُرى من مكان الولادة: مواقع الشمس والقمر والكواكب والكويكبات في الأبراج الاثني عشر، والطالع ووسط السماء، وتوزيع البيوت الفلكية، والاتصالات بين الكواكب.
+=> A birth chart is a picture of the sky at the moment of your birth, as seen from your place of birth: the positions of the Sun, Moon, planets and asteroids in the twelve signs, the Ascendant and Midheaven, the houses, and the aspects between the planets.
+@@ لماذا أحتاج إلى وقت الولادة الدقيق؟
+=> Why do I need my exact birth time?
+@@ يتغير الطالع درجةً واحدة كل أربع دقائق تقريباً، ومعه تتغير البيوت الفلكية. لذلك يعطي الوقت الدقيق نتيجة أصح. وإذا لم تعرف وقت الولادة فاختر «لا أعرف وقت الميلاد»، وستُحسب مواقع الكواكب في الأبراج من دون الطالع والبيوت.
+=> The Ascendant moves about one degree every four minutes, and the houses move with it, so an exact time gives a more accurate result. If you do not know your birth time, choose “I don't know my birth time” and the planets will be calculated in their signs without the Ascendant and houses.
+@@ ما مدى دقة الحسابات؟
+=> How accurate are the calculations?
+@@ تعتمد الحاسبة على Swiss Ephemeris، وهي من أدق مكتبات الحساب الفلكي، وتعمل داخل متصفحك مباشرة. ويُحسب فرق التوقيت والتوقيت الصيفي تلقائياً حسب تاريخ الولادة ومدينتها، مع إمكانية إدخال الإحداثيات وفرق التوقيت يدوياً.
+=> The calculator uses the Swiss Ephemeris, one of the most precise astronomical libraries, running directly in your browser. Time zones and daylight saving time are worked out automatically from your birth date and city, and you can also enter the coordinates and time offset by hand.
+@@ ما نظام البيوت المستخدم؟
+=> Which house system is used?
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
+=> Placidus is the default. You can switch to Whole Sign, Equal, Koch, Porphyry, Regiomontanus or Campanus from the “House system” menu under the chart.
+@@ هل الحاسبة مجانية؟
+=> Is the calculator free?
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
+=> Yes. The calculator and the short interpretation of your placements are completely free. You can save your charts in your browser, share them with a link and download them as an image.
