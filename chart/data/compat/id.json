@@ -1,0 +1,227 @@
+{
+  "cats": {
+    "emotion": {
+      "title": "Ikatan emosional",
+      "high": "Perasaan kalian mudah saling memahami, dan masing-masing merasa aman dan nyaman bersama yang lain. Keharmonisan emosional ini adalah fondasi yang kuat untuk hubungan kalian.",
+      "mid": "Ada keharmonisan emosional yang cukup di antara kalian, dengan perbedaan dalam cara mengungkapkan perasaan dan dalam apa yang dibutuhkan masing-masing. Mendengarkan dan bersabar membuat kalian lebih dekat.",
+      "low": "Kalian merasakan dan mengungkapkan sesuatu dengan cara yang berbeda, dan salah satu dari kalian merasa tidak dimengerti. Sisi hubungan ini butuh obrolan terbuka dan saling peduli."
+    },
+    "love": {
+      "title": "Cinta dan ketertarikan",
+      "high": "Ketertarikan di antara kalian jelas dan kuat, dengan perasaan hangat dan keinginan tulus untuk dekat. Cinta tumbuh dengan mudah di sini kalau dirawat.",
+      "mid": "Ada ketertarikan yang nyata di antara kalian, tetapi masing-masing mencintai dan menunjukkan cinta dengan cara berbeda. Makin kalian mempelajari bahasa cinta satu sama lain, makin hangat hubungannya.",
+      "low": "Ketertarikan di antara kalian lebih tenang atau lebih berubah-ubah, dan kalian menginginkan hal yang berbeda dari hubungan ini. Perhatian kecil dan perasaan yang diungkapkan dengan jelas membuat perbedaan besar."
+    },
+    "mind": {
+      "title": "Pengertian dan komunikasi",
+      "high": "Kalian cepat saling memahami, dan mengobrol bersama terasa mudah dan menyenangkan. Ini membantu kalian menyelesaikan perselisihan lewat obrolan dan merencanakan bersama.",
+      "mid": "Komunikasi di antara kalian sebagian besar berjalan baik, dengan perbedaan dalam cara berpikir atau kecepatan mengambil keputusan. Saling menjelaskan dan tidak menebak-nebak niat mencegah salah paham.",
+      "low": "Cara berpikir dan berbicara kalian berbeda, jadi salah paham terus berulang. Memilih waktu yang tepat untuk bicara dan tetap tenang saat berdiskusi sangat memperbaiki komunikasi."
+    },
+    "future": {
+      "title": "Kestabilan dan masa depan",
+      "high": "Kalian punya tujuan yang mirip dan keinginan untuk membangun sesuatu yang langgeng. Hubungan ini bertahan dan melewati kesulitan kalau kalian berdua berkomitmen.",
+      "mid": "Kalian punya dasar yang cukup untuk stabil, dengan perbedaan prioritas atau cara memandang masa depan. Sepakat tentang tujuan bersama memperkuat hubungan.",
+      "low": "Kalian memandang komitmen dan masa depan secara berbeda, dan salah satu dari kalian merasa lebih terkekang daripada yang lain. Hubungan ini butuh kejelasan, kesabaran, dan kesepakatan tentang apa yang diinginkan masing-masing."
+    }
+  },
+  "overall": [
+    "Sifat kalian berbeda dalam hal-hal penting, jadi hubungan ini butuh lebih banyak kesabaran dan pengertian dibanding kebanyakan hubungan. Berbeda bukan berarti gagal, tetapi butuh kesadaran dan kesepakatan yang jelas di antara kalian.",
+    "Kecocokan kalian sedang: beberapa hal mengikat kalian dengan kuat, sementara yang lain butuh usaha sadar. Keberhasilan di sini sangat bergantung pada keinginan kalian untuk saling memahami.",
+    "Kecocokan kalian baik: ada keharmonisan nyata dalam hubungan kalian di samping beberapa perbedaan alami. Obrolan dan pengertian mengubah perbedaan itu menjadi sumber keseimbangan.",
+    "Kecocokan kalian kuat, dengan lebih banyak titik harmonis daripada perbedaan. Dengan sedikit perhatian pada bagian yang lebih lemah, hubungan ini nyaman dan memuaskan bagi kalian berdua.",
+    "Energi yang luar biasa harmonis menyatukan kalian, dan kecocokan kalian tampak di hampir semua bidang hubungan. Ada keharmonisan alami di sini yang membuat cinta dan pengertian terasa mudah."
+  ],
+  "verdicts": [
+    "Kecocokan yang butuh usaha",
+    "Kecocokan sedang",
+    "Kecocokan baik",
+    "Kecocokan kuat",
+    "Kecocokan luar biasa"
+  ],
+  "signs": {
+    "moon": [
+      "Kebutuhan emosional kalian sangat mirip, jadi masing-masing paham apa yang menenangkan yang lain tanpa perlu penjelasan panjang.",
+      "Zodiaknya bersebelahan, jadi kebutuhan emosional kalian berbeda, tetapi seiring waktu kalian memahami dan menyesuaikan diri.",
+      "Zodiaknya harmonis, jadi mudah bagi kalian untuk saling mendukung secara emosional dan memberi kenyamanan.",
+      "Zodiaknya berbenturan dalam watak, jadi salah satu dari kalian membutuhkan hal yang tidak diduga yang lain, dan ini butuh kesabaran dan pengertian.",
+      "Zodiaknya berelemen sama, salah satu tanda keharmonisan emosional yang paling indah: kalian merasakan dan mengungkapkan sesuatu dengan cara yang mirip.",
+      "Zodiaknya hanya punya sedikit kesamaan, jadi kalian menemukan rasa aman dengan cara berbeda, dan ini butuh pengertian yang terus-menerus.",
+      "Zodiaknya berlawanan, jadi kalian saling melengkapi secara emosional: yang kurang pada satu orang ada pada yang lain, dengan sedikit tarik-ulur."
+    ],
+    "sun": [
+      "Sifat dan tujuan hidup kalian mirip, jadi kalian bergerak ke arah yang sama; beri saja ruang bagi masing-masing untuk bersinar.",
+      "Zodiaknya bersebelahan, jadi sifat kalian berbeda, tetapi masing-masing belajar dari yang lain apa yang kurang pada dirinya.",
+      "Zodiaknya harmonis, jadi masing-masing mendukung tujuan yang lain, dan bekerja sama terasa mudah.",
+      "Zodiaknya berbenturan dalam watak, jadi kalian mengejar tujuan dengan cara berbeda, dan ini butuh kelenturan dari kedua pihak.",
+      "Zodiaknya berelemen sama, jadi kalian memandang hidup dengan cara yang mirip dan membangun masa depan bersama terasa mudah.",
+      "Zodiaknya berbeda watak dan tempo, jadi masing-masing perlu memahami prioritas yang lain agar bisa maju bersama.",
+      "Zodiaknya berlawanan, jadi masing-masing tertarik pada apa yang berbeda dari yang lain, dan kalian mencapai keseimbangan indah begitu menerima perbedaan itu."
+    ],
+    "mercury": [
+      "Cara berpikir kalian mirip, jadi kalian berbicara dengan bahasa yang sama dan paham ide satu sama lain bahkan sebelum selesai diucapkan.",
+      "Zodiaknya bersebelahan, jadi cara berpikir kalian berbeda, tetapi obrolan kalian membuka sudut pandang baru bagi masing-masing.",
+      "Zodiaknya harmonis, jadi obrolan mengalir dan bermanfaat, dan kalian bertukar ide dengan mudah.",
+      "Cara berpikir kalian berbenturan, jadi kalian melihat sesuatu dari sudut yang sama sekali berbeda; diskusi yang tenang sangat penting di sini.",
+      "Zodiaknya berelemen sama, jadi kalian sering sependapat dan mirip dalam menghadapi sesuatu.",
+      "Gaya berpikir kalian berbeda, jadi kata-kata sering disalahpahami; saling menjelaskan melindungi hubungan dari pertengkaran kecil.",
+      "Zodiaknya berlawanan, jadi pendapat kalian sering berbeda, dan perbedaan itu membuat obrolan kalian kaya dan menyenangkan."
+    ],
+    "venusmars": [
+      "Salah satu dari kalian mencintai dengan cara yang cocok dengan cara yang lain mengungkapkan hasrat: ketertarikan yang kuat dan langsung.",
+      "Zodiaknya bersebelahan, jadi ketertarikannya ada tetapi butuh waktu untuk terlihat.",
+      "Zodiaknya harmonis, jadi ketertarikan di antara kalian lembut dan mudah, dan masing-masing merasa dihargai.",
+      "Zodiaknya berbenturan dalam watak, jadi ketertarikannya kuat tetapi disertai ketegangan dan sesekali pertengkaran.",
+      "Zodiaknya berelemen sama, jadi ketertarikannya terasa alami dan harmonis, dan keinginan kalian mudah sejalan.",
+      "Zodiaknya berbeda, jadi salah satu dari kalian tidak paham apa yang menarik bagi yang lain, dan kalian perlu saling mengenal lebih dalam.",
+      "Zodiaknya berlawanan, salah satu jenis ketertarikan paling kuat: masing-masing melengkapi yang lain dan menariknya mendekat."
+    ]
+  },
+  "pairs": {
+    "sun-sun": {
+      "c": "Kepribadian dan tujuan kalian sangat mirip, jadi kalian mudah memahami motif satu sama lain. Hati-hati saja dengan persaingan, dan beri ruang satu sama lain.",
+      "h": "Kalian menghargai kepribadian satu sama lain, dan masing-masing mendorong yang lain untuk menjadi dirinya sendiri. Keharmonisan ini memberi hubungan rasa percaya dan ketenangan.",
+      "t": "Masing-masing punya kemauan yang kuat dan cara hidup yang berbeda, jadi kalian berbenturan soal keputusan dan soal siapa yang memimpin. Saling memberi dan menerima mengubah ketegangan ini menjadi kekuatan."
+    },
+    "sun-moon": {
+      "c": "Salah satu tanda kecocokan paling kuat: kepribadian {p1} selaras dengan perasaan {p2}, dan masing-masing memberi yang lain kehangatan dan rasa percaya diri yang dibutuhkan.",
+      "h": "Kepribadian {p1} dan perasaan {p2} mudah menyatu, jadi kehidupan sehari-hari kalian tenang, dan masing-masing merasa dimengerti.",
+      "t": "Kepribadian {p1} tidak memenuhi kebutuhan emosional {p2} sebagaimana mestinya, jadi salah satu dari kalian merasa kurang dihargai. Mengatakan terus terang apa yang kalian butuhkan meredakan ketegangan ini."
+    },
+    "sun-mercury": {
+      "c": "Pikiran {p2} memahami tujuan {p1} dengan baik, jadi obrolan kalian menyemangati, dan salah satu dari kalian punya ide yang mendukung rencana yang lain.",
+      "h": "Mengobrol bersama terasa mudah dan bermanfaat: ide-ide {p2} mendukung ambisi {p1}, dan kalian pandai merencanakan dan memutuskan bersama.",
+      "t": "Ide-ide {p2} mengkritik cara hidup {p1}, dan salah satu dari kalian merasa tidak didengar. Tetap tenang saat berdiskusi mencegah pertengkaran yang tidak perlu."
+    },
+    "sun-venus": {
+      "c": "Ketertarikan hangat dan kasih sayang yang jelas: Venus {p2} mengagumi kepribadian {p1}, jadi kalian berdua merasa dihargai dan dicintai, salah satu tanda cinta yang paling indah.",
+      "h": "Ada kasih sayang dan saling kagum di antara kalian: {p2} membawa kelembutan dan keindahan ke dalam hidup {p1}, dan pujian serta kata-kata sayang mudah terucap.",
+      "t": "Kekagumannya ada, tetapi selera dan cara kalian menunjukkan cinta berbeda, jadi salah satu dari kalian merasa kurang dihargai dari yang diharapkan. Perhatian pada hal-hal kecil memperbaikinya."
+    },
+    "sun-mars": {
+      "c": "Mars {p2} mengisi {p1} dengan semangat dan dorongan, jadi ada ketertarikan dan energi di antara kalian, dengan ketajaman yang membuat pertengkaran cepat terjadi.",
+      "h": "Kalian bekerja sama dengan semangat: energi {p2} mendukung tujuan {p1}, dan kalian berhasil bersama dalam kegiatan dan proyek bersama, dengan ketertarikan yang sehat.",
+      "t": "Semangat kalian berubah menjadi keras kepala dan adu kemauan, saat sifat impulsif {p2} bertemu gengsi {p1}. Hindari saling menantang dan pilih kerja sama alih-alih bersaing."
+    },
+    "sun-jupiter": {
+      "c": "Jupiter {p2} memberi {p1} dukungan dan optimisme, jadi kalian merasa hubungan ini membuka pintu untuk bertumbuh dan meraih peluang, dengan kemurahan hati dan niat baik di antara kalian.",
+      "h": "Kalian saling mendukung dengan murah hati: {p2} memperluas wawasan {p1} dan memperkuat rasa percaya dirinya, dan hubungan ini membawa optimisme dan peluang.",
+      "t": "Ada optimisme dan kasih sayang di antara kalian, tetapi salah satu dari kalian terlalu banyak berjanji atau berharap, dan nilai-nilai kalian berbeda dalam beberapa hal. Rencana yang realistis melindungi sisi indah ini."
+    },
+    "sun-saturn": {
+      "c": "Hubungan yang serius, dengan komitmen dan tanggung jawab: Saturnus {p2} memberinya kestabilan, tetapi membuat {p1} merasa terkekang atau dikritik. Dukungan alih-alih celaan menjaga keseimbangan.",
+      "h": "Saturnus {p2} memberi hubungan kestabilan dan kesabaran dan membantu {p1} meraih tujuan jangka panjang. Ini tanda hubungan yang langgeng.",
+      "t": "Rasa terkekang dan kritik yang berlebihan membebani hubungan, karena keseriusan {p2} terasa berat bagi spontanitas {p1}. Saling menghargai dan lentur meringankan bebannya."
+    },
+    "moon-moon": {
+      "c": "Perasaan kalian sangat dekat, jadi kalian merasakan hal yang sama pada saat yang sama dan menemukan rumah dan rasa aman dalam hubungan ini. Hati-hati saja dengan betapa cepatnya suasana hati buruk menular di antara kalian.",
+      "h": "Keharmonisan emosional yang indah: kalian mudah memahami kebutuhan satu sama lain, dan kehidupan sehari-hari kalian tenang dan nyaman.",
+      "t": "Kebutuhan emosional dan cara kalian mengelola perasaan berbeda, jadi salah paham muncul di saat-saat sulit. Menghargai suasana hati satu sama lain membuat kalian lebih dekat."
+    },
+    "moon-mercury": {
+      "c": "Pikiran {p2} memahami perasaan {p1} dengan baik, jadi kalian mudah membicarakan emosi terdalam, dan masing-masing merasa didengarkan.",
+      "h": "Obrolan kalian menenangkan hati: kata-kata {p2} menenteramkan {p1}, dan kalian pandai mengungkapkan perasaan dengan kata-kata.",
+      "t": "Kata-kata {p2} terasa kering atau terlalu logis bagi perasaan {p1}, sehingga menyakiti tanpa disengaja. Memilih kata dengan lembut membuat perbedaan."
+    },
+    "moon-venus": {
+      "c": "Kelembutan dan kasih sayang yang tulus: Venus {p2} memberi perasaan {p1} kehangatan dan kelembutan, salah satu tanda cinta dan kenyamanan paling indah dalam hubungan.",
+      "h": "Ada kebaikan dan kelembutan di antara kalian, jadi kalian merasa nyaman bersama, dan hubungan ini penuh kasih sayang dan perhatian.",
+      "t": "Kasih sayangnya ada, tetapi apa yang menenangkan salah satu dari kalian secara emosional tidak cocok dengan selera dan cara mencintai yang lain. Menyampaikan kebutuhan dengan jelas menghapus perbedaan ini."
+    },
+    "moon-mars": {
+      "c": "Ketertarikan kuat dan perasaan yang intens: Mars {p2} menggugah perasaan {p1} dengan kuat, jadi hubungan ini hidup dan hangat, dan emosi yang cepat tersulut menyakitkan.",
+      "h": "Mars {p2} melindungi perasaan {p1} dan memberinya keberanian, jadi ada kehangatan dan semangat yang seimbang di antara kalian, dan kalian melangkah bersama dengan yakin.",
+      "t": "Sifat impulsif {p2} melukai kepekaan {p1}, jadi pertengkaran emosional terus berulang. Berhenti sejenak sebelum menjawab dan menghindari kata-kata kasar melindungi hubungan."
+    },
+    "moon-jupiter": {
+      "c": "Jupiter {p2} memberi perasaan {p1} rasa aman dan optimisme, jadi kalian merasa bahagia dan murah hati bersama, dan hubungan ini sumber dukungan yang tak pernah habis.",
+      "h": "Hubungan yang nyaman dan optimis: hati {p1} menemukan dukungan dan ketenangan pada {p2}, dan kemurahan hati serta toleransi mewarnai hubungan kalian.",
+      "t": "Ada kebaikan dan kemurahan hati di antara kalian, tetapi harapan kalian berbeda dan salah satu dari kalian memberi atau meminta terlalu banyak. Menyeimbangkan memberi dan menerima menjaga keharmonisan."
+    },
+    "moon-saturn": {
+      "c": "Ikatan yang serius dan jangka panjang: Saturnus {p2} memberi perasaan {p1} kestabilan, tetapi terkesan dingin atau tertutup. Kehangatan dalam cara kalian mengungkapkan diri menyeimbangkan keseriusan ini.",
+      "h": "Saturnus {p2} memberi hubungan kestabilan dan kesetiaan, dan hati {p1} tahu hubungan ini layak dipercaya. Ini tanda komitmen yang panjang.",
+      "t": "Keseriusan {p2} terasa keras atau dingin bagi perasaan {p1}, jadi salah satu dari kalian merasa kesepian dalam hubungan. Kelembutan dan penghargaan sehari-hari meringankan perasaan ini."
+    },
+    "mercury-mercury": {
+      "c": "Cara berpikir kalian sangat dekat, jadi kalian bisa melanjutkan kalimat satu sama lain, paham ide sebelum selesai diucapkan, dan tidak pernah kehabisan bahan obrolan.",
+      "h": "Komunikasi di antara kalian lancar dan menyenangkan: kalian bertukar ide dengan mudah dan menemukan solusi bersama untuk masalah.",
+      "t": "Cara berpikir dan berbicara kalian berbeda, jadi diskusi berubah menjadi pertengkaran. Mendengarkan sampai selesai sebelum menjawab sangat memperbaiki komunikasi."
+    },
+    "mercury-venus": {
+      "c": "Kata-kata manis dan pengertian yang lembut: pikiran {p1} menemukan selera dan keindahan pada Venus {p2}, jadi kalian senang mengobrol bersama, dan pujian mudah terucap.",
+      "h": "Kalian berbicara dengan lembut dan mudah saling memahami, dan selera kalian yang sama membuat obrolan terasa sangat menyenangkan.",
+      "t": "Apa yang dikatakan salah satu dari kalian berbeda dengan apa yang ingin didengar yang lain, jadi kata-kata terasa kering atau kurang menghargai. Satu kata manis membuat perbedaan besar di antara kalian."
+    },
+    "mercury-mars": {
+      "c": "Diskusi yang hidup dan ide yang menjadi tindakan: Mars {p2} mendorong ide-ide {p1} ke praktik, dan obrolan cepat memanas.",
+      "h": "Kalian bekerja sama dengan aktif: ide-ide {p1} menemukan pada {p2} semangat untuk mewujudkannya, dan kalian berhasil bersama di pekerjaan dan proyek.",
+      "t": "Obrolan kalian berubah menjadi debat tajam, karena jawaban {p2} terasa agresif bagi {p1}. Menunda diskusi saat marah menyelamatkan kalian dari kata-kata yang akan disesali."
+    },
+    "mercury-jupiter": {
+      "c": "Obrolan yang berwawasan luas: Jupiter {p2} memperluas ide-ide {p1}, jadi kalian saling belajar dan senang membicarakan rencana dan mimpi.",
+      "h": "Kalian berbagi pengetahuan dan ide dengan optimis, dan masing-masing menemukan pada yang lain dorongan dan cara pandang yang lebih luas.",
+      "t": "Pendapat kalian berbeda soal prinsip, dan detail-detail {p1} terlihat kecil di samping pandangan luas {p2}. Menghargai sudut pandang yang lain membuat obrolan bermanfaat."
+    },
+    "mercury-saturn": {
+      "c": "Obrolan yang serius dan bertanggung jawab: Saturnus {p2} memberi ide-ide {p1} kedalaman dan keteraturan, dan terkesan suka mengkritik.",
+      "h": "Kalian saling memahami dalam urusan serius dan perencanaan, dan Saturnus {p2} membantu ide-ide {p1} menjadi realistis dan kokoh.",
+      "t": "Komentar {p2} terasa seperti kritik atau penolakan terhadap ide-ide {p1}, jadi kalian makin jarang bicara. Dukungan sebelum komentar membuka pintu obrolan."
+    },
+    "venus-venus": {
+      "c": "Selera kalian dalam cinta dan keindahan sangat mirip, jadi kalian menyukai hal yang sama dan tahu cara membahagiakan satu sama lain.",
+      "h": "Kalian sejalan dalam selera dan cara mengungkapkan cinta, jadi hubungan ini penuh momen indah bersama.",
+      "t": "Selera dan cara mencintai kalian berbeda, jadi salah satu dari kalian menunjukkan cinta dengan cara yang tidak disadari yang lain. Mempelajari bahasa cinta satu sama lain menutup jarak itu."
+    },
+    "venus-mars": {
+      "c": "Ketertarikan yang kuat dan jelas: kelembutan Venus {p1} bertemu gairah Mars {p2}, salah satu tanda ketertarikan dan cinta paling kuat antara dua orang.",
+      "h": "Ketertarikan yang harmonis dan hangat: gairah {p2} melengkapi kelembutan {p1}, jadi ada keinginan untuk dekat dan keseimbangan indah antara kelembutan dan gairah.",
+      "t": "Ketertarikan di antara kalian kuat tetapi disertai ketegangan dan tarik-ulur, jadi hubungan ini naik turun antara gairah dan pertengkaran. Kesabaran mengubah percikan ini menjadi cinta yang langgeng."
+    },
+    "venus-jupiter": {
+      "c": "Hubungan yang murah hati dan penuh kasih: Jupiter {p2} melipatgandakan cinta dan kegembiraan {p1}, jadi kalian merasa bahagia dan bersyukur bersama.",
+      "h": "Kasih sayang, kemurahan hati, dan optimisme menyatukan kalian, jadi kalian menikmati hidup bersama, dan hubungan ini sumber kebahagiaan bagi kalian berdua.",
+      "t": "Ada cinta dan kemurahan hati di antara kalian, tetapi salah satu dari kalian berharap terlalu banyak atau berlebihan dalam belanja dan bersenang-senang. Sikap sedang menjaga sisi indah hubungan ini."
+    },
+    "venus-saturn": {
+      "c": "Cinta yang serius dan setia: Saturnus {p2} memberi perasaan {p1} keteguhan dan komitmen, tetapi tertutup dalam mengungkapkan cinta.",
+      "h": "Tanda cinta yang langgeng: Saturnus {p2} melindungi hubungan dan memberinya kesetiaan dan kestabilan, dan perasaan kalian makin matang seiring waktu.",
+      "t": "Hubungan terasa dingin atau terkekang, karena cara {p2} menunjukkan cinta berbeda dengan yang ditunggu Venus {p1}. Kehangatan dan pujian memecah kebekuan ini."
+    },
+    "mars-mars": {
+      "c": "Energi dan dorongan kalian mirip, jadi kalian bergegas bersama menuju tujuan, dan sifat keras kepala kalian berbenturan saat kalian berdua ingin memimpin.",
+      "h": "Kalian bergerak dengan tempo yang sama, jadi kalian bekerja sama dengan aktif, menikmati kegiatan bersama, dan berbagi ketertarikan yang sehat.",
+      "t": "Energi kalian mudah berbenturan, jadi pertengkaran cepat meledak dan sulit untuk mengalah. Menyalurkan energi ini ke pekerjaan atau olahraga bersama meredakan ketegangan."
+    },
+    "mars-jupiter": {
+      "c": "Ambisi bersama dan semangat besar: Jupiter {p2} memperbesar dorongan {p1}, jadi kalian berhasil bersama dalam petualangan dan proyek.",
+      "h": "Kalian saling mendukung ambisi dengan optimis dan yakin, dan menemukan keberhasilan dan kesenangan dalam bekerja sama.",
+      "t": "Kalian saling mendorong ke arah berlebihan dan keputusan terburu-buru, dan keyakinan kalian berbeda. Perencanaan yang tenang membuat semangat kalian membuahkan hasil."
+    },
+    "mars-saturn": {
+      "c": "Hubungan dengan gesekan dan keseriusan: Saturnus {p2} menahan dorongan {p1}, jadi salah satu dari kalian merasa frustrasi atau dikendalikan. Sepakat soal peran meredakan tekanan ini.",
+      "h": "Saturnus {p2} memberi semangat {p1} kesabaran dan struktur, jadi bersama-sama kalian meraih hal besar dan jangka panjang.",
+      "t": "Salah satu kontak tersulit antara dua peta: dorongan {p1} bertabrakan dengan batasan {p2}, jadi pertengkaran soal kebebasan dan kendali terus berulang. Kesabaran dan saling menghormati sangat penting di sini."
+    },
+    "sun-asc": {
+      "c": "Kesan pertama yang kuat dan kedekatan yang jelas: kepribadian {p1} selaras dengan Ascendant {p2}, jadi kalian merasa akrab sejak awal.",
+      "h": "Kepribadian {p1} harmonis dengan Ascendant {p2}, jadi kalian merasa nyaman bersama, dan masing-masing mendukung citra yang lain di depan umum.",
+      "t": "Kepribadian {p1} berbenturan dengan sikap luar {p2}, jadi keharmonisan lebih sulit di awal. Saling mengenal lebih dalam meredakan perbedaan ini."
+    },
+    "moon-asc": {
+      "c": "Cepat akrab dan nyaman dengan jelas: perasaan {p1} selaras dengan Ascendant {p2}, jadi kalian merasa aman dan dekat sejak pertemuan pertama.",
+      "h": "Kalian merasa nyaman dan tenang bersama, karena Bulan {p1} harmonis dengan Ascendant {p2}, sehingga hidup bersama terasa mudah.",
+      "t": "Perasaan {p1} tidak cocok dengan sikap luar {p2}, jadi reaksi sering disalahpahami. Kesabaran dan saling mengenal membuat kalian lebih dekat."
+    },
+    "venus-asc": {
+      "c": "Kekaguman yang jelas sejak awal: Venus {p1} jatuh di Ascendant {p2}, jadi ada pesona, saling kagum, dan kasih sayang yang mudah di antara kalian.",
+      "h": "Ada kekaguman dan ketertarikan lembut di antara kalian, karena Venus {p1} harmonis dengan Ascendant {p2}, dan pujian serta kedekatan mudah datang.",
+      "t": "Kekagumannya ada, tetapi selera {p1} tidak sepenuhnya cocok dengan sikap {p2}, jadi hubungan ini butuh pengertian akan watak kalian yang berbeda."
+    },
+    "mars-asc": {
+      "c": "Ketertarikan kuat dan semangat yang langsung: Mars {p1} menggugah Ascendant {p2} dengan kuat, jadi ada energi dan gairah hidup di antara kalian, dan sikapnya tajam.",
+      "h": "Mars {p1} memberi Ascendant {p2} semangat dan keberanian, jadi kalian aktif bersama dan merasa penuh semangat dalam hubungan ini.",
+      "t": "Dorongan {p1} terasa menjengkelkan atau agresif bagi {p2}, jadi konfrontasi kecil terus berulang. Sikap yang lebih lembut meredakan gesekan ini."
+    }
+  }
+}
