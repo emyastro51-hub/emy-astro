@@ -232,3 +232,9 @@
 => Booking and questions
 @@ <div class="reading"><p>استلام التحليل خلال <strong>7 إلى 10 أيام</strong></p></div>
 => <div class="reading"><p>You receive your reading within <strong>7 to 10 days</strong></p><p>Readings are written in English or Arabic, as you prefer.</p></div>
+
+######## app (manifest.webmanifest and home-screen title)
+@@ المحللة ايمي
+=> Emy Astro
+@@ احسب خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
+=> Calculate your birth chart and book your reading with astrologer Emy

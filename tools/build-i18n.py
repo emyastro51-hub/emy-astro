@@ -20,6 +20,7 @@ HTML fragment and is replaced as a whole before anything else.
 The build stops with a list of every Arabic text that has no translation.
 """
 import glob
+import json
 import os
 import re
 import sys
@@ -34,6 +35,8 @@ LANGS = {
     'en': {'name': 'English', 'dir': 'ltr', 'code': 'EN'},
 }
 MENU_LABEL = {'ar': 'اللغة', 'en': 'Language'}
+SITE = 'https://emyastro.com/'
+DEFAULT_LANG = 'en'   # for visitors whose language has no pages (x-default)
 
 AR = re.compile(r'[\u0600-\u06FF]')
 GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" '
@@ -242,6 +245,17 @@ def lang_menu(lang, page):
 
 
 LANG_BLOCK = re.compile(r'<!--lang-->.*?<!--/lang-->', re.S)
+ALT_BLOCK = re.compile(r'<!--alt-->.*?<!--/alt-->', re.S)
+
+
+def alt_links(lang, page):
+    """Canonical and hreflang links (clean URLs, as Netlify serves them)."""
+    name = '' if page == 'index.html' else page[:-5]
+    url = lambda code: SITE + ('' if code == 'ar' else code + '/') + name
+    links = [f'<link rel="canonical" href="{url(lang)}">']
+    links += [f'<link rel="alternate" hreflang="{code}" href="{url(code)}">' for code in LANGS]
+    links.append(f'<link rel="alternate" hreflang="x-default" href="{url(DEFAULT_LANG)}">')
+    return '<!--alt-->' + ''.join(links) + '<!--/alt-->'
 
 
 def page_fix_path(own_scripts):
@@ -258,12 +272,13 @@ def page_fix_path(own_scripts):
 def build_page(page, lang, d):
     src = open(os.path.join(ROOT, page), encoding='utf-8').read()
     src = LANG_BLOCK.sub(lambda m: lang_menu(lang, page), src)
+    src = ALT_BLOCK.sub(lambda m: alt_links(lang, page), src)
     for k, v in d.fragments:
         src = src.replace(k, v)
     src = re.sub(r'<html lang="ar" dir="rtl">', f'<html lang="{lang}" dir="{LANGS[lang]["dir"]}">', src)
-    fix = page_fix_path(set(SCRIPTS))
+    fix = page_fix_path(set(SCRIPTS) | {'manifest.webmanifest'})
     out, pos = [], 0
-    for m in re.finditer(r'(<script\b[^>]*>)(.*?)(</script>)|(<style\b[^>]*>.*?</style>)|<!--lang-->.*?<!--/lang-->', src, re.S):
+    for m in re.finditer(r'(<script\b[^>]*>)(.*?)(</script>)|(<style\b[^>]*>.*?</style>)|<!--lang-->.*?<!--/lang-->|<!--alt-->.*?<!--/alt-->', src, re.S):
         out.append(translate_markup(src[pos:m.start()], d, page, fix))
         if m.group(1):
             out.append(translate_tag(m.group(1), d, page, fix))
@@ -282,6 +297,7 @@ def main():
         path = os.path.join(ROOT, page)
         src = open(path, encoding='utf-8').read()
         new = LANG_BLOCK.sub(lambda m: lang_menu('ar', page), src)
+        new = ALT_BLOCK.sub(lambda m: alt_links('ar', page), new)
         if new != src:
             open(path, 'w', encoding='utf-8').write(new)
     missing = 0
@@ -293,6 +309,19 @@ def main():
         for page in PAGES:
             html = build_page(page, lang, d)
             open(os.path.join(ROOT, lang, page), 'w', encoding='utf-8').write(html)
+        # the app manifest of this language: same app, translated name, opens the language's home page
+        man = json.load(open(os.path.join(ROOT, 'manifest.webmanifest'), encoding='utf-8'))
+        for key in ('name', 'short_name', 'description'):
+            t = d.get(man[key])
+            if t is None:
+                d.need(man[key], 'manifest.webmanifest')
+            else:
+                man[key] = t
+        man.update(lang=lang, dir=LANGS[lang]['dir'], start_url='./', scope='../')
+        for icon in man['icons']:
+            icon['src'] = '../' + icon['src']
+        json.dump(man, open(os.path.join(ROOT, lang, 'manifest.webmanifest'), 'w', encoding='utf-8'),
+                  ensure_ascii=False, indent=2)
         for script in SCRIPTS:
             js = translate_js(open(os.path.join(ROOT, script), encoding='utf-8').read(), d, script)
             open(os.path.join(ROOT, lang, script), 'w', encoding='utf-8').write(js)

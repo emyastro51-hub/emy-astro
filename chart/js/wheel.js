@@ -15,6 +15,7 @@ const R_DEG = 301;    // their degrees
 const R_MIN = 268;    // and minutes
 const R_H_OUT = 245;  // house number ring
 const R_ASP = 215;    // aspect circle
+const ROW_R = [R_GLYPH, R_DEG, R_MIN];
 
 const NAVY = '#0b1933';
 const GOLD = '#b8893b';
@@ -116,18 +117,41 @@ export function icon(id, color) {
 // Spread overlapping glyphs around the ring while keeping their order.
 // Angles are kept unwrapped (no modulo) so a glyph pushed past its neighbour
 // shows up as a negative gap and is pushed back.
-function spread(items, minSep) {
+// Space between two neighbouring labels, in degrees, so that none of their three rows
+// (glyph, degrees, minutes) touch. Text is horizontal, so near the top and bottom of the
+// wheel the width of a label counts, near the sides its height does.
+const LABEL_PAD = 16;
+// drawn widths of the glyphs (measured), so narrow glyphs do not take extra room
+const GLYPH_W = {
+  sun: 40, moon: 30, mercury: 24, venus: 28, mars: 42, jupiter: 37, saturn: 29, uranus: 42, neptune: 41,
+  pluto: 42, chiron: 21, ceres: 21, pallas: 24, juno: 23, vesta: 32, lilith: 16, node: 36, fortune: 30,
+  vertex: 39, eastpoint: 38, asc: 57, mc: 65,
+};
+function gapNeeded(a, b, phi) {
+  const r = (phi * Math.PI) / 180;
+  const s = Math.abs(Math.sin(r));
+  const c = Math.abs(Math.cos(r));
+  let need = 0;
+  for (let k = 0; k < 3; k++) {
+    const ext = (box) => (box[0] / 2) * s + (box[1] / 2) * c;
+    const g = (ext(a.rows[k]) + ext(b.rows[k]) + LABEL_PAD) / ROW_R[k];
+    need = Math.max(need, (g * 180) / Math.PI);
+  }
+  return need;
+}
+
+function spread(items) {
   const n = items.length;
   items.sort((a, b) => a.phi - b.phi);
   for (const it of items) it.d = it.phi;
   if (n < 2) return;
-  for (let iter = 0; iter < 2000; iter++) {
+  for (let iter = 0; iter < 3000; iter++) {
     let moved = false;
     for (let k = 0; k < n; k++) {
       const a = items[k];
       const b = items[(k + 1) % n];
       const gap = k === n - 1 ? b.d + 360 - a.d : b.d - a.d;
-      const need = ((a.sep + b.sep) / 2) * minSep;
+      const need = gapNeeded(a, b, a.d + gap / 2);
       if (gap < need - 0.01) {
         const push = need - gap;
         const wa = b.weight / (a.weight + b.weight);
@@ -221,13 +245,17 @@ export function renderWheel(chart, { selected = null } = {}) {
   out.push(`<circle r="4" fill="${GOLD}"/>`);
 
   // planets, points and angles inside the zodiac band
-  const items = chart.points.map((p) => ({
-    p, phi: ang(p.lon),
-    size: p.kind === 'angle' ? 44 : p.kind === 'minor' ? 36 : 44,
-    sep: p.kind === 'angle' ? 1.45 : p.kind === 'minor' ? 0.85 : 1,
-    weight: p.kind === 'angle' ? 6 : 1,
-  }));
-  spread(items, 8.9);
+  const items = chart.points.map((p) => {
+    const size = p.kind === 'angle' ? 44 : p.kind === 'minor' ? 36 : 44;
+    const { deg, min } = split(p.lon);
+    const fs = p.kind === 'minor' ? 20 : 22;
+    // approximate boxes [width, height] of the glyph, the degrees and the minutes
+    const glyph = [GLYPH_W[p.id] || size * 0.92, p.kind === 'angle' ? 42 : size];
+    const degBox = [String(deg).length * fs * 0.56 + fs * 0.42, fs * 0.95];
+    const minBox = [16 * 1.42 + (p.retro ? 14 : 0), 15];
+    return { p, phi: ang(p.lon), size, rows: [glyph, degBox, minBox], weight: p.kind === 'angle' ? 6 : 1 };
+  });
+  spread(items);
 
   out.push('<g class="points">');
   for (const it of items) {

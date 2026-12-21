@@ -164,7 +164,7 @@ function initOrdering(){
       cover.setAttribute('aria-label','تكبير صورة الكتاب')
       cover.setAttribute('aria-haspopup','dialog')
       cover.setAttribute('aria-controls','cover-zoom')
-      cover.innerHTML='<img src="cover.jpeg" alt="غلاف دليلك لتحليل الخرائط الفلكية" width="1290" height="1780" loading="lazy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>'
+      cover.innerHTML='<img src="cover.webp" alt="غلاف دليلك لتحليل الخرائط الفلكية" width="1290" height="1780" loading="lazy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>'
       cover.onclick=()=>document.getElementById('cover-zoom').showModal()
       service.append(cover)
     }
