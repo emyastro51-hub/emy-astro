@@ -1,6 +1,11 @@
 # Emy Astro (المحللة ايمي)
 
-Static Arabic site (HTML/CSS/JS, no server) hosted on Netlify. Owner: the site owner (never write her name anywhere in the repo or on the site).
+Static Arabic site (HTML/CSS/JS, no server). Hosting moved from Netlify to Cloudflare on 2026-12-21:
+a Worker with static assets only (free, unmetered) named `emy-astro` (emy-astro.emyastro51.workers.dev,
+Cloudflare account emyastro51@gmail.com, Free plan). Deploys: the owner uploads the site zip in Workers &
+Pages → emy-astro (static files upload). DNS for emyastro.com is on Cloudflare (nameservers braelyn/brett,
+changed at Hostinger, the registrar). Until the custom domains are attached to the Worker, the A and www
+CNAME records still point to Netlify as DNS only; keep the google-site-verification TXT records. Owner: the site owner (never write her name anywhere in the repo or on the site).
 Whole repo is public under AGPL-3.0 so it can use Swiss Ephemeris for free.
 
 ## Working rules
