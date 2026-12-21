@@ -36,6 +36,7 @@ look similar to astrotheme's, not identical.
 - Theme: light, like astrotheme.
 - City search: autocomplete while typing, Arabic and English names, every
   country, shows region and country (GeoNames data in small static shards).
+  A province or state name (بابل, Dhi Qar, California) finds its biggest city.
   Time zone and historical DST worked out automatically (IANA tz), with a
   manual override and manual coordinates.
 - Extras: save charts in the browser, share link, download the wheel as an

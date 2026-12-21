@@ -14,6 +14,10 @@ Each shard row: [key, nameEn, nameAr, adminIdx, lat, lon, tzIdx, population].
 A prefix with too many rows is split into longer prefixes; its own file then
 keeps only the most populated places, for short queries.
 
+Region names are searchable too: a province or state name (Babil, Dhi Qar,
+California) leads to its biggest place (Al Hillah, Nasiriyah, Los Angeles),
+unless a place in that region already carries the name.
+
 GeoNames data is CC BY 4.0 (credit shown on the page).
 """
 import json, os, re, sys, unicodedata
@@ -75,15 +79,19 @@ def main():
             r += [''] * (10 - len(r))
             ar[r[1]].append(r)
 
-    admins, admin_idx = [], {}
+    admins, admin_idx, admin_names = [], {}, {}
     with open(os.path.join(SRC, 'admin1CodesASCII.txt'), encoding='utf-8') as f:
         for line in f:
-            code, name, _ascii, gid = line.rstrip('\n').split('\t')
+            code, name, ascii_name, gid = line.rstrip('\n').split('\t')
             admin_idx[code] = len(admins)
-            admins.append([code.split('.')[0], name, re.sub('^محافظة ', '', best_arabic(ar.get(gid, [])))])
+            name_ar = re.sub('^محافظة ', '', best_arabic(ar.get(gid, [])))
+            admins.append([code.split('.')[0], name, name_ar])
+            ar_all = [re.sub('^(محافظة|ولاية|مقاطعة|إقليم|منطقة) ', '', r[3]) for r in ar.get(gid, []) if r[8] != '1']
+            admin_names[len(admins) - 1] = keys_for(name, ascii_name, name_ar, *ar_all)
 
     tzs, tz_idx = [], {}
     buckets = defaultdict(list)
+    region_keys, biggest = defaultdict(set), {}
     with open(os.path.join(SRC, 'cities500.txt'), encoding='utf-8') as f:
         for line in f:
             c = line.rstrip('\n').split('\t')
@@ -103,8 +111,22 @@ def main():
             ar_all = [r[3] for r in ar_rows if r[8] != '1']
             row = [name, name_ar, admin_idx[akey], round(float(c[4]), 4),
                    round(float(c[5]), 4), tz_idx[tz], pop]
-            for k in keys_for(name, ascii_name, *ar_all):
+            keys = keys_for(name, ascii_name, *ar_all)
+            for k in keys:
                 buckets[k[:MIN_PREFIX]].append([k] + row)
+            a = admin_idx[akey]
+            region_keys[a] |= keys
+            if a not in biggest or pop > biggest[a][6]:
+                biggest[a] = row
+
+    # a region's own name leads to its biggest place
+    aliases = 0
+    for a, keys in admin_names.items():
+        if a not in biggest:
+            continue
+        for k in keys - region_keys[a]:
+            buckets[k[:MIN_PREFIX]].append([k] + biggest[a])
+            aliases += 1
 
     os.makedirs(os.path.join(OUT_DIR, 's'), exist_ok=True)
     prefixes = []
@@ -149,7 +171,7 @@ def main():
     meta = {'admins': admins, 'tz': tzs, 'prefixes': sorted(prefixes)}
     with open(os.path.join(OUT_DIR, 'meta.json'), 'w', encoding='utf-8') as f:
         json.dump(meta, f, ensure_ascii=False, separators=(',', ':'))
-    print(len(prefixes), 'shards,', len(admins), 'regions,', len(tzs), 'time zones')
+    print(len(prefixes), 'shards,', len(admins), 'regions,', len(tzs), 'time zones,', aliases, 'region names')
 
 
 main()
