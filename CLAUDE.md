@@ -127,10 +127,17 @@ look similar to astrotheme's, not identical.
   book's dialect, other languages fresh wording). Built by tools/build-signs.py, which
   build-i18n.py runs. signs/ and the generated sign pages are git-ignored (zip only).
 
-## Planned, wait for the owner’s go (2026-12-21)
-- Phone bottom bar like SHEIN/Instagram: الرئيسية، برجك اليوم، خريطتك، التوافق، المزيد (sheet with
-  the other pages); desktop keeps the current menu row. AdSense anchor ads go to the top so they
-  don't cover the bar. the owner agreed, but build it only when she says so.
+## Phone tab bar (built 2026-12-21)
+- Phones (≤800px) get a fixed bottom bar with five tabs; the header keeps only the logo (home) and
+  the Telegram booking button. Desktop keeps the header menu row, globe and account button.
+  1. الأسعار (sheet): prices and packages, course, book, booking guide, chart benefits, reviews
+  2. الخريطة (sheet): chart calculator, zodiac signs
+  3. التوافق: compat.html
+  4. التوقعات (sheet): daily horoscope, today's sky
+  5. حسابي (sheet): sign in / account, language, privacy policy, support email
+- Markup is static in each Arabic page (translated by the build); lang.js opens the sheets and copies
+  the languages from the globe menu; account.js fills the account part.
+- AdSense anchor ads must be set to "Top only" in AdSense so they never cover the bar.
 
 ## Google sign-in (built 2026-12-21)
 - Firebase project `emy-astro` (owner account emyastro51@gmail.com, free Spark plan, never Blaze).

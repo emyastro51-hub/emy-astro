@@ -77,7 +77,68 @@
     return update;
   }
 
+  // Phone tab bar (five sections, like shopping apps): marks the section of this page and opens each
+  // section's sheet of pages. The account sheet also holds the language choice, cloned from the globe menu.
+  function tabbar() {
+    var bar = document.querySelector('.tabbar');
+    if (!bar) return;
+    var back = document.querySelector('.sheet-back');
+    var page = location.pathname.split('/').pop() || 'index.html';
+    var group = /^(chart|signs|sign-)/.test(page) ? 'chart' : page === 'compat.html' ? 'compat'
+      : /^(daily|today)\./.test(page) ? 'today' : page === 'privacy.html' ? 'account'
+      : /^(course|charts|booking)\./.test(page) ? 'prices' : '';
+    var tabs = bar.querySelectorAll('.tab');
+    for (var i = 0; i < tabs.length; i++) {
+      if (tabs[i].getAttribute('data-group') === group) { tabs[i].classList.add('on'); tabs[i].setAttribute('aria-current', 'page'); }
+    }
+    var open = null;
+    function close() {
+      if (!open) return;
+      open.sheet.hidden = true;
+      back.hidden = true;
+      open.tab.setAttribute('aria-expanded', 'false');
+      open.tab.classList.remove('open');
+      open = null;
+    }
+    function show(tab) {
+      var sheet = document.getElementById(tab.getAttribute('data-sheet'));
+      if (!sheet) return;
+      if (open && open.sheet === sheet) { close(); return; }
+      close();
+      sheet.hidden = false;
+      back.hidden = false;
+      tab.setAttribute('aria-expanded', 'true');
+      tab.classList.add('open');
+      open = { sheet: sheet, tab: tab };
+    }
+    for (var j = 0; j < tabs.length; j++) {
+      if (tabs[j].hasAttribute('data-sheet')) tabs[j].addEventListener('click', function () { show(this); });
+    }
+    back.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    // a link to a part of this same page (./#prices on the homepage) just closes the sheet and scrolls
+    var items = document.querySelectorAll('.sheet a');
+    for (var k = 0; k < items.length; k++) items[k].addEventListener('click', close);
+    // languages, from the globe menu
+    var box = document.querySelector('.sheet-langs');
+    var src = document.querySelectorAll('.head-actions .lang-switch a[data-lang]');
+    if (box && src.length) {
+      for (var m = 0; m < src.length; m++) {
+        var a = src[m].cloneNode(true);
+        a.className = 'sheet-lang' + (a.getAttribute('data-lang') === current ? ' on' : '');
+        a.addEventListener('click', function (e) {
+          var lang = this.getAttribute('data-lang');
+          remember(lang);
+          e.preventDefault();
+          location.href = urlFor(lang);
+        });
+        box.appendChild(a);
+      }
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    tabbar();
     // on phones the page menu is one scrolling row: show arrows where tabs are hidden and bring the
     // current page's tab into view (again on load, in case the styles arrived after this event)
     var update = menuArrows(document.querySelector('header .links'));

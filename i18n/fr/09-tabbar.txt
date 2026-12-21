@@ -1,0 +1,15 @@
+######## phone tab bar and its sheets
+@@ الأقسام
+=> Rubriques
+@@ التوافق
+=> Affinités
+@@ التوقعات
+=> Horoscope
+@@ الخريطة
+=> Thème
+@@ الكتاب
+=> Le livre
+@@ اللغة
+=> Langue
+@@ تحليل الأبراج
+=> Signes du zodiaque

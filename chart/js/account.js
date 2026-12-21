@@ -137,12 +137,17 @@ function changed(u) {
     writeFlag(null);
   }
   paintButton();
+  paintSheets();
   if (panel && !panel.hidden) paintPanel();
   window.dispatchEvent(new CustomEvent('emy-acct', { detail: { user: u } }));
 }
 
 export async function signIn() {
-  if (inAppBrowser()) { openPanel('inapp'); return; }
+  if (inAppBrowser()) {
+    const sheet = [...document.querySelectorAll('.sheet-acct')].find((el) => el.offsetParent);
+    if (sheet) paintSheets('inapp'); else openPanel('inapp');
+    return;
+  }
   // Safari opens the Google window only straight from the tap, so Google's code must already be here;
   // it is fetched when the panel opens or the invitation comes into view. If it is not, fetch it now
   // and, should the browser block the window, ask for a second tap.
@@ -182,6 +187,7 @@ async function deleteAccount() {
     clearMe();
     writeFlag(null);
     paintButton();
+    paintSheets();
     toast(T.deleted);
   } catch (err) {
     console.warn(err);
@@ -205,20 +211,31 @@ function paintButton() {
   }
 }
 
-function paintPanel(mode) {
+// the account part: signed out (Google button), signed in (name, email, sign out, delete), or the
+// notice for apps' built-in browsers. withPrivacy adds the privacy link (the header panel has no other).
+function accountHTML(mode, withPrivacy) {
   const f = readFlag();
-  const privacy = `<a class="acct-privacy" href="${up}privacy.html">${esc(T.privacy)}</a>`;
+  const privacy = withPrivacy ? `<a class="acct-privacy" href="${up}privacy.html">${esc(T.privacy)}</a>` : '';
   if (mode === 'inapp') {
-    panel.innerHTML = `<p class="acct-title">${esc(T.title)}</p><p class="acct-note warn">${esc(T.inApp)}</p>` +
+    return `<p class="acct-title">${esc(T.title)}</p><p class="acct-note warn">${esc(T.inApp)}</p>` +
       `<button type="button" class="acct-act" data-acct="copy">${esc(T.copy)}</button>${privacy}`;
-  } else if (f) {
-    panel.innerHTML = `<div class="acct-who">${f.photo ? `<img alt="" referrerpolicy="no-referrer" src="${esc(f.photo)}">` : ''}` +
+  }
+  if (f) {
+    return `<div class="acct-who">${f.photo ? `<img alt="" referrerpolicy="no-referrer" src="${esc(f.photo)}">` : ''}` +
       `<div><b>${esc(f.name)}</b><small>${esc(f.email)}</small></div></div>` +
       `<button type="button" class="acct-act" data-acct="signout">${esc(T.signOut)}</button>` +
       `<button type="button" class="acct-act danger" data-acct="delete">${esc(T.delete)}</button>${privacy}`;
-  } else {
-    panel.innerHTML = `<p class="acct-title">${esc(T.title)}</p>${googleButton()}${privacy}`;
   }
+  return `<p class="acct-title">${esc(T.title)}</p>${googleButton()}${privacy}`;
+}
+
+function paintPanel(mode) {
+  panel.innerHTML = accountHTML(mode, true);
+}
+
+// the account sheet of the phone tab bar (pages from tools: <div class="sheet-acct">)
+function paintSheets(mode) {
+  for (const el of document.querySelectorAll('.sheet-acct')) el.innerHTML = accountHTML(mode, false);
 }
 
 function openPanel(mode) {
@@ -266,7 +283,9 @@ window.emyAcct = { signIn };
 function init() {
   for (const btn of document.querySelectorAll('.acct-btn')) btn.setAttribute('aria-label', T.account);
   paintButton();
+  paintSheets();
   document.addEventListener('click', (e) => {
+    if (e.target.closest('.tab[data-group="account"]') && !readFlag() && !inAppBrowser()) loadFirebase().catch(() => {});
     const btn = e.target.closest('.acct-btn');
     if (btn) { panel && !panel.hidden ? closePanel() : openPanel(); return; }
     const act = e.target.closest('[data-acct]');

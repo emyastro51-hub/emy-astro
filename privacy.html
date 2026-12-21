@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script src="lang.js?v=4"></script>
+<script src="lang.js?v=5"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!--seo--><title>سياسة الخصوصية | المحللة ايمي</title>
 <meta name="description" content="ما يحفظه موقع المحللة ايمي عنك وأين يحفظه وكيف تحذفه: معلومات الميلاد على جهازك، وتسجيل الدخول بكوكل، والإعلانات.">
@@ -29,7 +29,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="المحللة ايمي"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="style.css?v=42">
+<link rel="stylesheet" href="style.css?v=43">
 <!--adsense--><meta name="google-adsense-account" content="ca-pub-7155023378986809"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7155023378986809" crossorigin="anonymous"></script><!--/adsense-->
 </head><body class="chart-page today-page">
 <header class="wrap">
@@ -88,6 +88,42 @@
 <a dir="rtl" href="mailto:emyastro51@gmail.com">بريد الدعم <bdi dir="ltr">emyastro51@gmail.com</bdi></a>
 <a href="privacy.html">سياسة الخصوصية</a>
 </div><p data-ar="جميع الحقوق محفوظة للمحللة ايـمـي" data-en="© Emy Astro">جميع الحقوق محفوظة للمحللة ايـمـي</p></footer>
+<!--tabbar: phones only (style.css); lang.js opens the sheets, account.js fills the account part-->
+<nav class="tabbar" aria-label="الأقسام">
+<button type="button" class="tab" data-group="prices" data-sheet="sheet-prices" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.2V4.6a1.1 1.1 0 0 1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7 7a1.1 1.1 0 0 1-1.6 0Z"/><circle cx="8" cy="8" r="1.6"/></svg><span>الأسعار</span></button>
+<button type="button" class="tab" data-group="chart" data-sheet="sheet-chart" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg><span>الخريطة</span></button>
+<a class="tab" data-group="compat" href="compat.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="5.6"/><circle cx="15" cy="12" r="5.6"/></svg><span>التوافق</span></a>
+<button type="button" class="tab" data-group="today" data-sheet="sheet-today" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1Z"/><path d="M17 3.5v3M15.5 5h3"/></svg><span>التوقعات</span></button>
+<button type="button" class="tab" data-group="account" data-sheet="sheet-account" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="3.9"/><path d="M4.6 20.2c1.3-3.6 4.2-5.5 7.4-5.5s6.1 1.9 7.4 5.5"/></svg><span>حسابي</span></button>
+</nav>
+<div class="sheet-back" hidden></div>
+<div class="sheet" id="sheet-prices" role="dialog" aria-label="الأسعار" hidden>
+<p class="sheet-title">الأسعار</p>
+<a class="sheet-item" href="./#prices">الأسعار والباقات</a>
+<a class="sheet-item" href="course.html">دورة تعليم الخرائط الفلكية</a>
+<a class="sheet-item" href="./#book">الكتاب</a>
+<a class="sheet-item" href="booking.html">دليل الحجز</a>
+<a class="sheet-item" href="charts.html">فوائد الخرائط</a>
+<a class="sheet-item" href="./#reviews">آراء الزبائن</a>
+</div>
+<div class="sheet" id="sheet-chart" role="dialog" aria-label="الخريطة" hidden>
+<p class="sheet-title">الخريطة</p>
+<a class="sheet-item" href="chart.html">احسب خريطتك</a>
+<a class="sheet-item" href="signs.html">تحليل الأبراج</a>
+</div>
+<div class="sheet" id="sheet-today" role="dialog" aria-label="التوقعات" hidden>
+<p class="sheet-title">التوقعات</p>
+<a class="sheet-item" href="daily.html">برجك اليوم</a>
+<a class="sheet-item" href="today.html">خريطة اليوم</a>
+</div>
+<div class="sheet" id="sheet-account" role="dialog" aria-label="حسابي" hidden>
+<p class="sheet-title">حسابي</p>
+<div class="sheet-acct"></div>
+<p class="sheet-sub">اللغة</p>
+<div class="sheet-langs"></div>
+<a class="sheet-item" href="privacy.html">سياسة الخصوصية</a>
+<a class="sheet-item" dir="ltr" href="mailto:emyastro51@gmail.com">emyastro51@gmail.com</a>
+</div>
 <script type="module" src="chart/js/account.js?v=1"></script>
 </body>
 </html>

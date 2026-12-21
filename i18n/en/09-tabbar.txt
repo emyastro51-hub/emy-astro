@@ -1,0 +1,15 @@
+######## phone tab bar and its sheets
+@@ الأقسام
+=> Sections
+@@ التوافق
+=> Match
+@@ التوقعات
+=> Horoscope
+@@ الخريطة
+=> Chart
+@@ الكتاب
+=> The book
+@@ اللغة
+=> Language
+@@ تحليل الأبراج
+=> Zodiac signs
