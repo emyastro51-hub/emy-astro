@@ -1,0 +1,230 @@
+#!/usr/bin/env python3
+"""Site search index: chart/data/search/<lang>.json, read by chart/js/search.js.
+
+    python3 tools/build-i18n.py      (builds this too, after the other pages)
+
+Every entry is something a visitor can land on: a page, a part of a page, a priced service from the
+catalog, a question from a page's FAQ, a zodiac sign or one part of a sign page. Each entry carries the
+words people type for it (synonyms, dialect spellings, other languages) so search.js can match intent,
+half-typed words and spelling mistakes. Fields: t title, s subtitle, u link (relative to the language
+folder), k keywords, n words of which one must also match (sign parts),
+w weight (how often it is what people want), i icon.
+"""
+import json
+import os
+import re
+import subprocess
+
+IDS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo',
+       'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces']
+
+# sign names as people type them, in every language (Arabic with and without "ال", dialect forms)
+SIGN_WORDS = {
+    'aries': 'الحمل حمل برج الحمل aries bélier belier tela',
+    'taurus': 'الثور ثور برج الثور taurus tauro taureau',
+    'gemini': 'الجوزاء جوزاء الجوزا برج الجوزاء التوأم gemini géminis geminis gémeaux gemeaux',
+    'cancer': 'السرطان سرطان برج السرطان cancer cáncer',
+    'leo': 'الأسد اسد الاسد برج الاسد leo lion',
+    'virgo': 'العذراء عذراء العذرا برج العذراء virgo vierge',
+    'libra': 'الميزان ميزان برج الميزان libra balance',
+    'scorpio': 'العقرب عقرب عكرب برج العقرب scorpio scorpion escorpio',
+    'sagittarius': 'القوس قوس الرامي برج القوس sagittarius sagitario sagittaire',
+    'capricorn': 'الجدي جدي برج الجدي capricorn capricornio capricorne',
+    'aquarius': 'الدلو دلو برج الدلو aquarius acuario verseau',
+    'pisces': 'الحوت حوت برج الحوت pisces piscis poissons',
+}
+
+# parts of a sign page and the words that ask for them
+SIGN_PARTS = {
+    'love': {'ar': 'حب الحب عاطفة عاطفي علاقة علاقات زواج الزواج شريك رومانسية غرام حبيب ارتباط',
+             'en': 'love relationship relationships marriage partner romance dating',
+             'es': 'amor pareja relación relaciones matrimonio romance',
+             'fr': 'amour couple relation relations mariage romance'},
+    'work': {'ar': 'شغل الشغل عمل العمل مهنة مهن وظيفة وظايف فلوس مال دراسة تخصص نجاح',
+             'en': 'work career job jobs money profession success',
+             'es': 'trabajo carrera empleo profesión dinero',
+             'fr': 'travail carrière métier métiers argent emploi'},
+    'health': {'ar': 'صحة الصحة مرض امراض جسم', 'en': 'health body', 'es': 'salud cuerpo', 'fr': 'santé corps'},
+    'appearance': {'ar': 'شكل الشكل مظهر المظهر ملابس ستايل جمال الوان لون', 'en': 'look looks appearance style colour color',
+                   'es': 'aspecto físico estilo color', 'fr': 'apparence physique style couleur'},
+    'hobbies': {'ar': 'هوايات هواية رياضة', 'en': 'hobbies hobby sport', 'es': 'aficiones hobby deporte', 'fr': 'loisirs sport'},
+    'food': {'ar': 'اكل الاكل طعام اكلات مطبخ', 'en': 'food eat diet', 'es': 'comida alimentación', 'fr': 'alimentation nourriture cuisine'},
+    'personality': {'ar': 'شخصية الشخصية صفات طباع طبع', 'en': 'personality traits character', 'es': 'personalidad carácter rasgos',
+                    'fr': 'personnalité caractère traits'},
+    'traits': {'ar': 'ايجابيات سلبيات عيوب مميزات حسنات', 'en': 'strengths weaknesses flaws', 'es': 'fortalezas defectos',
+               'fr': 'qualités défauts'},
+    'nature': {'ar': 'عنصر العنصر كوكب حاكم ناري ترابي هوائي مائي', 'en': 'element ruler planet ruling', 'es': 'elemento regente planeta',
+               'fr': 'élément maître planète'},
+}
+PART_TITLE = {'personality': 'personality', 'traits': 'keywords', 'love': 'love', 'work': 'work', 'nature': 'nature',
+              'appearance': 'appearance', 'health': 'health', 'hobbies': 'hobbies', 'food': 'food'}
+
+# pages and features: (key, link, weight, icon); titles and words per language below
+PAGES = [
+    ('daily', 'daily.html', 3, 'moon'), ('today', 'today.html', 2, 'moon'), ('chart', 'chart.html', 3, 'wheel'),
+    ('compat', 'compat.html', 3, 'rings'), ('prices', './#prices', 3, 'tag'), ('course', 'course.html', 2, 'cap'),
+    ('book', './#book', 2, 'book'), ('booking', 'booking.html', 2, 'tag'), ('charts', 'charts.html', 1, 'wheel'),
+    ('reviews', './#reviews', 1, 'star'), ('signs', 'signs.html', 2, 'star'), ('account', 'account.html', 1, 'user'),
+    ('privacy', 'privacy.html', 1, 'user'), ('contact', 'https://t.me/iplan4', 2, 'send'), ('home', './', 1, 'home'),
+]
+TEXT = {
+    'ar': {
+        'daily': ('برجك اليوم', 'توقعاتك اليومية محسوبة على خريطتك',
+                  'توقعات توقعاتي اليوم ابراج اليوم برج اليوم حظك حظ برجي برجك يومي باجر غدا توقعات برجي اليومية horoscope daily'),
+        'today': ('خريطة اليوم', 'القمر والكواكب المتراجعة وأحداث السماء اليوم',
+                  'سماء اليوم القمر طور القمر البدر المحاق الهلال قمر جديد تراجع تراجعي متراجع رجوع عطارد الزهرة المريخ زحل الكواكب اتصالات عبور خسوف كسوف'),
+        'chart': ('احسب خريطتك', 'الخريطة الفلكية الميلادية مع القراءة',
+                  'خريطة الخريطة خريطتي الخريطة الفلكية الخريطة الميلادية الميلادية فلكية ميلاد مولد ولادة طالع الطالع طالعي الصاعد البيوت بيت الكواكب استخراج حساب احسب الشمس القمر chart natal birth'),
+        'compat': ('احسب التوافق بين شخصين', 'نسبة التوافق في الحب والتفاهم والاستقرار',
+                   'التوافق توافق تطابق تناسب الحب حب زواج الزواج شريك حبيب حبيبي خطيب خطيبي نسبة علاقة ابراج متوافقة شخصين compatibility match'),
+        'prices': ('الأسعار والباقات', 'كل خدمات التحليل الفلكي وأسعارها',
+                   'الأسعار الاسعار سعر بكم كم تحليل قراءة قراءات باقات باقة خدمات خدمة عروض عرض خصم دولار دينار price prices'),
+        'course': ('دورة تعليم الخرائط الفلكية', 'تعلّم تحليل الخريطة الميلادية',
+                   'دورة الدورة كورس الكورس تعلم تعليم دروس دراسة الفلك علم الفلك تدريب course'),
+        'book': ('الكتاب', 'دليلك لتحليل الخرائط الفلكية', 'كتاب الكتاب دليل دليلك الدليل الشامل pdf book'),
+        'booking': ('دليل الحجز والدفع', 'طريقة الحجز ومعلومات الدفع',
+                    'حجز احجز الحجز دفع الدفع طريقة الدفع زين كاش ماستر كارد فيزا تحويل كيف احجز اشتراك'),
+        'charts': ('فوائد الخرائط', 'أنواع الخرائط الفلكية وفائدة كل وحدة', 'فوائد فائدة لماذا ليش انواع الخرائط خرائط'),
+        'reviews': ('آراء الزبائن', 'تجارب الزبائن مع القراءات', 'آراء اراء رأي تقييم تقييمات تجارب زبائن reviews'),
+        'signs': ('الأبراج', 'صفات الأبراج الـ12 وتحليلها', 'الابراج ابراج صفات الابراج تحليل الابراج برج 12 zodiac signs'),
+        'account': ('حسابي', 'تسجيل الدخول واللغة', 'حسابي حساب تسجيل الدخول دخول تسجيل كوكل جوجل google خروج اللغة لغة انكليزي english'),
+        'privacy': ('سياسة الخصوصية', 'ما يحفظه الموقع وكيف تحذفه', 'الخصوصية خصوصية سياسة بياناتي معلوماتي حذف privacy'),
+        'contact': ('تواصل عبر تلغرام', '@iplan4', 'تواصل تلغرام تليجرام تلكرام تلي رقم ايميل دعم مساعدة سؤال استفسار telegram'),
+        'home': ('الصفحة الرئيسية', 'المحللة ايمي', 'الرئيسية الصفحة الرئيسية البداية home'),
+        'faq': 'سؤال', 'price': 'السعر', 'sign': 'برج {name}', 'signSub': '{dates}', 'part': '{name}: {part}',
+    },
+    'en': {
+        'daily': ('Daily horoscope', 'Your daily forecast from your own chart',
+                  'horoscope horoscopes today daily my sign forecast forecasts tomorrow luck astrology'),
+        'today': ("Today's sky", 'The Moon, retrogrades and what the planets do today',
+                  'sky today moon phase full new moon retrograde retrogrades mercury venus mars saturn planets aspects transits eclipse'),
+        'chart': ('Birth chart calculator', 'Your natal chart with a free reading',
+                  'chart birth natal calculator calculate ascendant rising houses planets sun moon horoscope'),
+        'compat': ('Compatibility of two people', 'Your match score in love, understanding and stability',
+                   'compatibility match love marriage partner couple relationship synastry two people'),
+        'prices': ('Prices and packages', 'All astrology readings and their prices',
+                   'price prices cost how much reading readings package packages services offer discount dollar'),
+        'course': ('Astrology course', 'Learn to read the birth chart', 'course class learn learning lessons study astrology training'),
+        'book': ('The book', 'Your guide to reading astrology charts', 'book guide pdf ebook'),
+        'booking': ('How to book and pay', 'Booking steps and payment details', 'book booking pay payment card transfer how order'),
+        'charts': ('Why read your chart', 'Types of charts and what each one shows', 'benefits why types charts'),
+        'reviews': ('Client reviews', 'What clients say about their readings', 'reviews review testimonials feedback clients'),
+        'signs': ('Zodiac signs', 'The traits of all 12 signs', 'zodiac signs sign traits star signs 12'),
+        'account': ('My account', 'Sign in and language', 'account sign in login google logout language'),
+        'privacy': ('Privacy policy', 'What the site keeps and how to delete it', 'privacy policy data delete'),
+        'contact': ('Contact on Telegram', '@iplan4', 'contact telegram message help support question email'),
+        'home': ('Home', 'Emy Astro', 'home start main'),
+        'faq': 'Question', 'price': 'Price', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
+    },
+    'es': {
+        'daily': ('Horóscopo del día', 'Tu predicción diaria según tu carta',
+                  'horóscopo horoscopo hoy diario mi signo predicción predicciones mañana suerte astrología'),
+        'today': ('El cielo de hoy', 'La Luna, los retrógrados y lo que hacen hoy los planetas',
+                  'cielo hoy luna fase llena nueva retrógrado retrogrado mercurio venus marte saturno planetas aspectos tránsitos eclipse'),
+        'chart': ('Calcula tu carta natal', 'Tu carta natal con lectura gratuita',
+                  'carta natal astral nacimiento calcular ascendente casas planetas sol luna'),
+        'compat': ('Compatibilidad entre dos personas', 'Vuestra afinidad en el amor, el entendimiento y la estabilidad',
+                   'compatibilidad afinidad amor pareja matrimonio relación sinastría dos personas'),
+        'prices': ('Precios y paquetes', 'Todas las lecturas astrológicas y sus precios',
+                   'precio precios cuánto cuesta lectura lecturas paquete paquetes servicios oferta descuento'),
+        'course': ('Curso de astrología', 'Aprende a leer la carta natal', 'curso clases aprender estudiar astrología'),
+        'book': ('El libro', 'Tu guía para leer cartas astrales', 'libro guía pdf'),
+        'booking': ('Cómo reservar y pagar', 'Pasos de reserva y datos de pago', 'reservar reserva pagar pago tarjeta transferencia'),
+        'charts': ('Para qué leer tu carta', 'Tipos de cartas y lo que muestra cada una', 'beneficios para qué tipos cartas'),
+        'reviews': ('Opiniones de clientes', 'Lo que dicen los clientes de sus lecturas', 'opiniones reseñas testimonios clientes'),
+        'signs': ('Signos del zodiaco', 'Los rasgos de los 12 signos', 'signos zodiaco signo rasgos 12'),
+        'account': ('Mi cuenta', 'Iniciar sesión e idioma', 'cuenta iniciar sesión google cerrar idioma'),
+        'privacy': ('Política de privacidad', 'Qué guarda el sitio y cómo borrarlo', 'privacidad datos borrar'),
+        'contact': ('Contacto por Telegram', '@iplan4', 'contacto telegram mensaje ayuda soporte pregunta correo'),
+        'home': ('Inicio', 'Emy Astro', 'inicio principal'),
+        'faq': 'Pregunta', 'price': 'Precio', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
+    },
+    'fr': {
+        'daily': ('Horoscope du jour', 'Votre prévision du jour selon votre thème',
+                  'horoscope jour aujourd hui quotidien mon signe prévision prévisions demain chance astrologie'),
+        'today': ('Le ciel du jour', 'La Lune, les rétrogrades et ce que font les planètes aujourd’hui',
+                  'ciel jour lune phase pleine nouvelle rétrograde retrograde mercure vénus mars saturne planètes aspects transits éclipse'),
+        'chart': ('Calculez votre thème natal', 'Votre thème natal avec une lecture gratuite',
+                  'thème theme natal astral naissance calcul calculer ascendant maisons planètes soleil lune'),
+        'compat': ('Compatibilité de deux personnes', 'Votre affinité en amour, compréhension et stabilité',
+                   'compatibilité compatibilite affinité amour couple mariage relation synastrie deux personnes'),
+        'prices': ('Tarifs et formules', 'Toutes les lectures astrologiques et leurs prix',
+                   'prix tarif tarifs combien lecture lectures formule formules services offre réduction'),
+        'course': ("Cours d'astrologie", 'Apprenez à lire le thème natal', 'cours formation apprendre étudier astrologie'),
+        'book': ('Le livre', 'Votre guide pour lire les thèmes astraux', 'livre guide pdf'),
+        'booking': ('Réserver et payer', 'Étapes de réservation et paiement', 'réserver reservation payer paiement carte virement'),
+        'charts': ('Pourquoi lire votre thème', 'Les types de thèmes et ce que chacun montre', 'avantages pourquoi types thèmes'),
+        'reviews': ('Avis des clients', 'Ce que disent les clients de leurs lectures', 'avis témoignages clients'),
+        'signs': ('Signes du zodiaque', 'Les traits des 12 signes', 'signes zodiaque signe traits 12'),
+        'account': ('Mon compte', 'Connexion et langue', 'compte connexion google déconnexion langue'),
+        'privacy': ('Politique de confidentialité', 'Ce que le site garde et comment le supprimer', 'confidentialité données supprimer'),
+        'contact': ('Contact sur Telegram', '@iplan4', 'contact telegram message aide support question email'),
+        'home': ('Accueil', 'Emy Astro', 'accueil principal'),
+        'faq': 'Question', 'price': 'Prix', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}\u00a0: {part}',
+    },
+}
+
+
+def catalog(bi, lang):
+    """Priced services from the (translated) catalog.js: [group, [[name, usd, ...], ...]]."""
+    path = os.path.join(bi.ROOT, 'catalog.js' if lang == 'ar' else os.path.join(lang, 'catalog.js'))
+    src = open(path, encoding='utf-8').read()
+    cut = src.index('const groups=')
+    js = src[:cut] + '\nconsole.log(JSON.stringify([...seasonalGroups,...regularGroups,bookGroup].map(g=>[g[0],g[2]])))'
+    out = subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout
+    return json.loads(out), cut
+
+
+def faqs(bi, lang, page):
+    path = os.path.join(bi.ROOT, page if lang == 'ar' else os.path.join(lang, page))
+    if not os.path.exists(path):
+        return []
+    html = open(path, encoding='utf-8').read()
+    return [re.sub(r'<[^>]+>', '', q).strip() for q in re.findall(r'<details class="r-sec"><summary>(.*?)</summary>', html)]
+
+
+def build(bi):
+    out_dir = os.path.join(bi.ROOT, 'chart', 'data', 'search')
+    os.makedirs(out_dir, exist_ok=True)
+    for lang in bi.LANGS:
+        L = TEXT[lang]
+        entries = []
+        for key, url, w, icon in PAGES:
+            t, s, k = L[key]
+            entries.append({'t': t, 's': s, 'u': url, 'k': k, 'w': w, 'i': icon})
+        # priced services: title, group and price; they all live in the price list of the homepage
+        groups, _ = catalog(bi, lang)
+        book_group = groups[-1][0]
+        for group, items in groups:
+            for item in items:
+                name, usd = item[0], item[1]
+                url = './#book' if group == book_group else './#prices'
+                entries.append({'t': name, 's': f'{group} · \u2066${usd}\u2069', 'u': url, 'k': f'{group} {item[3] if len(item) > 3 else ""} {L["price"]}',
+                                'w': 1, 'i': 'book' if group == book_group else 'tag'})
+        # questions answered on pages
+        for page in bi.PAGES:
+            title = bi.SEO['pages'].get(page, {}).get(lang, {}).get('title', '').split(' | ')[0]
+            for q in faqs(bi, lang, page):
+                entries.append({'t': q, 's': title, 'u': page, 'k': '', 'w': 0.6, 'i': 'faq'})
+        # zodiac signs and the parts of each sign page
+        sign_file = os.path.join(bi.ROOT, 'signs', 'data', lang + '.json')
+        if os.path.exists(sign_file):
+            data = json.load(open(sign_file, encoding='utf-8'))
+            ui = data['ui']
+            for sid in IDS:
+                s = data['signs'][sid]
+                name = s['name']
+                entries.append({'t': L['sign'].replace('{name}', name), 's': s['dates'], 'u': f'sign-{sid}.html',
+                                'k': SIGN_WORDS[sid] + ' برج sign signo signe', 'w': 2.5, 'i': 'sign:' + sid})
+                for part, words in SIGN_PARTS.items():
+                    label = ui[PART_TITLE[part]].replace('{sign}', name).replace('{of}', s.get('of', name))
+                    entries.append({'t': L['part'].replace('{name}', name).replace('{part}', label), 's': '',
+                                    'u': f'sign-{sid}.html#{part}', 'k': SIGN_WORDS[sid], 'n': words[lang],
+                                    'w': 1.5, 'i': 'sign:' + sid})
+        path = os.path.join(out_dir, lang + '.json')
+        json.dump({'v': 1, 'e': entries}, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print(f'search: {len(entries)} entries per language')
+
+
+if __name__ == '__main__':
+    os.execvp('python3', ['python3', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build-i18n.py')])

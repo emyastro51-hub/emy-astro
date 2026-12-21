@@ -252,6 +252,34 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/privacy"/>
   </url>
+  <url><loc>https://emyastro.com/account</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
+  </url>
+  <url><loc>https://emyastro.com/en/account</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
+  </url>
+  <url><loc>https://emyastro.com/es/account</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
+  </url>
+  <url><loc>https://emyastro.com/fr/account</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://emyastro.com/es/account"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://emyastro.com/fr/account"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emyastro.com/en/account"/>
+  </url>
   <url><loc>https://emyastro.com/signs</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://emyastro.com/signs"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://emyastro.com/en/signs"/>

@@ -110,7 +110,7 @@ look similar to astrotheme's, not identical.
 - Planned: Facebook sign-in later, daily morning notification "توقعات برجك تنتظرك الان".
   Welcome email postponed (owner, 2026-12-21). No Telegram channel.
 
-## the owner’s texts (2026-12-21)
+## The owner’s texts (2026-12-21)
 - Chart page: her "Big Three" intro above the form, "type only your city" tip under the
   city box, the Ascendant/Sun/Moon explanation under the form, and after the visitor's own
   chart (not the sky chart) a small side box "يوفر موقع Emy Astro قراءات شاملة..." with
@@ -127,17 +127,27 @@ look similar to astrotheme's, not identical.
   book's dialect, other languages fresh wording). Built by tools/build-signs.py, which
   build-i18n.py runs. signs/ and the generated sign pages are git-ignored (zip only).
 
-## Phone tab bar (built 2026-12-21)
-- Phones (≤800px) get a fixed bottom bar with five tabs; the header keeps only the logo (home) and
-  the Telegram booking button. Desktop keeps the header menu row, globe and account button.
-  1. الأسعار (sheet): prices and packages, course, book, booking guide, chart benefits, reviews
-  2. الخريطة (sheet): chart calculator, zodiac signs
-  3. التوافق: compat.html
-  4. التوقعات (sheet): daily horoscope, today's sky
-  5. حسابي (sheet): sign in / account, language, privacy policy, support email
-- Markup is static in each Arabic page (translated by the build); lang.js opens the sheets and copies
-  the languages from the globe menu; account.js fills the account part.
+## Phone tab bar (built 2026-12-21, tabs are pages)
+- Phones (≤800px) get a fixed bottom bar with five tabs, each opening a page; pages of a section show
+  section tabs at the top (`<!--sub-->` block after the header). The header keeps the logo (home),
+  the search button and the Telegram booking button. Desktop keeps the header menu row, globe and
+  account button (the section tabs and the bar are hidden there).
+  1. الأسعار → homepage; section tabs: prices and packages, course, book, booking guide, chart benefits, reviews
+  2. الخريطة → chart.html; section tabs: استخراج الخريطة (chart.html), تحليل الأبراج (signs.html, sign pages)
+  3. التوافق → compat.html
+  4. التوقعات → daily.html; section tabs: برجك اليوم, خريطة اليوم
+  5. حسابي → account.html: sign in / account, language, privacy policy, Telegram, support email
+- lang.js marks the current tab and section tab and copies the languages onto the account page;
+  account.js fills `.acct-box`.
 - AdSense anchor ads must be set to "Top only" in AdSense so they never cover the bar.
+
+## Site search (built 2026-12-21)
+- Magnifier in the header on every page (also "/" on computers) opens chart/js/search.js: results on
+  every keystroke from chart/data/search/<lang>.json (tools/build-search.py, run by build-i18n.py):
+  pages, catalog services and prices, FAQ questions, signs and each part of a sign page.
+- Forgiving matching: Arabic letter variants (أ/ا، ة/ه، ى/ي، ق/ك/گ), "ال" and برجي/برجك endings,
+  half words, Damerau-Levenshtein typos, wrong keyboard layout, synonyms per entry, and "my sign"
+  from the saved birth date (برجي بالحب → the visitor's own sign, love part).
 
 ## Google sign-in (built 2026-12-21)
 - Firebase project `emy-astro` (owner account emyastro51@gmail.com, free Spark plan, never Blaze).

@@ -13,3 +13,15 @@
 => Language
 @@ تحليل الأبراج
 => Zodiac signs
+@@ الحساب
+=> Account
+@@ المساعدة
+=> Help
+@@ تواصل عبر تلغرام
+=> Contact on Telegram
+@@ استخراج الخريطة
+=> Birth chart
+@@ البحث
+=> Search
+@@ الدورة
+=> Course

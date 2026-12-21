@@ -195,6 +195,24 @@
     "title": "Politique de confidentialité | Emy Astro",
     "description": "Ce qu’Emy Astro conserve à votre sujet, où et comment le supprimer : données de naissance sur votre appareil, connexion Google et publicités."
    }
+  },
+  "account.html": {
+   "ar": {
+    "title": "حسابي | المحللة ايمي",
+    "description": "تسجيل الدخول بحساب Google واختيار لغة الموقع والتواصل مع المحللة ايمي."
+   },
+   "en": {
+    "title": "My account | Emy Astro",
+    "description": "Sign in with Google, choose the site language and get in touch with Emy Astro."
+   },
+   "es": {
+    "title": "Mi cuenta | Emy Astro",
+    "description": "Inicia sesión con Google, elige el idioma del sitio y contacta con Emy Astro."
+   },
+   "fr": {
+    "title": "Mon compte | Emy Astro",
+    "description": "Connectez-vous avec Google, choisissez la langue du site et contactez Emy Astro."
+   }
   }
  },
  "services": {

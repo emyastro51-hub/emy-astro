@@ -26,7 +26,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', 'chart.html', 'daily.html', 'compat.html', 'today.html', 'course.html', 'charts.html', 'booking.html', 'privacy.html']
+PAGES = ['index.html', 'chart.html', 'daily.html', 'compat.html', 'today.html', 'course.html', 'charts.html', 'booking.html', 'privacy.html', 'account.html']
 SCRIPTS = ['pricing.js', 'course.js', 'catalog.js', 'menu.js', 'guide.js', 'order.js',
            'currency.js', 'telegram-launch.js']
 # Every language that has pages on the site, in menu order. 'ar' is the original.
@@ -409,7 +409,9 @@ def main():
             print(f'[{lang}] {where}: {text}')
         missing += len(d.missing)
         print(f'{lang}: {len(PAGES)} pages, {len(SCRIPTS)} scripts, {len(d.missing)} missing')
-    write_sitemap(PAGES + build_signs())
+    signs = build_signs()
+    build_search()
+    write_sitemap(PAGES + signs)
     sys.exit(1 if missing else 0)
 
 
@@ -420,6 +422,15 @@ def build_signs():
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod.build(sys.modules[__name__])
+
+
+def build_search():
+    """The site search index (tools/build-search.py), after the pages and sign pages exist."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('build_search', os.path.join(ROOT, 'tools', 'build-search.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    mod.build(sys.modules[__name__])
 
 
 def write_sitemap(pages):

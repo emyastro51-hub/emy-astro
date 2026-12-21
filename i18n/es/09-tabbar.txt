@@ -13,3 +13,15 @@
 => Idioma
 @@ تحليل الأبراج
 => Signos del zodiaco
+@@ الحساب
+=> Cuenta
+@@ المساعدة
+=> Ayuda
+@@ تواصل عبر تلغرام
+=> Contacto por Telegram
+@@ استخراج الخريطة
+=> Carta natal
+@@ البحث
+=> Buscar
+@@ الدورة
+=> Curso

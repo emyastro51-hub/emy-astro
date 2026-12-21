@@ -68,6 +68,10 @@ def template(bi, lang, page):
     head = bi.LANG_BLOCK.sub(lambda m: bi.lang_menu(lang, page), head)
     tail = bi.LANG_BLOCK.sub(lambda m: bi.lang_menu(lang, page), tail)
     up = '' if lang == 'ar' else '../'
+    # sign pages belong to the chart section: use the chart page's section tabs (phones)
+    chart = open(os.path.join(bi.ROOT, 'chart.html' if lang == 'ar' else os.path.join(lang, 'chart.html')), encoding='utf-8').read()
+    m = re.search(r'<!--sub-->.*?<!--/sub-->', chart, re.S)
+    head = re.sub(r'<!--sub-->.*?<!--/sub-->', lambda _: m.group(0) if m else '', head, flags=re.S)
     # today.html's own styles and script are not needed here
     head = re.sub(r'<link rel="stylesheet" href="(?:\.\./)?chart/css/(?:chart|compat|today)\.css[^"]*">\n?', '', head)
     head = re.sub(r'<link rel="modulepreload"[^>]*>\n?', '', head)

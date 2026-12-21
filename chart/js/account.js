@@ -144,7 +144,7 @@ function changed(u) {
 
 export async function signIn() {
   if (inAppBrowser()) {
-    const sheet = [...document.querySelectorAll('.sheet-acct')].find((el) => el.offsetParent);
+    const sheet = document.querySelector('.acct-box');
     if (sheet) paintSheets('inapp'); else openPanel('inapp');
     return;
   }
@@ -233,9 +233,9 @@ function paintPanel(mode) {
   panel.innerHTML = accountHTML(mode, true);
 }
 
-// the account sheet of the phone tab bar (pages from tools: <div class="sheet-acct">)
+// the account page (account.html, the phone tab bar's last tab): <div class="acct-box">
 function paintSheets(mode) {
-  for (const el of document.querySelectorAll('.sheet-acct')) el.innerHTML = accountHTML(mode, false);
+  for (const el of document.querySelectorAll('.acct-box')) el.innerHTML = accountHTML(mode, false);
 }
 
 function openPanel(mode) {
@@ -285,7 +285,6 @@ function init() {
   paintButton();
   paintSheets();
   document.addEventListener('click', (e) => {
-    if (e.target.closest('.tab[data-group="account"]') && !readFlag() && !inAppBrowser()) loadFirebase().catch(() => {});
     const btn = e.target.closest('.acct-btn');
     if (btn) { panel && !panel.hidden ? closePanel() : openPanel(); return; }
     const act = e.target.closest('[data-acct]');
@@ -305,7 +304,11 @@ function init() {
   // keep the account's copy up to date when the visitor saves or deletes their birth data
   window.addEventListener('emy-me', (e) => { if (user && e.detail?.from !== 'account') push(); });
   // signed in before on this device: restore the session quietly once the page is idle
-  if (readFlag()) (window.requestIdleCallback || setTimeout)(() => loadFirebase().catch(() => {}), { timeout: 3000 });
+  // signed in before on this device, or on the account page with the sign-in button: get Google's code
+  // ready once the page is idle (restores the session; makes the first tap open Google's window at once)
+  if (readFlag() || (document.querySelector('.acct-box') && !inAppBrowser())) {
+    (window.requestIdleCallback || setTimeout)(() => loadFirebase().catch(() => {}), { timeout: 3000 });
+  }
 }
 
 init();
