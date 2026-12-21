@@ -24,7 +24,8 @@ RULER = {'aries': 'mars', 'taurus': 'venus', 'gemini': 'mercury', 'cancer': 'moo
          'capricorn': 'saturn', 'aquarius': 'uranus', 'pisces': 'neptune'}
 CSS = 'chart/css/signs.css?v=4'
 TG = 'https://t.me/iplan4'
-QUOTES = {'en': ('“', '”'), 'fr': ('«\u00a0', '\u00a0»'), 'pt': ('“', '”'), 'de': ('„', '“'), 'tr': ('“', '”')}
+QUOTES = {'en': ('“', '”'), 'fr': ('«\u00a0', '\u00a0»'), 'pt': ('“', '”'), 'de': ('„', '“'), 'tr': ('“', '”'),
+          'it': ('«', '»'), 'id': ('“', '”'), 'ru': ('«', '»'), 'zh': ('“', '”'), 'ja': ('「', '」'), 'hi': ('“', '”')}
 
 
 def element(i):
@@ -123,7 +124,7 @@ def sign_main(bi, lang, data, i, up):
     el, md = element(i), mode(i)
     others = [data['signs'][o].get('the', data['signs'][o]['name']) for o in IDS if element(o) == el and o != i]
     cap = (lambda t: t) if lang == 'ar' else (lambda t: t[:1].upper() + t[1:])
-    colon = '\u00a0:' if lang == 'fr' else ':'
+    colon = '\u00a0:' if lang == 'fr' else '：' if lang in ('zh', 'ja') else ':'
     planet = ui['planets'][RULER[i]]
     home = bi.SEO['site'][lang]['home']
     crumbs = (f'<nav class="s-crumbs" aria-label="breadcrumb"><a href="./">{h(home)}</a><span aria-hidden="true">›</span>'

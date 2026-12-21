@@ -50,6 +50,18 @@ const GROUPS = {
     quincunx: 'Quincunxe', sesquiquadrate: 'Anderthalbquadrate', semisquare: 'Halbquadrate', semisextile: 'Halbsextile' },
   tr: { conjunction: 'Kavuşumlar', opposition: 'Karşıtlar', trine: 'Üçgenler', square: 'Kareler', sextile: 'Altmışlıklar',
     quincunx: 'Quincunx açıları', sesquiquadrate: 'Bir buçuk kareler', semisquare: 'Yarım kareler', semisextile: 'Yarım altmışlıklar' },
+  it: { conjunction: 'Congiunzioni', opposition: 'Opposizioni', trine: 'Trigoni', square: 'Quadrature', sextile: 'Sestili',
+    quincunx: 'Quinconci', sesquiquadrate: 'Sesquiquadrati', semisquare: 'Semiquadrati', semisextile: 'Semisestili' },
+  id: { conjunction: 'Konjungsi', opposition: 'Oposisi', trine: 'Trigon', square: 'Kuadratur', sextile: 'Sekstil',
+    quincunx: 'Quincunx', sesquiquadrate: 'Seskuikuadrat', semisquare: 'Semi-kuadratur', semisextile: 'Semi-sekstil' },
+  ru: { conjunction: 'Соединения', opposition: 'Оппозиции', trine: 'Трины', square: 'Квадраты', sextile: 'Секстили',
+    quincunx: 'Квинконсы', sesquiquadrate: 'Полутораквадраты', semisquare: 'Полуквадраты', semisextile: 'Полусекстили' },
+  zh: { conjunction: '合相', opposition: '对分相', trine: '三分相', square: '四分相', sextile: '六分相',
+    quincunx: '梅花相', sesquiquadrate: '八分之三相', semisquare: '半四分相', semisextile: '半六分相' },
+  ja: { conjunction: 'コンジャンクション', opposition: 'オポジション', trine: 'トライン', square: 'スクエア', sextile: 'セクスタイル',
+    quincunx: 'クインカンクス', sesquiquadrate: 'セスキスクエア', semisquare: 'セミスクエア', semisextile: 'セミセクスタイル' },
+  hi: { conjunction: 'युतियाँ', opposition: 'प्रतियुतियाँ', trine: 'त्रिकोण', square: 'वर्ग', sextile: 'षट्कोण',
+    quincunx: 'क्विंकंक्स', sesquiquadrate: 'सार्ध-वर्ग', semisquare: 'अर्ध-वर्ग', semisextile: 'अर्ध-षट्कोण' },
 };
 
 function aspectList(chart) {

@@ -1,7 +1,7 @@
 // Language of the site: follows the visitor's choice, otherwise their phone or browser.
 // Loaded at the top of <head> so a visitor is moved to their language before the page paints.
 (function () {
-  var LANGS = ['ar', 'en', 'es', 'fr', 'pt', 'de', 'tr'];      // languages that have pages (tools/build-i18n.py)
+  var LANGS = ['ar', 'en', 'es', 'fr', 'pt', 'de', 'tr', 'it', 'id', 'ru', 'zh', 'ja', 'hi'];      // languages that have pages (tools/build-i18n.py)
   var KEY = 'emy-lang';
   var html = document.documentElement;
   var current = (html.lang || 'ar').slice(0, 2).toLowerCase();
@@ -21,7 +21,10 @@
   function phoneCodes() {
     var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
     var codes = [];
-    for (var i = 0; i < list.length; i++) codes.push(String(list[i]).slice(0, 2).toLowerCase());
+    for (var i = 0; i < list.length; i++) {
+      var c = String(list[i]).slice(0, 2).toLowerCase();
+      codes.push(c === 'in' ? 'id' : c);              // old Android code for Indonesian
+    }
     return codes;
   }
   // The first phone language the site has, or null.

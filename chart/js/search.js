@@ -6,7 +6,7 @@
 // The index is chart/data/search/<lang>.json, built by tools/build-search.py.
 
 const LANG = document.documentElement.lang || 'ar';
-const up = /\/(en|es|fr|pt|de|tr)\//.test(location.pathname) ? '../' : '';
+const up = /\/(en|es|fr|pt|de|tr|it|id|ru|zh|ja|hi)\//.test(location.pathname) ? '../' : '';
 const RECENT = 'emy-search';
 
 const TEXTS = {
@@ -38,6 +38,30 @@ const TEXTS = {
     clear: 'Temizle', popular: 'En çok arananlar', none: '“{q}” için sonuç yok', noneHint: 'Başka bir kelime dene ya da bize doğrudan sor:',
     contact: 'Telegram’dan iletişim', mine: 'Burcun: {name}', mineSub: 'Kayıtlı doğum tarihine göre',
     popularList: ['Günlük burç', 'Doğum haritası', 'Uyum', 'Fiyatlar', 'Burçlar', 'Kurs'] },
+  it: { label: 'Cerca', placeholder: 'Cerca: il tuo segno, prezzi, compatibilità…', cancel: 'Annulla', recent: 'Ricerche recenti',
+    clear: 'Cancella', popular: 'Le più cercate', none: 'Nessun risultato per “{q}”', noneHint: 'Prova un’altra parola o chiedici direttamente:',
+    contact: 'Contatto su Telegram', mine: 'Il tuo segno: {name}', mineSub: 'Dalla data di nascita che hai salvato',
+    popularList: ['Oroscopo', 'Tema natale', 'Compatibilità', 'Prezzi', 'Segni zodiacali', 'Corso'] },
+  id: { label: 'Cari', placeholder: 'Cari: zodiakmu, harga, kecocokan…', cancel: 'Batal', recent: 'Pencarian terakhir',
+    clear: 'Hapus', popular: 'Paling dicari', none: 'Tidak ada hasil untuk “{q}”', noneHint: 'Coba kata lain atau tanya kami langsung:',
+    contact: 'Hubungi lewat Telegram', mine: 'Zodiakmu: {name}', mineSub: 'Dari tanggal lahir yang kamu simpan',
+    popularList: ['Ramalan harian', 'Peta kelahiran', 'Kecocokan', 'Harga', 'Zodiak', 'Kursus'] },
+  ru: { label: 'Поиск', placeholder: 'Поиск: ваш знак, цены, совместимость…', cancel: 'Отмена', recent: 'Недавние запросы',
+    clear: 'Очистить', popular: 'Популярное', none: 'Ничего не найдено по запросу «{q}»', noneHint: 'Попробуйте другое слово или спросите нас напрямую:',
+    contact: 'Написать в Telegram', mine: 'Ваш знак: {name}', mineSub: 'По сохранённой дате рождения',
+    popularList: ['Гороскоп', 'Натальная карта', 'Совместимость', 'Цены', 'Знаки зодиака', 'Курс'] },
+  zh: { label: '搜索', placeholder: '搜索：你的星座、价格、配对…', cancel: '取消', recent: '最近搜索',
+    clear: '清除', popular: '热门搜索', none: '没有找到“{q}”的结果', noneHint: '换个词试试，或者直接问我们：',
+    contact: '通过 Telegram 联系', mine: '你的星座：{name}', mineSub: '根据你保存的出生日期',
+    popularList: ['每日运势', '出生星盘', '星座配对', '价格', '十二星座', '课程'] },
+  ja: { label: '検索', placeholder: '検索：あなたの星座、料金、相性…', cancel: 'キャンセル', recent: '最近の検索',
+    clear: 'クリア', popular: 'よく検索される言葉', none: '「{q}」に一致する結果はありません', noneHint: '別の言葉で試すか、直接お問い合わせください：',
+    contact: 'Telegram で問い合わせ', mine: 'あなたの星座：{name}', mineSub: '保存した生年月日から',
+    popularList: ['今日の運勢', 'ホロスコープ', '相性', '料金', '12星座', '講座'] },
+  hi: { label: 'खोजें', placeholder: 'खोजें: आपकी राशि, दाम, अनुकूलता…', cancel: 'रद्द करें', recent: 'हाल की खोजें',
+    clear: 'मिटाएँ', popular: 'सबसे ज़्यादा खोजे गए', none: '“{q}” के लिए कोई नतीजा नहीं मिला', noneHint: 'कोई दूसरा शब्द आज़माएँ या हमसे सीधे पूछें:',
+    contact: 'Telegram पर संपर्क करें', mine: 'आपकी राशि: {name}', mineSub: 'आपकी सहेजी गई जन्म तिथि के अनुसार',
+    popularList: ['आज का राशिफल', 'जन्म कुंडली', 'अनुकूलता', 'दाम', 'राशियाँ', 'कोर्स'] },
 };
 const T = TEXTS[LANG] || TEXTS.en;
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -49,10 +73,11 @@ const LETTERS = { 'ى': 'ي', 'ة': 'ه', 'ق': 'ك', 'گ': 'ك', 'ک': 'ك', '�
 export function norm(s) {
   return String(s || '').toLowerCase().normalize('NFKD')
     .replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, '')          // accents, harakat, hamza marks, tatweel
+    .normalize('NFC')                                                   // Japanese kana and other scripts back together
     .replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x660))
     .replace(/[\u06f0-\u06f9]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
     .replace(/[ىةقگکچپڤژیۀ]/g, (c) => LETTERS[c])
-    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    .replace(/[^\p{L}\p{N}\p{M}]+/gu, ' ').trim();                      // \p{M}: Hindi vowel signs stay in the word
 }
 
 const AR = /[\u0600-\u06ff]/;
@@ -69,7 +94,20 @@ function stem(w) {
 const STOP = new Set(('في من عن على الى ال شنو شلون شو كيف ليش ما هو هي اريد ابي بدي ابغى شي عندكم عندك و او يا لو مع هل كم ' +
   'the a an of in on for my me i is to how what and with de la el los las le les des du en un una une mi mis mon ma mes y et que').split(' ').map((w) => stem(norm(w))));
 
-const words = (s) => norm(s).split(' ').filter(Boolean).map(stem);
+// Chinese and Japanese have no spaces: a run of their letters is cut into overlapping pairs (狮子座 → 狮子 子座),
+// so 狮子座爱情 finds the Leo love part and half a word still matches
+const CJK = /[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/;
+const RUNS = /[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]+|[^\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]+/g;
+function seg(w) {
+  if (!CJK.test(w)) return [w];
+  const out = [];
+  for (const run of w.match(RUNS)) {
+    if (!CJK.test(run) || run.length < 2) { out.push(run); continue; }
+    for (let i = 0; i < run.length - 1; i++) out.push(run.slice(i, i + 2));
+  }
+  return out;
+}
+const words = (s) => norm(s).split(' ').filter(Boolean).flatMap(seg).map(stem);
 
 // Damerau–Levenshtein distance, stopping early once it is over the limit
 function distance(a, b, max) {
@@ -133,7 +171,8 @@ export function load() {
 }
 
 // words that only say "zodiac" (rising sign, برج الطالع): they help when they match but never exclude
-const SOFT = new Set(['برج', 'sign', 'signo', 'signe', 'zodiac', 'zodiaco', 'zodiaque', 'astrology', 'فلكي', 'فلك'].map((w) => stem(norm(w))));
+const SOFT = new Set(['برج', 'sign', 'signo', 'signe', 'zodiac', 'zodiaco', 'zodiaque', 'astrology', 'فلكي', 'فلك',
+  'segno', 'zodiak', 'знак', 'зодиак', 'राशि'].map((w) => stem(norm(w))));
 
 function scoreEntry(e, qs, phrase) {
   let sum = 0, missed = 0, counted = 0, needHit = !e.need;
@@ -189,7 +228,7 @@ function mySign() {
     return id;
   } catch { return null; }
 }
-const MINE = new Set(['برج', 'برجي', 'برجك', 'حظي', 'sign', 'signo', 'signe', 'zodiac'].map((w) => stem(norm(w))));
+const MINE = new Set(['برج', 'برجي', 'برجك', 'حظي', 'sign', 'signo', 'signe', 'zodiac', 'segno', 'zodiak', 'zodiakku', 'знак', 'राशि'].map((w) => stem(norm(w))));
 
 export function search(query) {
   if (!index) return [];

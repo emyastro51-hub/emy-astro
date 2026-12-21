@@ -3,7 +3,7 @@
 // sign changes and the next New and Full Moon. Everything is worked out in the browser
 // for the visitor's own day, so the page is new every day.
 
-import { getLang, nameOf, SIGNS, t } from './i18n.js';
+import { getLang, nameOf, SIGNS, t, RU_IN, RU_GEN } from './i18n.js';
 import { loadEngine, computeChart, norm360, split } from './astro.js';
 import { visitorCity, NEW_YORK, placeLabel } from './cities.js';
 import { renderWheel, icon, pointColor, ASPECT_COLORS, SIGN_COLORS } from './wheel.js';
@@ -12,7 +12,8 @@ import { degText } from './tables.js';
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const lang = getLang();
-const LOCALES = { ar: 'ar-IQ-u-nu-latn', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', pt: 'pt-BR', de: 'de-DE', tr: 'tr-TR' };
+const LOCALES = { ar: 'ar-IQ-u-nu-latn', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', pt: 'pt-BR', de: 'de-DE', tr: 'tr-TR',
+  it: 'it-IT', id: 'id-ID', ru: 'ru-RU', zh: 'zh-CN', ja: 'ja-JP', hi: 'hi-IN-u-nu-latn' };
 const locale = LOCALES[lang] || lang;
 
 // words only this page uses (the static page text is translated by tools/build-i18n.py)
@@ -135,6 +136,108 @@ const L = {
     nowAt: 'Şu anki gökyüzü',
     noonAt: 'Bu günün öğle saatindeki gökyüzü',
     later: '7 aydan daha sonra',
+  },
+  it: {
+    moonIn: (s) => `Luna in ${s}`,
+    lit: (n) => `illuminata al ${n}%`,
+    nextSign: (s, when) => `Entra in ${s}: ${when}`,
+    direct: (when) => `Torna diretto: ${when}`,
+    retroFrom: (when) => `Diventa retrogrado: ${when}`,
+    inSign: (s) => `in ${s}`,
+    ingress: (p, s) => `${p} entra in ${s}`,
+    newMoon: (s) => `Luna Nuova in ${s}`,
+    fullMoon: (s) => `Luna Piena in ${s}`,
+    noAspects: 'Oggi non ci sono aspetti esatti tra i pianeti.',
+    noIngress: 'Oggi nessun pianeta cambia segno.',
+    noSoon: 'Nessun pianeta diventa retrogrado nelle prossime sei settimane.',
+    nowAt: 'Il cielo in questo momento',
+    noonAt: 'Il cielo a mezzogiorno di questo giorno',
+    later: 'tra più di 7 mesi',
+  },
+  id: {
+    moonIn: (s) => `Bulan di ${s}`,
+    lit: (n) => `${n}% terang`,
+    nextSign: (s, when) => `Masuk ${s}: ${when}`,
+    direct: (when) => `Kembali direct: ${when}`,
+    retroFrom: (when) => `Mulai retrograde: ${when}`,
+    inSign: (s) => `di ${s}`,
+    ingress: (p, s) => `${p} masuk ${s}`,
+    newMoon: (s) => `Bulan Baru di ${s}`,
+    fullMoon: (s) => `Bulan Purnama di ${s}`,
+    noAspects: 'Hari ini tidak ada aspek tepat antarplanet.',
+    noIngress: 'Hari ini tidak ada planet yang pindah zodiak.',
+    noSoon: 'Tidak ada planet yang mulai retrograde dalam enam minggu ke depan.',
+    nowAt: 'Langit saat ini',
+    noonAt: 'Langit pada pukul 12 siang hari itu',
+    later: 'lebih dari 7 bulan lagi',
+  },
+  ru: {
+    moonIn: (s) => `Луна ${RU_IN[s] || 'в ' + s}`,
+    lit: (n) => `освещена на ${n}%`,
+    nextSign: (s, when) => `Переход в знак ${RU_GEN[s] || s}: ${when}`,
+    direct: (when) => `Становится директным: ${when}`,
+    retroFrom: (when) => `Становится ретроградным: ${when}`,
+    inSign: (s) => `${RU_IN[s] || 'в ' + s}`,
+    ingress: (p, s) => `${p} переходит в знак ${RU_GEN[s] || s}`,
+    newMoon: (s) => `Новолуние ${RU_IN[s] || 'в ' + s}`,
+    fullMoon: (s) => `Полнолуние ${RU_IN[s] || 'в ' + s}`,
+    noAspects: 'Сегодня между планетами нет точных аспектов.',
+    noIngress: 'Сегодня ни одна планета не меняет знак.',
+    noSoon: 'В ближайшие шесть недель ни одна планета не становится ретроградной.',
+    nowAt: 'Небо прямо сейчас',
+    noonAt: 'Небо в полдень этого дня',
+    later: 'больше чем через 7 месяцев',
+  },
+  zh: {
+    moonIn: (s) => `月亮在${s}`,
+    lit: (n) => `亮度 ${n}%`,
+    nextSign: (s, when) => `进入${s}：${when}`,
+    direct: (when) => `恢复顺行：${when}`,
+    retroFrom: (when) => `开始逆行：${when}`,
+    inSign: (s) => `在${s}`,
+    ingress: (p, s) => `${p}进入${s}`,
+    newMoon: (s) => `${s}新月`,
+    fullMoon: (s) => `${s}满月`,
+    noAspects: '今天行星之间没有精确相位。',
+    noIngress: '今天没有行星换星座。',
+    noSoon: '未来六周内没有行星开始逆行。',
+    nowAt: '此刻的天空',
+    noonAt: '这一天中午的天空',
+    later: '7 个多月以后',
+  },
+  ja: {
+    moonIn: (s) => `月は${s}`,
+    lit: (n) => `輝面比 ${n}%`,
+    nextSign: (s, when) => `${s}へ移動：${when}`,
+    direct: (when) => `順行に戻る：${when}`,
+    retroFrom: (when) => `逆行開始：${when}`,
+    inSign: (s) => `${s}`,
+    ingress: (p, s) => `${p}が${s}に入ります`,
+    newMoon: (s) => `${s}の新月`,
+    fullMoon: (s) => `${s}の満月`,
+    noAspects: '今日は天体どうしの正確なアスペクトはありません。',
+    noIngress: '今日は星座を移動する天体はありません。',
+    noSoon: 'これから6週間、逆行を始める天体はありません。',
+    nowAt: '今この瞬間の空',
+    noonAt: 'この日の正午の空',
+    later: '7か月以上先',
+  },
+  hi: {
+    moonIn: (s) => `${s} में चंद्रमा`,
+    lit: (n) => `${n}% रोशन`,
+    nextSign: (s, when) => `${s} में प्रवेश: ${when}`,
+    direct: (when) => `मार्गी होगा: ${when}`,
+    retroFrom: (when) => `वक्री होगा: ${when}`,
+    inSign: (s) => `${s} में`,
+    ingress: (p, s) => `${p} का ${s} में प्रवेश`,
+    newMoon: (s) => `${s} में अमावस्या`,
+    fullMoon: (s) => `${s} में पूर्णिमा`,
+    noAspects: 'आज ग्रहों के बीच कोई सटीक दृष्टि नहीं है।',
+    noIngress: 'आज कोई ग्रह राशि नहीं बदल रहा।',
+    noSoon: 'अगले छह हफ़्तों में कोई ग्रह वक्री नहीं हो रहा।',
+    nowAt: 'इस समय का आकाश',
+    noonAt: 'इस दिन दोपहर का आकाश',
+    later: '7 महीने से ज़्यादा बाद',
   },
 };
 const W = L[lang] || L.en;

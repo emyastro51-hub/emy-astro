@@ -1,7 +1,7 @@
 // The compatibility calculator page (compat.html): two people's birth data in, an overall
 // compatibility percentage, four part scores and a free written analysis out. No chart is drawn.
 
-import { t, getLang, nameOf, SIGNS } from './i18n.js';
+import { t, getLang, nameOf, SIGNS, RU_IN } from './i18n.js';
 import { loadEngine, computeChart } from './astro.js';
 import { localToUtc } from './tz.js';
 import { loadMeta, visitorCity } from './cities.js';
@@ -100,6 +100,78 @@ const L = {
     shareText: (a, b, n) => `${a} ile ${b} arasındaki astrolojik uyum: %${n} ✨ Seninkini Emy Astro'da ücretsiz hesapla`,
     badDate: 'Böyle bir tarih yok. Günü ve ayı kontrol et.',
     title: 'Uyum',
+  },
+  it: {
+    names: ['Persona 1', 'Persona 2'],
+    of: (planet, name) => `${planet} di ${name}`,
+    good: 'Armonia', hard: 'Sfida', mixed: 'Misto',
+    best: (b, w) => `La vostra area più forte: ${b}. L’area che richiede più cura: ${w}.`,
+    noTime: (n) => `L’ora di nascita di ${n} non è stata indicata: la Luna è stata calcolata a mezzogiorno e può essere leggermente diversa, e l’Ascendente non è stato considerato.`,
+    moonMaybe: (n, a, b) => `La Luna di ${n} può essere in ${a} o in ${b}.`,
+    share: 'Condividi il risultato', again: 'Nuovo calcolo', copied: 'Risultato e link copiati',
+    shareText: (a, b, n) => `Compatibilità astrologica tra ${a} e ${b}: ${n}% ✨ Calcola la tua gratis su Emy Astro`,
+    badDate: 'Questa data non esiste. Controlla il giorno e il mese.',
+    title: 'Compatibilità',
+  },
+  id: {
+    names: ['Orang 1', 'Orang 2'],
+    of: (planet, name) => `${planet} ${name}`,
+    good: 'Harmonis', hard: 'Tantangan', mixed: 'Campuran',
+    best: (b, w) => `Bidang terkuat kalian: ${b}. Bidang yang paling perlu dijaga: ${w}.`,
+    noTime: (n) => `Jam lahir ${n} tidak diisi, jadi Bulan dihitung pada pukul 12 siang dan bisa sedikit meleset, dan Ascendant tidak dipakai.`,
+    moonMaybe: (n, a, b) => `Bulan ${n} bisa berada di ${a} atau di ${b}.`,
+    share: 'Bagikan hasilnya', again: 'Hitung lagi', copied: 'Hasil dan tautan disalin',
+    shareText: (a, b, n) => `Kecocokan astrologi antara ${a} dan ${b}: ${n}% ✨ Cek punyamu gratis di Emy Astro`,
+    badDate: 'Tanggal itu tidak ada. Periksa tanggal dan bulannya.',
+    title: 'Kecocokan',
+  },
+  ru: {
+    names: ['Человек 1', 'Человек 2'],
+    of: (planet, name) => `${planet} (${name})`,
+    good: 'Гармония', hard: 'Испытание', mixed: 'Смешанный',
+    best: (b, w) => `Ваша самая сильная сторона: ${b}. Сфера, которой нужно больше всего внимания: ${w}.`,
+    noTime: (n) => `${n}: время рождения не указано, поэтому Луна взята на полдень и может немного отличаться, а Асцендент не учитывался.`,
+    moonMaybe: (n, a, b) => `${n}: Луна может быть ${RU_IN[a] || 'в ' + a} или ${RU_IN[b] || 'в ' + b}.`,
+    share: 'Поделиться результатом', again: 'Новый расчёт', copied: 'Результат и ссылка скопированы',
+    shareText: (a, b, n) => `Астрологическая совместимость: ${a} и ${b} — ${n}% ✨ Проверьте свою бесплатно на Emy Astro`,
+    badDate: 'Такой даты не существует. Проверьте день и месяц.',
+    title: 'Совместимость',
+  },
+  zh: {
+    names: ['第一个人', '第二个人'],
+    of: (planet, name) => `${name}的${planet}`,
+    good: '和谐', hard: '挑战', mixed: '混合',
+    best: (b, w) => `你们最强的方面：${b}。最需要用心经营的方面：${w}。`,
+    noTime: (n) => `没有填写${n}的出生时间，所以月亮按中午计算，可能略有偏差，上升点也没有计算在内。`,
+    moonMaybe: (n, a, b) => `${n}的月亮可能在${a}，也可能在${b}。`,
+    share: '分享结果', again: '重新计算', copied: '结果和链接已复制',
+    shareText: (a, b, n) => `${a}和${b}的星座配对指数：${n}% ✨ 在 Emy Astro 免费测测你们的`,
+    badDate: '这个日期不存在。请检查日和月。',
+    title: '配对',
+  },
+  ja: {
+    names: ['1人目', '2人目'],
+    of: (planet, name) => `${name}の${planet}`,
+    good: '調和', hard: '課題', mixed: '混合',
+    best: (b, w) => `いちばん強い分野：${b}。いちばん気をつけたい分野：${w}。`,
+    noTime: (n) => `${n}の出生時刻が入力されていないため、月は正午で計算しており、少しずれることがあります。アセンダントは含めていません。`,
+    moonMaybe: (n, a, b) => `${n}の月は${a}か${b}のどちらかです。`,
+    share: '結果を共有', again: 'もう一度計算', copied: '結果とリンクをコピーしました',
+    shareText: (a, b, n) => `${a}と${b}の相性：${n}% ✨ Emy Astro で無料で診断してみよう`,
+    badDate: 'その日付は存在しません。日と月を確認してください。',
+    title: '相性',
+  },
+  hi: {
+    names: ['पहला व्यक्ति', 'दूसरा व्यक्ति'],
+    of: (planet, name) => `${name} का ${planet}`,
+    good: 'सामंजस्य', hard: 'चुनौती', mixed: 'मिला-जुला',
+    best: (b, w) => `आपका सबसे मज़बूत पक्ष: ${b}। जिस पक्ष पर सबसे ज़्यादा ध्यान चाहिए: ${w}।`,
+    noTime: (n) => `${n} का जन्म समय नहीं दिया गया, इसलिए चंद्रमा दोपहर 12 बजे के हिसाब से लिया गया है और थोड़ा अलग हो सकता है, और लग्न शामिल नहीं किया गया।`,
+    moonMaybe: (n, a, b) => `${n} का चंद्रमा ${a} या ${b} में हो सकता है।`,
+    share: 'नतीजा शेयर करें', again: 'नई गणना', copied: 'नतीजा और लिंक कॉपी हो गए',
+    shareText: (a, b, n) => `${a} और ${b} की ज्योतिषीय अनुकूलता: ${n}% ✨ Emy Astro पर अपनी अनुकूलता मुफ़्त जानें`,
+    badDate: 'यह तारीख़ मौजूद नहीं है। कृपया दिन और महीना जाँचें।',
+    title: 'अनुकूलता',
   },
 };
 const W = L[lang] || L.en;
