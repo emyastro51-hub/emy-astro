@@ -1,0 +1,195 @@
+{
+  "ui": {
+    "steps": "How it is calculated",
+    "day": "Day",
+    "month": "Month",
+    "year": "Year",
+    "total": "Total",
+    "yourNumber": "Your life path number",
+    "master": "Master number",
+    "personality": "Personality",
+    "love": "Love and relationships",
+    "work": "Work and money",
+    "challenge": "Your challenge",
+    "advice": "Your advice",
+    "match": "Numbers that suit you",
+    "share": "Share my number",
+    "again": "Try another date",
+    "copied": "Result and link copied",
+    "shareText": "My life path number is {n}: {title} ✨ Find yours for free with Emy Astro",
+    "pick": "Please choose the day, month and year of birth.",
+    "badDate": "That date does not exist. Please check the day and month.",
+    "number": "Number {n}",
+    "readOther": "Tap any number to read its meaning."
+  },
+  "numbers": {
+    "1": {
+      "title": "The Leader",
+      "keys": [
+        "Independence",
+        "Initiative",
+        "Ambition",
+        "Courage"
+      ],
+      "personality": "As a life path 1, you are a born leader. You like to start things yourself and make your own decisions without waiting for anyone, and your strong will and clear confidence put you out in front wherever you are. Your ideas are original and you dislike copying others, so you prefer to make your own way even when it is harder. You take responsibility quickly, and people respect you for your honesty and your ability to decide.",
+      "love": "In love you need a partner who respects your independence and never tries to control you. You love sincerely and protect the people you love, but you want to keep your own space and your own decisions. A relationship works when you feel your partner stands beside you, not in front of you.",
+      "work": "You succeed in leadership, management, freelancing and starting businesses. You are unhappy repeating other people's orders and shine when the decision is yours. Money comes from initiative and the courage to take chances.",
+      "challenge": "Stubbornness, impatience and finding it hard to ask for help. Always being sure you are right pushes away people who love you.",
+      "advice": "Listen before you decide: a true leader makes the people around them stronger instead of standing alone."
+    },
+    "2": {
+      "title": "The Peacemaker",
+      "keys": [
+        "Cooperation",
+        "Sensitivity",
+        "Calm",
+        "Loyalty"
+      ],
+      "personality": "As a life path 2, you are calm and gentle and understand how people feel before they say a word. You love harmony, dislike conflict, and know how to bring sides together and find the answer that suits everyone. Your strength is patience, diplomacy and an eye for detail, and your intuition reads intentions well. You work best with a partner or a team, and you value loyalty above everything.",
+      "love": "Love is the foundation of your life. You are romantic and faithful and give without counting, and you need kind words and steady attention to feel safe. Neglect hurts you quickly, and you are happiest with a clear and affectionate partner.",
+      "work": "You succeed in mediation, counselling, human resources, design, teamwork and any job that needs taste and patience. Your best results come as a partner or a trusted right hand, and money comes steadily through cooperation.",
+      "challenge": "Oversensitivity, indecision and pleasing others at your own expense. Saying no is hard for you.",
+      "advice": "Your opinion matters as much as anyone's: say it calmly and stop putting yourself last."
+    },
+    "3": {
+      "title": "The Creator",
+      "keys": [
+        "Expression",
+        "Joy",
+        "Creativity",
+        "Sociability"
+      ],
+      "personality": "As a life path 3, you are full of life and ideas. You speak in a captivating way, laugh easily and bring joy into every room you enter. You are gifted at expressing yourself through speech, writing or art, your imagination is wide and your ideas never stop. You love people, you like being in the picture, and you stay optimistic even in hard times.",
+      "love": "In love you need fun, conversation and small adventures. You show your feelings with words and surprises, and a silent or heavy relationship bores you. You get on best with a partner who laughs with you and encourages your talents.",
+      "work": "You succeed in media, writing, marketing, design, teaching, social media and any work with people. Your talent is your capital, and money comes when you turn your ideas into a clear project.",
+      "challenge": "Scattered energy, many beginnings without endings, and mood swings when you do not feel appreciated.",
+      "advice": "Choose one idea and finish it: your talent needs commitment to shine."
+    },
+    "4": {
+      "title": "The Builder",
+      "keys": [
+        "Order",
+        "Hard work",
+        "Stability",
+        "Honesty"
+      ],
+      "personality": "As a life path 4, you are practical, organised and reliable. You build your life step by step on solid ground and avoid risks you have not calculated. You are honest and trustworthy, you keep your word, and you work hard until you reach your goal however long the road. People trust you because you are steady and clear, and they come to you for the practical answer to every problem.",
+      "love": "In love you are faithful and steady and you show your love through actions rather than words. You look for a serious relationship that leads to stability and a home, and you need honesty and clarity. Confusing surprises are not for you, and you are happiest with a calm partner who values your effort.",
+      "work": "You succeed in engineering, accounting, management, construction, technology, real estate and any work that needs precision and order. You build wealth slowly and surely, and you know how to save and plan for the future.",
+      "challenge": "Rigidity, too much worry and working until you are exhausted. Sudden change is hard for you to accept.",
+      "advice": "Your plan is excellent; leave room in it for flexibility and rest."
+    },
+    "5": {
+      "title": "The Free Spirit",
+      "keys": [
+        "Freedom",
+        "Change",
+        "Curiosity",
+        "Travel"
+      ],
+      "personality": "As a life path 5, you love freedom and new experiences. You love travel and meeting new places and people, and routine bores you fast. You are clever and quick-witted, you adapt to any situation, and your words are persuasive and charming. You learn more from life itself than from books, and every change in your life opens a new door.",
+      "love": "In love you need a partner who gives you space and trust and shares your adventures. A restrictive relationship suffocates you, while a relationship full of movement and renewal makes you faithful and passionate. Your passion is strong and boredom is your first enemy.",
+      "work": "You succeed in sales, travel and tourism, media, marketing, trade and freelancing. You need varied work with movement and people. Money comes through quick opportunities, but you need to keep your spending in check.",
+      "challenge": "Haste, restlessness and excess in everything. You leave things halfway when you get bored.",
+      "advice": "Real freedom comes from committing to what you choose: choose with care and see it through."
+    },
+    "6": {
+      "title": "The Nurturer",
+      "keys": [
+        "Responsibility",
+        "Family",
+        "Tenderness",
+        "Beauty"
+      ],
+      "personality": "As a life path 6, you have a big heart and carry responsibility for the people you love. Family, home and friends are at the centre of your life, and you are happy when everyone around you is at ease. You love beauty and harmony, with refined taste in your home, clothes and art. People come to you for advice and support because you are sincere and loyal and know how to make others feel held.",
+      "love": "For you, love is total commitment. You look for a serious relationship, marriage and a warm home, and you give your partner care and attention without limits. You need appreciation and loyalty, and it hurts deeply when your giving goes unseen.",
+      "work": "You succeed in medicine, nursing, teaching, counselling, design, beauty and any work that serves people or adds beauty. You want your work to mean something, and money comes from your good name and people's trust in you.",
+      "challenge": "Interfering in other people's lives, sacrificing too much, and a perfectionism that makes you critical of yourself and others.",
+      "advice": "Care for yourself the way you care for others: no one can pour from an empty cup."
+    },
+    "7": {
+      "title": "The Seeker",
+      "keys": [
+        "Thought",
+        "Wisdom",
+        "Spirituality",
+        "Analysis"
+      ],
+      "personality": "As a life path 7, you are a deep thinker who looks for the truth behind everything. You do not accept shallow answers; you love reading, reflection and research, and you have strong intuition and a clear spiritual side. You need time alone to clear your mind, and others see you as calm or mysterious. Your wisdom grows with age, and people respect your opinion because it is well thought out.",
+      "love": "In love you need trust and depth before anything else. You do not open your heart quickly, but when you love you are sincere and faithful. You get on best with an intelligent partner who respects your silence and your private space and shares deep conversation with you.",
+      "work": "You succeed in scientific research, analysis, technology, programming, writing, medicine, astrology, psychology and any field that needs specialist thinking. Your deep expertise is your income, and you earn most once you become the reference in your field.",
+      "challenge": "Isolation, too much doubt and difficulty expressing feelings. You shut yourself away when you are hurt.",
+      "advice": "Share what you know and what you feel: your wisdom grows when it reaches people."
+    },
+    "8": {
+      "title": "The Powerhouse",
+      "keys": [
+        "Ambition",
+        "Money",
+        "Authority",
+        "Achievement"
+      ],
+      "personality": "As a life path 8, you are ambitious and strong and know what you want. You think practically and on a large scale, and you have a natural gift for management, for making money and for turning ideas into results. Your presence is strong and inspires confidence, and difficulties do not make you give up; they make you more determined. Your goal is clear success, respect and financial independence.",
+      "love": "In love you need a strong partner who respects your ambition and stands with you. You protect the people you love and give them material security, but you need to remember tenderness and time together. A relationship works when there is mutual respect and shared goals.",
+      "work": "You succeed in business management, trade, finance, banking, law, real estate and leadership positions. You have a strong sense for money and investment, and wealth comes from big work, patience and bold decisions.",
+      "challenge": "Putting work before the heart, wanting control, and measuring everything in money.",
+      "advice": "Complete success includes your home and your heart: give the people you love your time, not only your money."
+    },
+    "9": {
+      "title": "The Humanitarian",
+      "keys": [
+        "Giving",
+        "Wisdom",
+        "Compassion",
+        "Idealism"
+      ],
+      "personality": "As a life path 9, you are a big soul who carries other people's cares. You are generous and forgiving, you see the whole picture, and you want to leave a good mark on the world. You have experience that seems older than your years, a wide culture and a fine artistic sense. People feel at ease with you because you accept them as they are, and your life is full of beginnings and endings that teach you wisdom.",
+      "love": "In love you give without conditions and love deeply and romantically. You look for a relationship with meaning and soul, and you need a partner who shares your values and your big dreams. Love teaches you to close old doors so new ones can open.",
+      "work": "You succeed in the arts, teaching, medicine, humanitarian work, media, counselling and any profession that serves people on a large scale. Money comes when you work for what you believe in, and the more you give, the more comes back to you.",
+      "challenge": "Letting go of the past, giving until you are exhausted, and disappointment when people do not live up to your ideals.",
+      "advice": "Let what has ended go in peace: every ending in your life opens a better beginning."
+    },
+    "11": {
+      "title": "The Inspirer",
+      "keys": [
+        "Intuition",
+        "Inspiration",
+        "Sensitivity",
+        "Vision"
+      ],
+      "personality": "11 is a master number that carries the qualities of 2 with double the energy. You are very sensitive, and your intuition is so strong that you sense things before they happen. You have a spiritual vision and the power to inspire people with your words and your presence, and you are often a source of hope for those around you. You live between the world of dreams and reality, and you need calm to use your great gift.",
+      "love": "In love you look for a deep spiritual bond, not an ordinary relationship. You feel your partner without words, and you need a calm and patient person who understands your sensitivity and gives you security. A sincere relationship brings out your very best.",
+      "work": "You succeed in guidance, teaching, the arts, writing, healing, counselling, spiritual fields and any work that inspires people and changes their lives. Money comes when you trust your intuition and bring your message to people.",
+      "challenge": "Tension, too much anxiety and feeling different from everyone. Nervous strain drains your energy.",
+      "advice": "Trust your intuition and protect your calm: your energy is a gift to people when you are at peace."
+    },
+    "22": {
+      "title": "The Master Builder",
+      "keys": [
+        "Vision",
+        "Achievement",
+        "Leadership",
+        "Legacy"
+      ],
+      "personality": "22 is the most powerful master number and carries the qualities of 4 with double the energy. You combine a big dream with the practical ability to make it real. You think of projects that serve large numbers of people, and you have the patience and organisation to build them stone by stone. Once you believe in a goal nothing stops you, and you leave a mark that lasts after you.",
+      "love": "In love you are serious and faithful and look for a life partner who shares your vision and walks the long road with you. You show your love through security and building together, and you need to make time for feelings in the middle of your busy life.",
+      "work": "You succeed in large projects, engineering, architecture, senior management, institutions, international work and public life. You can build great wealth and a successful organisation once you trust yourself and begin.",
+      "challenge": "Heavy pressure, fear of failure and very high demands on yourself and others.",
+      "advice": "Take the first step today: big dreams are built one small step at a time."
+    },
+    "33": {
+      "title": "The Master Teacher",
+      "keys": [
+        "Giving",
+        "Healing",
+        "Compassion",
+        "Teaching"
+      ],
+      "personality": "33 is a rare master number and carries the qualities of 6 with double the energy. Your heart is very wide and you feel responsible for the people around you, as if your mission in life were to teach, heal and care. Your presence is comforting, and people find tenderness and wisdom in you. When you give from the heart, you truly change other people's lives.",
+      "love": "In love you give deep love, protection and great care, and you look for a relationship built on sincerity and shared values. You need a partner who gives back and does not only take, so your heart stays full.",
+      "work": "You succeed in teaching, medicine, therapy, guidance, charity work and art with a message. Your material success comes from serving people sincerely, and your good name is the greatest wealth you own.",
+      "challenge": "Carrying everyone's burdens, forgetting yourself, and feeling guilty when you rest.",
+      "advice": "Rest is part of your mission: take your share of it so you can keep on giving."
+    }
+  }
+}

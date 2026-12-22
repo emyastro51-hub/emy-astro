@@ -1,0 +1,35 @@
+######## numerology.html (life path number calculator) and its menu links
+@@ رقم مسار الحياة
+=> Life path number
+@@ رقم الحياة
+=> Life path
+@@ حاسبة رقم مسار الحياة
+=> Life Path Number Calculator
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Enter your date of birth to find your life path number in numerology and what it says about your personality, love life and work.
+@@ احسب رقمي
+=> Find my number
+@@ معاني أرقام مسار الحياة
+=> Life path number meanings
+@@ عن رقم مسار الحياة
+=> About the life path number
+@@ ما هو رقم مسار الحياة؟
+=> What is the life path number?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> It is the most important number in numerology, and it is calculated from your full date of birth. It describes your core personality, the way you love and work, and the lessons you learn in life. Your number never changes, because it comes from the day you were born.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> How is the life path number calculated?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Each part of the date of birth is added up on its own until it becomes a single digit: the day, then the month, then the year. The three results are then added together and reduced again until you reach a number from 1 to 9, unless the number is 11, 22 or 33, which stay as they are.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Example: 14 March 1995. The day is 1 + 4 = 5, the month is 3, and the year is 1 + 9 + 9 + 5 = 24, then 2 + 4 = 6. The total is 5 + 3 + 6 = 14, then 1 + 4 = 5, so the life path number is 5.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> What are the master numbers 11, 22 and 33?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> They are numbers that are not reduced, because they carry double energy. 11 is the number of inspiration and intuition, 22 the number of great building, and 33 the number of giving and teaching. People with these numbers carry the qualities of 2, 4 and 6 with more power and more responsibility.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> What is the difference between the life path number and the zodiac sign?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Your zodiac sign comes from the position of the Sun on the day you were born, in astrology, while your life path number comes from the digits of your date of birth, in numerology. Both describe your personality from a different angle; to learn your Sun, rising and Moon signs, cast your birth chart.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Cast your birth chart for free

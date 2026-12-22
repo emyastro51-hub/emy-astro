@@ -71,6 +71,7 @@ PART_TITLE = {'personality': 'personality', 'traits': 'keywords', 'love': 'love'
 # pages and features: (key, link, weight, icon); titles and words per language below
 PAGES = [
     ('daily', 'daily.html', 3, 'moon'), ('today', 'today.html', 2, 'moon'), ('chart', 'chart.html', 3, 'wheel'),
+    ('numerology', 'numerology.html', 2, 'star'),
     ('compat', 'compat.html', 3, 'rings'), ('prices', './#prices', 3, 'tag'), ('course', 'course.html', 2, 'cap'),
     ('book', './#book', 2, 'book'), ('booking', 'booking.html', 2, 'tag'), ('charts', 'charts.html', 1, 'wheel'),
     ('reviews', './#reviews', 1, 'star'), ('signs', 'signs.html', 2, 'star'), ('account', 'account.html', 1, 'user'),
@@ -78,6 +79,7 @@ PAGES = [
 ]
 TEXT = {
     'ar': {
+        'numerology': ('رقم مسار الحياة', 'احسب رقمك في علم الأرقام ومعناه', 'رقم مسار الحياة رقمي رقم الحياة علم الارقام علم الأرقام الأرقام ارقام رقم الحظ رقم ميلادي حساب الرقم numerology life path'),
         'daily': ('برجك اليوم', 'توقعاتك اليومية محسوبة على خريطتك',
                   'توقعات توقعاتي اليوم ابراج اليوم برج اليوم حظك حظ برجي برجك يومي باجر غدا توقعات برجي اليومية horoscope daily'),
         'today': ('خريطة اليوم', 'القمر والكواكب المتراجعة وأحداث السماء اليوم',
@@ -103,6 +105,7 @@ TEXT = {
         'faq': 'سؤال', 'price': 'السعر', 'sign': 'برج {name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'en': {
+        'numerology': ('Life path number', 'Your numerology number and its meaning', 'life path number numerology number calculator lucky number destiny master number 11 22 33'),
         'daily': ('Daily horoscope', 'Your daily forecast from your own chart',
                   'horoscope horoscopes today daily my sign forecast forecasts tomorrow luck astrology'),
         'today': ("Today's sky", 'The Moon, retrogrades and what the planets do today',
@@ -126,6 +129,7 @@ TEXT = {
         'faq': 'Question', 'price': 'Price', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'es': {
+        'numerology': ('Número de camino de vida', 'Tu número en numerología y su significado', 'número camino de vida numerología calcular número del destino número maestro'),
         'daily': ('Horóscopo del día', 'Tu predicción diaria según tu carta',
                   'horóscopo horoscopo hoy diario mi signo predicción predicciones mañana suerte astrología'),
         'today': ('El cielo de hoy', 'La Luna, los retrógrados y lo que hacen hoy los planetas',
@@ -149,6 +153,7 @@ TEXT = {
         'faq': 'Pregunta', 'price': 'Precio', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'fr': {
+        'numerology': ('Chemin de vie', 'Votre nombre en numérologie et sa signification', 'chemin de vie numérologie nombre calcul nombre maître destin'),
         'daily': ('Horoscope du jour', 'Votre prévision du jour selon votre thème',
                   'horoscope jour aujourd hui quotidien mon signe prévision prévisions demain chance astrologie'),
         'today': ('Le ciel du jour', 'La Lune, les rétrogrades et ce que font les planètes aujourd’hui',
@@ -172,6 +177,7 @@ TEXT = {
         'faq': 'Question', 'price': 'Prix', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}\u00a0: {part}',
     },
     'pt': {
+        'numerology': ('Número do caminho de vida', 'Seu número na numerologia e o significado', 'número caminho de vida numerologia calcular número mestre destino'),
         'daily': ('Horóscopo do dia', 'A sua previsão diária pelo seu mapa',
                   'horóscopo horoscopo hoje diário meu signo previsão previsões amanhã sorte astrologia'),
         'today': ('O céu de hoje', 'A Lua, os retrógrados e o que os planetas fazem hoje',
@@ -195,6 +201,7 @@ TEXT = {
         'faq': 'Pergunta', 'price': 'Preço', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'de': {
+        'numerology': ('Lebenszahl', 'Deine Zahl in der Numerologie und ihre Bedeutung', 'lebenszahl numerologie zahl berechnen schicksalszahl meisterzahl'),
         'daily': ('Tageshoroskop', 'Deine tägliche Vorhersage nach deinem Horoskop',
                   'horoskop tageshoroskop heute täglich mein sternzeichen vorhersage prognose morgen glück astrologie'),
         'today': ('Der Himmel heute', 'Der Mond, die Rückläufigkeiten und was die Planeten heute tun',
@@ -218,6 +225,7 @@ TEXT = {
         'faq': 'Frage', 'price': 'Preis', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'tr': {
+        'numerology': ('Yaşam yolu sayısı', 'Numerolojideki sayın ve anlamı', 'yaşam yolu sayısı yasam yolu numeroloji sayı hesaplama usta sayı kader sayısı'),
         'daily': ('Günlük burç yorumu', 'Kendi haritana göre günlük öngörün',
                   'burç burc günlük gunluk bugün burcum yorum öngörü yarın şans astroloji'),
         'today': ('Bugünün göğü', 'Ay, retrolar ve gezegenlerin bugün yaptıkları',
@@ -241,6 +249,7 @@ TEXT = {
         'faq': 'Soru', 'price': 'Fiyat', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'it': {
+        'numerology': ('Numero del destino', 'Il tuo numero in numerologia e il suo significato', 'numero del destino sentiero di vita numerologia calcolo numero maestro'),
         'daily': ('Oroscopo del giorno', 'La tua previsione quotidiana dal tuo tema',
                   'oroscopo oggi giornaliero quotidiano mio segno previsione previsioni domani fortuna astrologia'),
         'today': ('Il cielo di oggi', 'La Luna, i retrogradi e cosa fanno i pianeti oggi',
@@ -264,6 +273,7 @@ TEXT = {
         'faq': 'Domanda', 'price': 'Prezzo', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'id': {
+        'numerology': ('Angka jalan hidup', 'Angkamu dalam numerologi dan artinya', 'angka jalan hidup numerologi hitung angka life path angka master'),
         'daily': ('Ramalan zodiak harian', 'Ramalan harianmu dari peta kelahiranmu sendiri',
                   'ramalan zodiak harian hari ini zodiakku ramalanku besok keberuntungan astrologi horoskop'),
         'today': ('Langit hari ini', 'Bulan, retrograde, dan apa yang dilakukan planet hari ini',
@@ -287,6 +297,7 @@ TEXT = {
         'faq': 'Pertanyaan', 'price': 'Harga', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'ru': {
+        'numerology': ('Число жизненного пути', 'Ваше число в нумерологии и его значение', 'число жизненного пути нумерология число судьбы расчет мастер-число'),
         'daily': ('Гороскоп на сегодня', 'Ваш ежедневный прогноз по вашей карте',
                   'гороскоп сегодня ежедневный мой знак прогноз прогнозы завтра удача астрология'),
         'today': ('Небо сегодня', 'Луна, ретроградные планеты и что происходит на небе сегодня',
@@ -310,6 +321,7 @@ TEXT = {
         'faq': 'Вопрос', 'price': 'Цена', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}: {part}',
     },
     'zh': {
+        'numerology': ('生命灵数', '你的数字命理与含义', '生命灵数 生命数字 数字命理 灵数 生命路径数 大师数'),
         'daily': ('每日星座运势', '根据你自己的星盘算出的每日运势',
                   '运势 每日 今日 今天 明天 我的星座 预测 运气 占星'),
         'today': ('今日星象', '月亮、逆行和行星今天的动态',
@@ -333,6 +345,7 @@ TEXT = {
         'faq': '问题', 'price': '价格', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}：{part}',
     },
     'ja': {
+        'numerology': ('ライフパスナンバー', '数秘術のあなたの数字と意味', 'ライフパスナンバー 数秘術 運命数 誕生数 計算 マスターナンバー'),
         'daily': ('今日の星占い', 'あなた自身のホロスコープから見た毎日の運勢',
                   '星占い 占い 運勢 今日 毎日 明日 私の星座 予報 運 占星術'),
         'today': ('今日の空', '月、逆行、そして今日の天体の動き',
@@ -356,6 +369,7 @@ TEXT = {
         'faq': '質問', 'price': '料金', 'sign': '{name}', 'signSub': '{dates}', 'part': '{name}：{part}',
     },
     'hi': {
+        'numerology': ('लाइफ पाथ नंबर', 'अंक ज्योतिष में आपका नंबर और उसका अर्थ', 'लाइफ पाथ नंबर अंक ज्योतिष मूलांक भाग्यांक नंबर निकालें मास्टर नंबर'),
         'daily': ('आज का राशिफल', 'आपकी अपनी कुंडली से बना रोज़ का राशिफल',
                   'राशिफल आज रोज़ाना दैनिक मेरी राशि भविष्यफल कल किस्मत भाग्य ज्योतिष'),
         'today': ('आज का आकाश', 'चंद्रमा, वक्री ग्रह और आज ग्रह क्या कर रहे हैं',

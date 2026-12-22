@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "steps": "Nasıl hesaplanır",
+    "day": "Gün",
+    "month": "Ay",
+    "year": "Yıl",
+    "total": "Toplam",
+    "yourNumber": "Yaşam yolu sayın",
+    "master": "Usta sayı",
+    "personality": "Kişilik",
+    "love": "Aşk ve ilişkiler",
+    "work": "İş ve para",
+    "challenge": "Zorluğun",
+    "advice": "Tavsiyen",
+    "match": "Sana uyan sayılar",
+    "share": "Sayımı paylaş",
+    "again": "Başka bir tarih dene",
+    "copied": "Sonuç ve bağlantı kopyalandı",
+    "shareText": "Yaşam yolu sayım {n}: {title} ✨ Seninkini Emy Astro ile ücretsiz öğren",
+    "pick": "Lütfen doğum gününü, ayını ve yılını seç.",
+    "badDate": "Böyle bir tarih yok. Lütfen günü ve ayı kontrol et.",
+    "number": "{n} sayısı",
+    "readOther": "Anlamını okumak için bir sayıya dokun."
+  },
+  "numbers": {
+    "1": {
+      "title": "Lider",
+      "keys": ["Bağımsızlık", "Girişim", "Hırs", "Cesaret"],
+      "personality": "Yaşam yolu 1 olarak doğuştan bir lidersin. İşleri kendin başlatmayı ve kimseyi beklemeden kendi kararlarını vermeyi seversin; güçlü iraden ve net özgüvenin seni nerede olursan ol öne çıkarır. Fikirlerin özgündür, taklit etmekten hoşlanmazsın ve daha zor olsa bile kendi yolunu açmayı tercih edersin. Sorumluluğu hızla üstlenirsin, insanlar da dürüstlüğün ve karar verme gücün için sana saygı duyar.",
+      "love": "Aşkta bağımsızlığına saygı duyan ve seni asla kontrol etmeye çalışmayan bir partnere ihtiyacın var. İçtenlikle sever, sevdiklerini korursun ama kendi alanını ve kararlarını korumak istersin. İlişki, partnerinin önünde değil yanında durduğunu hissettiğinde yürür.",
+      "work": "Liderlikte, yöneticilikte, serbest çalışmada ve iş kurmada başarılı olursun. Başkalarının emirlerini tekrarlamak seni mutsuz eder; karar sende olduğunda parlarsın. Para, girişkenlikten ve fırsatları yakalama cesaretinden gelir.",
+      "challenge": "İnatçılık, sabırsızlık ve yardım istemekte zorlanmak. Hep haklı olduğuna inanmak seni seven insanları uzaklaştırır.",
+      "advice": "Karar vermeden önce dinle: Gerçek lider yalnız kalmaz, çevresindekileri güçlendirir."
+    },
+    "2": {
+      "title": "Barış Getiren",
+      "keys": ["İş birliği", "Duyarlılık", "Sakinlik", "Sadakat"],
+      "personality": "Yaşam yolu 2 olarak sakin ve naziksin; insanların ne hissettiğini daha bir şey söylemeden anlarsın. Uyumu seversin, çatışmadan hoşlanmazsın ve tarafları yakınlaştırıp herkese uyan çözümü bulmayı bilirsin. Gücün sabırda, diplomaside ve ayrıntıyı görmekte; sezgin de niyetleri çok iyi okur. En iyi bir partnerle ya da ekip içinde çalışırsın ve sadakate her şeyden çok değer verirsin.",
+      "love": "Aşk hayatının temelidir. Romantik ve sadıksın, hesapsız verirsin; kendini güvende hissetmek için güzel sözlere ve sürekli ilgiye ihtiyaç duyarsın. İlgisizlik seni çabuk yaralar; en mutlu olduğun yer açık sözlü ve sevecen bir partnerin yanıdır.",
+      "work": "Arabuluculukta, danışmanlıkta, insan kaynaklarında, tasarımda, ekip çalışmasında ve zevk ile sabır isteyen her işte başarılı olursun. En iyi sonuçlarını ortak ya da güvenilir bir sağ kol olarak alırsın; para da iş birliğiyle düzenli gelir.",
+      "challenge": "Aşırı hassasiyet, kararsızlık ve kendi aleyhine başkalarını memnun etmek. Hayır demek sana zor gelir.",
+      "advice": "Senin fikrin de herkesinki kadar önemli: Sakince söyle ve kendini hep sona koyma."
+    },
+    "3": {
+      "title": "Yaratıcı",
+      "keys": ["İfade", "Neşe", "Yaratıcılık", "Sosyallik"],
+      "personality": "Yaşam yolu 3 olarak hayat ve fikir dolusun. Etkileyici konuşur, kolayca güler ve girdiğin her yere neşe getirirsin. Kendini sözle, yazıyla ya da sanatla ifade etme yeteneğin var; hayal gücün geniş, fikirlerin bitmez. İnsanları seversin, ilgi odağı olmaktan hoşlanırsın ve zor zamanlarda bile iyimser kalırsın.",
+      "love": "Aşkta eğlenceye, sohbete ve küçük maceralara ihtiyacın var. Duygularını sözlerle ve sürprizlerle gösterirsin; sessiz ya da ağır bir ilişki seni sıkar. En iyi seninle birlikte gülen ve yeteneklerini destekleyen biriyle anlaşırsın.",
+      "work": "Medyada, yazarlıkta, pazarlamada, tasarımda, öğretmenlikte, sosyal medyada ve insanlarla iç içe olan her işte başarılı olursun. Yeteneğin sermayendir; para, fikirlerini net bir projeye dönüştürdüğünde gelir.",
+      "challenge": "Dağınık enerji, bitmeyen başlangıçlar ve değer görmediğini hissettiğinde gelen ruh hali dalgalanmaları.",
+      "advice": "Bir fikir seç ve sonuna kadar götür: Yeteneğinin parlaması için bağlılık gerekir."
+    },
+    "4": {
+      "title": "İnşa Eden",
+      "keys": ["Düzen", "Çalışkanlık", "İstikrar", "Dürüstlük"],
+      "personality": "Yaşam yolu 4 olarak pratik, düzenli ve güvenilirsin. Hayatını sağlam bir zemin üzerinde adım adım kurarsın ve hesaplamadığın risklerden kaçınırsın. Dürüst ve güvenilirsin, sözünü tutarsın ve yol ne kadar uzun olursa olsun hedefine ulaşana kadar çok çalışırsın. İnsanlar istikrarlı ve açık olduğun için sana güvenir, her sorunun pratik çözümü için sana gelir.",
+      "love": "Aşkta sadık ve istikrarlısın; sevgini sözlerden çok davranışlarınla gösterirsin. İstikrara ve bir yuvaya giden ciddi bir ilişki ararsın; dürüstlüğe ve açıklığa ihtiyacın var. Kafa karıştıran sürprizler sana göre değil; emeğine değer veren sakin bir partnerle en mutlusun.",
+      "work": "Mühendislikte, muhasebede, yönetimde, inşaatta, teknolojide, gayrimenkulde ve dikkat ile düzen isteyen her işte başarılı olursun. Servetini yavaş ama sağlam kurarsın; biriktirmeyi ve geleceği planlamayı bilirsin.",
+      "challenge": "Katılık, aşırı endişe ve tükenene kadar çalışmak. Ani değişimleri kabullenmek sana zor gelir.",
+      "advice": "Planın mükemmel; içinde esnekliğe ve dinlenmeye de yer bırak."
+    },
+    "5": {
+      "title": "Özgür Ruh",
+      "keys": ["Özgürlük", "Değişim", "Merak", "Seyahat"],
+      "personality": "Yaşam yolu 5 olarak özgürlüğü ve yeni deneyimleri seversin. Seyahat etmeye, yeni yerler ve insanlar tanımaya bayılırsın; rutin seni çabuk sıkar. Zeki ve hazırcevapsın, her duruma uyum sağlarsın, sözlerin ikna edici ve çekicidir. Kitaplardan çok hayatın kendisinden öğrenirsin ve hayatındaki her değişim sana yeni bir kapı açar.",
+      "love": "Aşkta sana alan ve güven veren, maceralarını paylaşan bir partnere ihtiyacın var. Kısıtlayan bir ilişki seni boğar; hareket ve yenilikle dolu bir ilişki ise seni sadık ve tutkulu yapar. Tutkun güçlüdür ve can sıkıntısı bir numaralı düşmanındır.",
+      "work": "Satışta, seyahat ve turizmde, medyada, pazarlamada, ticarette ve serbest çalışmada başarılı olursun. Hareketli, insanlarla dolu, çeşitli bir işe ihtiyacın var. Para hızlı fırsatlarla gelir ama harcamalarını kontrol etmen gerekir.",
+      "challenge": "Acelecilik, huzursuzluk ve her şeyde aşırılık. Sıkıldığında işleri yarıda bırakırsın.",
+      "advice": "Gerçek özgürlük seçtiğine bağlı kalmaktan gelir: Bilinçli seç ve sonuna kadar götür."
+    },
+    "6": {
+      "title": "Koruyan",
+      "keys": ["Sorumluluk", "Aile", "Şefkat", "Güzellik"],
+      "personality": "Yaşam yolu 6 olarak büyük bir kalbin var ve sevdiklerinin sorumluluğunu taşırsın. Aile, ev ve arkadaşlar hayatının merkezindedir; çevrendeki herkes rahat olduğunda mutlu olursun. Güzelliği ve uyumu seversin; evde, giyimde ve sanatta zevkin incedir. İnsanlar dürüst ve sadık olduğun, başkalarını sarıp sarmalamayı bildiğin için sana akıl ve destek için gelir.",
+      "love": "Senin için aşk tam bir bağlılıktır. Ciddi bir ilişki, evlilik ve sıcak bir yuva ararsın; partnerine sınırsız ilgi ve özen gösterirsin. Takdire ve sadakate ihtiyacın var; verdiklerin görülmediğinde çok üzülürsün.",
+      "work": "Tıpta, hemşirelikte, öğretmenlikte, danışmanlıkta, tasarımda, güzellik alanında ve insanlara hizmet eden ya da güzellik katan her işte başarılı olursun. İşinin bir anlamı olsun istersin; para iyi adından ve insanların sana duyduğu güvenden gelir.",
+      "challenge": "Başkalarının hayatına karışmak, kendini fazla feda etmek ve seni hem kendine hem başkalarına karşı eleştirel yapan mükemmeliyetçilik.",
+      "advice": "Başkalarına baktığın gibi kendine de bak: Boş bir bardaktan kimse bir şey dolduramaz."
+    },
+    "7": {
+      "title": "Arayan",
+      "keys": ["Düşünce", "Bilgelik", "Maneviyat", "Analiz"],
+      "personality": "Yaşam yolu 7 olarak her şeyin ardındaki gerçeği arayan derin bir düşünürsün. Yüzeysel cevapları kabul etmezsin; okumayı, düşünmeyi ve araştırmayı seversin, güçlü bir sezgin ve belirgin bir manevi yönün var. Zihnini toparlamak için yalnız kalmaya ihtiyaç duyarsın; başkaları seni sakin ya da gizemli görür. Bilgeliğin yaşla birlikte büyür ve insanlar düşünülmüş olduğu için fikrine saygı duyar.",
+      "love": "Aşkta her şeyden önce güvene ve derinliğe ihtiyacın var. Kalbini çabuk açmazsın ama sevdiğinde içten ve sadıksın. En iyi, sessizliğine ve özel alanına saygı duyan, seninle derin sohbetler paylaşan zeki bir partnerle anlaşırsın.",
+      "work": "Bilimsel araştırmada, analizde, teknolojide, yazılımda, yazarlıkta, tıpta, astrolojide, psikolojide ve uzmanlık gerektiren her alanda başarılı olursun. Derin bilgin gelir kaynağındır; alanında başvurulan kişi olduğunda en çok kazanırsın.",
+      "challenge": "İçine kapanmak, aşırı şüphe ve duygularını ifade etmekte zorlanmak. Kırıldığında kendini kapatırsın.",
+      "advice": "Bildiklerini ve hissettiklerini paylaş: Bilgeliğin insanlara ulaştığında büyür."
+    },
+    "8": {
+      "title": "Güç Sahibi",
+      "keys": ["Hırs", "Para", "Otorite", "Başarı"],
+      "personality": "Yaşam yolu 8 olarak hırslı ve güçlüsün, ne istediğini bilirsin. Pratik ve büyük düşünürsün; yönetmek, para kazanmak ve fikirleri sonuca dönüştürmek için doğal bir yeteneğin var. Varlığın güçlüdür ve güven verir; zorluklar seni vazgeçirmez, daha kararlı yapar. Hedefin net bir başarı, saygı ve maddi bağımsızlıktır.",
+      "love": "Aşkta hırsına saygı duyan ve yanında duran güçlü bir partnere ihtiyacın var. Sevdiklerini korur, onlara maddi güven sağlarsın ama şefkati ve birlikte geçirilen zamanı da hatırlaman gerekir. İlişki karşılıklı saygı ve ortak hedefler olduğunda yürür.",
+      "work": "İşletme yönetiminde, ticarette, finansta, bankacılıkta, hukukta, gayrimenkulde ve liderlik pozisyonlarında başarılı olursun. Para ve yatırım konusunda güçlü bir sezgin var; servet büyük işlerle, sabırla ve cesur kararlarla gelir.",
+      "challenge": "İşi kalbin önüne koymak, her şeyi kontrol etmek istemek ve her şeyi parayla ölçmek.",
+      "advice": "Tam başarı evini ve kalbini de kapsar: Sevdiklerine yalnızca paranı değil, zamanını da ver."
+    },
+    "9": {
+      "title": "İnsancıl",
+      "keys": ["Cömertlik", "Bilgelik", "Merhamet", "İdealizm"],
+      "personality": "Yaşam yolu 9 olarak başkalarının derdini taşıyan büyük bir ruhsun. Cömert ve affedicisin, resmin bütününü görürsün ve dünyada güzel bir iz bırakmak istersin. Yaşından büyük görünen bir tecrüben, geniş bir kültürün ve ince bir sanat duygun var. İnsanlar seninle rahat eder çünkü onları oldukları gibi kabul edersin; hayatın da sana bilgelik öğreten başlangıç ve bitişlerle doludur.",
+      "love": "Aşkta koşulsuz verir, derin ve romantik seversin. Anlamı ve ruhu olan bir ilişki ararsın; değerlerini ve büyük hayallerini paylaşan bir partnere ihtiyacın var. Aşk sana yenileri açılsın diye eski kapıları kapatmayı öğretir.",
+      "work": "Sanatta, öğretmenlikte, tıpta, insani yardım çalışmalarında, medyada, danışmanlıkta ve insanlara geniş ölçekte hizmet eden her meslekte başarılı olursun. Para, inandığın şey için çalıştığında gelir; ne kadar çok verirsen o kadar çok geri döner.",
+      "challenge": "Geçmişi bırakmak, tükenene kadar vermek ve insanlar ideallerine yetişemediğinde yaşanan hayal kırıklığı.",
+      "advice": "Biteni huzurla uğurla: Hayatındaki her son daha güzel bir başlangıç açar."
+    },
+    "11": {
+      "title": "İlham Veren",
+      "keys": ["Sezgi", "İlham", "Duyarlılık", "Vizyon"],
+      "personality": "11, 2 sayısının özelliklerini iki kat enerjiyle taşıyan bir usta sayıdır. Çok duyarlısın ve sezgin o kadar güçlü ki olayları olmadan önce hissedersin. Manevi bir vizyonun ve sözlerinle, varlığınla insanlara ilham verme gücün var; çoğu zaman çevrendekiler için bir umut kaynağısın. Hayallerin dünyasıyla gerçek arasında yaşarsın ve büyük yeteneğini kullanmak için huzura ihtiyaç duyarsın.",
+      "love": "Aşkta sıradan bir ilişki değil, derin bir ruh bağı ararsın. Partnerini sözsüz hissedersin; hassasiyetini anlayan ve sana güven veren sakin, sabırlı birine ihtiyacın var. İçten bir ilişki en güzel hâlini ortaya çıkarır.",
+      "work": "Rehberlikte, öğretmenlikte, sanatta, yazarlıkta, şifa alanında, danışmanlıkta, manevi alanlarda ve insanlara ilham verip hayatlarını değiştiren her işte başarılı olursun. Para, sezgine güvendiğinde ve mesajını insanlara ulaştırdığında gelir.",
+      "challenge": "Gerginlik, aşırı kaygı ve herkesten farklı olma hissi. Sinirsel yük enerjini tüketir.",
+      "advice": "Sezgine güven ve huzurunu koru: Huzurlu olduğunda enerjin insanlara bir armağandır."
+    },
+    "22": {
+      "title": "Usta İnşacı",
+      "keys": ["Vizyon", "Başarı", "Liderlik", "Miras"],
+      "personality": "22, usta sayıların en güçlüsüdür ve 4 sayısının özelliklerini iki kat enerjiyle taşır. Büyük bir hayali onu gerçeğe dönüştürecek pratik yetenekle birleştirirsin. Çok sayıda insana hizmet eden projeler düşünür, onları taş taş kuracak sabra ve düzene sahipsin. Bir hedefe inandığında hiçbir şey seni durduramaz ve senden sonra da kalan bir iz bırakırsın.",
+      "love": "Aşkta ciddi ve sadıksın; vizyonunu paylaşan ve uzun yolda seninle yürüyen bir hayat arkadaşı ararsın. Sevgini güvenle ve birlikte kurduklarınızla gösterirsin; yoğun hayatının ortasında duygulara da zaman ayırman gerekir.",
+      "work": "Büyük projelerde, mühendislikte, mimarlıkta, üst yönetimde, kurumlarda, uluslararası işlerde ve kamu hayatında başarılı olursun. Kendine güvenip başladığında büyük bir servet ve başarılı bir kurum inşa edebilirsin.",
+      "challenge": "Büyük baskı, başarısızlık korkusu ve kendinden ve başkalarından çok yüksek beklentiler.",
+      "advice": "İlk adımı bugün at: Büyük hayaller küçük adımlarla kurulur."
+    },
+    "33": {
+      "title": "Bilge Öğretmen",
+      "keys": ["Vericilik", "Şifa", "Merhamet", "Öğretmek"],
+      "personality": "33, 6 sayısının özelliklerini iki kat enerjiyle taşıyan nadir bir usta sayıdır. Kalbin çok geniştir ve çevrendekilere karşı sorumluluk hissedersin; sanki hayattaki görevin öğretmek, iyileştirmek ve kollamakmış gibi. Varlığın insana huzur verir; insanlar sende şefkat ve bilgelik bulur. Kalpten verdiğinde başkalarının hayatını gerçekten değiştirirsin.",
+      "love": "Aşkta derin bir sevgi, koruma ve büyük bir özen verirsin; içtenliğe ve ortak değerlere dayanan bir ilişki ararsın. Kalbinin dolu kalması için yalnızca alan değil, karşılığında veren bir partnere ihtiyacın var.",
+      "work": "Öğretmenlikte, tıpta, terapide, rehberlikte, hayır işlerinde ve mesajı olan sanatta başarılı olursun. Maddi başarın insanlara içtenlikle hizmet etmekten gelir; iyi adın sahip olduğun en büyük servettir.",
+      "challenge": "Herkesin yükünü taşımak, kendini unutmak ve dinlendiğinde suçluluk duymak.",
+      "advice": "Dinlenmek de görevinin bir parçası: Vermeye devam edebilmek için payını al."
+    }
+  }
+}

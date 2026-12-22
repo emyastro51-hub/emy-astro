@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "steps": "Cómo se calcula",
+    "day": "Día",
+    "month": "Mes",
+    "year": "Año",
+    "total": "Total",
+    "yourNumber": "Tu número de camino de vida",
+    "master": "Número maestro",
+    "personality": "Personalidad",
+    "love": "Amor y relaciones",
+    "work": "Trabajo y dinero",
+    "challenge": "Tu desafío",
+    "advice": "Tu consejo",
+    "match": "Números que encajan contigo",
+    "share": "Compartir mi número",
+    "again": "Probar otra fecha",
+    "copied": "Resultado y enlace copiados",
+    "shareText": "Mi número de camino de vida es el {n}: {title} ✨ Descubre el tuyo gratis con Emy Astro",
+    "pick": "Elige el día, el mes y el año de nacimiento.",
+    "badDate": "Esa fecha no existe. Revisa el día y el mes.",
+    "number": "Número {n}",
+    "readOther": "Toca cualquier número para leer su significado."
+  },
+  "numbers": {
+    "1": {
+      "title": "El Líder",
+      "keys": ["Independencia", "Iniciativa", "Ambición", "Valentía"],
+      "personality": "Con el camino de vida 1 eres líder por naturaleza. Te gusta empezar las cosas tú y tomar tus propias decisiones sin esperar a nadie, y tu voluntad fuerte y tu confianza clara te ponen al frente allí donde estés. Tus ideas son originales y no te gusta copiar, así que prefieres abrir tu propio camino aunque sea más difícil. Asumes responsabilidades enseguida, y la gente te respeta por tu sinceridad y tu capacidad de decidir.",
+      "love": "En el amor necesitas una pareja que respete tu independencia y nunca intente controlarte. Amas con sinceridad y proteges a quienes quieres, pero quieres conservar tu espacio y tus decisiones. La relación funciona cuando sientes que tu pareja está a tu lado y no delante de ti.",
+      "work": "Triunfas en el liderazgo, la dirección, el trabajo por cuenta propia y la creación de negocios. No estás a gusto repitiendo órdenes ajenas y brillas cuando la decisión es tuya. El dinero llega gracias a la iniciativa y al valor de aprovechar las oportunidades.",
+      "challenge": "La terquedad, la impaciencia y lo que te cuesta pedir ayuda. Creer siempre que tienes razón aleja a personas que te quieren.",
+      "advice": "Escucha antes de decidir: un verdadero líder hace más fuertes a los que lo rodean en lugar de quedarse solo."
+    },
+    "2": {
+      "title": "El Pacificador",
+      "keys": ["Cooperación", "Sensibilidad", "Calma", "Lealtad"],
+      "personality": "Con el camino de vida 2 eres tranquilo y amable, y entiendes lo que siente la gente antes de que diga una palabra. Amas la armonía, no soportas los conflictos y sabes acercar a las partes y encontrar la solución que conviene a todos. Tu fuerza es la paciencia, la diplomacia y el ojo para los detalles, y tu intuición lee muy bien las intenciones. Trabajas mejor con una pareja o en equipo, y valoras la lealtad por encima de todo.",
+      "love": "El amor es la base de tu vida. Eres romántico y fiel, das sin contar y necesitas palabras bonitas y una atención constante para sentirte seguro. El descuido te hiere enseguida, y eres más feliz con una pareja clara y cariñosa.",
+      "work": "Triunfas en la mediación, la orientación, los recursos humanos, el diseño, el trabajo en equipo y cualquier oficio que pida gusto y paciencia. Tus mejores resultados llegan como socio o mano derecha de confianza, y el dinero llega de forma estable gracias a la cooperación.",
+      "challenge": "La sensibilidad excesiva, la indecisión y complacer a los demás a costa de ti mismo. Te cuesta decir que no.",
+      "advice": "Tu opinión vale tanto como la de cualquiera: dila con calma y deja de ponerte siempre en último lugar."
+    },
+    "3": {
+      "title": "El Creador",
+      "keys": ["Expresión", "Alegría", "Creatividad", "Sociabilidad"],
+      "personality": "Con el camino de vida 3 estás lleno de vida y de ideas. Hablas de forma cautivadora, te ríes con facilidad y llevas alegría a cualquier lugar al que entras. Tienes un don para expresarte con la palabra, la escritura o el arte, tu imaginación es amplia y tus ideas no paran. Te encanta la gente, te gusta estar en la foto y sigues siendo optimista incluso en los momentos difíciles.",
+      "love": "En el amor necesitas diversión, conversación y pequeñas aventuras. Muestras tus sentimientos con palabras y sorpresas, y una relación silenciosa o pesada te aburre. Te entiendes mejor con una pareja que se ría contigo y anime tus talentos.",
+      "work": "Triunfas en los medios, la escritura, el marketing, el diseño, la enseñanza, las redes sociales y cualquier trabajo de cara al público. Tu talento es tu capital, y el dinero llega cuando conviertes tus ideas en un proyecto claro.",
+      "challenge": "La energía dispersa, muchos comienzos sin final y los cambios de humor cuando no te sientes valorado.",
+      "advice": "Elige una idea y termínala: tu talento necesita compromiso para brillar."
+    },
+    "4": {
+      "title": "El Constructor",
+      "keys": ["Orden", "Esfuerzo", "Estabilidad", "Honradez"],
+      "personality": "Con el camino de vida 4 eres práctico, organizado y fiable. Construyes tu vida paso a paso sobre bases firmes y evitas los riesgos que no has calculado. Eres sincero y honrado, cumples tu palabra y trabajas duro hasta alcanzar tu meta por largo que sea el camino. La gente confía en ti porque eres constante y claro, y acude a ti buscando la solución práctica a cada problema.",
+      "love": "En el amor eres fiel y estable y demuestras tu cariño con hechos más que con palabras. Buscas una relación seria que lleve a la estabilidad y a un hogar, y necesitas sinceridad y claridad. Las sorpresas que desconciertan no son para ti, y eres más feliz con una pareja tranquila que valore tu esfuerzo.",
+      "work": "Triunfas en la ingeniería, la contabilidad, la gestión, la construcción, la tecnología, el sector inmobiliario y cualquier trabajo que exija precisión y orden. Construyes tu patrimonio despacio y con seguridad, y sabes ahorrar y planificar el futuro.",
+      "challenge": "La rigidez, la preocupación excesiva y trabajar hasta agotarte. Te cuesta aceptar los cambios repentinos.",
+      "advice": "Tu plan es excelente; deja en él espacio para la flexibilidad y el descanso."
+    },
+    "5": {
+      "title": "El Espíritu Libre",
+      "keys": ["Libertad", "Cambio", "Curiosidad", "Viajes"],
+      "personality": "Con el camino de vida 5 amas la libertad y las experiencias nuevas. Te encanta viajar y conocer lugares y personas nuevas, y la rutina te aburre enseguida. Eres listo y rápido de reflejos, te adaptas a cualquier situación y tus palabras convencen y encantan. Aprendes más de la propia vida que de los libros, y cada cambio en tu vida te abre una puerta nueva.",
+      "love": "En el amor necesitas una pareja que te dé espacio y confianza y comparta tus aventuras. Una relación que te ata te asfixia, mientras que una relación llena de movimiento y renovación te hace fiel y apasionado. Tu pasión es fuerte y el aburrimiento es tu primer enemigo.",
+      "work": "Triunfas en las ventas, los viajes y el turismo, los medios, el marketing, el comercio y el trabajo por cuenta propia. Necesitas un trabajo variado, con movimiento y gente. El dinero llega por oportunidades rápidas, pero necesitas controlar tus gastos.",
+      "challenge": "La prisa, la inquietud y los excesos en todo. Dejas las cosas a medias cuando te aburres.",
+      "advice": "La verdadera libertad nace de comprometerte con lo que eliges: elige con cuidado y llévalo hasta el final."
+    },
+    "6": {
+      "title": "El Protector",
+      "keys": ["Responsabilidad", "Familia", "Ternura", "Belleza"],
+      "personality": "Con el camino de vida 6 tienes un gran corazón y cargas con la responsabilidad de las personas que quieres. La familia, el hogar y los amigos están en el centro de tu vida, y eres feliz cuando todos a tu alrededor están bien. Amas la belleza y la armonía, con un gusto refinado en tu casa, tu ropa y el arte. La gente te busca para pedir consejo y apoyo porque eres sincero y leal y sabes hacer que los demás se sientan acogidos.",
+      "love": "Para ti, el amor es un compromiso total. Buscas una relación seria, el matrimonio y un hogar cálido, y das a tu pareja cuidados y atención sin límites. Necesitas reconocimiento y lealtad, y te duele mucho que tu entrega pase desapercibida.",
+      "work": "Triunfas en la medicina, la enfermería, la enseñanza, la orientación, el diseño, la belleza y cualquier trabajo que sirva a las personas o aporte belleza. Quieres que tu trabajo tenga sentido, y el dinero llega gracias a tu buen nombre y a la confianza que la gente tiene en ti.",
+      "challenge": "Meterte en la vida de los demás, sacrificarte demasiado y un perfeccionismo que te vuelve crítico contigo y con los demás.",
+      "advice": "Cuídate como cuidas a los demás: nadie puede dar de una taza vacía."
+    },
+    "7": {
+      "title": "El Buscador",
+      "keys": ["Reflexión", "Sabiduría", "Espiritualidad", "Análisis"],
+      "personality": "Con el camino de vida 7 eres un pensador profundo que busca la verdad detrás de todo. No aceptas respuestas superficiales; te encantan la lectura, la reflexión y la investigación, y tienes una intuición fuerte y un lado espiritual claro. Necesitas tiempo a solas para despejar la mente, y los demás te ven tranquilo o misterioso. Tu sabiduría crece con los años, y la gente respeta tu opinión porque está bien pensada.",
+      "love": "En el amor necesitas confianza y profundidad antes que nada. No abres el corazón deprisa, pero cuando amas eres sincero y fiel. Te entiendes mejor con una pareja inteligente que respete tu silencio y tu espacio y comparta contigo conversaciones profundas.",
+      "work": "Triunfas en la investigación científica, el análisis, la tecnología, la programación, la escritura, la medicina, la astrología, la psicología y cualquier campo que pida pensamiento especializado. Tu conocimiento profundo es tu fuente de ingresos, y ganas más cuando te conviertes en referencia en tu campo.",
+      "challenge": "El aislamiento, la desconfianza excesiva y la dificultad para expresar lo que sientes. Te encierras en ti cuando te hieren.",
+      "advice": "Comparte lo que sabes y lo que sientes: tu sabiduría crece cuando llega a la gente."
+    },
+    "8": {
+      "title": "El Poderoso",
+      "keys": ["Ambición", "Dinero", "Autoridad", "Logros"],
+      "personality": "Con el camino de vida 8 eres ambicioso y fuerte y sabes lo que quieres. Piensas de forma práctica y a lo grande, y tienes un don natural para dirigir, ganar dinero y convertir las ideas en resultados. Tu presencia es fuerte e inspira confianza, y las dificultades no te hacen rendirte: te vuelven más decidido. Tu meta es un éxito claro, el respeto y la independencia económica.",
+      "love": "En el amor necesitas una pareja fuerte que respete tu ambición y esté contigo. Proteges a quienes quieres y les das seguridad material, pero tienes que acordarte de la ternura y del tiempo juntos. La relación funciona cuando hay respeto mutuo y metas compartidas.",
+      "work": "Triunfas en la dirección de empresas, el comercio, las finanzas, la banca, el derecho, el sector inmobiliario y los puestos de mando. Tienes buen olfato para el dinero y la inversión, y la riqueza llega con proyectos grandes, paciencia y decisiones audaces.",
+      "challenge": "Poner el trabajo por delante del corazón, querer controlarlo todo y medirlo todo en dinero.",
+      "advice": "El éxito completo incluye tu hogar y tu corazón: da a quienes quieres tu tiempo, no solo tu dinero."
+    },
+    "9": {
+      "title": "El Humanitario",
+      "keys": ["Generosidad", "Sabiduría", "Compasión", "Idealismo"],
+      "personality": "Con el camino de vida 9 eres un alma grande que carga con las preocupaciones de los demás. Eres generoso y sabes perdonar, ves el cuadro completo y quieres dejar una huella buena en el mundo. Tienes una experiencia que parece mayor que tu edad, una cultura amplia y un sentido artístico fino. La gente se siente a gusto contigo porque la aceptas tal como es, y tu vida está llena de comienzos y finales que te enseñan sabiduría.",
+      "love": "En el amor das sin condiciones y amas con profundidad y romanticismo. Buscas una relación con sentido y alma, y necesitas una pareja que comparta tus valores y tus grandes sueños. El amor te enseña a cerrar puertas viejas para que se abran otras nuevas.",
+      "work": "Triunfas en el arte, la enseñanza, la medicina, el trabajo humanitario, los medios, la orientación y cualquier profesión que sirva a la gente a gran escala. El dinero llega cuando trabajas por aquello en lo que crees, y cuanto más das, más te vuelve.",
+      "challenge": "Soltar el pasado, darte hasta agotarte y la decepción cuando la gente no está a la altura de tus ideales.",
+      "advice": "Deja ir en paz lo que ha terminado: cada final en tu vida abre un comienzo mejor."
+    },
+    "11": {
+      "title": "El Inspirador",
+      "keys": ["Intuición", "Inspiración", "Sensibilidad", "Visión"],
+      "personality": "El 11 es un número maestro que lleva las cualidades del 2 con el doble de energía. Eres muy sensible, y tu intuición es tan fuerte que sientes las cosas antes de que pasen. Tienes una visión espiritual y el poder de inspirar a la gente con tus palabras y tu presencia, y a menudo eres una fuente de esperanza para quienes te rodean. Vives entre el mundo de los sueños y la realidad, y necesitas calma para usar tu gran don.",
+      "love": "En el amor buscas un vínculo espiritual profundo, no una relación corriente. Sientes a tu pareja sin palabras, y necesitas a alguien tranquilo y paciente que entienda tu sensibilidad y te dé seguridad. Una relación sincera saca lo mejor de ti.",
+      "work": "Triunfas en la orientación, la enseñanza, el arte, la escritura, la sanación, el asesoramiento, los campos espirituales y cualquier trabajo que inspire a la gente y cambie su vida. El dinero llega cuando confías en tu intuición y llevas tu mensaje a los demás.",
+      "challenge": "La tensión, la ansiedad excesiva y sentirte diferente de todos. La tensión nerviosa te agota.",
+      "advice": "Confía en tu intuición y protege tu calma: tu energía es un regalo para la gente cuando estás en paz."
+    },
+    "22": {
+      "title": "El Maestro Constructor",
+      "keys": ["Visión", "Logros", "Liderazgo", "Legado"],
+      "personality": "El 22 es el número maestro más poderoso y lleva las cualidades del 4 con el doble de energía. Unes un gran sueño con la capacidad práctica de hacerlo realidad. Piensas en proyectos que sirvan a muchísimas personas, y tienes la paciencia y la organización para construirlos piedra a piedra. Cuando crees en una meta, nada te detiene, y dejas una huella que dura después de ti.",
+      "love": "En el amor eres serio y fiel y buscas un compañero de vida que comparta tu visión y recorra contigo el largo camino. Demuestras tu amor con seguridad y con lo que construís juntos, y necesitas reservar tiempo para los sentimientos en medio de tu vida tan ocupada.",
+      "work": "Triunfas en los grandes proyectos, la ingeniería, la arquitectura, la alta dirección, las instituciones, el trabajo internacional y la vida pública. Puedes construir una gran riqueza y una organización de éxito en cuanto confías en ti y empiezas.",
+      "challenge": "La presión enorme, el miedo al fracaso y unas exigencias muy altas contigo y con los demás.",
+      "advice": "Da el primer paso hoy: los grandes sueños se construyen paso a paso."
+    },
+    "33": {
+      "title": "El Maestro Sabio",
+      "keys": ["Entrega", "Sanación", "Compasión", "Enseñanza"],
+      "personality": "El 33 es un número maestro poco frecuente y lleva las cualidades del 6 con el doble de energía. Tu corazón es inmenso y te sientes responsable de quienes te rodean, como si tu misión en la vida fuera enseñar, sanar y cuidar. Tu presencia reconforta, y la gente encuentra en ti ternura y sabiduría. Cuando das desde el corazón, cambias de verdad la vida de los demás.",
+      "love": "En el amor das un amor profundo, protección y muchísimo cuidado, y buscas una relación basada en la sinceridad y en valores compartidos. Necesitas una pareja que también dé y no solo reciba, para que tu corazón siga lleno.",
+      "work": "Triunfas en la enseñanza, la medicina, la terapia, la orientación, el trabajo solidario y el arte con mensaje. Tu éxito material llega al servir a la gente con sinceridad, y tu buen nombre es la mayor riqueza que tienes.",
+      "challenge": "Cargar con el peso de todos, olvidarte de ti y sentirte culpable cuando descansas.",
+      "advice": "El descanso forma parte de tu misión: tómate tu parte para poder seguir dando."
+    }
+  }
+}

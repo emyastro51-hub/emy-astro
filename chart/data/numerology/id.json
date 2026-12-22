@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "steps": "Cara menghitungnya",
+    "day": "Tanggal",
+    "month": "Bulan",
+    "year": "Tahun",
+    "total": "Jumlah",
+    "yourNumber": "Angka jalan hidupmu",
+    "master": "Angka master",
+    "personality": "Kepribadian",
+    "love": "Cinta dan hubungan",
+    "work": "Pekerjaan dan uang",
+    "challenge": "Tantanganmu",
+    "advice": "Saran untukmu",
+    "match": "Angka yang cocok denganmu",
+    "share": "Bagikan angkaku",
+    "again": "Coba tanggal lain",
+    "copied": "Hasil dan tautan disalin",
+    "shareText": "Angka jalan hidupku {n}: {title} ✨ Cari tahu angkamu gratis di Emy Astro",
+    "pick": "Pilih tanggal, bulan, dan tahun lahir.",
+    "badDate": "Tanggal itu tidak ada. Periksa lagi tanggal dan bulannya.",
+    "number": "Angka {n}",
+    "readOther": "Ketuk angka mana pun untuk membaca artinya."
+  },
+  "numbers": {
+    "1": {
+      "title": "Sang Pemimpin",
+      "keys": ["Mandiri", "Inisiatif", "Ambisi", "Berani"],
+      "personality": "Dengan angka jalan hidup 1, kamu pemimpin sejak lahir. Kamu suka memulai sesuatu sendiri dan mengambil keputusan tanpa menunggu siapa pun, dan tekadmu yang kuat serta rasa percaya dirimu yang jelas membuatmu selalu tampil di depan. Ide-idemu orisinal dan kamu tidak suka meniru, jadi kamu lebih memilih membuka jalanmu sendiri walaupun lebih sulit. Kamu cepat memikul tanggung jawab, dan orang menghormatimu karena kejujuran dan ketegasanmu.",
+      "love": "Dalam cinta kamu butuh pasangan yang menghargai kemandirianmu dan tidak pernah mencoba mengaturmu. Kamu mencintai dengan tulus dan melindungi orang yang kamu sayangi, tetapi kamu ingin tetap punya ruang dan keputusan sendiri. Hubungan berjalan baik saat kamu merasa pasanganmu berdiri di sampingmu, bukan di depanmu.",
+      "work": "Kamu sukses dalam kepemimpinan, manajemen, kerja lepas, dan membangun usaha. Kamu tidak betah hanya menjalankan perintah orang lain, dan kamu bersinar saat keputusan ada di tanganmu. Uang datang dari inisiatif dan keberanian mengambil peluang.",
+      "challenge": "Keras kepala, tidak sabar, dan sulit meminta bantuan. Selalu merasa benar membuat orang yang menyayangimu menjauh.",
+      "advice": "Dengarkan dulu sebelum memutuskan: pemimpin sejati membuat orang di sekitarnya lebih kuat, bukan berdiri sendirian."
+    },
+    "2": {
+      "title": "Sang Pendamai",
+      "keys": ["Kerja sama", "Kepekaan", "Tenang", "Setia"],
+      "personality": "Dengan angka jalan hidup 2, kamu tenang dan lembut, dan kamu memahami perasaan orang sebelum mereka berkata apa-apa. Kamu menyukai keharmonisan, tidak suka konflik, dan tahu cara mendekatkan dua pihak serta menemukan jalan keluar yang cocok untuk semua. Kekuatanmu ada pada kesabaran, diplomasi, dan ketelitian, dan intuisimu sangat pandai membaca niat orang. Kamu bekerja paling baik bersama pasangan atau dalam tim, dan kamu menghargai kesetiaan di atas segalanya.",
+      "love": "Cinta adalah fondasi hidupmu. Kamu romantis dan setia, memberi tanpa menghitung, dan butuh kata-kata manis serta perhatian yang terus-menerus agar merasa aman. Sikap cuek cepat melukaimu, dan kamu paling bahagia bersama pasangan yang jelas dan penuh kasih.",
+      "work": "Kamu sukses dalam mediasi, konseling, SDM, desain, kerja tim, dan pekerjaan apa pun yang butuh selera dan kesabaran. Hasil terbaikmu datang saat menjadi partner atau tangan kanan yang dipercaya, dan uang datang dengan stabil lewat kerja sama.",
+      "challenge": "Terlalu perasa, ragu-ragu, dan menyenangkan orang lain dengan mengorbankan dirimu. Kamu sulit berkata tidak.",
+      "advice": "Pendapatmu sama pentingnya dengan pendapat orang lain: sampaikan dengan tenang dan berhentilah selalu menaruh dirimu paling akhir."
+    },
+    "3": {
+      "title": "Sang Kreator",
+      "keys": ["Ekspresi", "Keceriaan", "Kreativitas", "Supel"],
+      "personality": "Dengan angka jalan hidup 3, kamu penuh semangat dan ide. Cara bicaramu memikat, kamu mudah tertawa, dan kamu membawa keceriaan ke mana pun kamu pergi. Kamu berbakat mengekspresikan diri lewat kata-kata, tulisan, atau seni, imajinasimu luas, dan idemu tidak pernah habis. Kamu suka bergaul, senang menjadi pusat perhatian, dan tetap optimis bahkan di masa sulit.",
+      "love": "Dalam cinta kamu butuh keseruan, obrolan, dan petualangan kecil. Kamu menunjukkan perasaan lewat kata-kata dan kejutan, dan hubungan yang sunyi atau berat membuatmu bosan. Kamu paling cocok dengan pasangan yang tertawa bersamamu dan mendukung bakatmu.",
+      "work": "Kamu sukses di media, menulis, pemasaran, desain, mengajar, media sosial, dan pekerjaan apa pun yang berhubungan dengan orang. Bakatmu adalah modalmu, dan uang datang saat kamu mengubah idemu menjadi proyek yang jelas.",
+      "challenge": "Energi yang tercecer, banyak memulai tanpa menyelesaikan, dan suasana hati yang naik turun saat merasa tidak dihargai.",
+      "advice": "Pilih satu ide dan selesaikan sampai tuntas: bakatmu butuh komitmen agar bersinar."
+    },
+    "4": {
+      "title": "Sang Pembangun",
+      "keys": ["Teratur", "Kerja keras", "Stabil", "Jujur"],
+      "personality": "Dengan angka jalan hidup 4, kamu praktis, teratur, dan bisa diandalkan. Kamu membangun hidup selangkah demi selangkah di atas dasar yang kokoh dan menghindari risiko yang belum kamu perhitungkan. Kamu jujur dan amanah, menepati janji, dan bekerja keras sampai mencapai tujuan, sepanjang apa pun jalannya. Orang memercayaimu karena kamu konsisten dan jelas, dan mereka datang kepadamu untuk mencari jalan keluar yang praktis.",
+      "love": "Dalam cinta kamu setia dan stabil, dan kamu menunjukkan cinta lewat tindakan, bukan kata-kata. Kamu mencari hubungan serius yang berujung pada kestabilan dan rumah tangga, dan kamu butuh kejujuran dan kejelasan. Kejutan yang membingungkan bukan untukmu, dan kamu paling bahagia dengan pasangan yang tenang dan menghargai usahamu.",
+      "work": "Kamu sukses di bidang teknik, akuntansi, manajemen, konstruksi, teknologi, properti, dan pekerjaan apa pun yang butuh ketelitian dan keteraturan. Kamu membangun kekayaan perlahan tapi pasti, dan kamu tahu cara menabung serta merencanakan masa depan.",
+      "challenge": "Kaku, terlalu khawatir, dan bekerja sampai kelelahan. Perubahan mendadak sulit kamu terima.",
+      "advice": "Rencanamu sudah sangat bagus; sisakan ruang di dalamnya untuk kelonggaran dan istirahat."
+    },
+    "5": {
+      "title": "Sang Jiwa Bebas",
+      "keys": ["Kebebasan", "Perubahan", "Rasa ingin tahu", "Perjalanan"],
+      "personality": "Dengan angka jalan hidup 5, kamu mencintai kebebasan dan pengalaman baru. Kamu suka bepergian, mengenal tempat dan orang baru, dan rutinitas cepat membuatmu bosan. Kamu cerdas dan cepat tanggap, mudah menyesuaikan diri dengan keadaan apa pun, dan kata-katamu meyakinkan serta memikat. Kamu belajar lebih banyak dari hidup itu sendiri daripada dari buku, dan setiap perubahan dalam hidupmu membuka pintu baru.",
+      "love": "Dalam cinta kamu butuh pasangan yang memberimu ruang dan kepercayaan serta ikut dalam petualanganmu. Hubungan yang mengekang membuatmu sesak, sedangkan hubungan yang penuh gerak dan hal baru membuatmu setia dan penuh gairah. Gairahmu kuat dan kebosanan adalah musuh utamamu.",
+      "work": "Kamu sukses di bidang penjualan, perjalanan dan pariwisata, media, pemasaran, perdagangan, dan kerja lepas. Kamu butuh pekerjaan yang beragam, banyak gerak, dan bertemu orang. Uang datang dari peluang yang cepat, tetapi kamu perlu mengendalikan pengeluaran.",
+      "challenge": "Terburu-buru, gelisah, dan berlebihan dalam segala hal. Kamu meninggalkan sesuatu di tengah jalan saat bosan.",
+      "advice": "Kebebasan sejati datang dari komitmen pada pilihanmu: pilihlah dengan sadar dan jalani sampai selesai."
+    },
+    "6": {
+      "title": "Sang Pengasuh",
+      "keys": ["Tanggung jawab", "Keluarga", "Kasih sayang", "Keindahan"],
+      "personality": "Dengan angka jalan hidup 6, hatimu besar dan kamu memikul tanggung jawab atas orang-orang yang kamu sayangi. Keluarga, rumah, dan sahabat adalah pusat hidupmu, dan kamu bahagia saat semua orang di sekitarmu merasa nyaman. Kamu menyukai keindahan dan keharmonisan, dengan selera yang halus untuk rumah, pakaian, dan seni. Orang datang kepadamu untuk meminta nasihat dan dukungan karena kamu tulus dan setia serta pandai merangkul orang lain.",
+      "love": "Bagimu, cinta adalah komitmen penuh. Kamu mencari hubungan serius, pernikahan, dan rumah yang hangat, dan kamu memberi pasanganmu perhatian dan kasih sayang tanpa batas. Kamu butuh penghargaan dan kesetiaan, dan hatimu sangat terluka saat pengorbananmu tidak terlihat.",
+      "work": "Kamu sukses di bidang kedokteran, keperawatan, pendidikan, konseling, desain, kecantikan, dan pekerjaan apa pun yang melayani orang atau menghadirkan keindahan. Kamu ingin pekerjaanmu bermakna, dan uang datang dari nama baikmu dan kepercayaan orang kepadamu.",
+      "challenge": "Ikut campur dalam hidup orang lain, berkorban terlalu banyak, dan perfeksionisme yang membuatmu keras pada diri sendiri dan orang lain.",
+      "advice": "Rawatlah dirimu seperti kamu merawat orang lain: tak ada yang bisa menuang dari gelas kosong."
+    },
+    "7": {
+      "title": "Sang Pencari",
+      "keys": ["Pemikiran", "Kebijaksanaan", "Spiritualitas", "Analisis"],
+      "personality": "Dengan angka jalan hidup 7, kamu pemikir yang dalam dan selalu mencari kebenaran di balik segala sesuatu. Kamu tidak puas dengan jawaban dangkal; kamu suka membaca, merenung, dan meneliti, dan kamu punya intuisi kuat serta sisi spiritual yang jelas. Kamu butuh waktu sendiri untuk menjernihkan pikiran, dan orang lain melihatmu tenang atau misterius. Kebijaksanaanmu bertambah seiring usia, dan orang menghargai pendapatmu karena selalu dipikirkan matang-matang.",
+      "love": "Dalam cinta kamu butuh kepercayaan dan kedalaman lebih dari apa pun. Kamu tidak cepat membuka hati, tetapi saat mencintai kamu tulus dan setia. Kamu paling cocok dengan pasangan cerdas yang menghargai diammu dan ruang pribadimu serta mau berbagi obrolan yang dalam.",
+      "work": "Kamu sukses di bidang riset ilmiah, analisis, teknologi, pemrograman, menulis, kedokteran, astrologi, psikologi, dan bidang apa pun yang butuh pemikiran khusus. Keahlianmu yang mendalam adalah sumber penghasilanmu, dan kamu paling banyak menghasilkan saat menjadi rujukan di bidangmu.",
+      "challenge": "Menyendiri, terlalu curiga, dan sulit mengungkapkan perasaan. Kamu menutup diri saat terluka.",
+      "advice": "Bagikan apa yang kamu tahu dan rasakan: kebijaksanaanmu bertambah saat sampai kepada orang lain."
+    },
+    "8": {
+      "title": "Sang Penguasa",
+      "keys": ["Ambisi", "Uang", "Wibawa", "Prestasi"],
+      "personality": "Dengan angka jalan hidup 8, kamu ambisius dan kuat dan tahu apa yang kamu mau. Kamu berpikir praktis dan dalam skala besar, dan kamu punya bakat alami untuk memimpin, menghasilkan uang, dan mengubah ide menjadi hasil. Kehadiranmu kuat dan menumbuhkan kepercayaan, dan kesulitan tidak membuatmu menyerah, justru membuatmu makin bertekad. Tujuanmu adalah kesuksesan yang jelas, rasa hormat, dan kebebasan finansial.",
+      "love": "Dalam cinta kamu butuh pasangan kuat yang menghargai ambisimu dan berdiri di sisimu. Kamu melindungi orang yang kamu cintai dan memberi mereka rasa aman secara materi, tetapi kamu perlu ingat untuk memberi kelembutan dan waktu bersama. Hubungan berhasil saat ada saling menghormati dan tujuan bersama.",
+      "work": "Kamu sukses di bidang manajemen bisnis, perdagangan, keuangan, perbankan, hukum, properti, dan posisi pimpinan. Kamu peka terhadap uang dan investasi, dan kekayaan datang dari kerja besar, kesabaran, dan keputusan yang berani.",
+      "challenge": "Mendahulukan pekerjaan di atas hati, ingin mengendalikan segalanya, dan mengukur semuanya dengan uang.",
+      "advice": "Sukses yang utuh juga mencakup rumah dan hatimu: berikan waktumu kepada orang yang kamu cintai, bukan hanya uangmu."
+    },
+    "9": {
+      "title": "Sang Humanis",
+      "keys": ["Murah hati", "Kebijaksanaan", "Welas asih", "Idealisme"],
+      "personality": "Dengan angka jalan hidup 9, kamu jiwa besar yang ikut memikul beban orang lain. Kamu murah hati dan pemaaf, melihat gambaran utuh, dan ingin meninggalkan jejak baik di dunia. Pengalamanmu terasa lebih matang dari usiamu, wawasanmu luas, dan jiwa seni dalam dirimu halus. Orang merasa nyaman denganmu karena kamu menerima mereka apa adanya, dan hidupmu penuh awal dan akhir yang mengajarimu kebijaksanaan.",
+      "love": "Dalam cinta kamu memberi tanpa syarat dan mencintai dengan dalam dan romantis. Kamu mencari hubungan yang bermakna dan berjiwa, dan kamu butuh pasangan yang berbagi nilai dan mimpi besarmu. Cinta mengajarimu menutup pintu lama agar pintu baru terbuka.",
+      "work": "Kamu sukses di bidang seni, pendidikan, kedokteran, kerja kemanusiaan, media, konseling, dan profesi apa pun yang melayani banyak orang. Uang datang saat kamu bekerja untuk hal yang kamu yakini, dan makin banyak kamu memberi, makin banyak yang kembali kepadamu.",
+      "challenge": "Sulit melepaskan masa lalu, memberi sampai kelelahan, dan kecewa saat orang tidak sesuai dengan idealismemu.",
+      "advice": "Lepaskan dengan damai apa yang sudah berakhir: setiap akhir dalam hidupmu membuka awal yang lebih indah."
+    },
+    "11": {
+      "title": "Sang Pemberi Inspirasi",
+      "keys": ["Intuisi", "Inspirasi", "Kepekaan", "Visi"],
+      "personality": "11 adalah angka master yang membawa sifat angka 2 dengan energi dua kali lipat. Kamu sangat peka, dan intuisimu begitu kuat sampai kamu bisa merasakan sesuatu sebelum terjadi. Kamu punya visi spiritual dan kemampuan menginspirasi orang lewat kata-kata dan kehadiranmu, dan sering kali kamu menjadi sumber harapan bagi orang di sekitarmu. Kamu hidup di antara dunia mimpi dan kenyataan, dan kamu butuh ketenangan untuk memakai bakat besarmu.",
+      "love": "Dalam cinta kamu mencari ikatan jiwa yang dalam, bukan hubungan biasa. Kamu bisa merasakan pasanganmu tanpa kata-kata, dan kamu butuh orang yang tenang dan sabar yang memahami kepekaanmu dan memberimu rasa aman. Hubungan yang tulus membuatmu menjadi versi terbaik dirimu.",
+      "work": "Kamu sukses di bidang bimbingan, pendidikan, seni, menulis, penyembuhan, konseling, bidang spiritual, dan pekerjaan apa pun yang menginspirasi orang dan mengubah hidup mereka. Uang datang saat kamu percaya pada intuisimu dan menyampaikan pesanmu kepada orang lain.",
+      "challenge": "Tegang, terlalu cemas, dan merasa berbeda dari semua orang. Tekanan saraf menguras energimu.",
+      "advice": "Percayai intuisimu dan jagalah ketenanganmu: energimu menjadi hadiah bagi orang lain saat hatimu damai."
+    },
+    "22": {
+      "title": "Sang Pembangun Agung",
+      "keys": ["Visi", "Pencapaian", "Kepemimpinan", "Warisan"],
+      "personality": "22 adalah angka master paling kuat dan membawa sifat angka 4 dengan energi dua kali lipat. Kamu memadukan mimpi besar dengan kemampuan praktis untuk mewujudkannya. Kamu memikirkan proyek yang melayani banyak sekali orang, dan kamu punya kesabaran serta kemampuan mengatur untuk membangunnya batu demi batu. Saat kamu yakin pada sebuah tujuan, tak ada yang bisa menghentikanmu, dan kamu meninggalkan jejak yang bertahan setelah dirimu.",
+      "love": "Dalam cinta kamu serius dan setia, dan kamu mencari pendamping hidup yang berbagi visimu dan menempuh jalan panjang bersamamu. Kamu menunjukkan cinta lewat rasa aman dan apa yang kalian bangun bersama, dan kamu perlu menyisihkan waktu untuk perasaan di tengah kesibukanmu yang besar.",
+      "work": "Kamu sukses dalam proyek besar, teknik, arsitektur, manajemen puncak, lembaga, pekerjaan internasional, dan kehidupan publik. Kamu mampu membangun kekayaan besar dan organisasi yang sukses begitu kamu percaya pada dirimu dan mulai melangkah.",
+      "challenge": "Tekanan yang besar, takut gagal, dan tuntutan sangat tinggi pada diri sendiri dan orang lain.",
+      "advice": "Ambil langkah pertama hari ini: mimpi besar dibangun selangkah kecil demi selangkah kecil."
+    },
+    "33": {
+      "title": "Sang Guru Bijak",
+      "keys": ["Memberi", "Penyembuhan", "Welas asih", "Mengajar"],
+      "personality": "33 adalah angka master yang langka dan membawa sifat angka 6 dengan energi dua kali lipat. Hatimu sangat luas dan kamu merasa bertanggung jawab atas orang-orang di sekitarmu, seolah misi hidupmu adalah mengajar, menyembuhkan, dan merawat. Kehadiranmu menenangkan, dan orang menemukan kasih sayang dan kebijaksanaan dalam dirimu. Saat kamu memberi dengan sepenuh hati, kamu benar-benar mengubah hidup orang lain.",
+      "love": "Dalam cinta kamu memberi cinta yang dalam, perlindungan, dan perhatian besar, dan kamu mencari hubungan yang dibangun di atas ketulusan dan nilai bersama. Kamu butuh pasangan yang juga memberi, bukan hanya menerima, agar hatimu tetap penuh.",
+      "work": "Kamu sukses di bidang pendidikan, kedokteran, terapi, bimbingan, kerja sosial, dan seni yang membawa pesan. Kesuksesan materimu datang dari melayani orang dengan tulus, dan nama baikmu adalah kekayaan terbesarmu.",
+      "challenge": "Memikul beban semua orang, melupakan dirimu sendiri, dan merasa bersalah saat beristirahat.",
+      "advice": "Istirahat adalah bagian dari misimu: ambil bagianmu agar kamu bisa terus memberi."
+    }
+  }
+}

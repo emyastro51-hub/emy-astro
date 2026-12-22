@@ -1,0 +1,35 @@
+######## numerology.html (life path number calculator) and its menu links
+@@ رقم مسار الحياة
+=> Angka jalan hidup
+@@ رقم الحياة
+=> Jalan hidup
+@@ حاسبة رقم مسار الحياة
+=> Kalkulator angka jalan hidup
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Masukkan tanggal lahirmu untuk mengetahui angka jalan hidupmu dalam numerologi dan artinya bagi kepribadian, kisah cinta, dan pekerjaanmu.
+@@ احسب رقمي
+=> Hitung angkaku
+@@ معاني أرقام مسار الحياة
+=> Arti angka jalan hidup
+@@ عن رقم مسار الحياة
+=> Tentang angka jalan hidup
+@@ ما هو رقم مسار الحياة؟
+=> Apa itu angka jalan hidup?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> Ini adalah angka terpenting dalam numerologi, dan dihitung dari tanggal lahirmu yang lengkap. Angka ini menggambarkan kepribadian dasarmu, caramu mencintai dan bekerja, serta pelajaran yang kamu dapat dalam hidup. Angkamu tidak pernah berubah karena berasal dari hari kelahiranmu.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> Bagaimana cara menghitung angka jalan hidup?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Setiap bagian tanggal lahir dijumlahkan sendiri-sendiri sampai menjadi satu digit: tanggal, lalu bulan, lalu tahun. Setelah itu ketiga hasilnya dijumlahkan dan disederhanakan lagi sampai didapat angka 1 sampai 9, kecuali jika angkanya 11, 22, atau 33, yang dibiarkan apa adanya.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Contoh: 14 Maret 1995. Tanggalnya 1 + 4 = 5, bulannya 3, dan tahunnya 1 + 9 + 9 + 5 = 24, lalu 2 + 4 = 6. Jumlahnya 5 + 3 + 6 = 14, lalu 1 + 4 = 5, jadi angka jalan hidupnya adalah 5.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> Apa itu angka master 11, 22, dan 33?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> Angka ini tidak disederhanakan karena membawa energi dua kali lipat. 11 adalah angka inspirasi dan intuisi, 22 angka pembangunan besar, dan 33 angka memberi dan mengajar. Pemiliknya membawa sifat angka 2, 4, dan 6 dengan kekuatan dan tanggung jawab yang lebih besar.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> Apa bedanya angka jalan hidup dan zodiak?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Zodiakmu berasal dari posisi Matahari pada hari kamu lahir, dalam astrologi, sedangkan angka jalan hidupmu berasal dari angka-angka tanggal lahirmu, dalam numerologi. Keduanya menggambarkan kepribadianmu dari sudut yang berbeda; untuk mengetahui zodiak Matahari, ascendant, dan Bulanmu, buat peta kelahiranmu.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Buat peta kelahiranmu gratis

@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "steps": "Come si calcola",
+    "day": "Giorno",
+    "month": "Mese",
+    "year": "Anno",
+    "total": "Totale",
+    "yourNumber": "Il tuo numero del destino",
+    "master": "Numero maestro",
+    "personality": "Personalità",
+    "love": "Amore e relazioni",
+    "work": "Lavoro e soldi",
+    "challenge": "La tua sfida",
+    "advice": "Il tuo consiglio",
+    "match": "I numeri in sintonia con te",
+    "share": "Condividi il mio numero",
+    "again": "Prova un’altra data",
+    "copied": "Risultato e link copiati",
+    "shareText": "Il mio numero del destino è il {n}: {title} ✨ Scopri il tuo gratis con Emy Astro",
+    "pick": "Scegli il giorno, il mese e l’anno di nascita.",
+    "badDate": "Questa data non esiste. Controlla il giorno e il mese.",
+    "number": "Numero {n}",
+    "readOther": "Tocca un numero per leggerne il significato."
+  },
+  "numbers": {
+    "1": {
+      "title": "Il Leader",
+      "keys": ["Indipendenza", "Iniziativa", "Ambizione", "Coraggio"],
+      "personality": "Con il numero del destino 1 sei un leader nato. Ti piace avviare le cose da solo e prendere le tue decisioni senza aspettare nessuno, e la tua volontà forte e la tua sicurezza chiara ti mettono davanti ovunque tu sia. Le tue idee sono originali e non ti piace copiare, quindi preferisci aprirti la tua strada anche se è più difficile. Ti prendi le responsabilità in fretta, e la gente ti rispetta per la tua sincerità e la tua capacità di decidere.",
+      "love": "In amore ti serve un partner che rispetti la tua indipendenza e non provi mai a controllarti. Ami sinceramente e proteggi chi ami, ma vuoi conservare il tuo spazio e le tue decisioni. La relazione funziona quando senti che l’altro ti sta accanto e non davanti.",
+      "work": "Hai successo nel comando, nella gestione, nel lavoro autonomo e nell’avvio di attività. Ripetere gli ordini degli altri ti rende infelice, e brilli quando la decisione è tua. I soldi arrivano dall’iniziativa e dal coraggio di cogliere le occasioni.",
+      "challenge": "La testardaggine, l’impazienza e la fatica a chiedere aiuto. Credere di avere sempre ragione allontana persone che ti vogliono bene.",
+      "advice": "Ascolta prima di decidere: un vero leader rende più forti quelli che ha intorno invece di restare solo."
+    },
+    "2": {
+      "title": "Il Pacificatore",
+      "keys": ["Collaborazione", "Sensibilità", "Calma", "Lealtà"],
+      "personality": "Con il numero del destino 2 sei calmo e gentile e capisci cosa provano le persone prima che dicano una parola. Ami l’armonia, detesti i conflitti e sai avvicinare le parti e trovare la soluzione che va bene a tutti. La tua forza è la pazienza, la diplomazia e l’occhio per i dettagli, e il tuo intuito legge benissimo le intenzioni. Lavori meglio in coppia o in squadra e metti la lealtà sopra ogni cosa.",
+      "love": "L’amore è la base della tua vita. Sei romantico e fedele, dai senza contare e hai bisogno di parole dolci e di attenzioni costanti per sentirti al sicuro. La trascuratezza ti ferisce subito, e sei più felice con un partner chiaro e affettuoso.",
+      "work": "Hai successo nella mediazione, nella consulenza, nelle risorse umane, nel design, nel lavoro di squadra e in ogni mestiere che chiede gusto e pazienza. I tuoi risultati migliori arrivano come socio o braccio destro di fiducia, e i soldi arrivano con costanza grazie alla collaborazione.",
+      "challenge": "L’ipersensibilità, l’indecisione e il compiacere gli altri a tue spese. Dire di no ti costa fatica.",
+      "advice": "La tua opinione conta quanto quella degli altri: dilla con calma e smetti di metterti sempre all’ultimo posto."
+    },
+    "3": {
+      "title": "Il Creativo",
+      "keys": ["Espressione", "Gioia", "Creatività", "Socievolezza"],
+      "personality": "Con il numero del destino 3 sei pieno di vita e di idee. Parli in modo coinvolgente, ridi facilmente e porti allegria ovunque entri. Hai il dono di esprimerti con la parola, la scrittura o l’arte, la tua fantasia è ampia e le idee non si fermano mai. Ami la gente, ti piace stare sotto i riflettori e resti ottimista anche nei momenti difficili.",
+      "love": "In amore ti servono divertimento, conversazione e piccole avventure. Mostri i tuoi sentimenti con parole e sorprese, e una relazione silenziosa o pesante ti annoia. Vai d’accordo soprattutto con un partner che ride con te e incoraggia i tuoi talenti.",
+      "work": "Hai successo nei media, nella scrittura, nel marketing, nel design, nell’insegnamento, sui social e in ogni lavoro a contatto con le persone. Il tuo talento è il tuo capitale, e i soldi arrivano quando trasformi le tue idee in un progetto chiaro.",
+      "challenge": "L’energia dispersa, tanti inizi senza fine e gli sbalzi d’umore quando non ti senti apprezzato.",
+      "advice": "Scegli un’idea e portala a termine: il tuo talento ha bisogno di impegno per brillare."
+    },
+    "4": {
+      "title": "Il Costruttore",
+      "keys": ["Ordine", "Impegno", "Stabilità", "Onestà"],
+      "personality": "Con il numero del destino 4 sei pratico, ordinato e affidabile. Costruisci la tua vita passo dopo passo su basi solide ed eviti i rischi che non hai calcolato. Sei sincero e onesto, mantieni la parola e lavori sodo finché non raggiungi il tuo obiettivo, per quanto lunga sia la strada. La gente si fida di te perché sei costante e chiaro, e viene da te per la soluzione pratica a ogni problema.",
+      "love": "In amore sei fedele e stabile e dimostri il tuo affetto con i fatti più che con le parole. Cerchi una relazione seria che porti alla stabilità e a una casa, e hai bisogno di sincerità e chiarezza. Le sorprese che confondono non fanno per te, e sei più felice con un partner tranquillo che apprezzi il tuo impegno.",
+      "work": "Hai successo nell’ingegneria, nella contabilità, nella gestione, nell’edilizia, nella tecnologia, nel settore immobiliare e in ogni lavoro che chiede precisione e ordine. Costruisci il tuo patrimonio lentamente e con sicurezza, e sai risparmiare e pianificare il futuro.",
+      "challenge": "La rigidità, le troppe preoccupazioni e il lavorare fino a sfinirti. I cambiamenti improvvisi ti sono difficili da accettare.",
+      "advice": "Il tuo piano è ottimo; lasciaci spazio per la flessibilità e il riposo."
+    },
+    "5": {
+      "title": "Lo Spirito Libero",
+      "keys": ["Libertà", "Cambiamento", "Curiosità", "Viaggi"],
+      "personality": "Con il numero del destino 5 ami la libertà e le esperienze nuove. Adori viaggiare e conoscere posti e persone nuove, e la routine ti annoia presto. Sei sveglio e pronto di battuta, ti adatti a ogni situazione e le tue parole convincono e affascinano. Impari più dalla vita stessa che dai libri, e ogni cambiamento nella tua vita ti apre una porta nuova.",
+      "love": "In amore ti serve un partner che ti dia spazio e fiducia e condivida le tue avventure. Una relazione che lega ti soffoca, mentre una relazione piena di movimento e novità ti rende fedele e appassionato. La tua passione è forte e la noia è il tuo primo nemico.",
+      "work": "Hai successo nelle vendite, nei viaggi e nel turismo, nei media, nel marketing, nel commercio e nel lavoro autonomo. Ti serve un lavoro vario, con movimento e persone. I soldi arrivano da occasioni rapide, ma devi tenere sotto controllo le spese.",
+      "challenge": "La fretta, l’irrequietezza e gli eccessi in tutto. Lasci le cose a metà quando ti annoi.",
+      "advice": "La vera libertà nasce dall’impegno verso ciò che scegli: scegli con cura e vai fino in fondo."
+    },
+    "6": {
+      "title": "Il Protettore",
+      "keys": ["Responsabilità", "Famiglia", "Tenerezza", "Bellezza"],
+      "personality": "Con il numero del destino 6 hai un cuore grande e porti la responsabilità delle persone che ami. Famiglia, casa e amici sono al centro della tua vita, e sei felice quando tutti intorno a te stanno bene. Ami la bellezza e l’armonia, con un gusto raffinato per la casa, i vestiti e l’arte. La gente viene da te per consigli e sostegno perché sei sincero e leale e sai far sentire accolti gli altri.",
+      "love": "Per te l’amore è un impegno totale. Cerchi una relazione seria, il matrimonio e una casa calda, e dai al partner cura e attenzione senza limiti. Hai bisogno di riconoscenza e fedeltà, e soffri molto quando la tua dedizione non viene vista.",
+      "work": "Hai successo nella medicina, nell’assistenza infermieristica, nell’insegnamento, nella consulenza, nel design, nell’estetica e in ogni lavoro che serve le persone o porta bellezza. Vuoi che il tuo lavoro abbia un senso, e i soldi arrivano dal tuo buon nome e dalla fiducia che la gente ha in te.",
+      "challenge": "Intrometterti nella vita degli altri, sacrificarti troppo e un perfezionismo che ti rende critico con te stesso e con gli altri.",
+      "advice": "Prenditi cura di te come ti prendi cura degli altri: nessuno può versare da una tazza vuota."
+    },
+    "7": {
+      "title": "Il Cercatore",
+      "keys": ["Riflessione", "Saggezza", "Spiritualità", "Analisi"],
+      "personality": "Con il numero del destino 7 sei un pensatore profondo che cerca la verità dietro ogni cosa. Le risposte superficiali non ti bastano; ami leggere, riflettere e fare ricerca, e hai un intuito forte e un lato spirituale evidente. Hai bisogno di tempo da solo per schiarirti la mente, e gli altri ti vedono calmo o misterioso. La tua saggezza cresce con gli anni, e la gente rispetta la tua opinione perché è ponderata.",
+      "love": "In amore ti servono prima di tutto fiducia e profondità. Non apri il cuore in fretta, ma quando ami sei sincero e fedele. Vai d’accordo soprattutto con un partner intelligente che rispetti il tuo silenzio e il tuo spazio e condivida con te conversazioni profonde.",
+      "work": "Hai successo nella ricerca scientifica, nell’analisi, nella tecnologia, nella programmazione, nella scrittura, nella medicina, nell’astrologia, nella psicologia e in ogni campo che chiede un pensiero specialistico. La tua competenza profonda è il tuo reddito, e guadagni di più quando diventi un punto di riferimento nel tuo campo.",
+      "challenge": "L’isolamento, la diffidenza eccessiva e la fatica a esprimere i sentimenti. Ti chiudi in te stesso quando vieni ferito.",
+      "advice": "Condividi ciò che sai e ciò che senti: la tua saggezza cresce quando arriva alle persone."
+    },
+    "8": {
+      "title": "Il Potente",
+      "keys": ["Ambizione", "Denaro", "Autorità", "Successo"],
+      "personality": "Con il numero del destino 8 sei ambizioso e forte e sai cosa vuoi. Pensi in modo pratico e in grande, e hai un talento naturale per dirigere, guadagnare e trasformare le idee in risultati. La tua presenza è forte e ispira fiducia, e le difficoltà non ti fanno arrendere: ti rendono più determinato. Il tuo obiettivo è un successo chiaro, il rispetto e l’indipendenza economica.",
+      "love": "In amore ti serve un partner forte che rispetti la tua ambizione e ti stia accanto. Proteggi chi ami e gli dai sicurezza materiale, ma devi ricordarti della tenerezza e del tempo insieme. La relazione funziona quando c’è rispetto reciproco e obiettivi comuni.",
+      "work": "Hai successo nella gestione d’impresa, nel commercio, nella finanza, nelle banche, nel diritto, nel settore immobiliare e nei ruoli di comando. Hai fiuto per il denaro e gli investimenti, e la ricchezza arriva da grandi progetti, pazienza e decisioni audaci.",
+      "challenge": "Mettere il lavoro prima del cuore, voler controllare tutto e misurare tutto in denaro.",
+      "advice": "Il successo completo comprende la tua casa e il tuo cuore: dai a chi ami il tuo tempo, non solo i tuoi soldi."
+    },
+    "9": {
+      "title": "L’Umanitario",
+      "keys": ["Generosità", "Saggezza", "Compassione", "Idealismo"],
+      "personality": "Con il numero del destino 9 sei un’anima grande che porta le preoccupazioni degli altri. Sei generoso e sai perdonare, vedi il quadro completo e vuoi lasciare un buon segno nel mondo. Hai un’esperienza che sembra più grande della tua età, una cultura ampia e un raffinato senso artistico. La gente sta bene con te perché la accetti com’è, e la tua vita è piena di inizi e di fini che ti insegnano la saggezza.",
+      "love": "In amore dai senza condizioni e ami con profondità e romanticismo. Cerchi una relazione con un senso e un’anima, e ti serve un partner che condivida i tuoi valori e i tuoi grandi sogni. L’amore ti insegna a chiudere le vecchie porte perché se ne aprano di nuove.",
+      "work": "Hai successo nell’arte, nell’insegnamento, nella medicina, nel lavoro umanitario, nei media, nella consulenza e in ogni professione che serve le persone su larga scala. I soldi arrivano quando lavori per ciò in cui credi, e più dai, più ti torna indietro.",
+      "challenge": "Lasciare andare il passato, darti fino allo sfinimento e la delusione quando le persone non sono all’altezza dei tuoi ideali.",
+      "advice": "Lascia andare in pace ciò che è finito: ogni fine nella tua vita apre un inizio più bello."
+    },
+    "11": {
+      "title": "L’Ispiratore",
+      "keys": ["Intuito", "Ispirazione", "Sensibilità", "Visione"],
+      "personality": "L’11 è un numero maestro che porta le qualità del 2 con il doppio dell’energia. Sei molto sensibile, e il tuo intuito è così forte che senti le cose prima che accadano. Hai una visione spirituale e il potere di ispirare le persone con le tue parole e la tua presenza, e spesso sei una fonte di speranza per chi ti sta intorno. Vivi tra il mondo dei sogni e la realtà, e hai bisogno di calma per usare il tuo grande dono.",
+      "love": "In amore cerchi un legame spirituale profondo, non una relazione qualsiasi. Senti il partner senza parole, e ti serve una persona calma e paziente che capisca la tua sensibilità e ti dia sicurezza. Una relazione sincera tira fuori il meglio di te.",
+      "work": "Hai successo nell’orientamento, nell’insegnamento, nell’arte, nella scrittura, nella cura, nella consulenza, nei campi spirituali e in ogni lavoro che ispira le persone e cambia la loro vita. I soldi arrivano quando ti fidi del tuo intuito e porti il tuo messaggio agli altri.",
+      "challenge": "La tensione, l’ansia eccessiva e la sensazione di essere diverso da tutti. Lo stress nervoso ti prosciuga.",
+      "advice": "Fidati del tuo intuito e proteggi la tua calma: la tua energia è un dono per gli altri quando sei in pace."
+    },
+    "22": {
+      "title": "Il Maestro Costruttore",
+      "keys": ["Visione", "Realizzazione", "Leadership", "Eredità"],
+      "personality": "Il 22 è il numero maestro più potente e porta le qualità del 4 con il doppio dell’energia. Unisci un grande sogno alla capacità pratica di realizzarlo. Pensi a progetti che servano tantissime persone, e hai la pazienza e l’organizzazione per costruirli pietra su pietra. Quando credi in un obiettivo niente ti ferma, e lasci un segno che resta dopo di te.",
+      "love": "In amore sei serio e fedele e cerchi un compagno di vita che condivida la tua visione e faccia con te la lunga strada. Mostri il tuo amore con la sicurezza e con ciò che costruite insieme, e devi tenere del tempo per i sentimenti in mezzo alla tua vita così piena.",
+      "work": "Hai successo nei grandi progetti, nell’ingegneria, nell’architettura, nell’alta direzione, nelle istituzioni, nel lavoro internazionale e nella vita pubblica. Puoi costruire una grande ricchezza e un’organizzazione di successo appena ti fidi di te e cominci.",
+      "challenge": "La pressione enorme, la paura di fallire e pretese altissime verso te stesso e gli altri.",
+      "advice": "Fai il primo passo oggi: i grandi sogni si costruiscono un piccolo passo alla volta."
+    },
+    "33": {
+      "title": "Il Maestro Saggio",
+      "keys": ["Dedizione", "Guarigione", "Compassione", "Insegnamento"],
+      "personality": "Il 33 è un numero maestro raro e porta le qualità del 6 con il doppio dell’energia. Il tuo cuore è immenso e ti senti responsabile di chi ti sta intorno, come se la tua missione fosse insegnare, guarire e prenderti cura. La tua presenza consola, e le persone trovano in te tenerezza e saggezza. Quando dai con il cuore, cambi davvero la vita degli altri.",
+      "love": "In amore dai un amore profondo, protezione e tantissima cura, e cerchi una relazione fondata sulla sincerità e su valori comuni. Ti serve un partner che dia a sua volta e non si limiti a ricevere, perché il tuo cuore resti pieno.",
+      "work": "Hai successo nell’insegnamento, nella medicina, nella terapia, nell’orientamento, nel volontariato e nell’arte che porta un messaggio. Il tuo successo materiale nasce dal servire le persone con sincerità, e il tuo buon nome è la ricchezza più grande che hai.",
+      "challenge": "Portare il peso di tutti, dimenticarti di te e sentirti in colpa quando riposi.",
+      "advice": "Il riposo fa parte della tua missione: prenditene la tua parte per poter continuare a dare."
+    }
+  }
+}

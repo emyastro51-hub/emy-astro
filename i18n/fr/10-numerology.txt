@@ -1,0 +1,35 @@
+######## numerology.html (life path number calculator) and its menu links
+@@ رقم مسار الحياة
+=> Chemin de vie
+@@ رقم الحياة
+=> Chemin de vie
+@@ حاسبة رقم مسار الحياة
+=> Calcul du chemin de vie
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Indiquez votre date de naissance pour connaître votre chemin de vie en numérologie et ce qu’il dit de votre personnalité, de votre vie amoureuse et de votre travail.
+@@ احسب رقمي
+=> Calculer mon nombre
+@@ معاني أرقام مسار الحياة
+=> Signification des chemins de vie
+@@ عن رقم مسار الحياة
+=> À propos du chemin de vie
+@@ ما هو رقم مسار الحياة؟
+=> Qu’est-ce que le chemin de vie ?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> C’est le nombre le plus important de la numérologie, et il se calcule à partir de votre date de naissance complète. Il décrit votre personnalité de base, votre façon d’aimer et de travailler, et les leçons que vous apprenez dans la vie. Votre nombre ne change jamais, car il vient du jour de votre naissance.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> Comment calcule-t-on le chemin de vie ?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Chaque partie de la date de naissance est additionnée à part jusqu’à n’avoir qu’un seul chiffre : le jour, puis le mois, puis l’année. On additionne ensuite les trois résultats et on réduit à nouveau jusqu’à obtenir un nombre de 1 à 9, sauf si le nombre est 11, 22 ou 33, qui restent tels quels.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Exemple : le 14 mars 1995. Le jour donne 1 + 4 = 5, le mois est 3, et l’année donne 1 + 9 + 9 + 5 = 24, puis 2 + 4 = 6. Le total est 5 + 3 + 6 = 14, puis 1 + 4 = 5 : le chemin de vie est donc le 5.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> Que sont les nombres maîtres 11, 22 et 33 ?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> Ce sont des nombres qu’on ne réduit pas, car ils portent une énergie doublée. Le 11 est le nombre de l’inspiration et de l’intuition, le 22 celui des grandes constructions et le 33 celui du don de soi et de l’enseignement. Ceux qui les ont portent les qualités du 2, du 4 et du 6 avec plus de force et plus de responsabilité.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> Quelle différence entre le chemin de vie et le signe astrologique ?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Votre signe vient de la position du Soleil le jour de votre naissance, en astrologie, alors que votre chemin de vie vient des chiffres de votre date de naissance, en numérologie. Les deux décrivent votre personnalité sous un angle différent ; pour connaître votre signe solaire, votre ascendant et votre Lune, calculez votre thème astral.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Calculez votre thème astral gratuitement

@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "steps": "Comment il est calculé",
+    "day": "Jour",
+    "month": "Mois",
+    "year": "Année",
+    "total": "Total",
+    "yourNumber": "Votre chemin de vie",
+    "master": "Nombre maître",
+    "personality": "Personnalité",
+    "love": "Amour et relations",
+    "work": "Travail et argent",
+    "challenge": "Votre défi",
+    "advice": "Votre conseil",
+    "match": "Les nombres qui vous correspondent",
+    "share": "Partager mon nombre",
+    "again": "Essayer une autre date",
+    "copied": "Résultat et lien copiés",
+    "shareText": "Mon chemin de vie est le {n} : {title} ✨ Découvrez le vôtre gratuitement avec Emy Astro",
+    "pick": "Choisissez le jour, le mois et l’année de naissance.",
+    "badDate": "Cette date n’existe pas. Vérifiez le jour et le mois.",
+    "number": "Nombre {n}",
+    "readOther": "Touchez un nombre pour lire sa signification."
+  },
+  "numbers": {
+    "1": {
+      "title": "Le Leader",
+      "keys": ["Indépendance", "Initiative", "Ambition", "Courage"],
+      "personality": "Avec le chemin de vie 1, vous êtes un leader né. Vous aimez lancer les choses vous-même et prendre vos décisions sans attendre personne, et votre volonté forte et votre assurance vous placent devant, où que vous soyez. Vos idées sont originales et vous n’aimez pas copier, alors vous préférez tracer votre propre route, même plus difficile. Vous prenez vite vos responsabilités, et l’on vous respecte pour votre franchise et votre capacité à trancher.",
+      "love": "En amour, il vous faut un partenaire qui respecte votre indépendance et n’essaie jamais de vous contrôler. Vous aimez sincèrement et protégez ceux que vous aimez, mais vous tenez à garder votre espace et vos décisions. La relation fonctionne quand vous sentez que l’autre se tient à vos côtés, et non devant vous.",
+      "work": "Vous réussissez dans le commandement, la direction, le travail indépendant et la création d’entreprise. Répéter les ordres des autres ne vous convient pas, et vous brillez quand la décision vous revient. L’argent vient de l’initiative et du courage de saisir les occasions.",
+      "challenge": "L’entêtement, l’impatience et la difficulté à demander de l’aide. Être toujours sûr d’avoir raison éloigne des gens qui vous aiment.",
+      "advice": "Écoutez avant de décider : un vrai leader rend plus forts ceux qui l’entourent au lieu de rester seul."
+    },
+    "2": {
+      "title": "Le Pacificateur",
+      "keys": ["Coopération", "Sensibilité", "Calme", "Fidélité"],
+      "personality": "Avec le chemin de vie 2, vous êtes calme et doux et vous comprenez ce que ressentent les gens avant qu’ils ne parlent. Vous aimez l’harmonie, détestez les conflits et savez rapprocher les camps et trouver la solution qui convient à tous. Votre force, c’est la patience, la diplomatie et le sens du détail, et votre intuition lit très bien les intentions. Vous travaillez mieux à deux ou en équipe, et vous placez la fidélité au-dessus de tout.",
+      "love": "L’amour est le socle de votre vie. Vous êtes romantique et fidèle, vous donnez sans compter et vous avez besoin de mots doux et d’une attention constante pour vous sentir en sécurité. La négligence vous blesse vite, et vous êtes plus heureux avec un partenaire clair et tendre.",
+      "work": "Vous réussissez dans la médiation, le conseil, les ressources humaines, le design, le travail d’équipe et tout métier qui demande du goût et de la patience. Vos meilleurs résultats viennent comme associé ou bras droit de confiance, et l’argent arrive régulièrement grâce à la coopération.",
+      "challenge": "L’hypersensibilité, l’indécision et le besoin de plaire aux autres à vos dépens. Dire non vous est difficile.",
+      "advice": "Votre avis compte autant que celui des autres : dites-le calmement et cessez de vous mettre toujours en dernier."
+    },
+    "3": {
+      "title": "Le Créateur",
+      "keys": ["Expression", "Joie", "Créativité", "Sociabilité"],
+      "personality": "Avec le chemin de vie 3, vous débordez de vie et d’idées. Vous parlez de façon captivante, vous riez facilement et vous apportez de la joie partout où vous entrez. Vous avez le don de vous exprimer par la parole, l’écriture ou l’art, votre imagination est vaste et vos idées ne s’arrêtent jamais. Vous aimez les gens, vous aimez être sur le devant de la scène, et vous restez optimiste même dans les moments durs.",
+      "love": "En amour, il vous faut de l’amusement, des conversations et de petites aventures. Vous montrez vos sentiments par des mots et des surprises, et une relation silencieuse ou pesante vous ennuie. Vous vous entendez le mieux avec un partenaire qui rit avec vous et encourage vos talents.",
+      "work": "Vous réussissez dans les médias, l’écriture, le marketing, le design, l’enseignement, les réseaux sociaux et tout travail au contact des gens. Votre talent est votre capital, et l’argent vient quand vous transformez vos idées en un projet clair.",
+      "challenge": "L’énergie dispersée, beaucoup de débuts sans fin et les sautes d’humeur quand vous ne vous sentez pas apprécié.",
+      "advice": "Choisissez une idée et menez-la au bout : votre talent a besoin d’engagement pour briller."
+    },
+    "4": {
+      "title": "Le Bâtisseur",
+      "keys": ["Ordre", "Travail", "Stabilité", "Honnêteté"],
+      "personality": "Avec le chemin de vie 4, vous êtes pratique, organisé et fiable. Vous construisez votre vie pas à pas sur des bases solides et vous évitez les risques non calculés. Vous êtes franc et honnête, vous tenez parole et vous travaillez dur jusqu’à atteindre votre but, aussi long que soit le chemin. Les gens vous font confiance parce que vous êtes constant et clair, et ils viennent vous voir pour la solution concrète à chaque problème.",
+      "love": "En amour, vous êtes fidèle et stable et vous montrez votre amour par des actes plutôt que par des mots. Vous cherchez une relation sérieuse qui mène à la stabilité et à un foyer, et vous avez besoin d’honnêteté et de clarté. Les surprises déroutantes ne sont pas pour vous, et vous êtes plus heureux avec un partenaire calme qui apprécie vos efforts.",
+      "work": "Vous réussissez dans l’ingénierie, la comptabilité, la gestion, le bâtiment, la technologie, l’immobilier et tout travail qui demande précision et ordre. Vous bâtissez votre patrimoine lentement et sûrement, et vous savez épargner et préparer l’avenir.",
+      "challenge": "La rigidité, l’inquiétude excessive et le travail jusqu’à l’épuisement. Les changements soudains vous sont difficiles à accepter.",
+      "advice": "Votre plan est excellent ; laissez-y de la place pour la souplesse et le repos."
+    },
+    "5": {
+      "title": "L’Esprit libre",
+      "keys": ["Liberté", "Changement", "Curiosité", "Voyages"],
+      "personality": "Avec le chemin de vie 5, vous aimez la liberté et les expériences nouvelles. Vous adorez voyager et découvrir de nouveaux lieux et de nouvelles personnes, et la routine vous lasse vite. Vous êtes vif et malin, vous vous adaptez à toute situation, et vos mots sont convaincants et charmeurs. Vous apprenez davantage de la vie elle-même que des livres, et chaque changement dans votre vie vous ouvre une nouvelle porte.",
+      "love": "En amour, il vous faut un partenaire qui vous laisse de l’espace et de la confiance et partage vos aventures. Une relation qui enferme vous étouffe, alors qu’une relation pleine de mouvement et de renouveau vous rend fidèle et passionné. Votre passion est forte et l’ennui est votre premier ennemi.",
+      "work": "Vous réussissez dans la vente, le voyage et le tourisme, les médias, le marketing, le commerce et le travail indépendant. Il vous faut un travail varié, avec du mouvement et du monde. L’argent vient par des occasions rapides, mais vous devez surveiller vos dépenses.",
+      "challenge": "La précipitation, l’agitation et l’excès en tout. Vous laissez les choses à moitié quand vous vous ennuyez.",
+      "advice": "La vraie liberté vient de l’engagement envers ce que vous choisissez : choisissez avec soin et allez jusqu’au bout."
+    },
+    "6": {
+      "title": "Le Protecteur",
+      "keys": ["Responsabilité", "Famille", "Tendresse", "Beauté"],
+      "personality": "Avec le chemin de vie 6, vous avez un grand cœur et vous portez la responsabilité de ceux que vous aimez. La famille, le foyer et les amis sont au centre de votre vie, et vous êtes heureux quand tout le monde autour de vous va bien. Vous aimez la beauté et l’harmonie, avec un goût raffiné pour la maison, les vêtements et l’art. Les gens viennent vous demander conseil et soutien parce que vous êtes sincère et loyal et que vous savez accueillir les autres.",
+      "love": "Pour vous, l’amour est un engagement total. Vous cherchez une relation sérieuse, le mariage et un foyer chaleureux, et vous donnez à votre partenaire soin et attention sans limites. Vous avez besoin de reconnaissance et de fidélité, et vous souffrez beaucoup quand votre dévouement passe inaperçu.",
+      "work": "Vous réussissez dans la médecine, les soins infirmiers, l’enseignement, le conseil, le design, l’esthétique et tout travail qui sert les gens ou apporte de la beauté. Vous voulez que votre travail ait du sens, et l’argent vient de votre bonne réputation et de la confiance qu’on vous accorde.",
+      "challenge": "Vous mêler de la vie des autres, trop vous sacrifier et un perfectionnisme qui vous rend critique envers vous-même et les autres.",
+      "advice": "Prenez soin de vous comme vous prenez soin des autres : personne ne peut verser d’une tasse vide."
+    },
+    "7": {
+      "title": "Le Chercheur",
+      "keys": ["Réflexion", "Sagesse", "Spiritualité", "Analyse"],
+      "personality": "Avec le chemin de vie 7, vous êtes un penseur profond qui cherche la vérité derrière toute chose. Les réponses superficielles ne vous suffisent pas ; vous aimez la lecture, la réflexion et la recherche, et vous avez une intuition forte et une dimension spirituelle marquée. Vous avez besoin de moments seul pour vous éclaircir l’esprit, et les autres vous voient calme ou mystérieux. Votre sagesse grandit avec l’âge, et l’on respecte votre avis parce qu’il est mûrement réfléchi.",
+      "love": "En amour, il vous faut d’abord de la confiance et de la profondeur. Vous n’ouvrez pas votre cœur vite, mais quand vous aimez, vous êtes sincère et fidèle. Vous vous entendez le mieux avec un partenaire intelligent qui respecte votre silence et votre espace et partage avec vous des conversations profondes.",
+      "work": "Vous réussissez dans la recherche scientifique, l’analyse, la technologie, la programmation, l’écriture, la médecine, l’astrologie, la psychologie et tout domaine qui demande une pensée spécialisée. Votre expertise est votre revenu, et vous gagnez le plus en devenant une référence dans votre domaine.",
+      "challenge": "L’isolement, la méfiance excessive et la difficulté à exprimer vos sentiments. Vous vous refermez quand on vous blesse.",
+      "advice": "Partagez ce que vous savez et ce que vous ressentez : votre sagesse grandit quand elle atteint les autres."
+    },
+    "8": {
+      "title": "Le Puissant",
+      "keys": ["Ambition", "Argent", "Autorité", "Réussite"],
+      "personality": "Avec le chemin de vie 8, vous êtes ambitieux et fort et vous savez ce que vous voulez. Vous pensez de façon pratique et en grand, et vous avez un don naturel pour diriger, gagner de l’argent et transformer les idées en résultats. Votre présence est forte et inspire confiance, et les difficultés ne vous font pas abandonner : elles vous rendent plus déterminé. Votre but est une réussite nette, le respect et l’indépendance financière.",
+      "love": "En amour, il vous faut un partenaire fort qui respecte votre ambition et reste à vos côtés. Vous protégez ceux que vous aimez et leur apportez la sécurité matérielle, mais vous devez penser à la tendresse et au temps passé ensemble. La relation fonctionne quand il y a du respect mutuel et des objectifs communs.",
+      "work": "Vous réussissez dans la direction d’entreprise, le commerce, la finance, la banque, le droit, l’immobilier et les postes de direction. Vous avez le sens de l’argent et de l’investissement, et la richesse vient de grands projets, de patience et de décisions audacieuses.",
+      "challenge": "Faire passer le travail avant le cœur, vouloir tout contrôler et tout mesurer en argent.",
+      "advice": "La réussite complète inclut votre foyer et votre cœur : donnez à ceux que vous aimez votre temps, pas seulement votre argent."
+    },
+    "9": {
+      "title": "L’Humaniste",
+      "keys": ["Générosité", "Sagesse", "Compassion", "Idéalisme"],
+      "personality": "Avec le chemin de vie 9, vous êtes une grande âme qui porte les soucis des autres. Vous êtes généreux et vous savez pardonner, vous voyez le tableau d’ensemble et vous voulez laisser une belle trace dans le monde. Vous avez une expérience qui semble plus grande que votre âge, une vaste culture et un sens artistique raffiné. Les gens se sentent bien avec vous parce que vous les acceptez tels qu’ils sont, et votre vie est pleine de débuts et de fins qui vous enseignent la sagesse.",
+      "love": "En amour, vous donnez sans conditions et vous aimez avec profondeur et romantisme. Vous cherchez une relation qui a du sens et de l’âme, et il vous faut un partenaire qui partage vos valeurs et vos grands rêves. L’amour vous apprend à fermer les vieilles portes pour que de nouvelles s’ouvrent.",
+      "work": "Vous réussissez dans les arts, l’enseignement, la médecine, l’humanitaire, les médias, le conseil et tout métier qui sert les gens à grande échelle. L’argent vient quand vous travaillez pour ce en quoi vous croyez, et plus vous donnez, plus il vous revient.",
+      "challenge": "Lâcher le passé, vous donner jusqu’à l’épuisement et la déception quand les gens ne sont pas à la hauteur de vos idéaux.",
+      "advice": "Laissez partir en paix ce qui est fini : chaque fin dans votre vie ouvre un plus beau commencement."
+    },
+    "11": {
+      "title": "L’Inspirateur",
+      "keys": ["Intuition", "Inspiration", "Sensibilité", "Vision"],
+      "personality": "Le 11 est un nombre maître qui porte les qualités du 2 avec une énergie doublée. Vous êtes très sensible, et votre intuition est si forte que vous sentez les choses avant qu’elles n’arrivent. Vous avez une vision spirituelle et le pouvoir d’inspirer les gens par vos mots et votre présence, et vous êtes souvent une source d’espoir pour votre entourage. Vous vivez entre le monde des rêves et la réalité, et vous avez besoin de calme pour utiliser votre grand don.",
+      "love": "En amour, vous cherchez un lien spirituel profond, pas une relation ordinaire. Vous ressentez votre partenaire sans mots, et il vous faut une personne calme et patiente qui comprend votre sensibilité et vous rassure. Une relation sincère fait ressortir le meilleur de vous.",
+      "work": "Vous réussissez dans l’accompagnement, l’enseignement, les arts, l’écriture, le soin, le conseil, les domaines spirituels et tout travail qui inspire les gens et change leur vie. L’argent vient quand vous faites confiance à votre intuition et portez votre message aux autres.",
+      "challenge": "La tension, l’anxiété excessive et le sentiment d’être différent de tout le monde. La fatigue nerveuse épuise votre énergie.",
+      "advice": "Faites confiance à votre intuition et protégez votre calme : votre énergie est un cadeau pour les autres quand vous êtes en paix."
+    },
+    "22": {
+      "title": "Le Maître bâtisseur",
+      "keys": ["Vision", "Réalisation", "Leadership", "Héritage"],
+      "personality": "Le 22 est le plus puissant des nombres maîtres et porte les qualités du 4 avec une énergie doublée. Vous réunissez un grand rêve et la capacité pratique de le réaliser. Vous pensez à des projets qui servent un très grand nombre de personnes, et vous avez la patience et l’organisation pour les bâtir pierre par pierre. Quand vous croyez en un but, rien ne vous arrête, et vous laissez une trace qui dure après vous.",
+      "love": "En amour, vous êtes sérieux et fidèle et vous cherchez un compagnon de vie qui partage votre vision et fait avec vous le long chemin. Vous montrez votre amour par la sécurité et ce que vous construisez ensemble, et vous devez garder du temps pour les sentiments au milieu de votre vie si remplie.",
+      "work": "Vous réussissez dans les grands projets, l’ingénierie, l’architecture, la haute direction, les institutions, le travail international et la vie publique. Vous pouvez bâtir une grande fortune et une organisation florissante dès que vous vous faites confiance et que vous commencez.",
+      "challenge": "Une pression énorme, la peur de l’échec et des exigences très élevées envers vous-même et les autres.",
+      "advice": "Faites le premier pas aujourd’hui : les grands rêves se construisent un petit pas après l’autre."
+    },
+    "33": {
+      "title": "Le Maître sage",
+      "keys": ["Don de soi", "Guérison", "Compassion", "Enseignement"],
+      "personality": "Le 33 est un nombre maître rare qui porte les qualités du 6 avec une énergie doublée. Votre cœur est immense et vous vous sentez responsable de ceux qui vous entourent, comme si votre mission était d’enseigner, de guérir et de prendre soin. Votre présence apaise, et les gens trouvent auprès de vous tendresse et sagesse. Quand vous donnez avec le cœur, vous changez vraiment la vie des autres.",
+      "love": "En amour, vous donnez un amour profond, de la protection et beaucoup de soin, et vous cherchez une relation fondée sur la sincérité et des valeurs communes. Il vous faut un partenaire qui donne aussi et ne fait pas que recevoir, pour que votre cœur reste plein.",
+      "work": "Vous réussissez dans l’enseignement, la médecine, la thérapie, l’accompagnement, le caritatif et l’art porteur de message. Votre réussite matérielle vient du service sincère aux autres, et votre bonne réputation est votre plus grande richesse.",
+      "challenge": "Porter le fardeau de tous, vous oublier et culpabiliser quand vous vous reposez.",
+      "advice": "Le repos fait partie de votre mission : prenez-en votre part pour pouvoir continuer à donner."
+    }
+  }
+}

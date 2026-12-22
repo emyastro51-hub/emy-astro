@@ -26,7 +26,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', 'chart.html', 'daily.html', 'compat.html', 'today.html', 'course.html', 'charts.html', 'booking.html', 'privacy.html', 'account.html']
+PAGES = ['index.html', 'chart.html', 'daily.html', 'compat.html', 'today.html', 'numerology.html', 'course.html', 'charts.html', 'booking.html', 'privacy.html', 'account.html']
 SCRIPTS = ['pricing.js', 'course.js', 'catalog.js', 'menu.js', 'guide.js', 'order.js',
            'currency.js', 'telegram-launch.js']
 # Every language that has pages on the site, in menu order. 'ar' is the original.
@@ -317,8 +317,9 @@ def seo_block(lang, page):
         graph.append({'@type': 'Course', 'name': c['name'], 'description': meta['description'], 'teaches': c['teaches'],
                       'inLanguage': 'ar', 'educationalLevel': 'Beginner', 'url': url,
                       'provider': {'@type': 'Person', 'name': site['person'], 'url': page_url(lang, 'index.html')}})
-    if page in ('chart.html', 'daily.html', 'compat.html', 'today.html'):
-        app = SEO[{'chart.html': 'app', 'daily.html': 'dailyApp', 'compat.html': 'compatApp', 'today.html': 'todayApp'}[page]][lang]
+    if page in ('chart.html', 'daily.html', 'compat.html', 'today.html', 'numerology.html'):
+        app = SEO[{'chart.html': 'app', 'daily.html': 'dailyApp', 'compat.html': 'compatApp', 'today.html': 'todayApp',
+                   'numerology.html': 'numerologyApp'}[page]][lang]
         graph.append({'@type': 'WebApplication', 'name': app['name'], 'url': url, 'description': meta['description'],
                       'applicationCategory': 'LifestyleApplication', 'operatingSystem': 'Any', 'inLanguage': lang,
                       'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'},

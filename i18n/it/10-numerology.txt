@@ -1,0 +1,35 @@
+######## numerology.html (life path number calculator) and its menu links
+@@ رقم مسار الحياة
+=> Numero del destino
+@@ رقم الحياة
+=> Numero del destino
+@@ حاسبة رقم مسار الحياة
+=> Calcolo del numero del destino
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Inserisci la tua data di nascita per scoprire il tuo numero del destino (sentiero di vita) in numerologia e cosa dice della tua personalità, della tua vita sentimentale e del tuo lavoro.
+@@ احسب رقمي
+=> Calcola il mio numero
+@@ معاني أرقام مسار الحياة
+=> Significato dei numeri del destino
+@@ عن رقم مسار الحياة
+=> Il numero del destino
+@@ ما هو رقم مسار الحياة؟
+=> Che cos’è il numero del destino?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> È il numero più importante della numerologia, chiamato anche sentiero di vita, e si calcola dalla tua data di nascita completa. Descrive la tua personalità di base, il tuo modo di amare e di lavorare e le lezioni che impari nella vita. Il tuo numero non cambia mai, perché viene dal giorno in cui sei nato.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> Come si calcola il numero del destino?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Ogni parte della data di nascita si somma a parte fino a ridurla a una sola cifra: il giorno, poi il mese, poi l’anno. Poi si sommano i tre risultati e si riduce di nuovo fino ad arrivare a un numero da 1 a 9, a meno che il numero non sia 11, 22 o 33, che restano come sono.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Esempio: 14 marzo 1995. Il giorno dà 1 + 4 = 5, il mese è 3 e l’anno dà 1 + 9 + 9 + 5 = 24, poi 2 + 4 = 6. Il totale è 5 + 3 + 6 = 14, poi 1 + 4 = 5: il numero del destino è quindi il 5.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> Cosa sono i numeri maestri 11, 22 e 33?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> Sono numeri che non si riducono perché portano il doppio dell’energia. L’11 è il numero dell’ispirazione e dell’intuito, il 22 quello delle grandi costruzioni e il 33 quello della dedizione e dell’insegnamento. Chi li ha porta le qualità del 2, del 4 e del 6 con più forza e più responsabilità.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> Che differenza c’è tra numero del destino e segno zodiacale?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Il tuo segno viene dalla posizione del Sole il giorno in cui sei nato, in astrologia, mentre il tuo numero del destino viene dalle cifre della tua data di nascita, in numerologia. Entrambi descrivono la tua personalità da un’angolazione diversa; per conoscere il tuo segno solare, l’ascendente e la Luna, calcola il tuo tema natale.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Calcola il tuo tema natale gratis

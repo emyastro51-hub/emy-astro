@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "steps": "So wird gerechnet",
+    "day": "Tag",
+    "month": "Monat",
+    "year": "Jahr",
+    "total": "Summe",
+    "yourNumber": "Deine Lebenszahl",
+    "master": "Meisterzahl",
+    "personality": "Persönlichkeit",
+    "love": "Liebe und Beziehungen",
+    "work": "Beruf und Geld",
+    "challenge": "Deine Herausforderung",
+    "advice": "Dein Rat",
+    "match": "Zahlen, die zu dir passen",
+    "share": "Meine Zahl teilen",
+    "again": "Anderes Datum testen",
+    "copied": "Ergebnis und Link kopiert",
+    "shareText": "Meine Lebenszahl ist die {n}: {title} ✨ Finde deine kostenlos mit Emy Astro",
+    "pick": "Bitte wähle Tag, Monat und Jahr der Geburt.",
+    "badDate": "Dieses Datum gibt es nicht. Bitte prüfe Tag und Monat.",
+    "number": "Zahl {n}",
+    "readOther": "Tippe auf eine Zahl, um ihre Bedeutung zu lesen."
+  },
+  "numbers": {
+    "1": {
+      "title": "Die Führungskraft",
+      "keys": ["Unabhängigkeit", "Initiative", "Ehrgeiz", "Mut"],
+      "personality": "Mit der Lebenszahl 1 bist du eine geborene Führungspersönlichkeit. Du fängst Dinge gern selbst an und triffst deine Entscheidungen, ohne auf andere zu warten, und dein starker Wille und deine klare Selbstsicherheit bringen dich überall nach vorn. Deine Ideen sind eigenständig, Nachahmen liegt dir nicht, und du gehst lieber deinen eigenen Weg, auch wenn er schwerer ist. Du übernimmst schnell Verantwortung, und die Menschen respektieren dich für deine Ehrlichkeit und deine Entschlusskraft.",
+      "love": "In der Liebe brauchst du jemanden, der deine Unabhängigkeit respektiert und dich nie kontrollieren will. Du liebst aufrichtig und beschützt die Menschen, die du liebst, willst aber deinen Freiraum und deine Entscheidungen behalten. Eine Beziehung funktioniert, wenn du spürst, dass dein Gegenüber neben dir steht und nicht vor dir.",
+      "work": "Du bist erfolgreich in Führung, Management, Selbstständigkeit und Unternehmensgründung. Die Anweisungen anderer nur auszuführen macht dich unglücklich, und du glänzt, wenn die Entscheidung bei dir liegt. Geld kommt durch Initiative und den Mut, Chancen zu ergreifen.",
+      "challenge": "Sturheit, Ungeduld und dass es dir schwerfällt, um Hilfe zu bitten. Immer recht haben zu wollen vertreibt Menschen, die dich lieben.",
+      "advice": "Hör zu, bevor du entscheidest: Wer wirklich führt, macht die Menschen um sich stärker, statt allein zu stehen."
+    },
+    "2": {
+      "title": "Der Friedensstifter",
+      "keys": ["Zusammenarbeit", "Feingefühl", "Ruhe", "Treue"],
+      "personality": "Mit der Lebenszahl 2 bist du ruhig und sanft und verstehst, was Menschen fühlen, bevor sie ein Wort sagen. Du liebst Harmonie, magst keinen Streit und weißt, wie man Seiten zusammenbringt und die Lösung findet, die allen passt. Deine Stärke sind Geduld, Diplomatie und ein Blick fürs Detail, und deine Intuition liest Absichten sehr gut. Du arbeitest am besten zu zweit oder im Team, und Treue ist dir wichtiger als alles andere.",
+      "love": "Die Liebe ist das Fundament deines Lebens. Du bist romantisch und treu, gibst ohne zu rechnen und brauchst liebe Worte und beständige Aufmerksamkeit, um dich sicher zu fühlen. Gleichgültigkeit verletzt dich schnell, und am glücklichsten bist du mit einem klaren, zärtlichen Partner.",
+      "work": "Du bist erfolgreich in Vermittlung, Beratung, Personalwesen, Design, Teamarbeit und jedem Beruf, der Geschmack und Geduld braucht. Deine besten Ergebnisse erzielst du als Partner oder vertraute rechte Hand, und das Geld kommt beständig durch Zusammenarbeit.",
+      "challenge": "Übergroße Empfindlichkeit, Unentschlossenheit und es anderen auf deine Kosten recht machen. Nein zu sagen fällt dir schwer.",
+      "advice": "Deine Meinung zählt genauso wie die der anderen: Sag sie ruhig und stell dich nicht immer hintan."
+    },
+    "3": {
+      "title": "Der Schöpfer",
+      "keys": ["Ausdruck", "Freude", "Kreativität", "Geselligkeit"],
+      "personality": "Mit der Lebenszahl 3 steckst du voller Leben und Ideen. Du sprichst mitreißend, lachst leicht und bringst Freude in jeden Raum, den du betrittst. Du hast eine Gabe, dich mit Worten, Schreiben oder Kunst auszudrücken, deine Fantasie ist weit und deine Ideen hören nie auf. Du liebst Menschen, stehst gern im Mittelpunkt und bleibst auch in schweren Zeiten optimistisch.",
+      "love": "In der Liebe brauchst du Spaß, Gespräche und kleine Abenteuer. Du zeigst deine Gefühle mit Worten und Überraschungen, und eine stille oder schwere Beziehung langweilt dich. Am besten verstehst du dich mit jemandem, der mit dir lacht und deine Talente fördert.",
+      "work": "Du bist erfolgreich in Medien, Schreiben, Marketing, Design, Unterricht, sozialen Netzwerken und jeder Arbeit mit Menschen. Dein Talent ist dein Kapital, und Geld kommt, wenn du deine Ideen in ein klares Projekt verwandelst.",
+      "challenge": "Zerstreute Energie, viele Anfänge ohne Ende und Stimmungsschwankungen, wenn du dich nicht geschätzt fühlst.",
+      "advice": "Wähle eine Idee und bring sie zu Ende: Dein Talent braucht Verbindlichkeit, um zu strahlen."
+    },
+    "4": {
+      "title": "Der Baumeister",
+      "keys": ["Ordnung", "Fleiß", "Beständigkeit", "Ehrlichkeit"],
+      "personality": "Mit der Lebenszahl 4 bist du praktisch, ordentlich und verlässlich. Du baust dein Leben Schritt für Schritt auf festem Grund und vermeidest Risiken, die du nicht berechnet hast. Du bist ehrlich und vertrauenswürdig, hältst dein Wort und arbeitest hart, bis du dein Ziel erreichst, egal wie lang der Weg ist. Die Menschen vertrauen dir, weil du beständig und klar bist, und kommen zu dir, wenn sie für ein Problem eine praktische Lösung brauchen.",
+      "love": "In der Liebe bist du treu und beständig und zeigst deine Gefühle eher durch Taten als durch Worte. Du suchst eine ernsthafte Beziehung, die zu Stabilität und einem Zuhause führt, und brauchst Ehrlichkeit und Klarheit. Verwirrende Überraschungen sind nichts für dich, und am glücklichsten bist du mit einem ruhigen Partner, der deine Mühe schätzt.",
+      "work": "Du bist erfolgreich in Technik und Ingenieurwesen, Buchhaltung, Verwaltung, Bau, IT, Immobilien und jeder Arbeit, die Genauigkeit und Ordnung braucht. Du baust Vermögen langsam und sicher auf und weißt, wie man spart und für die Zukunft plant.",
+      "challenge": "Starrheit, zu viele Sorgen und Arbeit bis zur Erschöpfung. Plötzliche Veränderungen nimmst du schwer an.",
+      "advice": "Dein Plan ist hervorragend; lass darin Raum für Flexibilität und Erholung."
+    },
+    "5": {
+      "title": "Der freie Geist",
+      "keys": ["Freiheit", "Veränderung", "Neugier", "Reisen"],
+      "personality": "Mit der Lebenszahl 5 liebst du die Freiheit und neue Erfahrungen. Du reist gern, lernst gern neue Orte und Menschen kennen, und Routine langweilt dich schnell. Du bist klug und schlagfertig, passt dich jeder Lage an, und deine Worte überzeugen und bezaubern. Du lernst mehr vom Leben selbst als aus Büchern, und jede Veränderung öffnet dir eine neue Tür.",
+      "love": "In der Liebe brauchst du jemanden, der dir Freiraum und Vertrauen schenkt und deine Abenteuer teilt. Eine einengende Beziehung erstickt dich, während eine Beziehung voller Bewegung und Erneuerung dich treu und leidenschaftlich macht. Deine Leidenschaft ist stark, und Langeweile ist dein größter Feind.",
+      "work": "Du bist erfolgreich in Verkauf, Reise und Tourismus, Medien, Marketing, Handel und Selbstständigkeit. Du brauchst eine abwechslungsreiche Arbeit mit Bewegung und Menschen. Geld kommt durch schnelle Gelegenheiten, aber du musst deine Ausgaben im Griff behalten.",
+      "challenge": "Eile, Unruhe und Maßlosigkeit in allem. Du lässt Dinge halb fertig liegen, wenn dir langweilig wird.",
+      "advice": "Echte Freiheit entsteht, wenn du zu dem stehst, was du wählst: Wähle bewusst und zieh es durch."
+    },
+    "6": {
+      "title": "Der Fürsorgliche",
+      "keys": ["Verantwortung", "Familie", "Zärtlichkeit", "Schönheit"],
+      "personality": "Mit der Lebenszahl 6 hast du ein großes Herz und trägst Verantwortung für die Menschen, die du liebst. Familie, Zuhause und Freunde stehen im Zentrum deines Lebens, und du bist glücklich, wenn es allen um dich herum gut geht. Du liebst Schönheit und Harmonie und hast einen feinen Geschmack für Wohnung, Kleidung und Kunst. Die Menschen holen sich bei dir Rat und Halt, weil du aufrichtig und loyal bist und anderen Geborgenheit gibst.",
+      "love": "Für dich ist Liebe eine ganze Verpflichtung. Du suchst eine ernsthafte Beziehung, Ehe und ein warmes Zuhause und schenkst deinem Partner Fürsorge und Aufmerksamkeit ohne Grenzen. Du brauchst Wertschätzung und Treue, und es tut dir sehr weh, wenn dein Geben nicht gesehen wird.",
+      "work": "Du bist erfolgreich in Medizin, Pflege, Unterricht, Beratung, Design, Kosmetik und jeder Arbeit, die Menschen dient oder Schönheit schafft. Deine Arbeit soll Sinn haben, und Geld kommt durch deinen guten Ruf und das Vertrauen der Menschen.",
+      "challenge": "Dich in das Leben anderer einzumischen, dich zu sehr aufzuopfern und ein Perfektionismus, der dich kritisch mit dir und anderen macht.",
+      "advice": "Sorge für dich so, wie du für andere sorgst: Aus einer leeren Tasse kann niemand einschenken."
+    },
+    "7": {
+      "title": "Der Suchende",
+      "keys": ["Nachdenken", "Weisheit", "Spiritualität", "Analyse"],
+      "personality": "Mit der Lebenszahl 7 bist du ein tiefer Denker, der hinter allem die Wahrheit sucht. Oberflächliche Antworten reichen dir nicht; du liest, denkst nach und forschst gern, und du hast eine starke Intuition und eine deutliche spirituelle Seite. Du brauchst Zeit für dich allein, um den Kopf frei zu bekommen, und andere erleben dich als ruhig oder geheimnisvoll. Deine Weisheit wächst mit den Jahren, und man respektiert deine Meinung, weil sie durchdacht ist.",
+      "love": "In der Liebe brauchst du vor allem Vertrauen und Tiefe. Du öffnest dein Herz nicht schnell, doch wenn du liebst, bist du aufrichtig und treu. Am besten passt zu dir ein kluger Partner, der dein Schweigen und deinen Freiraum respektiert und tiefe Gespräche mit dir teilt.",
+      "work": "Du bist erfolgreich in Forschung, Analyse, Technik, Programmierung, Schreiben, Medizin, Astrologie, Psychologie und jedem Feld, das Fachwissen verlangt. Dein tiefes Wissen ist dein Einkommen, und du verdienst am meisten, wenn du zur Referenz in deinem Fach wirst.",
+      "challenge": "Rückzug, zu viel Misstrauen und Mühe, Gefühle auszudrücken. Wenn man dich verletzt, verschließt du dich.",
+      "advice": "Teile, was du weißt und was du fühlst: Deine Weisheit wächst, wenn sie bei Menschen ankommt."
+    },
+    "8": {
+      "title": "Das Kraftpaket",
+      "keys": ["Ehrgeiz", "Geld", "Autorität", "Erfolg"],
+      "personality": "Mit der Lebenszahl 8 bist du ehrgeizig und stark und weißt, was du willst. Du denkst praktisch und in großen Maßstäben und hast eine natürliche Begabung, zu führen, Geld zu verdienen und Ideen in Ergebnisse zu verwandeln. Deine Ausstrahlung ist stark und weckt Vertrauen, und Schwierigkeiten bringen dich nicht zum Aufgeben, sondern machen dich entschlossener. Dein Ziel sind klarer Erfolg, Respekt und finanzielle Unabhängigkeit.",
+      "love": "In der Liebe brauchst du einen starken Partner, der deinen Ehrgeiz respektiert und zu dir steht. Du beschützt die Menschen, die du liebst, und gibst ihnen materielle Sicherheit, musst aber an Zärtlichkeit und gemeinsame Zeit denken. Eine Beziehung funktioniert, wenn gegenseitiger Respekt und gemeinsame Ziele da sind.",
+      "work": "Du bist erfolgreich in Unternehmensführung, Handel, Finanzen, Banken, Recht, Immobilien und Führungspositionen. Du hast ein gutes Gespür für Geld und Investitionen, und Wohlstand kommt durch große Vorhaben, Geduld und mutige Entscheidungen.",
+      "challenge": "Die Arbeit vor das Herz zu stellen, alles kontrollieren zu wollen und alles in Geld zu messen.",
+      "advice": "Vollständiger Erfolg schließt dein Zuhause und dein Herz ein: Schenk den Menschen, die du liebst, deine Zeit und nicht nur dein Geld."
+    },
+    "9": {
+      "title": "Der Menschenfreund",
+      "keys": ["Großzügigkeit", "Weisheit", "Mitgefühl", "Idealismus"],
+      "personality": "Mit der Lebenszahl 9 bist du eine große Seele, die die Sorgen anderer mitträgt. Du bist großzügig und verzeihst leicht, siehst das ganze Bild und willst eine gute Spur in der Welt hinterlassen. Deine Erfahrung wirkt älter als deine Jahre, deine Bildung ist breit und dein Sinn für Kunst fein. Die Menschen fühlen sich bei dir wohl, weil du sie annimmst, wie sie sind, und dein Leben ist voller Anfänge und Enden, die dich Weisheit lehren.",
+      "love": "In der Liebe gibst du ohne Bedingungen und liebst tief und romantisch. Du suchst eine Beziehung mit Sinn und Seele und brauchst einen Partner, der deine Werte und deine großen Träume teilt. Die Liebe lehrt dich, alte Türen zu schließen, damit sich neue öffnen.",
+      "work": "Du bist erfolgreich in Kunst, Unterricht, Medizin, humanitärer Arbeit, Medien, Beratung und jedem Beruf, der Menschen in großem Maßstab dient. Geld kommt, wenn du für das arbeitest, woran du glaubst, und je mehr du gibst, desto mehr kommt zurück.",
+      "challenge": "Das Loslassen der Vergangenheit, das Geben bis zur Erschöpfung und Enttäuschung, wenn Menschen deinen Idealen nicht gerecht werden.",
+      "advice": "Lass in Frieden gehen, was zu Ende ist: Jedes Ende in deinem Leben öffnet einen schöneren Anfang."
+    },
+    "11": {
+      "title": "Der Inspirierende",
+      "keys": ["Intuition", "Inspiration", "Feingefühl", "Vision"],
+      "personality": "Die 11 ist eine Meisterzahl und trägt die Eigenschaften der 2 mit doppelter Energie. Du bist sehr feinfühlig, und deine Intuition ist so stark, dass du Dinge spürst, bevor sie geschehen. Du hast eine spirituelle Vision und die Kraft, Menschen mit deinen Worten und deiner Ausstrahlung zu inspirieren, und oft bist du für dein Umfeld eine Quelle der Hoffnung. Du lebst zwischen Traum und Wirklichkeit und brauchst Ruhe, um deine große Gabe zu nutzen.",
+      "love": "In der Liebe suchst du eine tiefe seelische Verbindung, keine gewöhnliche Beziehung. Du spürst deinen Partner ohne Worte und brauchst einen ruhigen, geduldigen Menschen, der deine Empfindsamkeit versteht und dir Sicherheit gibt. Eine aufrichtige Beziehung bringt das Beste in dir hervor.",
+      "work": "Du bist erfolgreich in Begleitung, Unterricht, Kunst, Schreiben, Heilberufen, Beratung, spirituellen Bereichen und jeder Arbeit, die Menschen inspiriert und ihr Leben verändert. Geld kommt, wenn du deiner Intuition vertraust und deine Botschaft zu den Menschen bringst.",
+      "challenge": "Anspannung, zu viel Angst und das Gefühl, anders zu sein als alle. Nervliche Belastung raubt dir Kraft.",
+      "advice": "Vertrau deiner Intuition und schütze deine Ruhe: Deine Energie ist ein Geschenk für andere, wenn du im Frieden bist."
+    },
+    "22": {
+      "title": "Der Meisterbaumeister",
+      "keys": ["Vision", "Umsetzung", "Führung", "Vermächtnis"],
+      "personality": "Die 22 ist die stärkste Meisterzahl und trägt die Eigenschaften der 4 mit doppelter Energie. Du verbindest einen großen Traum mit der praktischen Fähigkeit, ihn wahr zu machen. Du denkst an Projekte, die sehr vielen Menschen dienen, und hast die Geduld und Ordnung, sie Stein für Stein zu bauen. Wenn du an ein Ziel glaubst, hält dich nichts auf, und du hinterlässt Spuren, die bleiben.",
+      "love": "In der Liebe bist du ernsthaft und treu und suchst einen Lebenspartner, der deine Vision teilt und den langen Weg mit dir geht. Du zeigst deine Liebe durch Sicherheit und gemeinsames Aufbauen und musst dir mitten in deinem vollen Leben Zeit für Gefühle nehmen.",
+      "work": "Du bist erfolgreich in Großprojekten, Ingenieurwesen, Architektur, Topmanagement, Institutionen, internationaler Arbeit und öffentlichem Leben. Du kannst großen Wohlstand und eine erfolgreiche Organisation aufbauen, sobald du dir vertraust und anfängst.",
+      "challenge": "Enormer Druck, Angst vor dem Scheitern und sehr hohe Ansprüche an dich und andere.",
+      "advice": "Mach heute den ersten Schritt: Große Träume entstehen Schritt für Schritt."
+    },
+    "33": {
+      "title": "Der weise Lehrer",
+      "keys": ["Hingabe", "Heilung", "Mitgefühl", "Lehren"],
+      "personality": "Die 33 ist eine seltene Meisterzahl und trägt die Eigenschaften der 6 mit doppelter Energie. Dein Herz ist sehr weit, und du fühlst dich für die Menschen um dich verantwortlich, als wäre es deine Aufgabe, zu lehren, zu heilen und zu umsorgen. Deine Gegenwart tröstet, und Menschen finden bei dir Zärtlichkeit und Weisheit. Wenn du von Herzen gibst, veränderst du das Leben anderer wirklich.",
+      "love": "In der Liebe schenkst du tiefe Liebe, Schutz und große Fürsorge und suchst eine Beziehung voller Aufrichtigkeit und gemeinsamer Werte. Du brauchst einen Partner, der auch gibt und nicht nur nimmt, damit dein Herz voll bleibt.",
+      "work": "Du bist erfolgreich in Unterricht, Medizin, Therapie, Begleitung, gemeinnütziger Arbeit und Kunst mit Botschaft. Dein materieller Erfolg kommt aus aufrichtigem Dienst an den Menschen, und dein guter Ruf ist dein größter Reichtum.",
+      "challenge": "Die Lasten aller zu tragen, dich selbst zu vergessen und dich schuldig zu fühlen, wenn du dich ausruhst.",
+      "advice": "Ruhe gehört zu deiner Aufgabe: Nimm dir deinen Teil davon, damit du weiter geben kannst."
+    }
+  }
+}

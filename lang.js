@@ -120,7 +120,7 @@
     // clean addresses (/daily) and file names (daily.html) both work
     var page = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
     var group = /^(chart|signs|sign-)|calculator$/.test(page) ? 'chart' : /^compat$|compatibility$/.test(page) ? 'compat'
-      : /^(daily|today)$|retrograde|calendar|horoscope-today/.test(page) ? 'today' : /^(account|privacy)$/.test(page) ? 'account' : 'prices';
+      : /^(daily|today|numerology|tarot)$|retrograde|calendar|horoscope-today|life-path|tarot/.test(page) ? 'today' : /^(account|privacy)$/.test(page) ? 'account' : 'prices';
     var tabs = bar.querySelectorAll('.tab');
     for (var i = 0; i < tabs.length; i++) {
       if (tabs[i].getAttribute('data-group') === group) { tabs[i].classList.add('on'); tabs[i].setAttribute('aria-current', 'page'); }

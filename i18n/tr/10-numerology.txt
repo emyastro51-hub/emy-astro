@@ -1,0 +1,35 @@
+######## numerology.html (life path number calculator) and its menu links
+@@ رقم مسار الحياة
+=> Yaşam yolu sayısı
+@@ رقم الحياة
+=> Yaşam yolu
+@@ حاسبة رقم مسار الحياة
+=> Yaşam yolu sayısı hesaplama
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Doğum tarihini gir, numerolojide yaşam yolu sayını ve bu sayının kişiliğin, aşk hayatın ve işin hakkında ne söylediğini öğren.
+@@ احسب رقمي
+=> Sayımı hesapla
+@@ معاني أرقام مسار الحياة
+=> Yaşam yolu sayılarının anlamları
+@@ عن رقم مسار الحياة
+=> Yaşam yolu sayısı hakkında
+@@ ما هو رقم مسار الحياة؟
+=> Yaşam yolu sayısı nedir?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> Numerolojideki en önemli sayıdır ve doğum tarihinin tamamından hesaplanır. Temel kişiliğini, sevme ve çalışma biçimini ve hayatta öğrendiğin dersleri anlatır. Doğduğun günden geldiği için sayın hayatın boyunca değişmez.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> Yaşam yolu sayısı nasıl hesaplanır?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Doğum tarihinin her parçası tek haneye inene kadar ayrı ayrı toplanır: önce gün, sonra ay, sonra yıl. Ardından üç sonuç toplanır ve 1 ile 9 arasında bir sayıya ulaşana kadar yeniden indirgenir; sayı 11, 22 ya da 33 ise olduğu gibi kalır.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Örnek: 14 Mart 1995. Gün 1 + 4 = 5, ay 3, yıl ise 1 + 9 + 9 + 5 = 24, sonra 2 + 4 = 6 eder. Toplam 5 + 3 + 6 = 14, sonra 1 + 4 = 5; yani yaşam yolu sayısı 5'tir.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> 11, 22 ve 33 usta sayıları nedir?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> İki kat enerji taşıdıkları için indirgenmeyen sayılardır. 11 ilham ve sezginin, 22 büyük inşanın, 33 ise vericiliğin ve öğretmenin sayısıdır. Bu sayılara sahip olanlar 2, 4 ve 6 sayılarının özelliklerini daha büyük bir güç ve sorumlulukla taşır.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> Yaşam yolu sayısı ile burç arasındaki fark nedir?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Burcun astrolojide doğduğun gün Güneş'in konumundan, yaşam yolu sayın ise numerolojide doğum tarihinin rakamlarından gelir. İkisi de kişiliğini farklı bir açıdan anlatır; güneş burcunu, yükselenini ve Ay'ını öğrenmek için doğum haritanı çıkar.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Doğum haritanı ücretsiz çıkar

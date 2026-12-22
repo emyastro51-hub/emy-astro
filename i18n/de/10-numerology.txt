@@ -1,0 +1,35 @@
+######## numerology.html (life path number calculator) and its menu links
+@@ رقم مسار الحياة
+=> Lebenszahl
+@@ رقم الحياة
+=> Lebenszahl
+@@ حاسبة رقم مسار الحياة
+=> Lebenszahl berechnen
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Gib dein Geburtsdatum ein und finde deine Lebenszahl in der Numerologie heraus – und was sie über deine Persönlichkeit, deine Liebe und deinen Beruf sagt.
+@@ احسب رقمي
+=> Meine Zahl berechnen
+@@ معاني أرقام مسار الحياة
+=> Bedeutung der Lebenszahlen
+@@ عن رقم مسار الحياة
+=> Über die Lebenszahl
+@@ ما هو رقم مسار الحياة؟
+=> Was ist die Lebenszahl?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> Sie ist die wichtigste Zahl der Numerologie und wird aus deinem vollständigen Geburtsdatum berechnet. Sie beschreibt deine Grundpersönlichkeit, deine Art zu lieben und zu arbeiten und die Lektionen deines Lebens. Deine Zahl ändert sich nie, weil sie aus deinem Geburtstag stammt.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> Wie wird die Lebenszahl berechnet?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Jeder Teil des Geburtsdatums wird für sich addiert, bis eine einzige Ziffer übrig bleibt: der Tag, dann der Monat, dann das Jahr. Danach werden die drei Ergebnisse zusammengezählt und erneut reduziert, bis eine Zahl von 1 bis 9 entsteht – außer die Zahl ist 11, 22 oder 33, dann bleibt sie, wie sie ist.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Beispiel: 14. März 1995. Der Tag ergibt 1 + 4 = 5, der Monat ist 3, und das Jahr ergibt 1 + 9 + 9 + 5 = 24, dann 2 + 4 = 6. Die Summe ist 5 + 3 + 6 = 14, dann 1 + 4 = 5 – die Lebenszahl ist also die 5.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> Was sind die Meisterzahlen 11, 22 und 33?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> Das sind Zahlen, die nicht reduziert werden, weil sie doppelte Energie tragen. Die 11 ist die Zahl der Inspiration und Intuition, die 22 die Zahl des großen Aufbaus und die 33 die Zahl der Hingabe und des Lehrens. Wer sie hat, trägt die Eigenschaften der 2, 4 und 6 mit mehr Kraft und mehr Verantwortung.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> Was ist der Unterschied zwischen Lebenszahl und Sternzeichen?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Dein Sternzeichen ergibt sich in der Astrologie aus dem Stand der Sonne an deinem Geburtstag, deine Lebenszahl in der Numerologie aus den Ziffern deines Geburtsdatums. Beide beschreiben deine Persönlichkeit aus einem anderen Blickwinkel; um Sonnenzeichen, Aszendent und Mond zu kennen, berechne dein Geburtshoroskop.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Berechne dein Geburtshoroskop kostenlos

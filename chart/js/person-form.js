@@ -9,19 +9,26 @@ const AR = lang === 'ar';
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const MONTHS_AR = ['كانون الثاني', 'شباط', 'آذار', 'نيسان', 'أيار', 'حزيران', 'تموز', 'آب', 'أيلول', 'تشرين الأول', 'تشرين الثاني', 'كانون الأول'];
 
+// day, month and year lists (also used by the life path page)
+export function fillDate(day, month, year) {
+  const opt = (value, label) => `<option value="${value}">${esc(label)}</option>`;
+  const loc = AR ? 'ar-IQ-u-nu-latn' : lang;
+  day.innerHTML = opt('', t('day')) + Array.from({ length: 31 }, (_, i) => opt(i + 1, i + 1)).join('');
+  const months = AR ? MONTHS_AR
+    : Array.from({ length: 12 }, (_, i) => new Intl.DateTimeFormat(loc, { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2001, i, 15)));
+  month.innerHTML = opt('', t('month')) + months.map((m, i) => opt(i + 1, `${i + 1} - ${m}`)).join('');
+  let years = '';
+  for (let y = new Date().getFullYear(); y >= 1900; y--) years += opt(y, y);
+  year.innerHTML = opt('', t('year')) + years;
+}
+
 export function personForm(p, { badDate } = {}) {
   const el = (id) => document.getElementById(`${p}-${id}`);
   const state = { city: null, results: [], active: -1, seq: 0 };
 
   const opt = (value, label) => `<option value="${value}">${esc(label)}</option>`;
   const loc = AR ? 'ar-IQ-u-nu-latn' : lang;
-  el('day').innerHTML = opt('', t('day')) + Array.from({ length: 31 }, (_, i) => opt(i + 1, i + 1)).join('');
-  const months = AR ? MONTHS_AR
-    : Array.from({ length: 12 }, (_, i) => new Intl.DateTimeFormat(loc, { month: 'long', timeZone: 'UTC' }).format(Date.UTC(2001, i, 15)));
-  el('month').innerHTML = opt('', t('month')) + months.map((m, i) => opt(i + 1, `${i + 1} - ${m}`)).join('');
-  let years = '';
-  for (let y = new Date().getFullYear(); y >= 1900; y--) years += opt(y, y);
-  el('year').innerHTML = opt('', t('year')) + years;
+  fillDate(el('day'), el('month'), el('year'));
   const h12 = new Intl.DateTimeFormat(loc, { hour: 'numeric', hour12: true, timeZone: 'UTC' });
   el('hour').innerHTML = opt('', t('hour')) + Array.from({ length: 24 }, (_, h) =>
     opt(h, `${String(h).padStart(2, '0')}  (${h12.format(Date.UTC(2001, 0, 1, h))})`)).join('');

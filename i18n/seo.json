@@ -645,6 +645,60 @@
     "title": "मेरा खाता | Emy Astro",
     "description": "Google से साइन इन करें, साइट की भाषा चुनें और Emy Astro से संपर्क करें।"
    }
+  },
+  "numerology.html": {
+   "ar": {
+    "title": "حاسبة رقم مسار الحياة مجاناً: اعرف رقمك ومعناه | المحللة ايمي",
+    "description": "احسب رقم مسار حياتك في علم الأرقام من تاريخ ميلادك مجاناً، واقرأ ماذا يقول عن شخصيتك وحبك وعملك ومالك، مع طريقة الحساب خطوة بخطوة."
+   },
+   "en": {
+    "title": "Life Path Number Calculator: Free Numerology Meaning | Emy Astro",
+    "description": "Find your life path number from your date of birth for free and read what it says about your personality, love life, work and money, with the calculation shown step by step."
+   },
+   "es": {
+    "title": "Calculadora del número de camino de vida gratis | Emy Astro",
+    "description": "Calcula gratis tu número de camino de vida en numerología a partir de tu fecha de nacimiento y descubre qué dice de tu personalidad, el amor, el trabajo y el dinero, con el cálculo paso a paso."
+   },
+   "fr": {
+    "title": "Calcul du chemin de vie en numérologie gratuit | Emy Astro",
+    "description": "Calculez gratuitement votre chemin de vie en numérologie à partir de votre date de naissance et découvrez ce qu’il dit de votre personnalité, de l’amour, du travail et de l’argent, avec le calcul étape par étape."
+   },
+   "pt": {
+    "title": "Calculadora do número do caminho de vida grátis | Emy Astro",
+    "description": "Calcule grátis o seu número do caminho de vida na numerologia pela data de nascimento e descubra o que ele diz sobre sua personalidade, amor, trabalho e dinheiro, com o cálculo passo a passo."
+   },
+   "de": {
+    "title": "Lebenszahl berechnen: Numerologie kostenlos | Emy Astro",
+    "description": "Berechne kostenlos deine Lebenszahl aus deinem Geburtsdatum und lies, was sie über deine Persönlichkeit, Liebe, Arbeit und Geld sagt, mit der Rechnung Schritt für Schritt."
+   },
+   "tr": {
+    "title": "Yaşam Yolu Sayısı Hesaplama: Ücretsiz Numeroloji | Emy Astro",
+    "description": "Doğum tarihinden yaşam yolu sayını ücretsiz hesapla; kişiliğin, aşk hayatın, işin ve paran hakkında ne söylediğini adım adım hesaplamayla oku."
+   },
+   "it": {
+    "title": "Calcolo del numero del destino (sentiero di vita) gratis | Emy Astro",
+    "description": "Calcola gratis il tuo numero del destino dalla data di nascita e scopri cosa dice della tua personalità, dell’amore, del lavoro e dei soldi, con il calcolo passo per passo."
+   },
+   "id": {
+    "title": "Kalkulator Angka Jalan Hidup (Life Path) Gratis | Emy Astro",
+    "description": "Hitung angka jalan hidupmu dalam numerologi dari tanggal lahir secara gratis dan baca artinya untuk kepribadian, cinta, pekerjaan, dan uangmu, lengkap dengan cara menghitungnya."
+   },
+   "ru": {
+    "title": "Число жизненного пути: калькулятор нумерологии бесплатно | Emy Astro",
+    "description": "Рассчитайте бесплатно число жизненного пути по дате рождения и узнайте, что оно говорит о вашем характере, любви, работе и деньгах, с расчётом по шагам."
+   },
+   "zh": {
+    "title": "生命灵数计算器：免费测算你的生命路径数 | Emy Astro",
+    "description": "输入出生日期，免费计算你的生命灵数，了解它对你的性格、爱情、事业和财运的意义，并逐步展示计算过程。"
+   },
+   "ja": {
+    "title": "ライフパスナンバー計算：無料の数秘術診断 | Emy Astro",
+    "description": "生年月日からライフパスナンバーを無料で計算し、性格・恋愛・仕事・お金について数秘術が示す意味を読めます。計算の手順も表示します。"
+   },
+   "hi": {
+    "title": "लाइफ पाथ नंबर कैलकुलेटर: मुफ़्त अंक ज्योतिष | Emy Astro",
+    "description": "अपनी जन्म तिथि से मुफ़्त में अपना लाइफ पाथ नंबर निकालें और जानें कि यह आपके व्यक्तित्व, प्रेम, काम और पैसे के बारे में क्या कहता है, साथ में पूरा हिसाब चरण-दर-चरण।"
+   }
   }
  },
  "services": {
@@ -1049,6 +1103,47 @@
   },
   "hi": {
    "name": "आज का राशिफल"
+  }
+ },
+ "numerologyApp": {
+  "ar": {
+   "name": "حاسبة رقم مسار الحياة"
+  },
+  "en": {
+   "name": "Life path number calculator"
+  },
+  "es": {
+   "name": "Calculadora del número de camino de vida"
+  },
+  "fr": {
+   "name": "Calcul du chemin de vie"
+  },
+  "pt": {
+   "name": "Calculadora do número do caminho de vida"
+  },
+  "de": {
+   "name": "Lebenszahl-Rechner"
+  },
+  "tr": {
+   "name": "Yaşam yolu sayısı hesaplama"
+  },
+  "it": {
+   "name": "Calcolo del numero del destino"
+  },
+  "id": {
+   "name": "Kalkulator angka jalan hidup"
+  },
+  "ru": {
+   "name": "Калькулятор числа жизненного пути"
+  },
+  "zh": {
+   "name": "生命灵数计算器"
+  },
+  "ja": {
+   "name": "ライフパスナンバー計算"
+  },
+  "hi": {
+   "name": "लाइफ पाथ नंबर कैलकुलेटर"
   }
  }
 }
