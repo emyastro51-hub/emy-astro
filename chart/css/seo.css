@@ -64,3 +64,18 @@
 .calc-card a{color:#2a4ea6;font-weight:700;text-decoration:none}
 .calc-list{list-style:none;padding:0!important}
 .calc-list li{margin:0 0 9px;line-height:1.65}
+/* "<sign> horoscope today" */
+.sd-hero{display:flex;align-items:center;gap:14px;margin:0 0 8px}
+.sd-hero h1{margin:0}
+.sd-hero .seo-tz{margin:2px 0 0}
+.sd-box{min-height:640px;margin:8px auto 6px}
+.sd-loading{text-align:center;color:#7b5a1f;font-weight:700;padding:40px 0}
+.sd-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
+.sd-facts div{background:#fbf7ee;border:1px solid #ece0c4;border-radius:6px;padding:8px 10px}
+.sd-facts dt{font-size:12.5px;color:#7b6a45;font-weight:700}
+.sd-facts dd{margin:2px 0 0;font-size:14.5px;font-weight:700;color:var(--navy)}
+.sd-more{color:#2a4ea6;font-weight:700;text-decoration:none}
+.sd-others{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.sd-others a{display:flex;align-items:center;gap:6px;border:1px solid #e9dfc9;border-radius:6px;padding:8px 10px;color:var(--navy);font-weight:700;text-decoration:none}
+@media (max-width:520px){.sd-facts{grid-template-columns:1fr 1fr}.sd-facts div:last-child{grid-column:span 2}}
+.seo-main .d-card h2:before,.seo-main .d-card h3:before{display:none}

@@ -92,7 +92,8 @@ look similar to astrotheme's, not identical.
 - Built: en/mercury-retrograde-2027, en/moon-calendar-2027 (linked from en/today.html);
   en/rising-sign-calculator, moon-sign-, venus-sign-, big-three-calculator (chart/js/calc.js, the reading
   from the book loaded at run time; linked from en/chart.html).
-  Planned: 78 sign-pair compatibility pages, 12 "<sign> horoscope today" pages.
+  en/<sign>-horoscope-today (12, chart/js/sign-daily.js with the daily texts; linked from en/daily.html
+  and the sign pages). Planned: 78 sign-pair compatibility pages.
   Pages built from the owner's book meanings only if she says so.
 - These pages put data-langs="en" on their lang.js tag: lang.js then never redirects away from them,
   and its language menu follows the link (nearest page in that language). lang.js also highlights

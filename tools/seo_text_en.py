@@ -424,3 +424,80 @@ CALCS = {
         ],
     },
 }
+
+# ------------------------------------------------------------------ "<sign> horoscope today"
+DAILY = {
+    'title': '{sign} Horoscope Today: Love, Work and Mood | Emy Astro',
+    'description': ("Today's {sign} horoscope: your free daily reading for love, work, money and mood, worked out "
+                    'from the real positions of the planets and updated every day.'),
+    'h1': '{sign} Horoscope Today',
+    'lead': ('Your free {sign} horoscope for today and tomorrow, worked out from where the planets really are and '
+             'read through the houses of your sign. It changes every day with the sky.'),
+    'loading': 'Reading the sky…',
+    'howTitle': 'How this horoscope works',
+    'how': ('Each day the Moon, Venus, Mars, Mercury, the Sun and Jupiter fall in a different house counted from '
+            '{sign}. The Moon sets your mood, Venus your love life, Mars and Mercury your work and money, the Sun '
+            'the theme of the month and Jupiter where luck is waiting. Nothing here is written by hand for a '
+            'random day: it follows the real sky.'),
+    'personalTitle': 'Make it personal',
+    'personal': ('A Sun sign horoscope fits everyone born under {sign}. Your own birth chart is more exact: with your '
+                 'birth time the houses start from your rising sign. Many people read both, their Sun sign and their '
+                 'rising sign.'),
+    'personalCta': 'Get your personal daily horoscope',
+    'risingCta': 'Find your rising sign',
+    'aboutTitle': 'About {sign}',
+    'datesLabel': 'Dates', 'elementLabel': 'Element', 'rulerLabel': 'Ruling planet',
+    'othersTitle': 'Horoscope today for the other signs',
+    'faqs': [
+        ('When is {sign} season?', '{sign} season runs from {dates} each year, while the Sun moves through {sign}.'),
+        ("What is {sign}'s ruling planet?", "{sign}'s ruling planet is {ruler}."),
+        ('Should I read the horoscope for my Sun sign or my rising sign?',
+         'Read both. The Sun sign horoscope describes your inner focus for the day; the rising sign horoscope is '
+         'often more accurate for events, because the houses of your chart start from your rising sign.'),
+        ('How often is the {sign} horoscope updated?',
+         'Every day. The reading is worked out from the positions of the planets for today and tomorrow, so it '
+         'changes as the sky changes.'),
+    ],
+}
+SIGN_FACTS = {
+    'aries': ('March 21 to April 19', 'Fire', 'Mars'),
+    'taurus': ('April 20 to May 20', 'Earth', 'Venus'),
+    'gemini': ('May 21 to June 20', 'Air', 'Mercury'),
+    'cancer': ('June 21 to July 22', 'Water', 'the Moon'),
+    'leo': ('July 23 to August 22', 'Fire', 'the Sun'),
+    'virgo': ('August 23 to September 22', 'Earth', 'Mercury'),
+    'libra': ('September 23 to October 22', 'Air', 'Venus'),
+    'scorpio': ('October 23 to November 21', 'Water', 'Pluto (traditionally Mars)'),
+    'sagittarius': ('November 22 to December 21', 'Fire', 'Jupiter'),
+    'capricorn': ('December 22 to January 19', 'Earth', 'Saturn'),
+    'aquarius': ('January 20 to February 18', 'Air', 'Uranus (traditionally Saturn)'),
+    'pisces': ('February 19 to March 20', 'Water', 'Neptune (traditionally Jupiter)'),
+}
+SIGN_ABOUT = {
+    'aries': ('The first sign of the zodiac, Aries is pure beginning: brave, direct and impatient to act. People '
+              'born under the Ram lead from the front, love a challenge and recover quickly from setbacks.'),
+    'taurus': ('Taurus is the sign of steady growth and the good things in life. Patient, loyal and practical, the '
+               'Bull builds slowly and holds on to what it values, from people to comfort and security.'),
+    'gemini': ('Gemini is the curious mind of the zodiac. Quick, witty and endlessly social, the Twins love news, '
+               'ideas and conversation, and they need variety the way others need sleep.'),
+    'cancer': ('Cancer is the heart of the zodiac: protective, intuitive and deeply loyal to family and home. '
+               'The Crab feels everything and remembers everything, and it cares for others by instinct.'),
+    'leo': ('Leo is the sign of warmth, pride and creative fire. Generous and loyal, the Lion wants to shine and '
+            'to make the people it loves shine too, and it brings joy wherever it goes.'),
+    'virgo': ('Virgo is the sign of skill, service and fine detail. Thoughtful and modest, Virgo improves '
+              'everything it touches and shows love through practical help and care.'),
+    'libra': ('Libra is the sign of balance, beauty and partnership. Charming and fair, Libra looks for harmony in '
+              'every relationship and finds it hard to choose when others might be hurt.'),
+    'scorpio': ('Scorpio is the sign of depth, passion and transformation. Private and fiercely loyal, Scorpio '
+                'never does anything halfway and sees what others try to hide.'),
+    'sagittarius': ('Sagittarius is the sign of freedom, faith and adventure. Optimistic and honest, the Archer '
+                    'is always aiming at the next horizon, a new place, a new idea or a bigger truth.'),
+    'capricorn': ('Capricorn is the sign of ambition, discipline and lasting success. Serious but quietly funny, '
+                  'the Goat climbs step by step and is built for the long run.'),
+    'aquarius': ('Aquarius is the sign of the future, friendship and original ideas. Independent and humane, '
+                 'Aquarius thinks for itself and wants a better world for everyone.'),
+    'pisces': ('Pisces is the last sign of the zodiac: dreamy, compassionate and deeply intuitive. The Fish feel '
+               'what others feel and find their strength in art, faith and kindness.'),
+}
+
+UI.update({'bySign': 'Horoscope today by sign', 'signToday': '{sign} horoscope today'})

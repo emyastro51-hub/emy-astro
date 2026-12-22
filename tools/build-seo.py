@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 IDS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo',
        'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces']
-CSS = ['chart/css/signs.css?v=4', 'chart/css/seo.css?v=1']
+CSS = ['chart/css/signs.css?v=4', 'chart/css/seo.css?v=2']
 YEAR = 2027
 ZONE = {'en': ZoneInfo('America/New_York')}
 
@@ -50,6 +50,8 @@ PAGES = {
     'venus-sign-calculator.html': ('chart.html', ['en']),
     'big-three-calculator.html': ('chart.html', ['en']),
 }
+PAGES.update({f'{sid}-horoscope-today.html': ('daily.html', ['en']) for sid in IDS})
+DAILY_JS = 'chart/js/sign-daily.js?v=1'
 CALC_JS = 'chart/js/calc.js?v=1'
 
 
@@ -88,7 +90,7 @@ def template(bi, lang, page):
     tail = bi.LANG_BLOCK.sub(lambda m: menu, tail)
     up = '' if lang == 'ar' else '../'
     # the section page's own styles and scripts are not needed here (calculators keep the form styles)
-    drop = '(?:compat|today|daily)' if section == 'chart.html' else '(?:chart|compat|today|daily)'
+    drop = {'chart.html': '(?:compat|today|daily)', 'daily.html': '(?:today)'}.get(section, '(?:chart|compat|today|daily)')
     head = re.sub(r'<link rel="stylesheet" href="(?:\.\./)?chart/css/' + drop + r'\.css[^"]*">\n?', '', head)
     head = re.sub(r'<link rel="modulepreload"[^>]*>\n?', '', head)
     links = ''.join(f'<link rel="stylesheet" href="{up}{c}">\n' for c in CSS)
@@ -398,6 +400,34 @@ def calc_page(bi, lang, T, page, up):
             f'<a class="s-btn alt" href="daily.html">{h(T.UI["dailyCta"])}</a></p>\n'
             f'<script type="application/json" id="calc-text">{js}</script>\n</main>')
 
+
+# ---------------------------------------------------------------- "<sign> horoscope today"
+
+def daily_page(bi, lang, T, sid, up):
+    D, name = T.DAILY, T.SIGNS[sid]
+    dates, element, ruler = T.SIGN_FACTS[sid]
+    f = lambda t: t.replace('{sign}', name).replace('{dates}', dates).replace('{ruler}', ruler)
+    crumb = (f'<nav class="s-crumbs" aria-label="breadcrumb"><a href="./">{h(T.UI["home"])}</a><span aria-hidden="true">›</span>'
+             f'<a href="daily.html">{h(T.UI["dailyCta"])}</a><span aria-hidden="true">›</span><span>{h(f(D["h1"]))}</span></nav>')
+    hero = (f'<div class="sd-hero"><img class="calc-sign" src="{up}signs/{sid}.webp" alt="" width="64" height="64">'
+            f'<div><h1>{h(f(D["h1"]))}</h1><p class="seo-tz">{h(dates)}</p></div></div>')
+    facts = (f'<dl class="sd-facts"><div><dt>{h(D["datesLabel"])}</dt><dd>{h(dates)}</dd></div>'
+             f'<div><dt>{h(D["elementLabel"])}</dt><dd>{h(element)}</dd></div>'
+             f'<div><dt>{h(D["rulerLabel"])}</dt><dd>{h(ruler[:1].upper() + ruler[1:])}</dd></div></dl>')
+    others = ''.join(f'<li><a href="{o}-horoscope-today.html">{sign_img(up, o)}{h(T.SIGNS[o])}</a></li>' for o in IDS if o != sid)
+    faqs = [(f(q), f(a)) for q, a in D['faqs']]
+    return (f'<main class="wrap seo-main sd-main" data-sign="{sid}">\n{crumb}\n{hero}\n'
+            f'<p class="seo-lead">{h(f(D["lead"]))}</p>\n'
+            f'<div id="sd-box" class="daily sd-box" aria-live="polite"><p class="sd-loading">{h(D["loading"])}</p></div>\n'
+            f'<p class="signs-links"><a class="s-btn" href="daily.html">{h(D["personalCta"])}</a>'
+            f'<a class="s-btn alt" href="rising-sign-calculator.html">{h(D["risingCta"])}</a></p>\n'
+            f'<section class="seo-sec"><h2>{h(D["howTitle"])}</h2><p>{h(f(D["how"]))}</p></section>\n'
+            f'<section class="seo-sec"><h2>{h(D["personalTitle"])}</h2><p>{h(f(D["personal"]))}</p></section>\n'
+            f'<section class="seo-sec"><h2>{h(f(D["aboutTitle"]))}</h2>{facts}<p>{h(T.SIGN_ABOUT[sid])}</p>'
+            f'<p><a class="sd-more" href="sign-{sid}.html">{h(T.CALC_JS["more"].replace("{sign}", name))}</a></p></section>\n'
+            f'{faq_block(T, faqs)}\n'
+            f'<section class="seo-sec"><h2>{h(D["othersTitle"])}</h2><ul class="sd-others">{others}</ul></section>\n</main>')
+
 # ---------------------------------------------------------------- links from existing pages
 
 def link_block(T, up=''):
@@ -413,14 +443,31 @@ def calc_block(T):
             f'<ul>{lis}</ul></nav><!--/seo-->')
 
 
+def daily_block(T, up='../'):
+    lis = ''.join(f'<li><a href="{sid}-horoscope-today.html">{sign_img(up, sid)}{h(T.SIGNS[sid])}</a></li>' for sid in IDS)
+    return (f'<!--seo--><nav class="seo-links" aria-label="{h(T.UI["bySign"])}"><h2>{h(T.UI["bySign"])}</h2>'
+            f'<ul class="sd-others">{lis}</ul></nav><!--/seo-->')
+
+
+def sign_block(T, sid):
+    t = T.UI['signToday'].replace('{sign}', T.SIGNS[sid])
+    return (f'<!--seo--><nav class="seo-links" aria-label="{h(t)}"><ul>'
+            f'<li><a href="{sid}-horoscope-today.html">{h(t)}</a></li></ul></nav><!--/seo-->')
+
+
 def add_links(bi, lang, T):
-    for page, block, after in (('today.html', link_block(T), 'today'), ('chart.html', calc_block(T), 'chart')):
+    targets = [('today.html', link_block(T), 'today'), ('chart.html', calc_block(T), 'chart'), ('daily.html', daily_block(T), 'daily')]
+    targets += [(f'sign-{sid}.html', sign_block(T, sid), 'signs') for sid in IDS
+                if os.path.exists(os.path.join(bi.ROOT, lang, f'sign-{sid}.html'))]
+    for page, block, after in targets:
         path = os.path.join(bi.ROOT, lang, page)
         src = open(path, encoding='utf-8').read()
         src = re.sub(r'<!--seo--><nav class="seo-links".*?<!--/seo-->\n?', '', src, flags=re.S)
         i = src.index('</main>')
         src = src[:i] + block + '\n' + src[i:]
-        css = '<link rel="stylesheet" href="../chart/css/seo.css?v=1">'
+        css = '<link rel="stylesheet" href="../chart/css/seo.css?v=2">'
+        if css not in src and after == 'signs':
+            src = re.sub(r'(<link rel="stylesheet" href="\.\./chart/css/signs\.css[^"]*">)', lambda m: m.group(1) + '\n' + css, src, count=1)
         if css not in src:
             src = re.sub(r'(<link rel="stylesheet" href="\.\./chart/css/' + after + r'\.css[^"]*">)', lambda m: m.group(1) + '\n' + css, src, count=1)
         open(path, 'w', encoding='utf-8').write(src)
@@ -438,6 +485,10 @@ def build(bi):
     for page in texts['en'].CALCS:
         builders[page] = (lambda p: lambda b, l, T, up: calc_page(b, l, T, p, up))(page)
         meta[page] = (lambda p: lambda T: T.CALCS[p])(page)
+    for sid in IDS:
+        page = f'{sid}-horoscope-today.html'
+        builders[page] = (lambda x: lambda b, l, T, up: daily_page(b, l, T, x, up))(sid)
+        meta[page] = (lambda x: lambda T: {k: T.DAILY[k].replace('{sign}', T.SIGNS[x]) for k in ('title', 'description')})(sid)
     for page in builders:
         for lang in PAGES[page][1]:
             m = meta[page](texts[lang])
@@ -447,6 +498,8 @@ def build(bi):
             head, tail, up = template(bi, lang, page)
             if page in texts[lang].CALCS:
                 tail = tail.replace('</body>', f'<script type="module" src="{up}{CALC_JS}"></script>\n</body>', 1)
+            if page.endswith('-horoscope-today.html'):
+                tail = tail.replace('</body>', f'<script type="module" src="{up}{DAILY_JS}"></script>\n</body>', 1)
             html = head + fn(bi, lang, texts[lang], up) + tail
             open(os.path.join(bi.ROOT, lang, page), 'w', encoding='utf-8').write(html)
     for lang, T in texts.items():
