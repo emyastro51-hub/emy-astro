@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>صور تيك توك اليومية | المحللة ايمي</title>
+<meta name="theme-color" content="#0b1933">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f2e8;color:#0b1933;font:16px/1.6 Tahoma,'Geeza Pro',Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:18px 14px 40px}
+h1{font-family:'Noto Naskh Arabic','Geeza Pro',serif;font-size:26px;margin:4px 0 4px}
+p{margin:0 0 10px;color:#33415e}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+button{font:inherit;font-weight:700;border-radius:6px;border:1px solid #c7b48a;background:#fff;color:#0b1933;padding:9px 16px;cursor:pointer}
+button[aria-pressed=true]{background:#0b1933;border-color:#0b1933;color:#fff}
+#save{background:#b8893f;border-color:#b8893f;color:#fff;flex:1 1 220px;min-height:48px;font-size:17px}
+#save:disabled{opacity:.5}
+#status{font-weight:700;color:#7b5a1f}
+#grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+@media(min-width:620px){#grid{grid-template-columns:repeat(3,1fr)}}
+#grid img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 4px 14px #0b19331f}
+.note{font-size:14px;color:#6b778d}
+</style>
+</head>
+<body>
+<main>
+<h1>صور تيك توك اليومية</h1>
+<p>صورة لكل برج من سماء اليوم، مع صورة غلاف، بمقاس تيك توك (1080×1920).</p>
+<div class="bar">
+<button type="button" data-day="0" aria-pressed="true">اليوم</button>
+<button type="button" data-day="1" aria-pressed="false">الغد</button>
+<button type="button" id="save" disabled>حفظ كل الصور</button>
+</div>
+<p id="status">جارٍ تجهيز الصور…</p>
+<p class="note">في الآيفون: اضغطي «حفظ كل الصور» ثم «حفظ الصور» لتنزل في الألبوم. ويمكن أيضاً الضغط المطوّل على أي صورة لحفظها وحدها.</p>
+<div id="grid"></div>
+</main>
+<script type="module" src="chart/js/studio.js?v=1"></script>
+</body>
+</html>
