@@ -100,7 +100,7 @@ const TEXTS = {
     copy: 'Bağlantıyı kopyala', copied: 'Bağlantı kopyalandı.', loading: 'Yükleniyor…',
   },
   it: {
-    account: 'Il mio account', title: 'Accedi', google: 'Continua con Google', privacy: 'Informativa sulla privacy',
+    account: 'Account', title: 'Accedi', google: 'Continua con Google', privacy: 'Informativa sulla privacy',
     signOut: 'Esci', delete: 'Elimina l’account',
     confirmDelete: 'Eliminare definitivamente il tuo account e tutti i tuoi dati?',
     deleted: 'Il tuo account è stato eliminato.', signedOut: 'Sei uscito dall’account.', welcome: 'Accesso effettuato.',
@@ -124,7 +124,7 @@ const TEXTS = {
     copy: 'Salin tautan', copied: 'Tautan disalin.', loading: 'Memuat…',
   },
   ru: {
-    account: 'Мой аккаунт', title: 'Вход', google: 'Продолжить с Google', privacy: 'Политика конфиденциальности',
+    account: 'Аккаунт', title: 'Вход', google: 'Продолжить с Google', privacy: 'Политика конфиденциальности',
     signOut: 'Выйти', delete: 'Удалить аккаунт',
     confirmDelete: 'Удалить ваш аккаунт и все ваши данные навсегда?',
     deleted: 'Ваш аккаунт удалён.', signedOut: 'Вы вышли из аккаунта.', welcome: 'Вы вошли в аккаунт.',
@@ -148,7 +148,7 @@ const TEXTS = {
     copy: '复制链接', copied: '链接已复制。', loading: '加载中…',
   },
   ja: {
-    account: 'マイアカウント', title: 'ログイン', google: 'Google で続ける', privacy: 'プライバシーポリシー',
+    account: 'マイページ', title: 'ログイン', google: 'Google で続ける', privacy: 'プライバシーポリシー',
     signOut: 'ログアウト', delete: 'アカウントを削除',
     confirmDelete: 'アカウントとすべてのデータを完全に削除しますか？',
     deleted: 'アカウントを削除しました。', signedOut: 'ログアウトしました。', welcome: 'ログインしました。',

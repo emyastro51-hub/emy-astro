@@ -110,6 +110,7 @@
 @media(max-width:560px){
   .chart-form{padding:14px;border-radius:6px}
   .row3{grid-template-columns:.75fr 1.6fr 1fr;gap:6px}
+  :lang(it) .row3,:lang(id) .row3{grid-template-columns:1fr 1.35fr .9fr}
   .chart-form select{font-size:15px;padding-inline:6px 2px}
   .head{padding:12px 14px}
   .wheel-box{margin-inline:-4.35vw}

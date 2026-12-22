@@ -38,8 +38,15 @@ LANGS = {
     'pt': {'name': 'Português', 'dir': 'ltr', 'code': 'PT'},
     'de': {'name': 'Deutsch', 'dir': 'ltr', 'code': 'DE'},
     'tr': {'name': 'Türkçe', 'dir': 'ltr', 'code': 'TR'},
+    'it': {'name': 'Italiano', 'dir': 'ltr', 'code': 'IT'},
+    'id': {'name': 'Bahasa Indonesia', 'dir': 'ltr', 'code': 'ID'},
+    'ru': {'name': 'Русский', 'dir': 'ltr', 'code': 'RU'},
+    'zh': {'name': '中文', 'dir': 'ltr', 'code': '中'},
+    'ja': {'name': '日本語', 'dir': 'ltr', 'code': '日'},
+    'hi': {'name': 'हिन्दी', 'dir': 'ltr', 'code': 'हि'},
 }
-MENU_LABEL = {'ar': 'اللغة', 'en': 'Language', 'es': 'Idioma', 'fr': 'Langue', 'pt': 'Idioma', 'de': 'Sprache', 'tr': 'Dil'}
+MENU_LABEL = {'ar': 'اللغة', 'en': 'Language', 'es': 'Idioma', 'fr': 'Langue', 'pt': 'Idioma', 'de': 'Sprache', 'tr': 'Dil',
+              'it': 'Lingua', 'id': 'Bahasa', 'ru': 'Язык', 'zh': '语言', 'ja': '言語', 'hi': 'भाषा'}
 SITE = 'https://emyastro.com/'
 DEFAULT_LANG = 'en'   # for visitors whose language has no pages (x-default)
 

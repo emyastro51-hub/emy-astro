@@ -29,6 +29,7 @@
 .t-wheel .wheel-box{max-width:620px;margin:0 auto}
 @media(max-width:480px){
   .t-card{padding:14px 14px}
-  .t-bar .ghost{padding:8px 10px;font-size:13px}
+  .t-bar .ghost{padding:8px 10px;font-size:13px;flex:0 1 auto;max-width:31%;white-space:normal;line-height:1.25}
+  .t-day{flex:1 1 auto}
   #t-date{font-size:15px}
 }

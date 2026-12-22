@@ -1,6 +1,6 @@
 ######## privacy page, account button, privacy link in the footer
 @@ حسابي
-=> Il mio account
+=> Account
 @@ سياسة الخصوصية
 => Informativa sulla privacy
 @@ آخر تحديث: 21 كانون الأول 2026
@@ -30,7 +30,7 @@
 @@ لا يستطيع أحد غيرك قراءة المعلومات المحفوظة في حسابك.
 => Nessuno tranne te può leggere i dati salvati nel tuo account.
 @@ تحذف حسابك وكل معلوماتك نهائياً من زر «حسابي» أعلى الصفحة، ثم «حذف حسابي ومعلوماتي».
-=> Puoi eliminare per sempre il tuo account e tutti i tuoi dati con il pulsante “Il mio account” in alto nella pagina, poi “Elimina account e dati”.
+=> Puoi eliminare per sempre il tuo account e tutti i tuoi dati con il pulsante “Account” in alto nella pagina, poi “Elimina account e dati”.
 @@ الإعلانات وملفات تعريف الارتباط
 => Annunci e cookie
 @@ يعرض الموقع إعلانات من Google AdSense. تستخدم Google وشركاؤها ملفات تعريف الارتباط (الكوكيز) لعرض إعلانات تناسب زياراتك السابقة لهذا الموقع ولمواقع أخرى.
