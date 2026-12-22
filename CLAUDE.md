@@ -5,7 +5,7 @@ a Worker with static assets only (free, unmetered) named `emy-astro` (emy-astro.
 Cloudflare account emyastro51@gmail.com, Free plan). Deploys: build the zip from the working tree without
 .git, .gitignore, CLAUDE.md, i18n/, tools/ (it must include the git-ignored readings and signs); the owner
 uploads it in Workers & Pages → emy-astro → New deployment (the button shows only when the phone is turned
-sideways; on a phone use Safari, not the Google app). Last deploy: emyastro-site-v3.zip, 630 files, 2026-12-22 (v4, v5, v6 built and sent since).
+sideways; on a phone use Safari, not the Google app). Last deploy: emyastro-site-v7.zip, 996 files, 2026-12-22 (the owner checked it live).
 DNS for emyastro.com is on Cloudflare (nameservers braelyn/brett, changed at Hostinger, the registrar).
 Custom domains emyastro.com and www.emyastro.com are attached to the Worker (2026-12-22); the old Netlify A and
 www CNAME records were deleted. Keep the TXT records (google-site-verification, SPF, DMARC). Keep the Netlify
