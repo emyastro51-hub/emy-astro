@@ -104,12 +104,16 @@ look similar to astrotheme's, not identical.
   language the site has; a phone in English (or a language the site lacks) in an Arab-world time zone
   gets Arabic; otherwise English.
 - Languages built: ar, en, es, fr, pt (Brazilian, "você"), de ("du"), tr ("sen") (pt/de/tr added
-  2026-12-21). Next when the owner asks: Italian, Indonesian, Japanese, Russian, Hindi, Persian, Chinese.
+  2026-12-21); it ("tu"), id ("kamu"), ru ("вы"), zh (Simplified, "你"), ja (です/ます, no pronoun),
+  hi ("आप", Western digits) added 2026-12-22. Next when the owner asks: Persian.
+  City search knows English and Arabic names only, so ru/zh/ja/hi texts ask for the city in English
+  letters. Russian sign names in running text use RU_IN / RU_GEN from chart/js/i18n.js; Russian
+  compatibility texts put names in brackets ("Венера (Lina)") to avoid case endings.
   A new language needs: i18n/<lang>/*.txt, seo.json, build-i18n LANGS/MENU_LABEL, lang.js LANGS, the
-  `(en|es|fr|pt|de|tr)` folder regex in account.js and search.js, chart/js/i18n.js T and NAMES, compat.js
-  L, today.js L/LOCALES, daily.js LOCALES, tables.js GROUPS, account.js and search.js TEXTS,
-  build-search TEXT/SIGN_WORDS/SIGN_PARTS, build-signs QUOTES, and chart/data/{today,compat,daily}
-  and signs/data JSON. Share image og/<lang>.jpg falls back to og/en.jpg.
+  `(en|es|fr|pt|de|tr|it|id|ru|zh|ja|hi)` folder regex in account.js and search.js, chart/js/i18n.js T
+  and NAMES, compat.js L, today.js L/LOCALES, daily.js LOCALES, tables.js GROUPS, account.js and
+  search.js TEXTS, build-search TEXT/SIGN_WORDS/SIGN_PARTS, build-signs QUOTES, and
+  chart/data/{today,compat,daily} and signs/data JSON. Share image og/<lang>.jpg falls back to og/en.jpg.
 - Translated sales pages say: readings in English or Arabic, the book in Arabic
   and English, the course in Arabic only (confirmed by the owner 2026-12-21).
 
