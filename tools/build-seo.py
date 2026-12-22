@@ -23,13 +23,20 @@ from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 IDS = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo',
        'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces']
-CSS = ['chart/css/signs.css?v=4', 'chart/css/seo.css?v=2']
+CSS = ['chart/css/signs.css?v=4', 'chart/css/seo.css?v=3']
 YEAR = 2027
 ZONE = {'en': ZoneInfo('America/New_York')}
 
 
 def h(t):
     return str(t).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
+
+
+def load_pairs(lang):
+    spec = importlib.util.spec_from_file_location(f'seo_pairs_{lang}', os.path.join(HERE, f'seo_pairs_{lang}.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def load_text(lang):
@@ -51,6 +58,10 @@ PAGES = {
     'big-three-calculator.html': ('chart.html', ['en']),
 }
 PAGES.update({f'{sid}-horoscope-today.html': ('daily.html', ['en']) for sid in IDS})
+PAIR_LIST = [(a, b) for i, a in enumerate(IDS) for b in IDS[i:]]
+PAGES.update({f'{a}-and-{b}-compatibility.html': ('compat.html', ['en']) for a, b in PAIR_LIST})
+PAGES.update({f'{sid}-compatibility.html': ('compat.html', ['en']) for sid in IDS})
+ELEMENTS = ['fire', 'earth', 'air', 'water']
 DAILY_JS = 'chart/js/sign-daily.js?v=1'
 CALC_JS = 'chart/js/calc.js?v=1'
 
@@ -428,6 +439,89 @@ def daily_page(bi, lang, T, sid, up):
             f'{faq_block(T, faqs)}\n'
             f'<section class="seo-sec"><h2>{h(D["othersTitle"])}</h2><ul class="sd-others">{others}</ul></section>\n</main>')
 
+
+# ---------------------------------------------------------------- sign-pair compatibility
+
+def pair_page_name(a, b):
+    a, b = sorted((a, b), key=IDS.index)
+    return f'{a}-and-{b}-compatibility.html'
+
+
+def pair_data(P, a, b):
+    a, b = sorted((a, b), key=IDS.index)
+    love, friend, trust, overall, overview, lov, talk, hard, tip = P.PAIRS[(a, b)]
+    return dict(love=love, friendship=friend, trust=trust, overall=overall, overview=overview,
+                loveText=lov, talk=talk, hard=hard, tip=tip)
+
+
+def best_for(P, a, n=3):
+    ranked = sorted((o for o in IDS), key=lambda o: -pair_data(P, a, o)['overall'])
+    return ranked[:n], ranked
+
+
+def scores_html(G, d):
+    rows = ''.join(f'<div class="cp-row"><span>{h(G[k])}</span><b>{d[k]}%</b><i style="--w:{d[k]}%"></i></div>'
+                   for k in ('overall', 'love', 'friendship', 'trust'))
+    return f'<div class="cp-scores">{rows}</div>'
+
+
+def pair_page(bi, lang, T, P, a, b, up):
+    G = P.PAGE
+    A, B = T.SIGNS[a], T.SIGNS[b]
+    d = pair_data(P, a, b)
+    f = lambda t: t.replace('{a}', A).replace('{b}', B)
+    ea, eb = ELEMENTS[IDS.index(a) % 4], ELEMENTS[IDS.index(b) % 4]
+    dist = (IDS.index(b) - IDS.index(a)) % 12
+    angle = min(dist, 12 - dist)
+    el = P.ELEMENT.get((ea, eb)) or P.ELEMENT[(eb, ea)]
+    title = f(G['h1'])
+    crumb = (f'<nav class="s-crumbs" aria-label="breadcrumb"><a href="./">{h(T.UI["home"])}</a><span aria-hidden="true">›</span>'
+             f'<a href="{a}-compatibility.html">{h(f(G["hubH1"]))}</a><span aria-hidden="true">›</span><span>{h(title)}</span></nav>')
+    big = lambda x: f'<img class="calc-sign" src="{up}signs/{x}.webp" alt="" width="64" height="64">'
+    hero = f'<div class="cp-hero">{big(a)}<span class="cp-plus" aria-hidden="true">+</span>{big(b)}</div>'
+    best_a = [T.SIGNS[o] for o in best_for(P, a)[0]]
+    first = d['overview'].split('. ')[0].rstrip('.') + '.'
+    same = a == b
+    faqs = []
+    for q, ans in (G['faqsSame'] if same else G['faqs']):
+        ans = (ans.replace('{overview_first}', first).replace('{overall}', str(d['overall'])).replace('{tip}', d['tip'])
+               .replace('{best_a}', and_list(best_a)))
+        faqs.append((f(q), f(ans)))
+    def links(x):
+        X = T.SIGNS[x]
+        lis = ''.join(f'<li><a href="{pair_page_name(x, o)}">{sign_img(up, o)}{h(X)} and {h(T.SIGNS[o])}</a></li>' for o in IDS)
+        return f'<section class="seo-sec"><h2>{h(G["allWith"].replace("{a}", X))}</h2><ul class="sd-others">{lis}</ul></section>'
+    sec = lambda t, body: f'<section class="seo-sec"><h2>{h(t)}</h2><p>{h(body)}</p></section>'
+    return (f'<main class="wrap seo-main cp-main">\n{crumb}\n{hero}\n<h1>{h(title)}</h1>\n'
+            f'<p class="seo-lead">{h(d["overview"])}</p>\n'
+            f'<section class="seo-sec"><h2>{h(G["scoreTitle"])}</h2>{scores_html(G, d)}</section>\n'
+            + sec(f(G['loveTitle']), d['loveText']) + sec(f(G['talkTitle']), d['talk'])
+            + sec(f(G['hardTitle']), d['hard']) + sec(G['tipTitle'], d['tip']) +
+            f'<section class="seo-sec"><h2>{h(G["whyTitle"])}</h2><p>{h(f(P.ANGLE[angle]))}</p><p>{h(el)}</p></section>\n'
+            f'<p class="seo-lead" style="margin-top:18px">{h(G["ctaText"])}</p>'
+            f'<p class="signs-links"><a class="s-btn" href="compat.html">{h(G["ctaBtn"])}</a>'
+            f'<a class="s-btn alt" href="big-three-calculator.html">{h(G["bigThree"])}</a></p>\n'
+            f'{faq_block(T, faqs)}\n{links(a)}\n{"" if same else links(b)}\n</main>')
+
+
+def hub_page(bi, lang, T, P, a, up):
+    G = P.PAGE
+    A = T.SIGNS[a]
+    best, ranked = best_for(P, a)
+    crumb = (f'<nav class="s-crumbs" aria-label="breadcrumb"><a href="./">{h(T.UI["home"])}</a><span aria-hidden="true">›</span>'
+             f'<a href="compat.html">{h(G["ctaBtn"])}</a><span aria-hidden="true">›</span><span>{h(G["hubH1"].replace("{a}", A))}</span></nav>')
+    def item(o):
+        d = pair_data(P, a, o)
+        return (f'<li><a href="{pair_page_name(a, o)}">{sign_img(up, o)}<span>{h(A)} and {h(T.SIGNS[o])}</span>'
+                f'<b>{d["overall"]}%</b></a><p>{h(d["overview"].split(". ")[0].rstrip(".") + ".")}</p></li>')
+    return (f'<main class="wrap seo-main cp-main">\n{crumb}\n<div class="sd-hero"><img class="calc-sign" src="{up}signs/{a}.webp" alt="" width="64" height="64">'
+            f'<div><h1>{h(G["hubH1"].replace("{a}", A))}</h1></div></div>\n'
+            f'<p class="seo-lead">{h(G["hubLead"].replace("{a}", A))}</p>\n<p>{h(T.SIGN_ABOUT[a])}</p>\n'
+            f'<section class="seo-sec"><h2>{h(G["best"].replace("{a}", A))}</h2><ol class="cp-list">{"".join(item(o) for o in best)}</ol></section>\n'
+            f'<section class="seo-sec"><h2>{h(G["hubList"].replace("{a}", A))}</h2><ol class="cp-list">{"".join(item(o) for o in ranked)}</ol></section>\n'
+            f'<p class="signs-links"><a class="s-btn" href="compat.html">{h(G["ctaBtn"])}</a>'
+            f'<a class="s-btn alt" href="{a}-horoscope-today.html">{h(T.UI["signToday"].replace("{sign}", A))}</a></p>\n</main>')
+
 # ---------------------------------------------------------------- links from existing pages
 
 def link_block(T, up=''):
@@ -451,12 +545,21 @@ def daily_block(T, up='../'):
 
 def sign_block(T, sid):
     t = T.UI['signToday'].replace('{sign}', T.SIGNS[sid])
+    c = T.UI['signCompat'].replace('{sign}', T.SIGNS[sid])
     return (f'<!--seo--><nav class="seo-links" aria-label="{h(t)}"><ul>'
-            f'<li><a href="{sid}-horoscope-today.html">{h(t)}</a></li></ul></nav><!--/seo-->')
+            f'<li><a href="{sid}-horoscope-today.html">{h(t)}</a></li>'
+            f'<li><a href="{sid}-compatibility.html">{h(c)}</a></li></ul></nav><!--/seo-->')
+
+
+def compat_block(T, up='../'):
+    lis = ''.join(f'<li><a href="{sid}-compatibility.html">{sign_img(up, sid)}{h(T.SIGNS[sid])}</a></li>' for sid in IDS)
+    return (f'<!--seo--><nav class="seo-links" aria-label="{h(T.UI["compatBySign"])}"><h2>{h(T.UI["compatBySign"])}</h2>'
+            f'<ul class="sd-others">{lis}</ul></nav><!--/seo-->')
 
 
 def add_links(bi, lang, T):
-    targets = [('today.html', link_block(T), 'today'), ('chart.html', calc_block(T), 'chart'), ('daily.html', daily_block(T), 'daily')]
+    targets = [('today.html', link_block(T), 'today'), ('chart.html', calc_block(T), 'chart'), ('daily.html', daily_block(T), 'daily'),
+               ('compat.html', compat_block(T), 'compat')]
     targets += [(f'sign-{sid}.html', sign_block(T, sid), 'signs') for sid in IDS
                 if os.path.exists(os.path.join(bi.ROOT, lang, f'sign-{sid}.html'))]
     for page, block, after in targets:
@@ -465,7 +568,7 @@ def add_links(bi, lang, T):
         src = re.sub(r'<!--seo--><nav class="seo-links".*?<!--/seo-->\n?', '', src, flags=re.S)
         i = src.index('</main>')
         src = src[:i] + block + '\n' + src[i:]
-        css = '<link rel="stylesheet" href="../chart/css/seo.css?v=2">'
+        css = '<link rel="stylesheet" href="../chart/css/seo.css?v=3">'
         if css not in src and after == 'signs':
             src = re.sub(r'(<link rel="stylesheet" href="\.\./chart/css/signs\.css[^"]*">)', lambda m: m.group(1) + '\n' + css, src, count=1)
         if css not in src:
@@ -485,6 +588,18 @@ def build(bi):
     for page in texts['en'].CALCS:
         builders[page] = (lambda p: lambda b, l, T, up: calc_page(b, l, T, p, up))(page)
         meta[page] = (lambda p: lambda T: T.CALCS[p])(page)
+    pairs_en = load_pairs('en')
+    for a, b in PAIR_LIST:
+        page = f'{a}-and-{b}-compatibility.html'
+        builders[page] = (lambda x, y: lambda bb, l, T, up: pair_page(bb, l, T, pairs_en, x, y, up))(a, b)
+        meta[page] = (lambda x, y: lambda T: {
+            'title': (pairs_en.PAGE['titleSame'] if x == y else pairs_en.PAGE['title']).replace('{a}', T.SIGNS[x]).replace('{b}', T.SIGNS[y]),
+            'description': pairs_en.PAGE['description'].replace('{a}', T.SIGNS[x]).replace('{b}', T.SIGNS[y])})(a, b)
+    for sid in IDS:
+        page = f'{sid}-compatibility.html'
+        builders[page] = (lambda x: lambda bb, l, T, up: hub_page(bb, l, T, pairs_en, x, up))(sid)
+        meta[page] = (lambda x: lambda T: {'title': pairs_en.PAGE['hubTitle'].replace('{a}', T.SIGNS[x]),
+                                            'description': pairs_en.PAGE['hubDescription'].replace('{a}', T.SIGNS[x])})(sid)
     for sid in IDS:
         page = f'{sid}-horoscope-today.html'
         builders[page] = (lambda x: lambda b, l, T, up: daily_page(b, l, T, x, up))(sid)

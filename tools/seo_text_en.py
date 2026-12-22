@@ -501,3 +501,4 @@ SIGN_ABOUT = {
 }
 
 UI.update({'bySign': 'Horoscope today by sign', 'signToday': '{sign} horoscope today'})
+UI.update({'signCompat': '{sign} compatibility with every sign', 'compatBySign': 'Zodiac compatibility by sign'})
