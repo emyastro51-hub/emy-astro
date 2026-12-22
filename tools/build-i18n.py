@@ -422,8 +422,9 @@ def main():
         missing += len(d.missing)
         print(f'{lang}: {len(PAGES)} pages, {len(SCRIPTS)} scripts, {len(d.missing)} missing')
     signs = build_signs()
+    extra = build_seo()
     build_search()
-    write_sitemap(PAGES + signs)
+    write_sitemap(PAGES + signs, extra)
     sys.exit(1 if missing else 0)
 
 
@@ -431,6 +432,15 @@ def build_signs():
     """The zodiac sign pages (tools/build-signs.py), when their texts are present."""
     import importlib.util
     spec = importlib.util.spec_from_file_location('build_signs', os.path.join(ROOT, 'tools', 'build-signs.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.build(sys.modules[__name__])
+
+
+def build_seo():
+    """English-only search pages (tools/build-seo.py): the 2027 calendars and more."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('build_seo', os.path.join(ROOT, 'tools', 'build-seo.py'))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod.build(sys.modules[__name__])
@@ -445,8 +455,9 @@ def build_search():
     mod.build(sys.modules[__name__])
 
 
-def write_sitemap(pages):
-    """sitemap.xml: every page in every language, each with its language alternates."""
+def write_sitemap(pages, extra=()):
+    """sitemap.xml: every page in every language, each with its language alternates;
+    extra = [(page, [languages])] for pages that exist in some languages only."""
     import datetime
     today = datetime.date.today().isoformat()
     rows = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -457,6 +468,13 @@ def write_sitemap(pages):
             for code in LANGS:
                 rows.append(f'    <xhtml:link rel="alternate" hreflang="{code}" href="{page_url(code, page)}"/>')
             rows.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{page_url(DEFAULT_LANG, page)}"/>')
+            rows.append('  </url>')
+    for page, langs in extra:
+        for lang in langs:
+            rows.append(f'  <url><loc>{page_url(lang, page)}</loc><lastmod>{today}</lastmod>')
+            for code in langs:
+                rows.append(f'    <xhtml:link rel="alternate" hreflang="{code}" href="{page_url(code, page)}"/>')
+            rows.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{page_url("en" if "en" in langs else langs[0], page)}"/>')
             rows.append('  </url>')
     rows.append('</urlset>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(rows) + '\n')

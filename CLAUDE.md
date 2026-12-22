@@ -82,6 +82,17 @@ look similar to astrotheme's, not identical.
   New and Full Moon, the wheel; previous/next day buttons. Computed in the browser
   in the visitor's device time. Texts in chart/data/today/<lang>.json.
 
+## Search pages for US visitors (agreed 2026-12-22)
+- Goal: more visitors from the US. New search pages are English (later other languages) only;
+  never change the owner's Arabic content and add no Arabic versions (owner, 2026-12-22).
+- tools/build-seo.py (run by build-i18n.py) writes them with their own hreflang (only the languages
+  that have the page) and sitemap rows; texts in tools/seo_text_<lang>.py (written by Claude, public).
+  Sky events come from tools/calc-year.mjs (Swiss Ephemeris in node). Times are Eastern Time in the
+  HTML and the page script rewrites them in the visitor's zone.
+- Built: en/mercury-retrograde-2027, en/moon-calendar-2027 (linked from en/today.html).
+  Planned: rising/moon/big three/venus sign calculators, 78 sign-pair compatibility pages,
+  12 "<sign> horoscope today" pages. Pages built from the owner's book meanings only if she says so.
+
 ## Free reading under the chart (agreed 2026-12-20)
 - Source: the owner’s book (الدليل الشامل لتحليل جميع المواقع الفلكية). Arabic text
   is used word for word (her dialect); only PDF-extraction damage is repaired
@@ -89,7 +100,8 @@ look similar to astrotheme's, not identical.
 - Shows only: Ascendant, signs on the house cusps, house rulers (modern rulers),
   planets and asteroids in signs and houses. No aspects, no special indications,
   no booking or course mentions in the chart section.
-- Files: chart/data/readings/<lang>.json (en falls back for missing languages).
+- Files: chart/data/readings/<lang>.json (en falls back for missing languages). Built: ar, en, fr
+  (fr 2026-12-22; translations are made in /home/claude/work/readings, never in the repo).
   These are the owner’s copyrighted book text: they are git-ignored and must never
   be pushed to the public repo (decided 2026-12-21). They reach hosting only inside the deploy zip.
 
