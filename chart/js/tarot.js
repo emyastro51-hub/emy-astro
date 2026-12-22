@@ -1,5 +1,6 @@
 // Tarot page (tarot.html): card of the day, a yes-or-no draw, a three-card spread
-// (past, present, what is coming) and the meanings of all 78 cards.
+// (past, present, what is coming) and the meanings of all 78 cards. The visitor picks what the reading
+// is about (general, love, their feelings, work, money, health, studies) when the language has those texts.
 // Texts: chart/data/tarot/<lang>.json (written for this site, public); card art: tarot-art.js.
 
 import { getLang } from './i18n.js';
@@ -30,9 +31,20 @@ const SUIT_YN = {
 SUITS.forEach((s) => RANKS.forEach((r, i) => { YN[`${s}-${r}`] = SUIT_YN[s][i]; }));
 
 let D = null;
-const load = () => fetch(new URL(`../data/tarot/${lang}.json`, import.meta.url))
+const load = () => fetch(new URL(`../data/tarot/${lang}.json?v=3`, import.meta.url))
   .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-  .catch(() => fetch(new URL('../data/tarot/en.json', import.meta.url)).then((r) => r.json()));
+  .catch(() => fetch(new URL('../data/tarot/en.json?v=3', import.meta.url)).then((r) => r.json()));
+
+// what the reading is about; love and work use the cards' own texts, the rest come from D.more
+const TOPICS = ['general', 'love', 'feelings', 'work', 'money', 'health', 'study'];
+const MORE = { feelings: 0, money: 1, health: 2, study: 3 };
+let topic = 'general';
+function topicText(id, t) {
+  if (t === 'love') return D.cards[id][2];
+  if (t === 'work') return D.cards[id][3];
+  return D.more[id][MORE[t]];
+}
+const topicTitle = (t) => (t === 'feelings' ? D.topicsUi.feelingsTitle : D.topicsUi[t]);
 
 function nameOf(id) {
   const m = MAJOR.indexOf(id);
@@ -79,10 +91,17 @@ function meaning(id, { answer = false, actions = '', big = false } = {}) {
   let html = `<section class="t-result">${big ? `<div class="t-big">${face(id)}</div>` : ''}` +
     `<h2>${esc(nameOf(id))}</h2><p class="n-keys">${keys.map((k) => `<span>${esc(k)}</span>`).join('')}</p>`;
   if (answer) html += `<div class="t-answer ${yn}"><b>${esc(U[yn])}</b><p>${esc(U[`${yn}Text`])}</p></div>`;
-  html += `<section class="d-card"><h3>${esc(U.meaning)}</h3><p>${esc(m)}</p></section>` +
-    `<section class="d-card"><h3>${esc(U.love)}</h3><p>${esc(love)}</p></section>` +
-    `<section class="d-card"><h3>${esc(U.work)}</h3><p>${esc(work)}</p></section>` +
-    `<section class="d-tip"><h3>${esc(U.advice)}</h3><p>${esc(advice)}</p></section>`;
+  const sec = (title, text) => `<section class="d-card"><h3>${esc(title)}</h3><p>${esc(text)}</p></section>`;
+  if (D.more && big) {
+    // the all-cards panel: every side of the card
+    html += sec(U.meaning, m) + ['love', 'feelings', 'work', 'money', 'health', 'study'].map((t) => sec(topicTitle(t), topicText(id, t))).join('');
+  } else if (D.more && topic !== 'general') {
+    html += `<section class="d-card t-topic"><h3>${esc(topicTitle(topic))}</h3><p>${esc(topicText(id, topic))}</p></section>` +
+      sec(D.topicsUi.meaning, m);
+  } else {
+    html += sec(U.meaning, m) + sec(U.love, love) + sec(U.work, work);
+  }
+  html += `<section class="d-tip"><h3>${esc(U.advice)}</h3><p>${esc(advice)}</p></section>`;
   if (!answer) html += `<p class="t-yn">${esc(U.yesnoLabel)}: <b class="${yn}">${esc(U[yn])}</b></p>`;
   html += `<div class="t-actions"><button type="button" class="linkish" data-share="${id}">${esc(U.share)}</button>${actions}</div></section>`;
   return html;
@@ -117,29 +136,55 @@ function render() {
 function flip(btn) {
   if (btn.classList.contains('flipped')) return;
   btn.classList.add('flipped');
-  const id = btn.dataset.card;
-  btn.setAttribute('aria-label', nameOf(id));
+  btn.setAttribute('aria-label', nameOf(btn.dataset.card));
+  if (mode === 'daily') store.set('emy-tarot-day', today());
+  const out = showResult();
+  setTimeout(() => out.firstElementChild && out.firstElementChild.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 450);
+}
+
+// the reading for the cards turned over so far, in the chosen topic (also redrawn when the topic changes)
+function showResult() {
   const U = D.ui;
   const out = $('#t-stage .t-out');
   const hint = $('#t-stage .t-hint');
+  const done = [...document.querySelectorAll('#t-stage .t-card.flipped')].map((b) => b.dataset.card);
+  if (!done.length) return out;
   if (mode === 'daily') {
-    store.set('emy-tarot-day', today());
     hint.hidden = true;
-    out.innerHTML = meaning(id);
+    out.innerHTML = meaning(done[0]);
   } else if (mode === 'yesno') {
     hint.hidden = true;
-    out.innerHTML = meaning(id, { answer: true, actions: `<button type="button" class="linkish" data-act="draw1">${esc(U.again)}</button>` });
+    out.innerHTML = meaning(done[0], { answer: true, actions: `<button type="button" class="linkish" data-act="draw1">${esc(U.again)}</button>` });
   } else {
-    const done = [...document.querySelectorAll('#t-stage .t-card.flipped')].map((b) => b.dataset.card);
-    out.innerHTML = spread.filter((x) => done.includes(x)).map((x, i) => {
+    out.innerHTML = spread.filter((x) => done.includes(x)).map((x) => {
       const pos = [U.past, U.present, U.future][spread.indexOf(x)];
       const [, m, , , advice] = D.cards[x];
-      return `<section class="d-card t-pos-card"><p class="t-pos">${esc(pos)}</p><h3>${esc(nameOf(x))}</h3><p>${esc(m)}</p>` +
+      const text = D.more && topic !== 'general' ? topicText(x, topic) : m;
+      return `<section class="d-card t-pos-card"><p class="t-pos">${esc(pos)}</p><h3>${esc(nameOf(x))}</h3><p>${esc(text)}</p>` +
         `<p class="t-adv"><b>${esc(U.advice)}:</b> ${esc(advice)}</p></section>`;
     }).join('') + (done.length === 3 ? `<div class="t-actions"><button type="button" class="linkish" data-act="draw3">${esc(U.again)}</button></div>` : '');
     if (done.length === 3) hint.hidden = true;
   }
-  setTimeout(() => out.firstElementChild && out.firstElementChild.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 450);
+  return out;
+}
+
+function topicChips() {
+  if (!D.more) return '';
+  const T = D.topicsUi;
+  const saved = store.get('emy-tarot-topic');
+  if (TOPICS.includes(saved)) topic = saved;
+  return `<div class="t-topics"><p class="t-topics-q" id="t-topics-q">${esc(T.ask)}</p>` +
+    `<div class="t-chips" role="group" aria-labelledby="t-topics-q">` +
+    TOPICS.map((t) => `<button type="button" data-topic="${t}" aria-pressed="${t === topic}">${esc(T[t])}</button>`).join('') +
+    `</div><p class="t-topic-hint"${topic === 'feelings' ? '' : ' hidden'}>${esc(T.feelingsHint)}</p></div>`;
+}
+
+function setTopic(t) {
+  topic = t;
+  store.set('emy-tarot-topic', t);
+  document.querySelectorAll('[data-topic]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.topic === t)));
+  $('.t-topic-hint').hidden = t !== 'feelings';
+  showResult();
 }
 
 function deal(k) {
@@ -188,14 +233,15 @@ async function main() {
   const U = D.ui;
   $('#tarot-app').innerHTML = `<div class="t-modes" role="tablist">` +
     ['daily', 'yesno', 'three'].map((m) => `<button type="button" role="tab" data-mode="${m}" aria-selected="false">${esc(U[m])}</button>`).join('') +
-    '</div><div id="t-stage" class="t-stage"></div>';
+    '</div>' + topicChips() + '<div id="t-stage" class="t-stage"></div>';
   $('#t-all-title').textContent = U.allCards;
   render();
   allCards();
   document.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-mode],[data-card],[data-act],[data-read],[data-share]');
+    const t = e.target.closest('[data-mode],[data-topic],[data-card],[data-act],[data-read],[data-share]');
     if (!t || !t.closest('.tarot-main')) return;
     if (t.dataset.mode) { mode = t.dataset.mode; render(); }
+    else if (t.dataset.topic) setTopic(t.dataset.topic);
     else if (t.dataset.card) flip(t);
     else if (t.dataset.read) read(t.dataset.read);
     else if (t.dataset.share) share(t.dataset.share);

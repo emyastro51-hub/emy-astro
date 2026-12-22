@@ -225,6 +225,12 @@ look similar to astrotheme's, not identical.
   in chart/data/tarot/<lang>.json, drafted in /home/claude/work/tarot/<lang>/p1-3.json and joined by
   merge.py there. Card names: `pattern`, optional `suitsOf` (Russian genitive, Turkish singular) and
   `patternVowel` (French d’Épées). Indonesian and Hindi use the English card names.
+- Tarot topics (owner, 2026-12-22): chips under the mode tabs — general, love, the person's feelings
+  ("مشاعر الشخص"), work, money, health, studies — for all three modes; the chosen topic's text shows first,
+  then the general meaning and advice. Love/work reuse the card texts; feelings/money/health/study are in
+  `more` (drafted in work/tarot/<lang>/t1-t3.json with `topicsUi`). A language without `more` shows no chips.
+  Health texts speak of energy and rest and send heavy cards to a doctor's check-up; never a diagnosis.
+  Paid TikTok ads for horoscopes are banned when targeting Iraq and the Gulf (TikTok ad policy, Oct 2026).
 - `studio.html` (owner only, noindex, not linked, no ads): today's or tomorrow's 13 images for TikTok,
   1080×1920, formal Arabic, cover with all signs plus one image per sign (whole-sign houses from each
   sign). "حفظ كل الصور" shares or downloads them. Open emyastro.com/studio in Safari.
