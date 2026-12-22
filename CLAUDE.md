@@ -108,8 +108,8 @@ look similar to astrotheme's, not identical.
 - Shows only: Ascendant, signs on the house cusps, house rulers (modern rulers),
   planets and asteroids in signs and houses. No aspects, no special indications,
   no booking or course mentions in the chart section.
-- Files: chart/data/readings/<lang>.json (en falls back for missing languages). Built: ar, en, fr
-  (fr 2026-12-22; translations are made in /home/claude/work/readings, never in the repo).
+- Files: chart/data/readings/<lang>.json (en falls back for missing languages). Built: ar, en, fr, tr, es, pt
+  (fr, tr, es, pt 2026-12-22; translations are made in /home/claude/work/readings, never in the repo).
   These are the owner’s copyrighted book text: they are git-ignored and must never
   be pushed to the public repo (decided 2026-12-21). They reach hosting only inside the deploy zip.
 
