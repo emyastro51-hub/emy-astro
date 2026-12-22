@@ -1,0 +1,29 @@
+######## tarot.html (tarot reading) and its menu links
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Tarot Reading
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Draw a free tarot card: your card of the day, a yes or no answer, or a three-card reading for the past, the present and what is coming.
+@@ جارٍ تجهيز الأوراق…
+=> Shuffling the cards…
+@@ معاني أوراق التاروت
+=> Tarot card meanings
+@@ عن قراءة التاروت
+=> About tarot reading
+@@ ما هو التاروت؟
+=> What is tarot?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> Tarot is a deck of 78 cards, each with its own image and meaning. It is split into 22 Major Arcana cards, which speak about the big turning points in life, and 56 Minor Arcana cards in four suits: Wands for energy and work, Cups for feelings and love, Swords for thoughts and challenges, and Pentacles for money and material matters.
+@@ كيف تُسحب الأوراق هنا؟
+=> How are the cards drawn here?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> The site shuffles all 78 cards completely at random for every draw, and the cards are read upright. Your card of the day is chosen once a day and stays the same until midnight.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> How do I ask a yes or no question?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Choose one clear question about your own life, such as: should I accept this job? Then focus on it and draw one card. Every card carries an answer: yes, no or not yet.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> What does the three-card reading mean?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> The first card describes the past and what brought you here, the second describes the present and what is happening now, and the third describes what is coming if things keep going the same way.

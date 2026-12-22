@@ -1,0 +1,53 @@
+/* Tarot page (tarot.html) */
+.t-modes{display:flex;gap:4px;background:#f3eee2;border-radius:6px;padding:4px;max-width:560px;margin:0 auto 14px}
+.t-modes button{flex:1 1 0;justify-content:center;border:0;background:none;border-radius:6px;padding:9px 6px;font-weight:700;color:#5b6474;font-size:15px}
+.t-modes button[aria-selected=true]{background:var(--navy);color:#fff}
+@media(hover:hover) and (pointer:fine){.t-modes button:not([aria-selected=true]):hover{background:#e9e1cf;color:var(--navy)}}
+.t-stage{max-width:720px;margin:0 auto}
+.t-intro{color:#4a5874;text-align:center;margin:0 0 12px}
+.t-q{display:grid;gap:6px;max-width:520px;margin:0 auto 10px}
+.t-q span{font-weight:700;font-size:15px}
+.t-q input{width:100%;min-height:48px;border:1px solid #c7d3eb;border-radius:6px;padding:8px 12px;font:inherit;color:var(--navy);background:#fff}
+.t-stage .actions{justify-content:center;max-width:520px;margin:0 auto}
+.t-table{display:flex;justify-content:center;gap:12px;margin:16px auto 6px;perspective:1200px}
+.t-table:empty{display:none}
+.t-table.one .t-card{width:min(210px,58vw)}
+.t-table.three .t-slot{flex:1 1 0;max-width:170px}
+.t-table.three .t-card{width:100%}
+.t-slot{display:flex;flex-direction:column;align-items:center;gap:6px}
+.t-pos{margin:0;font-weight:700;color:#7b5a1f;font-size:14.5px;text-align:center}
+.t-card{display:block;padding:0;border:0;background:none;cursor:pointer;aspect-ratio:7/12;border-radius:10px}
+@media(hover:hover) and (pointer:fine){.t-card:not(:disabled):hover{background:none}}
+.t-inner{position:relative;display:block;width:100%;height:100%;transition:transform .7s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.t-card.flipped .t-inner{transform:rotateY(180deg)}
+.t-back,.t-front{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;box-shadow:0 8px 24px #0b193326}
+.t-front{transform:rotateY(180deg)}
+.t-svg{display:block;width:100%;height:100%}
+.t-card:not(.flipped) .t-inner{animation:t-breathe 2.6s ease-in-out infinite}
+@keyframes t-breathe{50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.t-inner{transition:none}.t-card:not(.flipped) .t-inner{animation:none}}
+.t-hint{text-align:center;color:#7b5a1f;font-weight:700;margin:6px 0 0}
+.t-out{display:grid;gap:12px;margin-top:16px}
+.t-result{display:grid;gap:12px;scroll-margin-top:70px}
+.t-result h2{font-family:var(--display);font-size:clamp(24px,6vw,30px);color:var(--navy);text-align:center;margin:0}
+.t-result .n-keys{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0}
+.t-result .n-keys span{background:#fbf7ee;border:1px solid #e6d8b8;border-radius:6px;padding:3px 10px;font-size:14.5px;font-weight:700;color:#24324f}
+.t-big{width:min(190px,52vw);margin:0 auto;border-radius:10px;box-shadow:0 8px 24px #0b193326}
+.t-answer{text-align:center;border-radius:6px;padding:12px 14px;border:1px solid #e6d8b8;background:#fbf7ee}
+.t-answer b{display:block;font-family:var(--display);font-size:40px;line-height:1.2}
+.t-answer p{margin:4px 0 0;font-weight:700;color:#33415e}
+.t-answer.yes b,.t-yn b.yes{color:#2f7a4b}
+.t-answer.no b,.t-yn b.no{color:#a11f34}
+.t-answer.maybe b,.t-yn b.maybe{color:#a87b2c}
+.t-yn{text-align:center;margin:0;color:#5b6474;font-weight:700}
+.t-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px}
+.t-pos-card h3{margin:2px 0 6px}
+.t-pos-card .t-pos{text-align:start}
+.t-adv{font-size:15.5px}
+.t-all{margin-top:34px}
+.t-all>h2{font-family:var(--display);font-size:clamp(24px,4.6vw,30px);color:var(--navy);margin-bottom:8px}
+.t-group{font-family:var(--display);font-size:20px;color:#7b5a1f;margin:18px 0 8px}
+.t-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px;content-visibility:auto;contain-intrinsic-size:auto 600px}
+.t-mini{display:block;padding:0;border:0;background:none;border-radius:8px;cursor:pointer;aspect-ratio:7/12;box-shadow:0 3px 10px #0b19331a}
+@media(hover:hover) and (pointer:fine){.t-mini:not(:disabled):hover{background:none;transform:translateY(-2px)}}
+#t-read{margin-top:16px;scroll-margin-top:70px}

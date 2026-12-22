@@ -699,6 +699,60 @@
     "title": "लाइफ पाथ नंबर कैलकुलेटर: मुफ़्त अंक ज्योतिष | Emy Astro",
     "description": "अपनी जन्म तिथि से मुफ़्त में अपना लाइफ पाथ नंबर निकालें और जानें कि यह आपके व्यक्तित्व, प्रेम, काम और पैसे के बारे में क्या कहता है, साथ में पूरा हिसाब चरण-दर-चरण।"
    }
+  },
+  "tarot.html": {
+   "ar": {
+    "title": "قراءة التاروت مجاناً: ورقة اليوم ونعم أو لا وثلاث أوراق | المحللة ايمي",
+    "description": "اسحب ورقة التاروت مجاناً واقرأ معناها في الحب والعمل والمال: ورقة اليوم، وجواب نعم أو لا، وقراءة الماضي والحاضر والقادم، مع معاني الأوراق الـ78."
+   },
+   "en": {
+    "title": "Free Tarot Reading: Card of the Day, Yes or No and 3 Cards | Emy Astro",
+    "description": "Draw a free tarot card and read its meaning for love, work and money: card of the day, yes or no tarot and a past, present and future spread, plus all 78 card meanings."
+   },
+   "es": {
+    "title": "Tirada de tarot gratis: carta del día, sí o no y 3 cartas | Emy Astro",
+    "description": "Saca una carta del tarot gratis y lee su significado en el amor, el trabajo y el dinero: carta del día, tarot sí o no y tirada de pasado, presente y futuro, con los significados de las 78 cartas."
+   },
+   "fr": {
+    "title": "Tirage de tarot gratuit : carte du jour, oui ou non et 3 cartes | Emy Astro",
+    "description": "Tirez une carte de tarot gratuitement et lisez sa signification en amour, au travail et pour l’argent : carte du jour, tarot oui ou non et tirage passé, présent, avenir, avec le sens des 78 cartes."
+   },
+   "pt": {
+    "title": "Tarot grátis: carta do dia, sim ou não e 3 cartas | Emy Astro",
+    "description": "Tire uma carta de tarot grátis e leia o significado no amor, no trabalho e no dinheiro: carta do dia, tarot sim ou não e tiragem de passado, presente e futuro, com o significado das 78 cartas."
+   },
+   "de": {
+    "title": "Kostenlose Tarot-Legung: Tageskarte, Ja oder Nein und 3 Karten | Emy Astro",
+    "description": "Zieh kostenlos eine Tarotkarte und lies ihre Bedeutung für Liebe, Beruf und Geld: Tageskarte, Ja-Nein-Tarot und eine Legung für Vergangenheit, Gegenwart und Zukunft, mit allen 78 Kartenbedeutungen."
+   },
+   "tr": {
+    "title": "Ücretsiz Tarot Falı: Günün Kartı, Evet mi Hayır mı ve 3 Kart | Emy Astro",
+    "description": "Ücretsiz bir tarot kartı çek, aşk, iş ve para için anlamını oku: günün kartı, evet hayır tarotu ve geçmiş, şimdi, gelecek açılımı; 78 kartın tüm anlamlarıyla."
+   },
+   "it": {
+    "title": "Lettura dei tarocchi gratis: carta del giorno, sì o no e 3 carte | Emy Astro",
+    "description": "Estrai gratis una carta dei tarocchi e leggi il suo significato in amore, lavoro e soldi: carta del giorno, tarocchi sì o no e stesa passato, presente e futuro, con il significato di tutte le 78 carte."
+   },
+   "id": {
+    "title": "Baca Tarot Gratis: Kartu Hari Ini, Ya atau Tidak dan 3 Kartu | Emy Astro",
+    "description": "Tarik kartu tarot gratis dan baca artinya untuk cinta, pekerjaan, dan uang: kartu hari ini, tarot ya atau tidak, dan bacaan masa lalu, sekarang, dan masa depan, lengkap dengan arti 78 kartu."
+   },
+   "ru": {
+    "title": "Гадание на Таро онлайн бесплатно: карта дня, да или нет и 3 карты | Emy Astro",
+    "description": "Вытяните карту Таро бесплатно и прочитайте её значение в любви, работе и деньгах: карта дня, Таро «да или нет» и расклад на прошлое, настоящее и будущее, плюс значения всех 78 карт."
+   },
+   "zh": {
+    "title": "免费塔罗牌占卜：每日一牌、是或否与三张牌 | Emy Astro",
+    "description": "免费抽一张塔罗牌，查看它在爱情、事业和财运上的含义：每日一牌、是否塔罗和过去、现在、未来三张牌阵，并附全部78张牌的牌义。"
+   },
+   "ja": {
+    "title": "無料タロット占い：今日の一枚・イエスノー・3枚引き | Emy Astro",
+    "description": "無料でタロットカードを引いて、恋愛・仕事・お金についての意味を読めます。今日の一枚、イエスノー占い、過去・現在・未来の3枚引き、そして78枚すべてのカードの意味。"
+   },
+   "hi": {
+    "title": "मुफ़्त टैरो रीडिंग: आज का कार्ड, हाँ या ना और 3 कार्ड | Emy Astro",
+    "description": "मुफ़्त में टैरो कार्ड निकालें और प्रेम, काम और पैसे के लिए उसका अर्थ पढ़ें: आज का कार्ड, हाँ या ना टैरो और अतीत, वर्तमान और भविष्य के तीन कार्ड, साथ में सभी 78 कार्डों के अर्थ।"
+   }
   }
  },
  "services": {
@@ -1144,6 +1198,47 @@
   },
   "hi": {
    "name": "लाइफ पाथ नंबर कैलकुलेटर"
+  }
+ },
+ "tarotApp": {
+  "ar": {
+   "name": "قراءة التاروت"
+  },
+  "en": {
+   "name": "Free tarot reading"
+  },
+  "es": {
+   "name": "Tarot gratis"
+  },
+  "fr": {
+   "name": "Tirage de tarot"
+  },
+  "pt": {
+   "name": "Tarot grátis"
+  },
+  "de": {
+   "name": "Tarot-Legung"
+  },
+  "tr": {
+   "name": "Tarot falı"
+  },
+  "it": {
+   "name": "Lettura dei tarocchi"
+  },
+  "id": {
+   "name": "Baca tarot"
+  },
+  "ru": {
+   "name": "Гадание на Таро"
+  },
+  "zh": {
+   "name": "塔罗牌占卜"
+  },
+  "ja": {
+   "name": "タロット占い"
+  },
+  "hi": {
+   "name": "टैरो रीडिंग"
   }
  }
 }
