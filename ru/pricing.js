@@ -19,9 +19,13 @@ const bundleParts = {
   "Пакет «Новогодние начинания»":["Полный сеанс ясновидения","Четыре подробных вопроса","Короткое интуитивное послание"],
   "Пакет разборов для подруг":["Четыре подробных вопроса","Четыре подробных вопроса"]
 }
+// A crossed-out price the owner set herself; it is shown instead of the separate prices of the parts.
+const listPrice = {"Золотой пакет 2027":100}
 function servicePrice(item){
   const [,usd,wasUSD,,iqd,wasIQD]=item.entry
   const price=currency==='IQD'?(iqd??dinars(usd)):usd
+  const fixed=listPrice[item.entry[0]]
+  if(fixed){const prior=currency==='IQD'?dinars(fixed):fixed;return {price,previous:prior>price?prior:0,componentComparison:false}}
   const parts=bundleParts[item.entry[0]]
   const prior=parts?parts.reduce((total,name)=>{
     const [,partUSD,,,partIQD]=menu.get(name).entry

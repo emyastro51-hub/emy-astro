@@ -19,9 +19,13 @@ const bundleParts = {
   "新年のはじまりパック":["総合透視リーディング","4つの詳しい質問","直感のショートメッセージ"],
   "友だち同士のリーディングパック":["4つの詳しい質問","4つの詳しい質問"]
 }
+// A crossed-out price the owner set herself; it is shown instead of the separate prices of the parts.
+const listPrice = {"2027年ゴールドパック":100}
 function servicePrice(item){
   const [,usd,wasUSD,,iqd,wasIQD]=item.entry
   const price=currency==='IQD'?(iqd??dinars(usd)):usd
+  const fixed=listPrice[item.entry[0]]
+  if(fixed){const prior=currency==='IQD'?dinars(fixed):fixed;return {price,previous:prior>price?prior:0,componentComparison:false}}
   const parts=bundleParts[item.entry[0]]
   const prior=parts?parts.reduce((total,name)=>{
     const [,partUSD,,,partIQD]=menu.get(name).entry

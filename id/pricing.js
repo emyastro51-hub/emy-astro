@@ -19,9 +19,13 @@ const bundleParts = {
   "Paket Awal Tahun Baru":["Pembacaan kewaskitaan lengkap","Empat pertanyaan mendetail","Pesan intuitif singkat"],
   "Paket pembacaan untuk sahabat":["Empat pertanyaan mendetail","Empat pertanyaan mendetail"]
 }
+// A crossed-out price the owner set herself; it is shown instead of the separate prices of the parts.
+const listPrice = {"Paket Emas 2027":100}
 function servicePrice(item){
   const [,usd,wasUSD,,iqd,wasIQD]=item.entry
   const price=currency==='IQD'?(iqd??dinars(usd)):usd
+  const fixed=listPrice[item.entry[0]]
+  if(fixed){const prior=currency==='IQD'?dinars(fixed):fixed;return {price,previous:prior>price?prior:0,componentComparison:false}}
   const parts=bundleParts[item.entry[0]]
   const prior=parts?parts.reduce((total,name)=>{
     const [,partUSD,,,partIQD]=menu.get(name).entry
