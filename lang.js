@@ -130,9 +130,30 @@
     for (var j = 0; j < subs.length; j++) {
       if (subs[j].getAttribute('href') === here) { subs[j].classList.add('on'); subs[j].setAttribute('aria-current', 'page'); }
     }
+    // the account page: one "change language" button that opens the list (owner, 2026-12-22)
     var box = document.querySelector('.acct-langs');
     var src = document.querySelectorAll('.head-actions .lang-switch a[data-lang]');
     if (box && src.length) {
+      var label = document.querySelector('.head-actions .lang-switch summary span');
+      var globe = document.querySelector('.head-actions .lang-switch summary svg');
+      var pick = document.createElement('details');
+      pick.className = 'acct-pick';
+      var sum = document.createElement('summary');
+      if (globe) sum.appendChild(globe.cloneNode(true));
+      var t = document.createElement('b');
+      t.textContent = label ? label.textContent : 'Change language';
+      sum.appendChild(t);
+      for (var k = 0; k < src.length; k++) {
+        if (src[k].getAttribute('data-lang') === current) {
+          var cur = document.createElement('span');
+          cur.className = 'acct-cur';
+          cur.textContent = src[k].textContent;
+          sum.appendChild(cur);
+        }
+      }
+      pick.appendChild(sum);
+      box.parentNode.insertBefore(pick, box);
+      pick.appendChild(box);
       for (var m = 0; m < src.length; m++) {
         var a = src[m].cloneNode(true);
         a.className = 'acct-lang' + (a.getAttribute('data-lang') === current ? ' on' : '');

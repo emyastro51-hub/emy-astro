@@ -84,8 +84,8 @@ def lang_menu(bi, lang, page, langs, fallback):
         cur = ' aria-current="true"' if code == lang else ''
         items.append(f'<a href="{href}" hreflang="{code}" lang="{code}" dir="{info["dir"]}"'
                      f' data-lang="{code}"{cur}>{info["name"]}</a>')
-    return (f'<!--lang--><details class="lang-switch"><summary aria-label="{bi.MENU_LABEL.get(lang, "Language")}">'
-            f'{bi.GLOBE}<span>{bi.LANGS[lang]["code"]}</span></summary><div class="lang-menu">'
+    return (f'<!--lang--><details class="lang-switch"><summary>'
+            f'{bi.GLOBE}<span>{bi.CHANGE_LABEL.get(lang, "Change language")}</span></summary><div class="lang-menu">'
             + ''.join(items) + '</div></details><!--/lang-->')
 
 

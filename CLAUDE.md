@@ -5,7 +5,7 @@ a Worker with static assets only (free, unmetered) named `emy-astro` (emy-astro.
 Cloudflare account emyastro51@gmail.com, Free plan). Deploys: build the zip from the working tree without
 .git, .gitignore, CLAUDE.md, i18n/, tools/ (it must include the git-ignored readings and signs); the owner
 uploads it in Workers & Pages → emy-astro → New deployment (the button shows only when the phone is turned
-sideways; on a phone use Safari, not the Google app). Last deploy: emyastro-site-v7.zip, 996 files, 2026-12-22 (the owner checked it live).
+sideways; on a phone use Safari, not the Google app). Last deploy: emyastro-site-v12.zip, 2026-12-22 (uploaded by the owner).
 DNS for emyastro.com is on Cloudflare (nameservers braelyn/brett, changed at Hostinger, the registrar).
 Custom domains emyastro.com and www.emyastro.com are attached to the Worker (2026-12-22); the old Netlify A and
 www CNAME records were deleted. Keep the TXT records (google-site-verification, SPF, DMARC). Keep the Netlify
@@ -134,6 +134,9 @@ look similar to astrotheme's, not identical.
   and NAMES, compat.js L, today.js L/LOCALES, daily.js LOCALES, tables.js GROUPS, account.js and
   search.js TEXTS, build-search TEXT/SIGN_WORDS/SIGN_PARTS, build-signs QUOTES, and
   chart/data/{today,compat,daily} and signs/data JSON. Share image og/<lang>.jpg falls back to og/en.jpg.
+- Language button (owner, 2026-12-22): one button that says "تغيير اللغة" (CHANGE_LABEL in build-i18n.py,
+  also used by build-seo.py) opens the list; on phones it is on the account page (lang.js builds a
+  details box .acct-pick showing the current language), on computers in the header.
 - Translated sales pages say: readings in English or Arabic, the book in Arabic
   and English, the course in Arabic only (confirmed by the owner 2026-12-21).
 
@@ -228,7 +231,8 @@ look similar to astrotheme's, not identical.
 - Tarot topics (owner, 2026-12-22): chips under the mode tabs — general, love, the person's feelings
   ("مشاعر الشخص"), work, money, health, studies — for all three modes; the chosen topic's text shows first,
   then the general meaning and advice. Love/work reuse the card texts; feelings/money/health/study are in
-  `more` (drafted in work/tarot/<lang>/t1-t3.json with `topicsUi`). A language without `more` shows no chips.
+  `more` (drafted in work/tarot/<lang>/t1-t3.json with `topicsUi`; all 13 languages done 2026-12-22).
+  A language without `more` shows no chips.
   Health texts speak of energy and rest and send heavy cards to a doctor's check-up; never a diagnosis.
   Paid TikTok ads for horoscopes are banned when targeting Iraq and the Gulf (TikTok ad policy, Oct 2026).
 - `studio.html` (owner only, noindex, not linked, no ads): today's or tomorrow's 13 images for TikTok,

@@ -47,6 +47,10 @@ LANGS = {
 }
 MENU_LABEL = {'ar': 'اللغة', 'en': 'Language', 'es': 'Idioma', 'fr': 'Langue', 'pt': 'Idioma', 'de': 'Sprache', 'tr': 'Dil',
               'it': 'Lingua', 'id': 'Bahasa', 'ru': 'Язык', 'zh': '语言', 'ja': '言語', 'hi': 'भाषा'}
+# the words on the language button (owner, 2026-12-22: one button that says "تغيير اللغة")
+CHANGE_LABEL = {'ar': 'تغيير اللغة', 'en': 'Change language', 'es': 'Cambiar idioma', 'fr': 'Changer de langue',
+                'pt': 'Mudar idioma', 'de': 'Sprache ändern', 'tr': 'Dili değiştir', 'it': 'Cambia lingua',
+                'id': 'Ganti bahasa', 'ru': 'Сменить язык', 'zh': '切换语言', 'ja': '言語を変更', 'hi': 'भाषा बदलें'}
 SITE = 'https://emyastro.com/'
 DEFAULT_LANG = 'en'   # for visitors whose language has no pages (x-default)
 
@@ -251,8 +255,8 @@ def lang_menu(lang, page):
         cur = ' aria-current="true"' if code == lang else ''
         items.append(f'<a href="{href}" hreflang="{code}" lang="{code}" dir="{info["dir"]}"'
                      f' data-lang="{code}"{cur}>{info["name"]}</a>')
-    return (f'<!--lang--><details class="lang-switch"><summary aria-label="{MENU_LABEL.get(lang, "Language")}">'
-            f'{GLOBE}<span>{LANGS[lang]["code"]}</span></summary><div class="lang-menu">'
+    return (f'<!--lang--><details class="lang-switch"><summary>'
+            f'{GLOBE}<span>{CHANGE_LABEL.get(lang, "Change language")}</span></summary><div class="lang-menu">'
             + ''.join(items) + '</div></details><!--/lang-->')
 
 

@@ -612,6 +612,16 @@ header .links a[aria-current]:after{display:none}
 .acct-sec h2{margin:0 0 10px;font-size:14px;font-weight:700;color:#9a7226;font-family:inherit}
 .acct-box .acct-title{display:none}
 .acct-box .acct-who{margin:2px 0 6px}
+.acct-pick{border-bottom:0}
+.acct-pick summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:50px;padding:10px 14px;border:1px solid #d9c49a;border-radius:6px;background:#fffdf8;color:var(--navy);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acct-pick summary::-webkit-details-marker{display:none}
+.acct-pick summary svg{width:20px;height:20px;flex:none;color:var(--blue)}
+.acct-pick summary b{font-size:16px}
+.acct-pick .acct-cur{margin-inline-start:auto;color:#7a5a1e;font-weight:600;font-size:14.5px}
+.acct-pick summary:after{content:"";flex:none;display:block;width:8px;height:8px;border:solid #b9a27a;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 2px 0 4px;transition:transform .2s}
+.acct-pick[open] summary:after{transform:rotate(-135deg);margin-top:4px}
+.acct-pick[open] summary{border-color:#c59b56;background:#fbf6ea}
+.acct-pick .acct-langs{margin-top:10px}
 .acct-langs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .acct-lang{display:block;padding:10px 12px;border:1px solid #e3e8f1;border-radius:6px;color:var(--navy);text-decoration:none;font-weight:600;text-align:center}
 .acct-lang.on{border-color:#c9a45a;background:#fbf6ea}
