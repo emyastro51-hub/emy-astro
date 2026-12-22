@@ -27,3 +27,7 @@
 => Üç kart açılımı ne anlama gelir?
 @@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
 => İlk kart geçmişi ve seni bugüne getireni, ikinci kart şimdiyi ve şu an olanları, üçüncü kart ise işler aynı yönde giderse geleceği anlatır.
+@@ ما الأوراق التي يستخدمها الموقع؟
+=> Site hangi kartları kullanıyor?
+@@ يستخدم الموقع أوراق تاروت رايدر وايت الأصلية، وهي الأوراق التي يعتمدها أغلب قرّاء التاروت في العالم. رسمتها الفنانة باميلا كولمان سميث، ونُشرت أول مرة في لندن سنة 1909.
+=> Site, dünyadaki tarot okuyucularının çoğunun kullandığı deste olan orijinal Rider-Waite tarot kartlarını kullanır. Kartları sanatçı Pamela Colman Smith çizdi ve ilk kez 1909’da Londra’da yayımlandı.

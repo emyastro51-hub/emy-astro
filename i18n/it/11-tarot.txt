@@ -27,3 +27,7 @@
 => Che cosa significa la lettura a tre carte?
 @@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
 => La prima carta descrive il passato e ciò che ti ha portato fin qui, la seconda il presente e ciò che succede adesso, e la terza ciò che arriva se le cose continuano nella stessa direzione.
+@@ ما الأوراق التي يستخدمها الموقع؟
+=> Quali carte usa il sito?
+@@ يستخدم الموقع أوراق تاروت رايدر وايت الأصلية، وهي الأوراق التي يعتمدها أغلب قرّاء التاروت في العالم. رسمتها الفنانة باميلا كولمان سميث، ونُشرت أول مرة في لندن سنة 1909.
+=> Il sito usa le carte originali dei tarocchi Rider-Waite, il mazzo con cui lavora la maggior parte dei tarologi nel mondo. Le ha dipinte l’artista Pamela Colman Smith e sono state pubblicate per la prima volta a Londra nel 1909.

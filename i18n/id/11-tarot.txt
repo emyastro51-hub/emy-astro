@@ -27,3 +27,7 @@
 => Apa arti bacaan tiga kartu?
 @@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
 => Kartu pertama menggambarkan masa lalu dan apa yang membawamu ke sini, kartu kedua menggambarkan masa sekarang dan apa yang sedang terjadi, dan kartu ketiga menggambarkan apa yang akan datang jika semuanya terus berjalan ke arah yang sama.
+@@ ما الأوراق التي يستخدمها الموقع؟
+=> Kartu apa yang dipakai situs ini?
+@@ يستخدم الموقع أوراق تاروت رايدر وايت الأصلية، وهي الأوراق التي يعتمدها أغلب قرّاء التاروت في العالم. رسمتها الفنانة باميلا كولمان سميث، ونُشرت أول مرة في لندن سنة 1909.
+=> Situs ini memakai kartu tarot Rider-Waite asli, dek yang dipakai sebagian besar pembaca tarot di dunia. Kartu-kartu ini dilukis oleh seniman Pamela Colman Smith dan pertama kali terbit di London pada tahun 1909.

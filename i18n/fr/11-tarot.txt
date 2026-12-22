@@ -27,3 +27,7 @@
 => Que signifie le tirage en trois cartes ?
 @@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
 => La première carte décrit le passé et ce qui vous a mené ici, la deuxième décrit le présent et ce qui se passe maintenant, et la troisième décrit ce qui arrive si les choses continuent dans le même sens.
+@@ ما الأوراق التي يستخدمها الموقع؟
+=> Quelles cartes le site utilise-t-il ?
+@@ يستخدم الموقع أوراق تاروت رايدر وايت الأصلية، وهي الأوراق التي يعتمدها أغلب قرّاء التاروت في العالم. رسمتها الفنانة باميلا كولمان سميث، ونُشرت أول مرة في لندن سنة 1909.
+=> Le site utilise les cartes originales du tarot Rider-Waite, le jeu qu’utilisent la plupart des tarologues dans le monde. Elles ont été peintes par l’artiste Pamela Colman Smith et publiées pour la première fois à Londres en 1909.

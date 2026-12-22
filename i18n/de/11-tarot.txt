@@ -27,3 +27,7 @@
 => Was bedeutet die Legung mit drei Karten?
 @@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
 => Die erste Karte beschreibt die Vergangenheit und was dich hierher gebracht hat, die zweite die Gegenwart und was jetzt geschieht, und die dritte das, was kommt, wenn alles so weiterläuft.
+@@ ما الأوراق التي يستخدمها الموقع؟
+=> Welche Karten verwendet die Seite?
+@@ يستخدم الموقع أوراق تاروت رايدر وايت الأصلية، وهي الأوراق التي يعتمدها أغلب قرّاء التاروت في العالم. رسمتها الفنانة باميلا كولمان سميث، ونُشرت أول مرة في لندن سنة 1909.
+=> Die Seite verwendet die originalen Rider-Waite-Tarotkarten, das Deck, mit dem die meisten Tarot-Leserinnen und -Leser der Welt arbeiten. Die Künstlerin Pamela Colman Smith hat sie gemalt, und sie erschienen erstmals 1909 in London.

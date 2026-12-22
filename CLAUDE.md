@@ -215,7 +215,11 @@ look similar to astrotheme's, not identical.
 - `numerology.html`: life path number from the birth date (chart/js/numerology.js; day, month and year
   reduced separately, 11/22/33 kept), steps shown, all 12 numbers listed, deep link #n7, prefilled from
   emy-me. Texts written by Claude in chart/data/numerology/<lang>.json (public).
-- `tarot.html`: 78 cards drawn as SVG in Emy's ivory, navy and gold (chart/js/tarot-art.js), modes: card
+- `tarot.html`: the real Rider-Waite-Smith cards (owner, 2026-12-22: "real cards like the readers use"):
+  1909 Pam-A scans from Wikimedia Commons (public domain), the 1909 roses-and-lilies back, as WebP in
+  chart/img/tarot/{m,s}/<id>.webp made by /home/claude/work/tarot/make-images.py (source: a sparse clone
+  of github.com/mixvlad/tarotcards, tarot/rider-waite/full). Never use the US Games recoloured deck
+  (still copyrighted). Small cards carry the name in the page language. Modes: card
   of the day (same all day on a device, emy-tarot-seed + date), yes/no, three cards (past, present,
   future); upright only; all-cards list; share link #c-<id>. Texts written by Claude, decisive tone,
   in chart/data/tarot/<lang>.json, drafted in /home/claude/work/tarot/<lang>/p1-3.json and joined by

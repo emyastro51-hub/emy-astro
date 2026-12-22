@@ -3,10 +3,9 @@
 // Texts: chart/data/tarot/<lang>.json (written for this site, public); card art: tarot-art.js.
 
 import { getLang } from './i18n.js';
-import { IDS, MAJOR, SUITS, RANKS, cardFace, cardBack } from './tarot-art.js';
+import { IDS, MAJOR, SUITS, RANKS, cardFace, cardBack } from './tarot-art.js?v=2';
 
 const lang = getLang();
-const RTL = lang === 'ar';
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] !== undefined ? v[k] : ''));
@@ -45,7 +44,7 @@ function nameOf(id) {
   const pat = D.patternVowel && /^[aeiouhàâéèêîôûœ]/i.test(suit) ? D.patternVowel : D.pattern;
   return fill(pat, { rank: D.ranks[RANKS.indexOf(r)], suit });
 }
-const face = (id) => cardFace(id, nameOf(id), RTL);
+const face = (id, small = false) => cardFace(id, nameOf(id), small);
 
 const rand = (n) => { const a = new Uint32Array(1); crypto.getRandomValues(a); return a[0] % n; };
 function drawDistinct(k) {
@@ -160,7 +159,8 @@ function deal(k) {
 function allCards() {
   const U = D.ui;
   const group = (title, ids) => `<h3 class="t-group">${esc(title)}</h3><div class="t-grid">` +
-    ids.map((id) => `<button type="button" class="t-mini" data-read="${id}" aria-label="${esc(nameOf(id))}">${face(id)}</button>`).join('') + '</div>';
+    ids.map((id) => `<button type="button" class="t-mini" data-read="${id}"><span class="t-pic">${face(id, true)}</span>` +
+      `<span class="t-cap">${esc(nameOf(id))}</span></button>`).join('') + '</div>';
   $('#t-all').innerHTML = `<p class="t-intro">${esc(U.tapAny)}</p>` + group(U.major, MAJOR) +
     SUITS.map((s, i) => group(D.suits[i], RANKS.map((r) => `${s}-${r}`))).join('');
 }
