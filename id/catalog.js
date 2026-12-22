@@ -4,7 +4,7 @@ const seasonalGroups=[
     ["Paket Awal 2027",21,29,"Peta solar return, pembacaan Part of Fortune, dan mengaktifkan Jupiter"],
     ["Paket Cinta dan Hubungan",40,50,"Peta sinastri, pembacaan pernikahan dan hubungan, serta Lilith dan Juno",75000],
     ["Temukan Masa Depan Kariermu",30,38,"Peta solar return, pembacaan pekerjaan dan kekayaan, mengaktifkan Jupiter, dan pembacaan Saturnus"],
-    ["Paket Emas 2027",70,0,"Peta kelahiran dan peta solar return",110000],
+    ["Paket Emas 2027",70,0,"Peta kelahiran dan peta solar return",120000],
     ["Kenali Hubunganmu",35,55,"Peta sinastri dan peta komposit",100000],
     ["Pembacaan tiga bulan",35,0,"Pembacaan lunar return untuk Januari, Februari, dan Maret. Bulan lain bisa ditambahkan dengan diskon besar",50000],
     ["Pilihanmu sendiri",15,0,"Pilih tiga pembacaan peta dari kelompok $5",15000],

@@ -4,7 +4,7 @@ const seasonalGroups=[
     ["Paket Start ins Jahr 2027",21,29,"Solarhoroskop, Deutung des Glückspunkts und Aktivierung von Jupiter"],
     ["Paket Liebe und Beziehungen",40,50,"Synastrie, Deutung zu Ehe und Beziehungen sowie Lilith und Juno",75000],
     ["Entdecke deine berufliche Zukunft",30,38,"Solarhoroskop, Deutung zu Arbeit und Wohlstand, Aktivierung von Jupiter und eine Saturn-Deutung"],
-    ["Goldenes Paket 2027",70,0,"Geburtshoroskop und Solarhoroskop",110000],
+    ["Goldenes Paket 2027",70,0,"Geburtshoroskop und Solarhoroskop",120000],
     ["Entdecke die Beziehung",35,55,"Synastrie und Composit-Horoskop",100000],
     ["Deutung für drei Monate",35,0,"Lunarhoroskop-Deutungen für Januar, Februar und März. Weitere Monate gibt es mit großem Rabatt dazu",50000],
     ["Deine eigene Auswahl",15,0,"Wähle drei Horoskopdeutungen aus der 5-$-Stufe",15000],

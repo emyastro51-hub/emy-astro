@@ -4,7 +4,7 @@ const seasonalGroups=[
     ["Start of 2027 Package",21,29,"Solar return chart, Part of Fortune reading and activating Jupiter"],
     ["Love and Relationships Package",40,50,"Synastry chart, marriage and relationships reading, and Lilith and Juno",75000],
     ["Discover Your Career Future",30,38,"Solar return chart, work and wealth reading, activating Jupiter and a Saturn reading"],
-    ["Golden Package 2027",70,0,"Birth chart and solar return chart",110000],
+    ["Golden Package 2027",70,0,"Birth chart and solar return chart",120000],
     ["Discover the Relationship",35,55,"Synastry chart and composite chart",100000],
     ["Three-month reading",35,0,"Lunar return readings for January, February and March. More months can be added at a big discount",50000],
     ["Your own picks",15,0,"Choose three chart readings from the $5 tier",15000],

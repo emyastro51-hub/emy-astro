@@ -4,7 +4,7 @@ const seasonalGroups=[
     ["Paquete Comienzo de 2027",21,29,"Revolución solar, lectura de la Parte de la Fortuna y activación de Júpiter"],
     ["Paquete Amor y Relaciones",40,50,"Sinastría, lectura de matrimonio y relaciones, y Lilith y Juno",75000],
     ["Descubre tu futuro profesional",30,38,"Revolución solar, lectura de trabajo y riqueza, activación de Júpiter y lectura de Saturno"],
-    ["Paquete Dorado 2027",70,0,"Carta natal y revolución solar",110000],
+    ["Paquete Dorado 2027",70,0,"Carta natal y revolución solar",120000],
     ["Descubre la relación",35,55,"Sinastría y carta compuesta",100000],
     ["Lectura de tres meses",35,0,"Lecturas de revolución lunar de enero, febrero y marzo. Puedes añadir más meses con un gran descuento",50000],
     ["Tu propia selección",15,0,"Elige tres lecturas de la categoría de $5",15000],

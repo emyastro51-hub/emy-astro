@@ -4,7 +4,7 @@ const seasonalGroups=[
     ["Pacchetto Inizio 2027",21,29,"Rivoluzione solare, lettura della Parte di Fortuna e attivazione di Giove"],
     ["Pacchetto Amore e Relazioni",40,50,"Sinastria, lettura del matrimonio e delle relazioni, e Lilith e Giunone",75000],
     ["Scopri il tuo futuro professionale",30,38,"Rivoluzione solare, lettura del lavoro e della ricchezza, attivazione di Giove e lettura di Saturno"],
-    ["Pacchetto Oro 2027",70,0,"Tema natale e rivoluzione solare",110000],
+    ["Pacchetto Oro 2027",70,0,"Tema natale e rivoluzione solare",120000],
     ["Scopri la relazione",35,55,"Sinastria e tema composito",100000],
     ["Lettura di tre mesi",35,0,"Letture della rivoluzione lunare di gennaio, febbraio e marzo. Si possono aggiungere altri mesi con un grande sconto",50000],
     ["A tua scelta",15,0,"Scegli tre letture del tema nella fascia da $5",15000],

@@ -4,7 +4,7 @@ const seasonalGroups=[
     ["Formule Début 2027",21,29,"Révolution solaire, lecture de la Part de Fortune et activation de Jupiter"],
     ["Formule Amour et Relations",40,50,"Synastrie, lecture mariage et relations, et Lilith et Junon",75000],
     ["Découvrez votre avenir professionnel",30,38,"Révolution solaire, lecture travail et richesse, activation de Jupiter et lecture de Saturne"],
-    ["Formule Or 2027",70,0,"Thème natal et révolution solaire",110000],
+    ["Formule Or 2027",70,0,"Thème natal et révolution solaire",120000],
     ["Découvrir la relation",35,55,"Synastrie et thème composite",100000],
     ["Lecture sur trois mois",35,0,"Lectures de révolution lunaire pour janvier, février et mars. D'autres mois peuvent être ajoutés avec une forte réduction",50000],
     ["Votre propre sélection",15,0,"Choisissez trois lectures dans la catégorie à 5 $",15000],

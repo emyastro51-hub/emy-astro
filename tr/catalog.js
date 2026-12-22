@@ -4,7 +4,7 @@ const seasonalGroups=[
     ["2027 Başlangıç Paketi",21,29,"Güneş dönüşü haritası, Şans Noktası yorumu ve Jüpiter aktivasyonu"],
     ["Aşk ve İlişkiler Paketi",40,50,"Sinastri haritası, evlilik ve ilişkiler yorumu, Lilith ve Juno",75000],
     ["Kariyer Geleceğini Keşfet",30,38,"Güneş dönüşü haritası, iş ve servet yorumu, Jüpiter aktivasyonu ve Satürn yorumu"],
-    ["Altın Paket 2027",70,0,"Doğum haritası ve güneş dönüşü haritası",110000],
+    ["Altın Paket 2027",70,0,"Doğum haritası ve güneş dönüşü haritası",120000],
     ["İlişkiyi Keşfet",35,55,"Sinastri haritası ve kompozit harita",100000],
     ["Üç aylık yorum",35,0,"Ocak, şubat ve mart için ay dönüşü yorumları. Büyük indirimle daha fazla ay eklenebilir",50000],
     ["Kendi seçimlerin",15,0,"5 $ seviyesinden üç harita yorumu seç",15000],
