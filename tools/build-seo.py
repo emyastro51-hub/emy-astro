@@ -45,7 +45,12 @@ def load_text(lang):
 PAGES = {
     f'mercury-retrograde-{YEAR}.html': ('today.html', ['en']),
     f'moon-calendar-{YEAR}.html': ('today.html', ['en']),
+    'rising-sign-calculator.html': ('chart.html', ['en']),
+    'moon-sign-calculator.html': ('chart.html', ['en']),
+    'venus-sign-calculator.html': ('chart.html', ['en']),
+    'big-three-calculator.html': ('chart.html', ['en']),
 }
+CALC_JS = 'chart/js/calc.js?v=1'
 
 
 def alt_links(bi, lang, page, langs):
@@ -82,13 +87,16 @@ def template(bi, lang, page):
     head = bi.LANG_BLOCK.sub(lambda m: menu, head)
     tail = bi.LANG_BLOCK.sub(lambda m: menu, tail)
     up = '' if lang == 'ar' else '../'
-    # the section page's own styles and scripts are not needed here
-    head = re.sub(r'<link rel="stylesheet" href="(?:\.\./)?chart/css/(?:chart|compat|today|daily)\.css[^"]*">\n?', '', head)
+    # the section page's own styles and scripts are not needed here (calculators keep the form styles)
+    drop = '(?:compat|today|daily)' if section == 'chart.html' else '(?:chart|compat|today|daily)'
+    head = re.sub(r'<link rel="stylesheet" href="(?:\.\./)?chart/css/' + drop + r'\.css[^"]*">\n?', '', head)
     head = re.sub(r'<link rel="modulepreload"[^>]*>\n?', '', head)
     links = ''.join(f'<link rel="stylesheet" href="{up}{c}">\n' for c in CSS)
     head = re.sub(r'(<link rel="stylesheet" href="(?:\.\./)?style\.css[^"]*">\n?)', lambda m: m.group(1) + links, head, count=1)
     tail = re.sub(r'<script type="module" src="[^"]*chart/js/(?:today|app|compat|daily)\.js[^"]*"></script>\n?', '', tail)
     head = head.replace(' aria-current="page"', '')
+    # lang.js must not send visitors to a language this page does not have
+    head = re.sub(r'(<script src="(?:\.\./)?lang\.js[^"]*")>', lambda m: f'{m.group(1)} data-langs="{",".join(langs)}">', head, count=1)
     return head, tail, up
 
 
@@ -340,6 +348,56 @@ def moon_page(bi, lang, T, data, up):
             f'{local_script(lang)}\n</main>')
 
 
+
+# ---------------------------------------------------------------- sign calculators
+
+def calc_form(T, page, c):
+    U = T.UI
+    unknown = (f'<label class="check"{" hidden" if c["timeRequired"] else ""}><input id="a-unknown" type="checkbox"> '
+               f'<span>{h(U["unknown"])}</span></label>')
+    return (f'<form id="form" class="chart-form calc-form" novalidate autocomplete="off">'
+            f'<input id="a-name" type="hidden">'
+            f'<fieldset class="field"><legend>{h(U["dob"])}</legend><div class="row3">'
+            f'<select id="a-day" aria-label="{h(U["day"])}"></select><select id="a-month" aria-label="{h(U["month"])}"></select>'
+            f'<select id="a-year" aria-label="{h(U["year"])}"></select></div></fieldset>'
+            f'<fieldset class="field time-row" id="a-time"><legend>{h(U["tob"])}</legend><div class="row2">'
+            f'<select id="a-hour" aria-label="{h(U["hour"])}"></select><select id="a-minute" aria-label="{h(U["minute"])}"></select></div>'
+            f'{unknown}</fieldset>'
+            f'<div class="field city-field"><label for="a-city">{h(U["pob"])}</label><div class="combo">'
+            f'<input id="a-city" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="a-suggest" '
+            f'placeholder="{h(U["cityPh"])}" autocapitalize="off" spellcheck="false" enterkeyhint="search">'
+            f'<ul id="a-suggest" class="suggest" role="listbox" hidden></ul></div>'
+            f'<p id="a-city-err" class="err" hidden>{h(U["cityErr"])}</p>'
+            f'<p id="a-city-hint" class="hint" hidden>{h(U["cityHint"])}</p></div>'
+            f'<div class="actions"><button id="calc" class="draw" type="submit"><span>{h(c["button"])}</span></button></div>'
+            f'<p id="loading" class="loading" hidden>{h(U["loading"])}</p></form>')
+
+
+def calc_links(T, current):
+    lis = ''.join(f'<li><a href="{p}">{h(c["link"])}</a></li>' for p, c in T.CALCS.items() if p != current)
+    return f'<section class="seo-sec seo-more"><h2>{h(T.UI["calculators"])}</h2><ul>{lis}</ul></section>'
+
+
+def calc_page(bi, lang, T, page, up):
+    c = T.CALCS[page]
+    words = dict(T.CALC_JS, signs=T.SIGNS)
+    js = json.dumps(words, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    secs = ''.join(f'<section class="seo-sec"><h2>{h(t)}</h2>{"".join(f"<p>{h(x)}</p>" for x in ps)}</section>'
+                   for t, ps in c['sections'])
+    lst = ''
+    if c.get('list'):
+        rows = ''.join(f'<li>{sign_img(up, sid)}<b>{h(T.SIGNS[sid])}</b>: {h(c["list"][sid])}</li>' for sid in IDS)
+        lst = f'<section class="seo-sec"><h2>{h(c["listTitle"])}</h2><ul class="calc-list">{rows}</ul></section>'
+    crumb = (f'<nav class="s-crumbs" aria-label="breadcrumb"><a href="./">{h(T.UI["home"])}</a><span aria-hidden="true">›</span>'
+             f'<a href="chart.html">{h(T.UI["birthChart"])}</a><span aria-hidden="true">›</span><span>{h(c["h1"])}</span></nav>')
+    return (f'<main class="wrap seo-main calc-main" data-calc="{c["want"]}" data-up="{up}">\n{crumb}\n<h1>{h(c["h1"])}</h1>\n'
+            f'<p class="seo-lead">{h(c["lead"])}</p>\n{calc_form(T, page, c)}\n'
+            f'<section id="calc-result" class="calc-result" hidden aria-live="polite"></section>\n'
+            f'{secs}\n{lst}\n{faq_block(T, c["faqs"])}\n{calc_links(T, page)}\n'
+            f'<p class="signs-links"><a class="s-btn" href="chart.html">{h(T.UI["chartCta"])}</a>'
+            f'<a class="s-btn alt" href="daily.html">{h(T.UI["dailyCta"])}</a></p>\n'
+            f'<script type="application/json" id="calc-text">{js}</script>\n</main>')
+
 # ---------------------------------------------------------------- links from existing pages
 
 def link_block(T, up=''):
@@ -349,16 +407,23 @@ def link_block(T, up=''):
             f'<li><a href="moon-calendar-{YEAR}.html">{h(T.UI["moonLink"])}</a></li></ul></nav><!--/seo-->')
 
 
+def calc_block(T):
+    lis = ''.join(f'<li><a href="{p}">{h(c["link"])}</a></li>' for p, c in T.CALCS.items())
+    return (f'<!--seo--><nav class="seo-links" aria-label="{h(T.UI["calculators"])}"><h2>{h(T.UI["calculators"])}</h2>'
+            f'<ul>{lis}</ul></nav><!--/seo-->')
+
+
 def add_links(bi, lang, T):
-    path = os.path.join(bi.ROOT, lang, 'today.html')
-    src = open(path, encoding='utf-8').read()
-    src = re.sub(r'<!--seo--><nav class="seo-links".*?<!--/seo-->', '', src, flags=re.S)
-    i = src.index('</main>')
-    src = src[:i] + link_block(T) + '\n' + src[i:]
-    css = '<link rel="stylesheet" href="../chart/css/seo.css?v=1">'
-    if css not in src:
-        src = re.sub(r'(<link rel="stylesheet" href="\.\./chart/css/today\.css[^"]*">)', lambda m: m.group(1) + '\n' + css, src, count=1)
-    open(path, 'w', encoding='utf-8').write(src)
+    for page, block, after in (('today.html', link_block(T), 'today'), ('chart.html', calc_block(T), 'chart')):
+        path = os.path.join(bi.ROOT, lang, page)
+        src = open(path, encoding='utf-8').read()
+        src = re.sub(r'<!--seo--><nav class="seo-links".*?<!--/seo-->\n?', '', src, flags=re.S)
+        i = src.index('</main>')
+        src = src[:i] + block + '\n' + src[i:]
+        css = '<link rel="stylesheet" href="../chart/css/seo.css?v=1">'
+        if css not in src:
+            src = re.sub(r'(<link rel="stylesheet" href="\.\./chart/css/' + after + r'\.css[^"]*">)', lambda m: m.group(1) + '\n' + css, src, count=1)
+        open(path, 'w', encoding='utf-8').write(src)
 
 
 # ---------------------------------------------------------------- build
@@ -367,15 +432,22 @@ def build(bi):
     """Write the pages; return [(page, [languages])] for the sitemap."""
     data = sky(YEAR)
     texts = {'en': load_text('en')}
-    builders = {f'mercury-retrograde-{YEAR}.html': (mercury_page, 'MERC'), f'moon-calendar-{YEAR}.html': (moon_page, 'MOON')}
-    for page, (fn, key) in builders.items():
+    builders = {f'mercury-retrograde-{YEAR}.html': lambda b, l, T, up: mercury_page(b, l, T, data, up),
+                f'moon-calendar-{YEAR}.html': lambda b, l, T, up: moon_page(b, l, T, data, up)}
+    meta = {f'mercury-retrograde-{YEAR}.html': lambda T: T.MERC, f'moon-calendar-{YEAR}.html': lambda T: T.MOON}
+    for page in texts['en'].CALCS:
+        builders[page] = (lambda p: lambda b, l, T, up: calc_page(b, l, T, p, up))(page)
+        meta[page] = (lambda p: lambda T: T.CALCS[p])(page)
+    for page in builders:
         for lang in PAGES[page][1]:
-            T = texts[lang]
-            register_seo(bi, lang, page, getattr(T, key)['title'], getattr(T, key)['description'])
-    for page, (fn, key) in builders.items():
+            m = meta[page](texts[lang])
+            register_seo(bi, lang, page, m['title'], m['description'])
+    for page, fn in builders.items():
         for lang in PAGES[page][1]:
             head, tail, up = template(bi, lang, page)
-            html = head + fn(bi, lang, texts[lang], data, up) + tail
+            if page in texts[lang].CALCS:
+                tail = tail.replace('</body>', f'<script type="module" src="{up}{CALC_JS}"></script>\n</body>', 1)
+            html = head + fn(bi, lang, texts[lang], up) + tail
             open(os.path.join(bi.ROOT, lang, page), 'w', encoding='utf-8').write(html)
     for lang, T in texts.items():
         add_links(bi, lang, T)

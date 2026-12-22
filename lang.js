@@ -5,6 +5,11 @@
   var KEY = 'emy-lang';
   var html = document.documentElement;
   var current = (html.lang || 'ar').slice(0, 2).toLowerCase();
+  // pages that exist in some languages only (the English search pages) list them on this script tag:
+  // the visitor stays on the page, and the language menu leads to each language's nearest page
+  var me = document.currentScript;
+  var ONLY = me && me.getAttribute('data-langs') ? me.getAttribute('data-langs').split(',') : null;
+  var has = function (lang) { return !ONLY || ONLY.indexOf(lang) >= 0; };
   // Arab-world time zones: visitors there get Arabic when their phone is in English (or a language
   // the site does not have), unless they changed the phone to English themselves.
   var ARAB_TZ = /^(Asia\/(Baghdad|Riyadh|Kuwait|Qatar|Bahrain|Dubai|Muscat|Aden|Amman|Damascus|Beirut|Gaza|Hebron)|Africa\/(Cairo|Khartoum|Tripoli|Tunis|Algiers|Casablanca|El_Aaiun|Nouakchott|Djibouti|Mogadishu))$/;
@@ -62,14 +67,14 @@
   }
 
   var want = preferred();
-  if (want !== current && !BOT.test(navigator.userAgent)) {
+  if (want !== current && has(want) && !BOT.test(navigator.userAgent)) {
     location.replace(urlFor(want));
     return;
   }
   // the phone's language changed while the page is open
   window.addEventListener('languagechange', function () {
     var lang = preferred();
-    if (lang !== current) location.replace(urlFor(lang));
+    if (lang !== current && has(lang)) location.replace(urlFor(lang));
   });
 
   // Arrows at the ends of the scrolling page menu, shown only on a side that has hidden tabs,
@@ -112,14 +117,15 @@
   function tabbar() {
     var bar = document.querySelector('.tabbar');
     if (!bar) return;
-    var page = location.pathname.split('/').pop() || 'index.html';
-    var group = /^(chart|signs|sign-)/.test(page) ? 'chart' : page === 'compat.html' ? 'compat'
-      : /^(daily|today)\./.test(page) ? 'today' : /^(account|privacy)\./.test(page) ? 'account' : 'prices';
+    // clean addresses (/daily) and file names (daily.html) both work
+    var page = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
+    var group = /^(chart|signs|sign-)|calculator$/.test(page) ? 'chart' : /^compat$|compatibility$/.test(page) ? 'compat'
+      : /^(daily|today)$|retrograde|calendar|horoscope-today/.test(page) ? 'today' : /^(account|privacy)$/.test(page) ? 'account' : 'prices';
     var tabs = bar.querySelectorAll('.tab');
     for (var i = 0; i < tabs.length; i++) {
       if (tabs[i].getAttribute('data-group') === group) { tabs[i].classList.add('on'); tabs[i].setAttribute('aria-current', 'page'); }
     }
-    var here = /^sign-/.test(page) ? 'signs.html' : page === 'index.html' ? './#prices' : page;
+    var here = /^sign-/.test(page) ? 'signs.html' : page === 'index' ? './#prices' : page + '.html';
     var subs = document.querySelectorAll('.subtabs a');
     for (var j = 0; j < subs.length; j++) {
       if (subs[j].getAttribute('href') === here) { subs[j].classList.add('on'); subs[j].setAttribute('aria-current', 'page'); }
@@ -134,7 +140,7 @@
           var lang = this.getAttribute('data-lang');
           remember(lang);
           e.preventDefault();
-          location.href = urlFor(lang);
+          location.href = has(lang) ? urlFor(lang) : this.href;
         });
         box.appendChild(a);
       }
@@ -166,7 +172,7 @@
           var lang = this.getAttribute('data-lang');
           remember(lang);
           e.preventDefault();
-          location.href = urlFor(lang);
+          location.href = has(lang) ? urlFor(lang) : this.href;
         });
       }
     }

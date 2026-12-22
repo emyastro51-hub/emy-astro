@@ -5,7 +5,7 @@ a Worker with static assets only (free, unmetered) named `emy-astro` (emy-astro.
 Cloudflare account emyastro51@gmail.com, Free plan). Deploys: build the zip from the working tree without
 .git, .gitignore, CLAUDE.md, i18n/, tools/ (it must include the git-ignored readings and signs); the owner
 uploads it in Workers & Pages → emy-astro → New deployment (the button shows only when the phone is turned
-sideways; on a phone use Safari, not the Google app). Last deploy: emyastro-site-v3.zip, 630 files, 2026-12-22.
+sideways; on a phone use Safari, not the Google app). Last deploy: emyastro-site-v3.zip, 630 files, 2026-12-22 (v4, v5, v6 built and sent since).
 DNS for emyastro.com is on Cloudflare (nameservers braelyn/brett, changed at Hostinger, the registrar).
 Custom domains emyastro.com and www.emyastro.com are attached to the Worker (2026-12-22); the old Netlify A and
 www CNAME records were deleted. Keep the TXT records (google-site-verification, SPF, DMARC). Keep the Netlify
@@ -89,9 +89,14 @@ look similar to astrotheme's, not identical.
   that have the page) and sitemap rows; texts in tools/seo_text_<lang>.py (written by Claude, public).
   Sky events come from tools/calc-year.mjs (Swiss Ephemeris in node). Times are Eastern Time in the
   HTML and the page script rewrites them in the visitor's zone.
-- Built: en/mercury-retrograde-2027, en/moon-calendar-2027 (linked from en/today.html).
-  Planned: rising/moon/big three/venus sign calculators, 78 sign-pair compatibility pages,
-  12 "<sign> horoscope today" pages. Pages built from the owner's book meanings only if she says so.
+- Built: en/mercury-retrograde-2027, en/moon-calendar-2027 (linked from en/today.html);
+  en/rising-sign-calculator, moon-sign-, venus-sign-, big-three-calculator (chart/js/calc.js, the reading
+  from the book loaded at run time; linked from en/chart.html).
+  Planned: 78 sign-pair compatibility pages, 12 "<sign> horoscope today" pages.
+  Pages built from the owner's book meanings only if she says so.
+- These pages put data-langs="en" on their lang.js tag: lang.js then never redirects away from them,
+  and its language menu follows the link (nearest page in that language). lang.js also highlights
+  tabs for clean addresses (/daily) and for the new pages (calculator → chart, calendars → today).
 
 ## Free reading under the chart (agreed 2026-12-20)
 - Source: the owner’s book (الدليل الشامل لتحليل جميع المواقع الفلكية). Arabic text
@@ -177,6 +182,8 @@ look similar to astrotheme's, not identical.
 - lang.js marks the current tab and section tab and copies the languages onto the account page;
   account.js fills `.acct-box`.
 - AdSense anchor ads must be set to "Top only" in AdSense so they never cover the bar.
+- The basket bar (order.css) sits just above the tab bar on phones (style.css, 2026-12-22 fix:
+  it was hidden under the bar).
 
 ## Site search (built 2026-12-21)
 - Magnifier in the header on every page (also "/" on computers) opens chart/js/search.js: results on

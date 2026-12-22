@@ -589,6 +589,9 @@ header .links a[aria-current]:after{display:none}
 @media(max-width:800px){
   body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
   header .links-wrap,header>.links,.head-actions .lang-switch,.head-actions button.acct-btn,.acct-panel{display:none!important}
+  /* the basket bar sits just above the tab bar, never under it */
+  .basket-bar{bottom:calc(63px + env(safe-area-inset-bottom));z-index:69;padding-bottom:10px}
+  body:has(.basket-bar:not([hidden])){padding-bottom:calc(142px + env(safe-area-inset-bottom))}
   .tabbar{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:70;background:#fff;border-top:1px solid #eadfc8;box-shadow:0 -4px 18px #0b19331a;padding:3px 4px calc(3px + env(safe-area-inset-bottom))}
   .tab{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:5px 2px 3px;border-radius:6px;color:#5d6678;font-size:11.5px;font-weight:700;line-height:1.25;text-decoration:none;-webkit-tap-highlight-color:transparent}
   .tab svg{width:24px;height:24px;flex:none}

@@ -50,3 +50,17 @@
 .seo-links{border-top:1px solid var(--rule);margin-top:22px;padding-top:14px}
 .seo-links h2{font-size:20px}
 .seo-links ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+/* sign calculators */
+.calc-main .calc-form{max-width:560px;margin:6px 0 18px}
+.calc-result{border:1px solid #e5d6b3;border-radius:8px;background:#fffdf8;padding:14px 16px;margin:0 0 18px;scroll-margin-top:12px}
+.calc-result h2{font-size:21px}
+.calc-card{border-top:1px solid #efe5cc;padding:12px 0 4px}
+.calc-card:first-of-type{border-top:0;padding-top:2px}
+.calc-head{display:flex;gap:12px;align-items:center;margin:0 0 8px}
+.calc-sign{width:56px;height:56px;border-radius:50%;background:#11213c;flex:0 0 auto}
+.calc-card h3{font-family:var(--display);font-size:20px;line-height:1.35;margin:0;color:var(--navy)}
+.calc-deg{margin:2px 0 0;font-size:14px;color:#5b6577}
+.calc-card p{font-size:16px;line-height:1.8;margin:0 0 10px}
+.calc-card a{color:#2a4ea6;font-weight:700;text-decoration:none}
+.calc-list{list-style:none;padding:0!important}
+.calc-list li{margin:0 0 9px;line-height:1.65}
