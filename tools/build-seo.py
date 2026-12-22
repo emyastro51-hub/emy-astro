@@ -235,7 +235,7 @@ def mercury_page(bi, lang, T, data, up):
         rows.append(f'<tr class="seo-group"><td colspan="3">{h(title)}</td></tr>')
         for label, t, lon in ((M['pre'], p['preShadow'], p['d']['lon']), (M['stationsR'], p['r']['t'], p['r']['lon']),
                               (M['stationsD'], p['d']['t'], p['d']['lon']), (M['post'], p['postShadow'], p['r']['lon'])):
-            rows.append(f'<tr><td>{h(label)}</td><td class="nw">{F.tag(t, "dt")}</td><td class="nw">{h(degree(lon, T))}</td></tr>')
+            rows.append(f'<tr><td>{h(label)}</td><td class="nw">{F.tag(t, "dt")}</td><td>{h(degree(lon, T))}</td></tr>')
         back = ''
         if p['ingress']:
             i = p['ingress'][0]
