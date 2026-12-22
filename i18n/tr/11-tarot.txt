@@ -1,0 +1,29 @@
+######## tarot.html (tarot reading) and its menu links
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Tarot falı
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Ücretsiz bir tarot kartı çek: günün kartın, evet ya da hayır cevabı ya da geçmiş, şimdi ve gelecek için üç kartlık bir açılım.
+@@ جارٍ تجهيز الأوراق…
+=> Kartlar karıştırılıyor…
+@@ معاني أوراق التاروت
+=> Tarot kartlarının anlamları
+@@ عن قراءة التاروت
+=> Tarot falı hakkında
+@@ ما هو التاروت؟
+=> Tarot nedir?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> Tarot, her birinin kendi resmi ve anlamı olan 78 karttan oluşan bir destedir. Hayatın büyük dönüm noktalarını anlatan 22 Büyük Arkana kartına ve dört gruba ayrılan 56 Küçük Arkana kartına bölünür: enerji ve iş için Değnekler, duygular ve aşk için Kupalar, düşünceler ve zorluklar için Kılıçlar, para ve maddi konular için Tılsımlar.
+@@ كيف تُسحب الأوراق هنا؟
+=> Kartlar burada nasıl çekiliyor?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> Site her çekilişte 78 kartı tamamen rastgele karıştırır ve kartlar düz konumda okunur. Günün kartın günde bir kez seçilir ve gece yarısına kadar aynı kalır.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> Evet ya da hayır sorusu nasıl sorulur?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Kendi hayatınla ilgili tek ve net bir soru seç, örneğin: Bu işi kabul etmeli miyim? Sonra ona odaklan ve bir kart çek. Her kart bir cevap taşır: evet, hayır ya da henüz değil.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> Üç kart açılımı ne anlama gelir?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> İlk kart geçmişi ve seni bugüne getireni, ikinci kart şimdiyi ve şu an olanları, üçüncü kart ise işler aynı yönde giderse geleceği anlatır.

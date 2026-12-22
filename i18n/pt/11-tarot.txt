@@ -1,0 +1,29 @@
+######## tarot.html (tarot reading) and its menu links
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Leitura de tarot
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Tire uma carta de tarot grátis: sua carta do dia, uma resposta de sim ou não, ou uma leitura de três cartas para o passado, o presente e o que vem por aí.
+@@ جارٍ تجهيز الأوراق…
+=> Embaralhando as cartas…
+@@ معاني أوراق التاروت
+=> Significado das cartas do tarot
+@@ عن قراءة التاروت
+=> Sobre a leitura de tarot
+@@ ما هو التاروت؟
+=> O que é o tarot?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> O tarot é um baralho de 78 cartas, cada uma com sua imagem e seu significado. Ele se divide em 22 Arcanos maiores, que falam dos grandes momentos da vida, e 56 Arcanos menores em quatro naipes: Paus para a energia e o trabalho, Copas para os sentimentos e o amor, Espadas para as ideias e os desafios, e Ouros para o dinheiro e as coisas materiais.
+@@ كيف تُسحب الأوراق هنا؟
+=> Como as cartas são tiradas aqui?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> O site embaralha as 78 cartas de forma totalmente aleatória a cada tiragem, e as cartas são lidas na posição normal. Sua carta do dia é escolhida uma vez por dia e fica a mesma até a meia-noite.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> Como faço uma pergunta de sim ou não?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Escolha uma única pergunta clara sobre a sua vida, por exemplo: aceito este emprego? Concentre-se nela e tire uma carta. Cada carta traz uma resposta: sim, não ou ainda não.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> O que significa a leitura de três cartas?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> A primeira carta descreve o passado e o que trouxe você até aqui, a segunda descreve o presente e o que está acontecendo agora, e a terceira descreve o que vem por aí se as coisas continuarem no mesmo rumo.

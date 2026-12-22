@@ -1,0 +1,29 @@
+######## tarot.html (tarot reading) and its menu links
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Lectura de tarot
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Saca una carta del tarot gratis: tu carta del día, una respuesta de sí o no, o una lectura de tres cartas para el pasado, el presente y lo que viene.
+@@ جارٍ تجهيز الأوراق…
+=> Barajando las cartas…
+@@ معاني أوراق التاروت
+=> Significado de las cartas del tarot
+@@ عن قراءة التاروت
+=> Sobre la lectura del tarot
+@@ ما هو التاروت؟
+=> ¿Qué es el tarot?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> El tarot es una baraja de 78 cartas, cada una con su imagen y su significado. Se divide en 22 Arcanos mayores, que hablan de los grandes momentos de la vida, y 56 Arcanos menores en cuatro palos: Bastos para la energía y el trabajo, Copas para los sentimientos y el amor, Espadas para las ideas y los retos, y Oros para el dinero y lo material.
+@@ كيف تُسحب الأوراق هنا؟
+=> ¿Cómo se sacan las cartas aquí?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> La web baraja las 78 cartas totalmente al azar en cada tirada, y las cartas se leen al derecho. Tu carta del día se elige una vez al día y se mantiene igual hasta medianoche.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> ¿Cómo hago una pregunta de sí o no?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Elige una sola pregunta clara sobre tu vida, por ejemplo: ¿acepto este trabajo? Concéntrate en ella y saca una carta. Cada carta trae una respuesta: sí, no o todavía no.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> ¿Qué significa la lectura de tres cartas?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> La primera carta describe el pasado y lo que te trajo hasta aquí, la segunda describe el presente y lo que pasa ahora, y la tercera describe lo que viene si las cosas siguen igual.

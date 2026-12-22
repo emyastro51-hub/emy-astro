@@ -1,0 +1,29 @@
+######## tarot.html (tarot reading) and its menu links
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Baca Tarot
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Tarik kartu tarot gratis: kartumu hari ini, jawaban ya atau tidak, atau bacaan tiga kartu untuk masa lalu, masa sekarang, dan yang akan datang.
+@@ جارٍ تجهيز الأوراق…
+=> Mengocok kartu…
+@@ معاني أوراق التاروت
+=> Arti kartu tarot
+@@ عن قراءة التاروت
+=> Tentang bacaan tarot
+@@ ما هو التاروت؟
+=> Apa itu tarot?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> Tarot adalah satu set berisi 78 kartu, masing-masing dengan gambar dan artinya sendiri. Kartu-kartu ini terbagi menjadi 22 kartu Major Arcana yang bicara tentang titik-titik penting dalam hidup, dan 56 kartu Minor Arcana dalam empat kelompok: Wands untuk energi dan pekerjaan, Cups untuk perasaan dan cinta, Swords untuk pikiran dan tantangan, serta Pentacles untuk uang dan hal-hal materi.
+@@ كيف تُسحب الأوراق هنا؟
+=> Bagaimana kartu ditarik di sini?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> Situs ini mengocok ke-78 kartu secara benar-benar acak setiap kali kamu menarik, dan kartu dibaca dalam posisi tegak. Kartu hari ini dipilih sekali sehari dan tetap sama sampai tengah malam.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> Bagaimana cara bertanya ya atau tidak?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Pilih satu pertanyaan yang jelas tentang hidupmu, misalnya: apakah aku terima pekerjaan ini? Lalu fokus pada pertanyaan itu dan tarik satu kartu. Setiap kartu membawa jawaban: ya, tidak, atau belum sekarang.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> Apa arti bacaan tiga kartu?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> Kartu pertama menggambarkan masa lalu dan apa yang membawamu ke sini, kartu kedua menggambarkan masa sekarang dan apa yang sedang terjadi, dan kartu ketiga menggambarkan apa yang akan datang jika semuanya terus berjalan ke arah yang sama.

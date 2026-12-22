@@ -1,0 +1,29 @@
+######## tarot.html (tarot reading) and its menu links
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Tarot-Legung
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Zieh kostenlos eine Tarotkarte: deine Tageskarte, eine Antwort auf Ja oder Nein oder eine Legung mit drei Karten für Vergangenheit, Gegenwart und das, was kommt.
+@@ جارٍ تجهيز الأوراق…
+=> Die Karten werden gemischt…
+@@ معاني أوراق التاروت
+=> Bedeutung der Tarotkarten
+@@ عن قراءة التاروت
+=> Über die Tarot-Legung
+@@ ما هو التاروت؟
+=> Was ist Tarot?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> Tarot ist ein Deck aus 78 Karten, jede mit eigenem Bild und eigener Bedeutung. Es besteht aus 22 Großen Arkana, die von den großen Wendepunkten des Lebens sprechen, und 56 Kleinen Arkana in vier Farben: Stäbe für Energie und Arbeit, Kelche für Gefühle und Liebe, Schwerter für Gedanken und Herausforderungen und Münzen für Geld und Materielles.
+@@ كيف تُسحب الأوراق هنا؟
+=> Wie werden die Karten hier gezogen?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> Die Seite mischt alle 78 Karten bei jeder Ziehung völlig zufällig, und die Karten werden aufrecht gelesen. Deine Tageskarte wird einmal am Tag gewählt und bleibt bis Mitternacht gleich.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> Wie stelle ich eine Ja-Nein-Frage?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Wähle eine einzige klare Frage zu deinem Leben, zum Beispiel: Soll ich diesen Job annehmen? Konzentrier dich darauf und zieh eine Karte. Jede Karte trägt eine Antwort: Ja, Nein oder noch nicht.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> Was bedeutet die Legung mit drei Karten?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> Die erste Karte beschreibt die Vergangenheit und was dich hierher gebracht hat, die zweite die Gegenwart und was jetzt geschieht, und die dritte das, was kommt, wenn alles so weiterläuft.

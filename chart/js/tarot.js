@@ -40,7 +40,10 @@ function nameOf(id) {
   if (m >= 0) return D.major[m];
   const [s, r] = id.split('-');
   // suitsOf: the suit names as they appear inside a card name (Russian genitive), when they differ
-  return fill(D.pattern, { rank: D.ranks[RANKS.indexOf(r)], suit: (D.suitsOf || D.suits)[SUITS.indexOf(s)] });
+  const suit = (D.suitsOf || D.suits)[SUITS.indexOf(s)];
+  // patternVowel: French elision before a vowel (Quatre d’Épées)
+  const pat = D.patternVowel && /^[aeiouhàâéèêîôûœ]/i.test(suit) ? D.patternVowel : D.pattern;
+  return fill(pat, { rank: D.ranks[RANKS.indexOf(r)], suit });
 }
 const face = (id) => cardFace(id, nameOf(id), RTL);
 

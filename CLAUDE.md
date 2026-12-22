@@ -180,7 +180,7 @@ look similar to astrotheme's, not identical.
   1. الأسعار → homepage; section tabs: prices and packages, course, book, booking guide, chart benefits, reviews
   2. الخريطة → chart.html; section tabs: استخراج الخريطة (chart.html), تحليل الأبراج (signs.html, sign pages)
   3. التوافق → compat.html
-  4. التوقعات → daily.html; section tabs: برجك اليوم, خريطة اليوم
+  4. التوقعات → daily.html; section tabs: برجك اليوم, خريطة اليوم, التاروت, رقم الحياة
   5. حسابي → account.html: sign in / account, language, privacy policy, Telegram, support email
 - lang.js marks the current tab and section tab and copies the languages onto the account page;
   account.js fills `.acct-box`.
@@ -208,3 +208,21 @@ look similar to astrotheme's, not identical.
 - Google blocks sign-in inside TikTok/Instagram in-app browsers: the panel tells visitors to open the
   site in Safari or Chrome instead.
 - privacy.html (all languages, footer link): device storage, Google sign-in, Firestore, AdSense cookies.
+
+## Tarot, life path number and TikTok images (owner chose these 2026-12-22)
+- All 13 site languages for tarot and life path (owner: "كل لغات الموقع"; this overrides the
+  English-only rule for new pages). Both sit in the التوقعات tab group and in the header menu and footer.
+- `numerology.html`: life path number from the birth date (chart/js/numerology.js; day, month and year
+  reduced separately, 11/22/33 kept), steps shown, all 12 numbers listed, deep link #n7, prefilled from
+  emy-me. Texts written by Claude in chart/data/numerology/<lang>.json (public).
+- `tarot.html`: 78 cards drawn as SVG in Emy's ivory, navy and gold (chart/js/tarot-art.js), modes: card
+  of the day (same all day on a device, emy-tarot-seed + date), yes/no, three cards (past, present,
+  future); upright only; all-cards list; share link #c-<id>. Texts written by Claude, decisive tone,
+  in chart/data/tarot/<lang>.json, drafted in /home/claude/work/tarot/<lang>/p1-3.json and joined by
+  merge.py there. Card names: `pattern`, optional `suitsOf` (Russian genitive, Turkish singular) and
+  `patternVowel` (French d’Épées). Indonesian and Hindi use the English card names.
+- `studio.html` (owner only, noindex, not linked, no ads): today's or tomorrow's 13 images for TikTok,
+  1080×1920, formal Arabic, cover with all signs plus one image per sign (whole-sign houses from each
+  sign). "حفظ كل الصور" shares or downloads them. Open emyastro.com/studio in Safari.
+- Pinterest: next, together with the owner (she has a personal account; suggest a business profile
+  named Emy Astro so her real name is not linked to the site).

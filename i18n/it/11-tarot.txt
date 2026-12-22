@@ -1,0 +1,29 @@
+######## tarot.html (tarot reading) and its menu links
+@@ التاروت
+=> Tarocchi
+@@ قراءة التاروت
+=> Lettura dei tarocchi
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Estrai gratis una carta dei tarocchi: la tua carta del giorno, una risposta sì o no, o una lettura a tre carte per il passato, il presente e ciò che arriva.
+@@ جارٍ تجهيز الأوراق…
+=> Mescolo le carte…
+@@ معاني أوراق التاروت
+=> Significato delle carte dei tarocchi
+@@ عن قراءة التاروت
+=> La lettura dei tarocchi
+@@ ما هو التاروت؟
+=> Che cosa sono i tarocchi?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> I tarocchi sono un mazzo di 78 carte, ognuna con la sua immagine e il suo significato. Si dividono in 22 Arcani maggiori, che parlano delle grandi tappe della vita, e 56 Arcani minori in quattro semi: Bastoni per l’energia e il lavoro, Coppe per i sentimenti e l’amore, Spade per i pensieri e le sfide, e Denari per i soldi e le cose materiali.
+@@ كيف تُسحب الأوراق هنا؟
+=> Come vengono estratte le carte qui?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> Il sito mescola le 78 carte in modo del tutto casuale a ogni estrazione, e le carte si leggono dritte. La tua carta del giorno viene scelta una volta al giorno e resta la stessa fino a mezzanotte.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> Come faccio una domanda sì o no?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Scegli una sola domanda chiara sulla tua vita, per esempio: accetto questo lavoro? Concentrati su di essa ed estrai una carta. Ogni carta porta una risposta: sì, no o non ancora.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> Che cosa significa la lettura a tre carte?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> La prima carta descrive il passato e ciò che ti ha portato fin qui, la seconda il presente e ciò che succede adesso, e la terza ciò che arriva se le cose continuano nella stessa direzione.
