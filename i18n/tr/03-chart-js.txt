@@ -591,3 +591,7 @@
 => Evet. Hesaplayıcı ve yerleşimlerinin kısa yorumu tamamen ücretsiz. Haritalarını tarayıcında kaydedebilir, bir bağlantıyla paylaşabilir ve resim olarak indirebilirsin.
 @@ قراءة 3 أسئلة
 => 3 soruluk okuma
+@@ باقة الدراسة والتخصص
+=> Eğitim ve bölüm paketi
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Başarı göstergeleri ve sana uygun bölüm + bir soru

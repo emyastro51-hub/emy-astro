@@ -58,6 +58,7 @@ const regularGroups=[
   ["Özel paketler","M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5",[
     ["Astrolojik Kendini Keşif Paketi",15,0,"Şans Noktası yorumu, Venüs aktivasyonu ve Kuzey ve Güney Ay Düğümleri"],
     ["Hırs ve Kariyer Paketi",15,0,"İş ve servet yorumu, Jüpiter aktivasyonu ve Satürn’ün zorluklarını hafifletmek"],
+    ["Eğitim ve bölüm paketi",15,0,"Başarı göstergeleri ve sana uygun bölüm + bir soru",25000],
     ["Aşk ve Çekim Paketi",15,0,"Evlilik ve ilişkiler yorumu, Lilith ve Juno"],
     ["Tam Paket",15,0,"Jüpiter, Satürn, Venüs, Şans Noktası, Kiron ve Kuzey ve Güney Ay Düğümlerinin yorumu"]
   ]],

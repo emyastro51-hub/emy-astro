@@ -58,6 +58,7 @@ const regularGroups=[
   ["Paket spesial","M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5",[
     ["Paket Mengenal Diri Lewat Astrologi",15,0,"Pembacaan Part of Fortune, mengaktifkan Venus, dan North Node serta South Node"],
     ["Paket Ambisi dan Karier",15,0,"Pembacaan pekerjaan dan kekayaan, mengaktifkan Jupiter, dan meringankan kesulitan Saturnus"],
+    ["Paket studi dan jurusan",15,0,"Tanda-tanda prestasi akademik dan jurusan yang cocok + satu pertanyaan",25000],
     ["Paket Cinta dan Daya Tarik",15,0,"Pembacaan pernikahan dan hubungan, serta Lilith dan Juno"],
     ["Paket Lengkap",15,0,"Pembacaan Jupiter, Saturnus, Venus, Part of Fortune, Chiron, dan North Node serta South Node"]
   ]],

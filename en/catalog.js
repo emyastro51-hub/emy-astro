@@ -58,6 +58,7 @@ const regularGroups=[
   ["Special packages","M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5",[
     ["Astrological Self-Discovery Package",15,0,"Part of Fortune reading, activating Venus, and the North and South Nodes"],
     ["Ambition and Career Package",15,0,"Work and wealth reading, activating Jupiter and easing Saturn's hardships"],
+    ["Study and major package",15,0,"Signs of academic excellence and the right major + one question",25000],
     ["Love and Attraction Package",15,0,"Marriage and relationships reading, and Lilith and Juno"],
     ["The Complete Bundle",15,0,"A reading of Jupiter, Saturn, Venus, the Part of Fortune, Chiron and the North and South Nodes"]
   ]],

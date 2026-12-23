@@ -591,3 +591,7 @@
 => Oui. Le calcul et la courte interprétation de vos positions sont entièrement gratuits. Vous pouvez enregistrer vos thèmes dans votre navigateur, les partager par un lien et les télécharger en image.
 @@ قراءة 3 أسئلة
 => Lecture de 3 questions
+@@ باقة الدراسة والتخصص
+=> Forfait études et spécialité
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Indices de réussite scolaire et la spécialité qui vous convient + une question

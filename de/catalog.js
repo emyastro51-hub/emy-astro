@@ -58,6 +58,7 @@ const regularGroups=[
   ["Sonderpakete","M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5",[
     ["Paket Astrologische Selbstentdeckung",15,0,"Deutung des Glückspunkts, Aktivierung der Venus und der Nord- und Südknoten"],
     ["Paket Ehrgeiz und Karriere",15,0,"Deutung zu Arbeit und Wohlstand, Aktivierung von Jupiter und Linderung von Saturns Härten"],
+    ["Paket Studium und Fachrichtung",15,0,"Anzeichen für Erfolg im Studium und die passende Fachrichtung + eine Frage",25000],
     ["Paket Liebe und Anziehung",15,0,"Deutung zu Ehe und Beziehungen sowie Lilith und Juno"],
     ["Das Komplettpaket",15,0,"Eine Deutung von Jupiter, Saturn, Venus, dem Glückspunkt, Chiron und den Nord- und Südknoten"]
   ]],

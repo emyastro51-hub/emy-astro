@@ -591,3 +591,7 @@
 => Sì. Il calcolo e la breve interpretazione delle tue posizioni sono completamente gratuiti. Puoi salvare i tuoi temi nel browser, condividerli con un link e scaricarli come immagine.
 @@ قراءة 3 أسئلة
 => Lettura di 3 domande
+@@ باقة الدراسة والتخصص
+=> Pacchetto studio e specializzazione
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Indicatori di successo negli studi e l’indirizzo adatto + una domanda

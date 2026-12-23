@@ -591,3 +591,7 @@
 => Sim. A calculadora e a interpretação curta das suas posições são totalmente grátis. Você pode salvar os seus mapas no navegador, compartilhá-los com um link e baixá-los como imagem.
 @@ قراءة 3 أسئلة
 => Leitura de 3 perguntas
+@@ باقة الدراسة والتخصص
+=> Pacote estudos e curso
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Indicações de destaque nos estudos e o curso ideal + uma pergunta

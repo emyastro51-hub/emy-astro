@@ -591,3 +591,7 @@
 => Ya. Kalkulator dan tafsiran singkat posisi-posisimu sepenuhnya gratis. Kamu bisa menyimpan petamu di browser, membagikannya lewat tautan, dan mengunduhnya sebagai gambar.
 @@ قراءة 3 أسئلة
 => Bacaan 3 pertanyaan
+@@ باقة الدراسة والتخصص
+=> Paket studi dan jurusan
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Tanda-tanda prestasi akademik dan jurusan yang cocok + satu pertanyaan

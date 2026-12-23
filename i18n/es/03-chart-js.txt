@@ -591,3 +591,7 @@
 => Sí. La calculadora y la interpretación breve de tus posiciones son completamente gratuitas. Puedes guardar tus cartas en tu navegador, compartirlas con un enlace y descargarlas como imagen.
 @@ قراءة 3 أسئلة
 => Lectura de 3 preguntas
+@@ باقة الدراسة والتخصص
+=> Paquete de estudios y carrera
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Indicadores de éxito académico y la carrera adecuada + una pregunta

@@ -58,6 +58,7 @@ const regularGroups=[
   ["Pacchetti speciali","M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5",[
     ["Pacchetto Scoperta di Sé Astrologica",15,0,"Lettura della Parte di Fortuna, attivazione di Venere e Nodi Nord e Sud"],
     ["Pacchetto Ambizione e Carriera",15,0,"Lettura del lavoro e della ricchezza, attivazione di Giove e alleggerimento delle difficoltà di Saturno"],
+    ["Pacchetto studio e specializzazione",15,0,"Indicatori di successo negli studi e l’indirizzo adatto + una domanda",25000],
     ["Pacchetto Amore e Attrazione",15,0,"Lettura del matrimonio e delle relazioni, e Lilith e Giunone"],
     ["Il pacchetto completo",15,0,"Una lettura di Giove, Saturno, Venere, Parte di Fortuna, Chirone e Nodi Nord e Sud"]
   ]],

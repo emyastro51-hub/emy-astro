@@ -591,3 +591,7 @@
 => Ja. Der Rechner und die kurze Deutung deiner Stellungen sind völlig kostenlos. Du kannst deine Horoskope im Browser speichern, per Link teilen und als Bild herunterladen.
 @@ قراءة 3 أسئلة
 => Legung mit 3 Fragen
+@@ باقة الدراسة والتخصص
+=> Paket Studium und Fachrichtung
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Anzeichen für Erfolg im Studium und die passende Fachrichtung + eine Frage

@@ -58,6 +58,7 @@ const regularGroups=[
   ["Formules spéciales","M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5",[
     ["Formule Connaissance de soi astrologique",15,0,"Lecture de la Part de Fortune, activation de Vénus, et les Nœuds Nord et Sud"],
     ["Formule Ambition et Carrière",15,0,"Lecture travail et richesse, activation de Jupiter et adoucissement des épreuves de Saturne"],
+    ["Forfait études et spécialité",15,0,"Indices de réussite scolaire et la spécialité qui vous convient + une question",25000],
     ["Formule Amour et Séduction",15,0,"Lecture mariage et relations, et Lilith et Junon"],
     ["La formule complète",15,0,"Une lecture de Jupiter, Saturne, Vénus, la Part de Fortune, Chiron et les Nœuds Nord et Sud"]
   ]],

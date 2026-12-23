@@ -58,6 +58,7 @@ const regularGroups=[
   ["Paquetes especiales","M12 2 2 7l10 5 10-5-10-5ZM2 12l10 5 10-5M2 17l10 5 10-5",[
     ["Paquete de autoconocimiento astrológico",15,0,"Lectura de la Parte de la Fortuna, activación de Venus y los Nodos Norte y Sur"],
     ["Paquete Ambición y Carrera",15,0,"Lectura de trabajo y riqueza, activación de Júpiter y alivio de las dificultades de Saturno"],
+    ["Paquete de estudios y carrera",15,0,"Indicadores de éxito académico y la carrera adecuada + una pregunta",25000],
     ["Paquete Amor y Atracción",15,0,"Lectura de matrimonio y relaciones, y Lilith y Juno"],
     ["El paquete completo",15,0,"Una lectura de Júpiter, Saturno, Venus, la Parte de la Fortuna, Quirón y los Nodos Norte y Sur"]
   ]],
