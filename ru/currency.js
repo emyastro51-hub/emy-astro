@@ -25,14 +25,12 @@ function switchCurrency(code){
     const cost=link.querySelector('.cost')
     cost.innerHTML=formatted(price)+(previous?'<del'+(componentComparison?' class="component-price" title="Сумма цен услуг по отдельности"':'')+'>'+formatted(previous)+'</del>'+(componentComparison?'<small class="component-label" dir="ltr">по отдельности</small>':''):'')
     if(name==='На ваш выбор')link.querySelector('.desc').textContent=currency==='IQD'?'Выберите три разбора карты из категории за 5000 IQD':item.entry[3]
-    const usd=item.entry[1]
     const isBook=item.kind==='Записаться'
-    const benefit=isBook?'':giftFor(usd,item.kind==='Интуиция'?usd:0)
-    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('Здравствуйте, Emy! Я хочу '+(isBook?'купить: ':'заказать: ')+name+'  по цене '+formatted(price)+(benefit?'\nПодарок к заказу · '+benefit:'')):telegram
+    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('Здравствуйте, Emy! Я хочу '+(isBook?'купить: ':'заказать: ')+name+'  по цене '+formatted(price)):telegram
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=''
+  const message=currency==='IQD'&&!offersEnded()?'Подарки рассчитываются по ценам услуг в долларах США':''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()

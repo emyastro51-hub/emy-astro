@@ -33,8 +33,13 @@ function servicePrice(item){
   },0):(currency==='IQD'?(wasIQD??dinars(wasUSD||0)):wasUSD)
   return {price,previous:prior>price?prior:0,componentComparison:!!parts}
 }
-// Automatic order gifts are switched off (owner, 2026-12-23): no gift line in bookings or the basket.
-function giftFor(){return ''}
+function giftFor(total,readingSubtotal){
+  if(offersEnded())return ''
+  if(total>=50)return 'Una lettura singola gratuita del valore di '+money(10)+''
+  if(total>=30)return 'Una lettura gratuita di due punti del tema'
+  if(total>=15 || readingSubtotal>=10)return 'Una domanda gratuita'
+  return ''
+}
 function orderSummary(names) {
   let total=0,saving=0,usd=0,readings=0,giftUSD=0
   const items=names.map(name=>{

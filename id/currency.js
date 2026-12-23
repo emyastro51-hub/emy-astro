@@ -25,14 +25,12 @@ function switchCurrency(code){
     const cost=link.querySelector('.cost')
     cost.innerHTML=formatted(price)+(previous?'<del'+(componentComparison?' class="component-price" title="Jumlah harga layanan jika dibeli terpisah"':'')+'>'+formatted(previous)+'</del>'+(componentComparison?'<small class="component-label" dir="ltr">terpisah</small>':''):'')
     if(name==='Pilihanmu sendiri')link.querySelector('.desc').textContent=currency==='IQD'?'Pilih tiga pembacaan peta dari kelompok 5.000 IQD':item.entry[3]
-    const usd=item.entry[1]
     const isBook=item.kind==='Pesan'
-    const benefit=isBook?'':giftFor(usd,item.kind==='Intuisi'?usd:0)
-    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('Halo Emy, aku ingin '+(isBook?'membeli ':'memesan ')+name+'  dengan harga '+formatted(price)+(benefit?'\nHadiah pesanan · '+benefit:'')):telegram
+    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('Halo Emy, aku ingin '+(isBook?'membeli ':'memesan ')+name+'  dengan harga '+formatted(price)):telegram
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=''
+  const message=currency==='IQD'&&!offersEnded()?'Hadiah dihitung dari harga layanan dalam dolar AS':''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()

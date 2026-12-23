@@ -25,14 +25,12 @@ function switchCurrency(code){
     const cost=link.querySelector('.cost')
     cost.innerHTML=formatted(price)+(previous?'<del'+(componentComparison?' class="component-price" title="Total of the services\' separate prices"':'')+'>'+formatted(previous)+'</del>'+(componentComparison?'<small class="component-label" dir="ltr">separately</small>':''):'')
     if(name==='Your own picks')link.querySelector('.desc').textContent=currency==='IQD'?'Choose three chart readings from the 5,000 IQD tier':item.entry[3]
-    const usd=item.entry[1]
     const isBook=item.kind==='Book'
-    const benefit=isBook?'':giftFor(usd,item.kind==='Intuition'?usd:0)
-    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('Hello Emy, I would like to '+(isBook?'buy ':'book ')+name+'  at the price of '+formatted(price)+(benefit?'\nOrder gift · '+benefit:'')):telegram
+    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('Hello Emy, I would like to '+(isBook?'buy ':'book ')+name+'  at the price of '+formatted(price)):telegram
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=''
+  const message=currency==='IQD'&&!offersEnded()?'Gifts are worked out from the service prices in US dollars':''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()

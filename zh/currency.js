@@ -25,14 +25,12 @@ function switchCurrency(code){
     const cost=link.querySelector('.cost')
     cost.innerHTML=formatted(price)+(previous?'<del'+(componentComparison?' class="component-price" title="各项服务单独购买的价格总和"':'')+'>'+formatted(previous)+'</del>'+(componentComparison?'<small class="component-label" dir="ltr">单独购买</small>':''):'')
     if(name==='你自己选')link.querySelector('.desc').textContent=currency==='IQD'?'从 5,000 IQD 档中任选三项星盘解读':item.entry[3]
-    const usd=item.entry[1]
     const isBook=item.kind==='预约'
-    const benefit=isBook?'':giftFor(usd,item.kind==='直觉'?usd:0)
-    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('你好 Emy， '+(isBook?'我想购买： ':'我想预约： ')+name+'  价格 '+formatted(price)+(benefit?'\n订单礼物 · '+benefit:'')):telegram
+    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('你好 Emy， '+(isBook?'我想购买： ':'我想预约： ')+name+'  价格 '+formatted(price)):telegram
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=''
+  const message=currency==='IQD'&&!offersEnded()?'礼物按服务的美元价格计算':''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()

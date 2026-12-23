@@ -33,8 +33,13 @@ function servicePrice(item){
   },0):(currency==='IQD'?(wasIQD??dinars(wasUSD||0)):wasUSD)
   return {price,previous:prior>price?prior:0,componentComparison:!!parts}
 }
-// Automatic order gifts are switched off (owner, 2026-12-23): no gift line in bookings or the basket.
-function giftFor(){return ''}
+function giftFor(total,readingSubtotal){
+  if(offersEnded())return ''
+  if(total>=50)return 'एक मुफ़्त अकेली रीडिंग, क़ीमत '+money(10)+''
+  if(total>=30)return 'कुंडली के दो बिंदुओं की मुफ़्त रीडिंग'
+  if(total>=15 || readingSubtotal>=10)return 'एक मुफ़्त सवाल'
+  return ''
+}
 function orderSummary(names) {
   let total=0,saving=0,usd=0,readings=0,giftUSD=0
   const items=names.map(name=>{

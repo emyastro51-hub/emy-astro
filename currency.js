@@ -25,14 +25,12 @@ function switchCurrency(code){
     const cost=link.querySelector('.cost')
     cost.innerHTML=formatted(price)+(previous?'<del'+(componentComparison?' class="component-price" title="مجموع أسعار الخدمات منفردة"':'')+'>'+formatted(previous)+'</del>'+(componentComparison?'<small class="component-label" dir="rtl">منفردة</small>':''):'')
     if(name==='اختياراتك الخاصة')link.querySelector('.desc').textContent=currency==='IQD'?'اختيار ثلاثة تحليلات فلكية من فئة 5,000 د.ع للتحليل الواحد':item.entry[3]
-    const usd=item.entry[1]
     const isBook=item.kind==='كتاب'
-    const benefit=isBook?'':giftFor(usd,item.kind==='حدس'?usd:0)
-    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('مرحبا ايـمـي أريد '+(isBook?'أشتري ':'أحجز ')+name+' بسعر '+formatted(price)+(benefit?'\nهدية الطلب · '+benefit:'')):telegram
+    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('مرحبا ايـمـي أريد '+(isBook?'أشتري ':'أحجز ')+name+' بسعر '+formatted(price)):telegram
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=''
+  const message=currency==='IQD'&&!offersEnded()?'تُحسب الهدايا حسب أسعار الخدمات بالدولار':''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()

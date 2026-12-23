@@ -25,14 +25,12 @@ function switchCurrency(code){
     const cost=link.querySelector('.cost')
     cost.innerHTML=formatted(price)+(previous?'<del'+(componentComparison?' class="component-price" title="सेवाओं के अलग-अलग दामों का जोड़"':'')+'>'+formatted(previous)+'</del>'+(componentComparison?'<small class="component-label" dir="ltr">अलग-अलग</small>':''):'')
     if(name==='आपकी अपनी पसंद')link.querySelector('.desc').textContent=currency==='IQD'?'5,000 IQD वाली श्रेणी से कुंडली की तीन रीडिंग चुनें':item.entry[3]
-    const usd=item.entry[1]
     const isBook=item.kind==='बुक करें'
-    const benefit=isBook?'':giftFor(usd,item.kind==='अंतर्ज्ञान'?usd:0)
-    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('नमस्ते Emy, '+(isBook?'मुझे यह ख़रीदना है: ':'मुझे यह बुक करना है: ')+name+' , दाम '+formatted(price)+(benefit?'\nऑर्डर का उपहार · '+benefit:'')):telegram
+    link.href=canOrder(item)?telegram+'?text='+encodeURIComponent('नमस्ते Emy, '+(isBook?'मुझे यह ख़रीदना है: ':'मुझे यह बुक करना है: ')+name+' , दाम '+formatted(price)):telegram
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=''
+  const message=currency==='IQD'&&!offersEnded()?'उपहार अमेरिकी डॉलर में सेवाओं के दामों के हिसाब से तय होते हैं':''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()
