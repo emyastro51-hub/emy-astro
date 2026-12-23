@@ -32,7 +32,7 @@ function switchCurrency(code){
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=currency==='IQD'&&!offersEnded()?'特典はサービスの米ドル価格をもとに決まります':''
+  const message=''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()

@@ -32,7 +32,7 @@ function switchCurrency(code){
     const direct=link.closest('.service')?.querySelector('.reserve')
     if(direct)direct.href=link.href
   }
-  const message=currency==='IQD'&&!offersEnded()?'Les cadeaux sont calculés à partir des prix des services en dollars américains':''
+  const message=''
   document.querySelectorAll('.currency-hint').forEach(el=>{el.hidden=!message;el.textContent=message})
   if(guide.open&&!results.hidden)showMatches(topics.find(t=>t[0]===guideHeading.textContent))
   renderOrder()
