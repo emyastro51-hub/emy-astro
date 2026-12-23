@@ -22,6 +22,7 @@ const seasonalGroups=[
     ["Love reading package",15,20,"An intuitive reading of your partner's feelings and intentions, the intimate side, the relationship's challenges and lessons, and its likely course"],
     ["Complete clairvoyance reading",15,25,"Love, work, emotional and health matters, with a reading of your current energy and guidance for the period ahead"],
     ["Quick intuitive message",5,0,"About anything on your mind"],
+    ["3-question reading",10,15,"",15000,20000],
     ["Four detailed questions",10,0,"The topics that matter to you, your choice"],
     ["Two detailed questions and one yes-or-no question",5,0,""],
     ["Uncovering an energy block",10,0,"A reading about obstacles and delays"],

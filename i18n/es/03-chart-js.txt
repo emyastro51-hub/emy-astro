@@ -589,3 +589,5 @@
 => ¿La calculadora es gratuita?
 @@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
 => Sí. La calculadora y la interpretación breve de tus posiciones son completamente gratuitas. Puedes guardar tus cartas en tu navegador, compartirlas con un enlace y descargarlas como imagen.
+@@ قراءة 3 أسئلة
+=> Lectura de 3 preguntas

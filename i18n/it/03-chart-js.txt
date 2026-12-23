@@ -589,3 +589,5 @@
 => Il calcolo è gratuito?
 @@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
 => Sì. Il calcolo e la breve interpretazione delle tue posizioni sono completamente gratuiti. Puoi salvare i tuoi temi nel browser, condividerli con un link e scaricarli come immagine.
+@@ قراءة 3 أسئلة
+=> Lettura di 3 domande

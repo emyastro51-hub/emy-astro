@@ -22,6 +22,7 @@ const seasonalGroups=[
     ["Pacote de leitura amorosa",15,20,"Uma leitura intuitiva dos sentimentos e intenções do seu parceiro, do lado íntimo, dos desafios e lições do relacionamento e do seu rumo provável"],
     ["Leitura de clarividência completa",15,25,"Amor, trabalho, questões emocionais e de saúde, com uma leitura da sua energia atual e orientação para o período que vem"],
     ["Mensagem intuitiva rápida",5,0,"Sobre qualquer coisa que esteja na sua mente"],
+    ["Leitura de 3 perguntas",10,15,"",15000,20000],
     ["Quatro perguntas detalhadas",10,0,"Os temas que importam para você, à sua escolha"],
     ["Duas perguntas detalhadas e uma pergunta de sim ou não",5,0,""],
     ["Descobrindo um bloqueio de energia",10,0,"Uma leitura sobre obstáculos e atrasos"],

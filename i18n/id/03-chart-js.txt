@@ -589,3 +589,5 @@
 => Apakah kalkulator ini gratis?
 @@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
 => Ya. Kalkulator dan tafsiran singkat posisi-posisimu sepenuhnya gratis. Kamu bisa menyimpan petamu di browser, membagikannya lewat tautan, dan mengunduhnya sebagai gambar.
+@@ قراءة 3 أسئلة
+=> Bacaan 3 pertanyaan

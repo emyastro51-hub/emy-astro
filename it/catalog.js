@@ -22,6 +22,7 @@ const seasonalGroups=[
     ["Pacchetto lettura dell’amore",15,20,"Una lettura intuitiva dei sentimenti e delle intenzioni del partner, del lato intimo, delle sfide e delle lezioni della relazione e del suo probabile andamento"],
     ["Lettura di chiaroveggenza completa",15,25,"Amore, lavoro, questioni emotive e di salute, con una lettura della tua energia attuale e indicazioni per il periodo che arriva"],
     ["Messaggio intuitivo rapido",5,0,"Su qualsiasi cosa tu abbia in mente"],
+    ["Lettura di 3 domande",10,15,"",15000,20000],
     ["Quattro domande dettagliate",10,0,"Gli argomenti che ti stanno a cuore, a tua scelta"],
     ["Due domande dettagliate e una domanda sì o no",5,0,""],
     ["Scoprire un blocco energetico",10,0,"Una lettura su ostacoli e ritardi"],

@@ -22,6 +22,7 @@ const seasonalGroups=[
     ["Paket Liebesdeutung",15,20,"Eine intuitive Deutung der Gefühle und Absichten deines Partners, der intimen Seite, der Herausforderungen und Lektionen der Beziehung und ihres wahrscheinlichen Verlaufs"],
     ["Vollständige Hellsehdeutung",15,25,"Liebe, Beruf, Gefühls- und Gesundheitsfragen, mit einer Deutung deiner aktuellen Energie und Orientierung für die kommende Zeit"],
     ["Kurze intuitive Botschaft",5,0,"Über alles, was dich beschäftigt"],
+    ["Legung mit 3 Fragen",10,15,"",15000,20000],
     ["Vier ausführliche Fragen",10,0,"Die Themen, die dir wichtig sind, nach deiner Wahl"],
     ["Zwei ausführliche Fragen und eine Ja-oder-Nein-Frage",5,0,""],
     ["Eine Energieblockade aufdecken",10,0,"Eine Deutung zu Hindernissen und Verzögerungen"],

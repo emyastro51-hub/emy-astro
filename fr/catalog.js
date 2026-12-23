@@ -22,6 +22,7 @@ const seasonalGroups=[
     ["Formule lecture amoureuse",15,20,"Une lecture intuitive des sentiments et des intentions de votre partenaire, du côté intime, des défis et des leçons de la relation, et de son évolution probable"],
     ["Lecture de voyance complète",15,25,"Amour, travail, questions affectives et santé, avec une lecture de votre énergie actuelle et des conseils pour la période à venir"],
     ["Message intuitif rapide",5,0,"Sur tout ce qui vous préoccupe"],
+    ["Lecture de 3 questions",10,15,"",15000,20000],
     ["Quatre questions détaillées",10,0,"Les sujets qui comptent pour vous, à votre choix"],
     ["Deux questions détaillées et une question oui ou non",5,0,""],
     ["Révéler un blocage énergétique",10,0,"Une lecture sur les obstacles et les retards"],

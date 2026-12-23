@@ -22,6 +22,7 @@ const seasonalGroups=[
     ["Paket pembacaan cinta",15,20,"Pembacaan intuitif tentang perasaan dan niat pasanganmu, sisi intim, tantangan dan pelajaran hubungan, serta kemungkinan arahnya"],
     ["Pembacaan kewaskitaan lengkap",15,25,"Cinta, pekerjaan, urusan perasaan dan kesehatan, dengan pembacaan energimu saat ini dan arahan untuk periode ke depan"],
     ["Pesan intuitif singkat",5,0,"Tentang apa pun yang ada di pikiranmu"],
+    ["Bacaan 3 pertanyaan",10,15,"",15000,20000],
     ["Empat pertanyaan mendetail",10,0,"Topik yang penting bagimu, sesuai pilihanmu"],
     ["Dua pertanyaan mendetail dan satu pertanyaan ya atau tidak",5,0,""],
     ["Mengungkap sumbatan energi",10,0,"Pembacaan tentang hambatan dan penundaan"],

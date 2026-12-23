@@ -589,3 +589,5 @@
 => Hesaplayıcı ücretsiz mi?
 @@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
 => Evet. Hesaplayıcı ve yerleşimlerinin kısa yorumu tamamen ücretsiz. Haritalarını tarayıcında kaydedebilir, bir bağlantıyla paylaşabilir ve resim olarak indirebilirsin.
+@@ قراءة 3 أسئلة
+=> 3 soruluk okuma

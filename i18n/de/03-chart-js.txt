@@ -589,3 +589,5 @@
 => Ist der Rechner kostenlos?
 @@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
 => Ja. Der Rechner und die kurze Deutung deiner Stellungen sind völlig kostenlos. Du kannst deine Horoskope im Browser speichern, per Link teilen und als Bild herunterladen.
+@@ قراءة 3 أسئلة
+=> Legung mit 3 Fragen

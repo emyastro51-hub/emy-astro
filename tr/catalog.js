@@ -22,6 +22,7 @@ const seasonalGroups=[
     ["Aşk yorumu paketi",15,20,"Partnerinin duygu ve niyetlerinin, mahrem tarafın, ilişkinin zorluk ve derslerinin ve olası gidişatının sezgisel yorumu"],
     ["Tam durugörü yorumu",15,25,"Aşk, iş, duygusal ve sağlık konuları; şu anki enerjinin yorumu ve önümüzdeki dönem için rehberlik"],
     ["Kısa sezgisel mesaj",5,0,"Aklındaki her şey hakkında"],
+    ["3 soruluk okuma",10,15,"",15000,20000],
     ["Dört ayrıntılı soru",10,0,"Senin için önemli olan konular, senin seçimin"],
     ["İki ayrıntılı soru ve bir evet-hayır sorusu",5,0,""],
     ["Bir enerji blokajını ortaya çıkarmak",10,0,"Engeller ve gecikmeler üzerine bir yorum"],
