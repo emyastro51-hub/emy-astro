@@ -1,0 +1,58 @@
+/* Destiny Matrix page (matrix.html); the form and cards come from numerology.css */
+.mx-result{max-width:720px;margin:22px auto 0;scroll-margin-top:70px}
+.mx-title{font-family:var(--display);font-size:clamp(22px,5.5vw,28px);color:var(--navy);text-align:center;margin:0}
+.mx-tap{text-align:center;color:#5b6474;margin:6px 0 10px}
+.mx-svg{display:block;width:100%;max-width:640px;margin:0 auto;background:#fff;touch-action:manipulation}
+.mx-svg text{text-anchor:middle;dominant-baseline:central;font-family:Georgia,'Times New Roman',serif;fill:#0b1933}
+.mx-ring{fill:none;stroke:#0b1933;stroke-width:1.5;stroke-linejoin:round}
+.mx-lines line{stroke:#8f98ab;stroke-width:1.1}
+.mx-lines .sq{fill:none;stroke:#0b1933;stroke-width:2.2}
+.mx-lines .dash{stroke-dasharray:6 6}
+.mx-lines .dad{stroke:#5a3f8c;stroke-width:2.6}
+.mx-lines .mom{stroke:#b3364a;stroke-width:2.6}
+marker.dad path{fill:#5a3f8c}marker.mom path{fill:#b3364a}
+.mx-svg .mx-word{font:700 17px var(--display),sans-serif}
+.mx-svg .mx-word.dad{fill:#5a3f8c}.mx-svg .mx-word.mom{fill:#b3364a}
+.mx-svg .mx-sign{font-size:27px;font-weight:700}
+.mx-svg .mx-sign.money{fill:#4f8a3c}.mx-svg .mx-sign.love{fill:#b3364a}
+.mx-svg .mx-age{font-size:18px;font-weight:700;fill:#8a6420}
+.mx-yr{cursor:pointer}
+.mx-yr circle{fill:#0b1933}
+.mx-yr text{font-size:19px}
+.mx-yr.mid circle{fill:#fff;stroke:#0b1933;stroke-width:2}
+.mx-yr.mid text{font-weight:700}
+.mx-svg .mx-yr .in{font-size:15px;fill:#8a6420}
+.mx-yr.now circle{fill:#c59b56;stroke:#0b1933;stroke-width:2;r:8px}
+.mx-yr.on text:not(.in){fill:#b3364a;font-weight:700}
+.mx-yr.on circle{fill:#b3364a}
+.mx-node{cursor:pointer;outline:0;-webkit-tap-highlight-color:transparent;--c:#fff;--t:#0b1933;--s:#0b1933}
+.mx-node circle{fill:var(--c);stroke:var(--s);stroke-width:2.6}
+.mx-node text{fill:var(--t);font-weight:700}
+.mx-node.lg text{font-size:39px}.mx-node.md text{font-size:26px}.mx-node.sm text{font-size:21px}
+.mx-node.crown{--c:#5a3f8c;--s:#5a3f8c;--t:#fff}
+.mx-node.eye{--c:#33549f;--s:#33549f;--t:#fff}
+.mx-node.throat{--c:#bfe3ea;--s:#5ba6b5}
+.mx-node.heart{--c:#d3e8bd;--s:#7fa95b}
+.mx-node.sun{--c:#f6d98b;--s:#c59b56}
+.mx-node.sacral{--c:#f7c795;--s:#d18a3c}
+.mx-node.root{--c:#b3364a;--s:#b3364a;--t:#fff}
+.mx-node.on circle,.mx-node:focus-visible circle{stroke:#0b1933;stroke-width:5}
+.mx-svg .mx-node text{fill:var(--t)}
+.mx-now{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:480px;margin:8px auto 0;padding:9px 12px;border:1px solid #d9c391;border-radius:6px;background:#fbf3e0;color:var(--navy);font-weight:700}
+.mx-now b{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#f8d595;font:700 17px Georgia,serif}
+.mx-two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.mx-two .plus{border-top:3px solid #7fa95b}.mx-two .minus{border-top:3px solid #b3364a}
+.mx-dec .mx-chips{padding:4px 12px 14px}
+.mx-chip.now{border-color:#c59b56;background:#fbf3e0}
+.mx-result .num-result{margin-top:14px}
+.mx-about{color:#5b6474;margin:0}
+.mx-result .num-result .d-card p{font-size:17px}
+.mx-h{font-family:var(--display);font-size:19px;color:var(--navy);margin:22px 0 8px;text-align:center}
+.mx-chips{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.mx-chip{display:flex;align-items:center;gap:8px;padding:8px;border:1px solid #e6dcc6;background:#fff;border-radius:6px;text-align:start;color:var(--navy)}
+.mx-chip b{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid #c59b56;font:700 16px Georgia,serif}
+.mx-chip span{font-size:13.5px;font-weight:700;line-height:1.35}
+.mx-chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.mx-chip.on b{color:#f8d595}
+@media(hover:hover) and (pointer:fine){.mx-now:hover span{color:#f8d595}.mx-chip:not(:disabled):hover span,.mx-chip:not(:disabled):hover b{color:#f8d595}}
+.mx-book{text-align:center;margin:20px 0 12px}

@@ -1,0 +1,69 @@
+{
+ "moonSign": {
+  "aries": "Księżyc w Baranie rozpala entuzjazm i popycha do przejmowania inicjatywy. To dzień na szybkie początki i odważne decyzje; cierpliwości jest mało, a nerwy łatwo puszczają.",
+  "taurus": "Księżyc w Byku, w znaku swojego wywyższenia, daje dniu spokój i stabilność. To dzień na przyjemności, odpoczynek, pieniądze i ciało, a nagłe zmiany są niemile widziane.",
+  "gemini": "Księżyc w Bliźniętach wypełnia dzień ruchem, rozmowami i nowinami. Wiadomości, telefony i krótkie spotkania się udają; trudno skupić się na jednej rzeczy.",
+  "cancer": "Księżyc w Raku, w swoim domowym znaku, wzmacnia każde uczucie. To dzień dla rodziny, domu i wspomnień, a raniące słowo zostawia głębszy ślad niż zwykle.",
+  "leo": "Księżyc we Lwie czyni serca hojnymi, a chęć błyszczenia widoczną. To dzień na świętowanie, twórczość i miłość, a duma daje o sobie mocno znać.",
+  "virgo": "Księżyc w Pannie kieruje energię ku porządkowi, pracy i szczegółom. To dzień na dokończenie odłożonych zadań i zadbanie o zdrowie; łatwiej krytykować niż chwalić.",
+  "libra": "Księżyc w Wadze szuka harmonii i piękna. To dzień na relacje, pojednanie i porozumienia; stanowcze decyzje odwleka wahanie.",
+  "scorpio": "Księżyc w Skorpionie, w znaku swojego upadku, pogłębia emocje i odsłania to, co ukryte. To dzień na analizę, badania i przełomowe decyzje; zazdrość i podejrzliwość sięgają szczytu.",
+  "sagittarius": "Księżyc w Strzelcu otwiera horyzonty i podnosi optymizm. To dzień na podróże, naukę i dalekie plany; obietnice przerastają możliwości ich dotrzymania.",
+  "capricorn": "Księżyc w Koziorożcu czyni dzień poważnym i uporządkowanym. To dzień na pracę, obowiązki i długofalowe cele, a uczucia się raczej ukrywa, niż wypowiada.",
+  "aquarius": "Księżyc w Wodniku daje dniu niezależny, niezwykły duch. Nowe pomysły, przyjaciele i praca zespołowa są na pierwszym miejscu, a uczucia prowadzi rozum.",
+  "pisces": "Księżyc w Rybach zmiękcza serca i wyostrza intuicję. To dzień na duchowość, sztukę i współczucie; granice się zacierają, a pozory łatwiej mylą."
+ },
+ "phases": [
+  {
+   "name": "Nów",
+   "text": "Zaczyna się nowy cykl Księżyca. To czas na intencje, początki i zasiewanie pomysłów; energia jest cicha i skierowana do wnętrza."
+  },
+  {
+   "name": "Przybywający sierp",
+   "text": "Energia rośnie, a pomysły nabierają pierwszych kształtów. To czas na małe, pewne kroki i gromadzenie zasobów."
+  },
+  {
+   "name": "Pierwsza kwadra",
+   "text": "Chwila, by działać i pokonywać przeszkody. To, co zaczęło się w nowiu, jest teraz poddawane próbie i potrzeba stanowczości."
+  },
+  {
+   "name": "Przybywający garb",
+   "text": "Czas dopracować i poprawić przed finałem. Wysiłek włożony teraz decyduje o wyniku."
+  },
+  {
+   "name": "Pełnia",
+   "text": "Szczyt cyklu Księżyca. Emocje są najsilniejsze, prawdy wychodzą na jaw, a to, co zasiane, wydaje plon."
+  },
+  {
+   "name": "Ubywający garb",
+   "text": "Czas dzielenia się, wdzięczności i przekazywania doświadczenia. Osiągnięte rzeczy się wykorzystuje i zbiera wnioski."
+  },
+  {
+   "name": "Ostatnia kwadra",
+   "text": "Czas na podsumowanie i odpuszczenie. To, co już nie służy, zostaje teraz uwolnione bez wahania."
+  },
+  {
+   "name": "Ubywający sierp",
+   "text": "Koniec cyklu Księżyca. Czas na odpoczynek, porządki i przygotowanie do nowego początku; sił fizycznych jest mniej."
+  }
+ ],
+ "retro": {
+  "mercury": "Retrogradacja Merkurego zakłóca komunikację, terminy, urządzenia i podróże. To czas przeglądu i przemyśleń; nowe umowy i duże zakupy się odkłada, a ludzie z przeszłości wracają.",
+  "venus": "Retrogradacja Wenus na nowo otwiera sprawy miłości i pieniędzy. Wracają dawne relacje, wartości w miłości są weryfikowane, a zabiegi urodowe i duże wydatki na wygląd się odkłada.",
+  "mars": "Retrogradacja Marsa spowalnia energię i kieruje gniew do wewnątrz. Nowe projekty i konfrontacje stają w miejscu; właściwy ruch to dokończyć rozpoczęte i rozstrzygnąć stare spory.",
+  "jupiter": "Retrogradacja Jowisza kieruje rozwój do wnętrza. Szanse przychodzą z przeglądu planów i przekonań, a ekspansja na zewnątrz zwalnia do czasu ruchu prostego.",
+  "saturn": "Retrogradacja Saturna przywraca odłożone obowiązki i lekcje. Zobowiązania są weryfikowane, słabe konstrukcje wychodzą na jaw; to, co zbudowane na solidnym gruncie, trwa.",
+  "uranus": "Retrogradacja Urana sprawia, że zmiana dzieje się najpierw w środku. Pragnienie wolności cicho dojrzewa, a nagłe decyzje są rozważane na nowo.",
+  "neptune": "Retrogradacja Neptuna usuwa złudzenia i odsłania prawdę. Marzenia mierzą się z rzeczywistością, a intuicja staje się jaśniejsza i prawdziwsza.",
+  "pluto": "Retrogradacja Plutona pogłębia wewnętrzną przemianę. To, co pogrzebane, wypływa, by się zagoić, a władza i kontrola w relacjach są weryfikowane.",
+  "chiron": "Retrogradacja Chirona otwiera stare rany, żeby je uleczyć. Ból, który powrócił, niesie własną drogę do uzdrowienia."
+ },
+ "noRetro": "Dziś żadna planeta nie jest w retrogradacji. Energia płynie wyraźnie naprzód i to dobry czas, by zaczynać i posuwać sprawy.",
+ "aspects": {
+  "conjunction": "Dwie energie łączą się i działają razem z siłą.",
+  "trine": "Harmonia i lekkość; sprawy płyną bez oporu.",
+  "sextile": "Otwarta szansa, którą wystarczy chwycić małą inicjatywą.",
+  "square": "Napięcie i wyzwanie, które popychają do działania i zmiany.",
+  "opposition": "Przeciąganie liny między dwiema stronami; odpowiedzią jest równowaga."
+ }
+}

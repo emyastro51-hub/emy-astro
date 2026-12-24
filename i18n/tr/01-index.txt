@@ -1,12 +1,12 @@
 ######## index.html
-@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
-=> <span>Kampanyalar <bdi dir="ltr">30.12</bdi> tarihinde sona eriyor, Bağdat saatiyle</span>
+@@ <span>تنتهي العروض <bdi dir="ltr">12/31</bdi> بتوقيت بغداد</span>
+=> <span>Kampanyalar <bdi dir="ltr">31.12</bdi> tarihinde sona eriyor, Bağdat saatiyle</span>
 @@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
 => <p class="send-hint">Mesajı <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> adresine gönder ve rezervasyonunu onaylaması için Emy’nin cevabını bekle</p>
 @@ الأسعار والباقات | المحللة ايـمـي
 => Fiyatlar ve Paketler | Emy Astro
-@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
-=> Astroloji haritası kursunda ve yorumlarda Noel ve 2027 Yılbaşı kampanyaları, astrolog Emy ile rezervasyon
+@@ عروض رأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Astroloji haritası kursunda ve yorumlarda 2027 Yılbaşı kampanyaları, astrolog Emy ile rezervasyon
 @@ المحللة ايـمـي
 => Emy Astro
 @@ صفحات الموقع
@@ -33,8 +33,8 @@
 => Haritadaki tüm konumları yorumlama rehberinin kapağı
 @@ الخصم
 => İndirim
-@@ عرض الكريسماس لفترة محدودة
-=> Sınırlı süreli Noel kampanyası
+@@ عرض رأس السنة لفترة محدودة
+=> Sınırlı süreli Yılbaşı kampanyası
 @@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
 => Doğum haritasını Placidus ve Whole Sign ev sistemleriyle okumayı öğren (dersler Arapça)
 @@ هديتين مع الدورة
@@ -97,8 +97,8 @@
 => Müşteri değerlendirme görselleri, sağa veya sola kaydır
 @@ السابق
 => Önceki
-@@ 1 من 147
-=> 147’den 1
+@@ 1 من 150
+=> 150’den 1
 @@ التالي
 => Sonraki
 @@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
@@ -238,3 +238,9 @@
 => Emy Astro
 @@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
 => Doğum haritanı çıkar ve astrolog Emy ile yorumunu ayırt
+@@ تنتهي العروض خلال
+=> Kampanyanın bitmesine
+@@ أيام
+=> gün
+@@ ساعات
+=> saat

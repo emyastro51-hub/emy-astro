@@ -25,7 +25,7 @@ RULER = {'aries': 'mars', 'taurus': 'venus', 'gemini': 'mercury', 'cancer': 'moo
 CSS = 'chart/css/signs.css?v=4'
 TG = 'https://t.me/iplan4'
 QUOTES = {'en': ('“', '”'), 'fr': ('«\u00a0', '\u00a0»'), 'pt': ('“', '”'), 'de': ('„', '“'), 'tr': ('“', '”'),
-          'it': ('«', '»'), 'id': ('“', '”'), 'ru': ('«', '»'), 'zh': ('“', '”'), 'ja': ('「', '」'), 'hi': ('“', '”')}
+          'it': ('«', '»'), 'id': ('“', '”'), 'ru': ('«', '»'), 'zh': ('“', '”'), 'ja': ('「', '」'), 'hi': ('“', '”'), 'ko': ('“', '”'), 'pl': ('„', '”'), 'vi': ('“', '”')}
 
 
 def element(i):

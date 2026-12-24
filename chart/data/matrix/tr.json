@@ -1,0 +1,556 @@
+{
+ "ui": {
+  "tap": "Herhangi bir sayıya dokun, yorumu matrisin altında görünsün.",
+  "your": "Kader matrisin",
+  "share": "Matrisimi paylaş",
+  "again": "Başka tarih",
+  "copied": "Bağlantı kopyalandı",
+  "pick": "Gün, ay ve yılı seç.",
+  "badDate": "Böyle bir tarih yok.",
+  "book": "Matrisinin ayrıntılı yorumu için Telegram'dan @iplan4 hesabına yaz.",
+  "shareText": "Bu benim kader matrisim. Seninkini bul:",
+  "chart": "Doğum haritanı çıkar",
+  "main": "Ana sayılar",
+  "self": "Sen ve yeteneklerin",
+  "lm": "Aşk ve para",
+  "dad": "Baba soyu",
+  "mom": "Anne soyu",
+  "aim": "Hayat amaçların",
+  "ages": "Hayatının yılları",
+  "agesNote": "Hayatının her döneminin bir enerjisi var. Sakladığını okumak için birine dokun.",
+  "plus": "Enerji lehine çalışınca",
+  "minus": "Sana karşı dönünce",
+  "advice": "Kaderin öğüdü",
+  "years": "yaş",
+  "range": "{a}–{b} yaş",
+  "at": "{a} yaş",
+  "now": "Şu an bu enerjidesin",
+  "period": "Bu dönemin sakladığı",
+  "reading": "Sana yazılan",
+  "decade": "{a}–{b} yaş",
+  "dadLine": "baba soyu",
+  "momLine": "anne soyu"
+ },
+ "pos": {
+  "E": {
+   "name": "Merkez: özün",
+   "about": "Matrisin kalbi ve temel enerjin. Yorulunca ona dönersin, bütün hayatın ondan başlar.",
+   "field": "self",
+   "group": "main"
+  },
+  "A": {
+   "name": "Kişilik: insanlar seni nasıl görür",
+   "about": "Doğum gününün enerjisi: görünen yüzün ve ilk doğan.",
+   "field": "self",
+   "group": "main"
+  },
+  "B": {
+   "name": "Gökten gelen yetenekler",
+   "about": "Doğum ayının enerjisi: sana zahmetsiz verilen ve göstermen gereken.",
+   "field": "gift",
+   "group": "main"
+  },
+  "C": {
+   "name": "Madde ve başarı",
+   "about": "Doğum yılının enerjisi: dünyada yaptığın ve sahip olduğun.",
+   "field": "money",
+   "group": "main"
+  },
+  "D": {
+   "name": "Karmik ders",
+   "about": "Öğrenmeye geldiğin en büyük ders. Anlayana dek tekrar eder.",
+   "field": "karma",
+   "group": "main"
+  },
+  "E2": {
+   "name": "Ailedeki enerjin",
+   "about": "Baba ve anne soyundan topladığın ve sana yazılan rol.",
+   "field": "family",
+   "group": "main"
+  },
+  "E3": {
+   "name": "Tam gücün",
+   "about": "Özünün aile gücüyle birleşmesi. Yapabileceğinin en fazlası.",
+   "field": "gift",
+   "group": "main"
+  },
+  "A2": {
+   "name": "Sen ve anne baban",
+   "about": "Anne babanla öğrenmeye ve aranızda onarmaya geldiğin.",
+   "field": "family",
+   "group": "self"
+  },
+  "A3": {
+   "name": "Sesin",
+   "about": "Kendini nasıl ifade ettiğin ve sesinin insanlara nasıl ulaştığı.",
+   "field": "self",
+   "group": "self"
+  },
+  "A4": {
+   "name": "İnsanlarla kalbin",
+   "about": "Yakın ilişkilerde nasıl sevdiğin, bağlandığın ve verdiğin.",
+   "field": "love",
+   "group": "self"
+  },
+  "B2": {
+   "name": "İkinci yetenek: öngörü",
+   "about": "Yaşla olgunlaşan ve sezgine güvenince görünen yetenek.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B3": {
+   "name": "Söz ve yaratım yeteneği",
+   "about": "Konuşma, sanat ve fikirle insanlara verdiğin.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B4": {
+   "name": "Kalbinin çağrısı",
+   "about": "Kalbini gerçekten sevindiren ve yolunu gösteren.",
+   "field": "purpose",
+   "group": "self"
+  },
+  "L": {
+   "name": "Aşk kapısı",
+   "about": "Sana bir ilişki açan ve aşkın ilk öğrettiği.",
+   "field": "love",
+   "group": "lm"
+  },
+  "LP": {
+   "name": "Kaderindeki eş",
+   "about": "Sana yazılan eş ve ilişki.",
+   "field": "love",
+   "group": "lm"
+  },
+  "K": {
+   "name": "Aşk ve para dengesi",
+   "about": "Kalbin ve geçimin buluştuğu yer. Dengelenince ikisi de akar.",
+   "field": "self",
+   "group": "lm"
+  },
+  "MP": {
+   "name": "Kaderindeki iş",
+   "about": "Bolluğunun geldiği alan.",
+   "field": "money",
+   "group": "lm"
+  },
+  "M": {
+   "name": "Para kapısı",
+   "about": "Sana geliri açan.",
+   "field": "money",
+   "group": "lm"
+  },
+  "C2": {
+   "name": "Para dersin",
+   "about": "Gelirini tutan ve onu serbest bırakan.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "D2": {
+   "name": "Eski düğümün",
+   "about": "Geçmişten askıda kalan ve yüzleşince çözülen.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "F": {
+   "name": "Baba soyu: miras yetenek",
+   "about": "Baba tarafından aldığın güç.",
+   "field": "family",
+   "group": "dad"
+  },
+  "F2": {
+   "name": "Baba soyu: doğal beceri",
+   "about": "Babanın atalarından sana ulaşan ustalık.",
+   "field": "gift",
+   "group": "dad"
+  },
+  "F3": {
+   "name": "Baba soyu: tamamlayacağın",
+   "about": "Baba ailenin başlatıp senin bitireceğin.",
+   "field": "purpose",
+   "group": "dad"
+  },
+  "H": {
+   "name": "Baba soyu: aile borcu",
+   "about": "Baba tarafında onarmaya geldiğin.",
+   "field": "karma",
+   "group": "dad"
+  },
+  "H2": {
+   "name": "Baba soyu: ailede para",
+   "about": "Baba ailenin paraya bakışı ve onu nasıl değiştirdiğin.",
+   "field": "money",
+   "group": "dad"
+  },
+  "H3": {
+   "name": "Baba soyu: sende biten",
+   "about": "Baba tarafından eski bir huy, sende güce dönüşür.",
+   "field": "self",
+   "group": "dad"
+  },
+  "G": {
+   "name": "Anne soyu: miras yetenek",
+   "about": "Anne tarafından aldığın güç.",
+   "field": "family",
+   "group": "mom"
+  },
+  "G2": {
+   "name": "Anne soyu: ailede aşk",
+   "about": "Anne ailenin nasıl sevdiği ve senin daha güzel yaşayacağın.",
+   "field": "love",
+   "group": "mom"
+  },
+  "G3": {
+   "name": "Anne soyu: tamamlayacağın",
+   "about": "Anne tarafı kadınlarının dilediği ve senin başaracağın.",
+   "field": "purpose",
+   "group": "mom"
+  },
+  "I": {
+   "name": "Anne soyu: aile borcu",
+   "about": "Anne tarafında onarmaya geldiğin.",
+   "field": "karma",
+   "group": "mom"
+  },
+  "I2": {
+   "name": "Anne soyu: ailede para",
+   "about": "Anne ailenin paraya bakışı ve onu nasıl değiştirdiğin.",
+   "field": "money",
+   "group": "mom"
+  },
+  "I3": {
+   "name": "Anne soyu: sende biten",
+   "about": "Anne tarafından eski bir huy, sende güce dönüşür.",
+   "field": "self",
+   "group": "mom"
+  },
+  "P1": {
+   "name": "Kişisel amaç (40 yaşa kadar)",
+   "about": "Hayatın ilk yarısında kendin için başarman gereken.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P2": {
+   "name": "Toplumsal amaç (40 ile 60)",
+   "about": "Ailene ve topluma verdiğin.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P3": {
+   "name": "Ruhsal amaç",
+   "about": "Bütün yolculuğunun özeti.",
+   "field": "purpose",
+   "group": "aim"
+  }
+ },
+ "arcana": {
+  "1": {
+   "name": "Büyücü",
+   "self": "Başlamak için yaratıldın. Sözün olayları harekete geçirir, güçlü niyetin gerçek olur. Peşinden gitmeye katlanamazsın, girdiğin her yerde iz bırakırsın. Büyük bir kararın önünde yalnız kalacağın gün gelecek ve gerçek hayatın orada başlayacak.",
+   "gift": "İkna eder, hızlı öğrenirsin. Senden çıkan bir fikirle tanınacaksın. Başkalarının yıllarda öğrendiğini aylarda kavrarsın. Söz, ticaret, teknoloji ve pazarlama senin kapıların; insanlar başlamadan önce fikrini soracak.",
+   "karma": "Dersin aklını dürüstçe kullanmak. Her erteleme bir kapıyı kapatır, her adım iki kapı açar. Kaderinde yarım kalmış vaatler var. Aynı fırsat, birini sonuna kadar götürene dek farklı yüzlerle dönecek.",
+   "love": "Aşk sana bir sohbetle gelir. İlk adımı sen atacaksın ve işe yarayacak. Zekâ ve özgüven sevenleri çekersin. Bir kalbi sözle kazanıp sonra ihmal edersen kaybedersin; kaderindeki eş eylem ister.",
+   "money": "Paran sesinden ve aklından gelir. Kendin başlattığın iş her maaştan fazla kazandırır. Başkalarının fikrini uygulayarak zengin olmazsın. Adın işinin üstüne yazıldığı gün gelirin değişir, ilk büyük kazanç bir sohbetten gelir.",
+   "purpose": "Öne geçip yol açmak kaderin. Ailende ya da şehrinde kimsenin açmadığı bir kapıyı açacaksın. Sonradan herkes, bu onunla başladı, diyecek.",
+   "family": "Sana keskin bir zekâ miras kaldı. Ailenin isteyip cesaret edemediğini başaracaksın. Ailende yetenekli olup şans bulamayan biri vardı; o yetenek sana geçti ve başarın onun hakkını verir.",
+   "plus": "Cesur, güzel konuşan, hızlı çözüm bulan; istediğini çekersin.",
+   "minus": "Kararsız ya da lafı dolandıran; çok başlar, az bitirirsin.",
+   "advice": "Bugün elindekiyle başla. Kusursuz koşulları bekleme.",
+   "year": "Yeni başlangıç yılları. İşte ya da bilgide bir kapı açılır, cesaretin sınanır ve başlattığın şey uzun yılların temeli olur."
+  },
+  "2": {
+   "name": "Başrahibe",
+   "self": "İçinde söylenmeyeni gören bir şey var. İlk hissin yanılmaz. Yalancıyı bir bakışta tanır, haberi gelmeden sezersin. İnsanlar sakinliği görür, içindeki denizi pek azı görür.",
+   "gift": "Yeteneğin sezgi. Sır saklayan ve çevresine yol gösteren sen olacaksın. Rüyaların mesaj, insanları hissedişin kanıttır. Astroloji, tarot, psikoloji ve öngörü isteyen her alanda parlayacaksın.",
+   "karma": "Dersin iç sesine inanmak. Kader sen dinleyene kadar sınavı tekrarlayacak. Önüne sırlar ve iki yüzlü insanlar koyacak. Gerçeği saklayan kendini ele verir; senin görevin dilini tutmak.",
+   "love": "Aşkın derin ve sessizdir. Sessizliğini okuyan biri gelecek, ancak o zaman dinleneceksin. Kalbini kolay açmazsın, acele ettiren seni kaybeder. Eşini ilk buluşmadaki tuhaf huzurdan tanıyacaksın.",
+   "money": "Para bilgi ve nadir beceriden gelir. Gelirin sakin ve süreklidir. Para planlarını gerçekleşene dek sakla. Bilgine güvenen birinden teklif gelecek ve düzenli gelir başlayacak.",
+   "purpose": "Gizliyi açığa çıkarmak ve yolunu kaybedene rehber olmak kaderin. İnsanlar en zor günlerinde sana gelecek, tek sözün yönlerini değiştirecek. Bu his sana bunun için verildi.",
+   "family": "Senden önceki kadınların sezgisi sana geçti, sen onu bilgeliğe çevireceksin. Eski bir aile sırrı sen bilmeden seni etkiledi. Zamanı gelince ortaya çıkacak ve içinde bir şey yatışacak.",
+   "plus": "Bilge, ketum, hissi doğru; söylenmeyeni duyarsın.",
+   "minus": "Her şeyden şüphelenen, içine kapanan, sır ve dedikoduyla uğraşan.",
+   "advice": "Kalbin hayır diyorsa cevap hayırdır. Başka kanıt isteme.",
+   "year": "Açığa çıkış yılları. Saklı bir gerçek görünür, sezgin keskinleşir ve bir eğitim hayata bakışını değiştirir."
+  },
+  "3": {
+   "name": "İmparatoriçe",
+   "self": "İyiliğin ve güzelliğin kaynağısın. Dokunduğun büyür. Sıcaklığına ihtiyaç duyan hep biri vardır, ev sensiz tamamlanmaz. Çevrenden güzellik gidince ruhun solar.",
+   "gift": "Yeteneklerin zevk, özen ve güzel şeyler yaratmak. Ellerinin sevdiği işte parlayacaksın. Ellerin bereketli: yemek, tasarım, güzellik, bahçe, çocuk yetiştirme. İşin adınla istenecek.",
+   "karma": "Dersin boğmadan vermek ve kendini de sevmek. O zaman bolluk yağar. Annen ya da yakınındaki kadınlar üzerinden sınanacaksın. Bu bağı onarınca uzun bir gecikme çözülür.",
+   "love": "Sıcak bir aşk ve dolu bir ev sana yazılı. Hayatına giren zor ayrılır. Özen göstererek sever, aynısını beklersin. Eşin cömert biri, onunla hayır çoğalır.",
+   "money": "Bolluk senin payın. Güzellik, yemek, moda ve emlak sana geniş kapılar. Kendine değer verip emeğinin tam bedelini istediğinde para seni sever. Ev, evlilik ya da güzellik işiyle büyür.",
+   "purpose": "İnsanları barındıran bir yuva ya da eser kurmak kaderin. Senden sonra yaşayacak bir şey büyütecek ya da inşa edeceksin. İzin, kanadın altında büyüyenler olacak.",
+   "family": "Bir annenin cömertliği sana geçti, ailenin kalbi sen olacaksın. Soyunun kadınları çok verdi, az aldı. Dinlenme payını sen alacak ve bu alışkanlığı bitireceksin.",
+   "plus": "Cömert, sıcak, zevkli; hayatı güzelleştirirsin.",
+   "minus": "Sevgi adına yöneten, hesapsız harcayan ya da kendini ihmal eden.",
+   "advice": "Önce kendine bak. Boş bardak kimseyi doyurmaz.",
+   "year": "Verimli, bereketli yıllar. Aşk, bağlılık, yeni ev ya da büyüyen proje ve yerinde olma hissi."
+  },
+  "4": {
+   "name": "İmparator",
+   "self": "Yönetmek için yaratıldın. Varlığın düzen getirir. Netliği sever, kaostan ve boş sözden nefret edersin. Uzaktan bazıları çekinir, yaklaşan koruyan bir kalp bulur.",
+   "gift": "Düzenler ve karar verirsin. Taşıyabildiğin için sorumluluk sana verilir. Projeyi başlamadan bütün görür, her işe kimin uyduğunu bilirsin. Bir ekip, işletme ya da mülk yöneteceksin.",
+   "karma": "Dersin sert değil adil yönetmek. Kalbin ne kadar yumuşarsa hükmün o kadar sağlam olur. Babanla ya da otoriteyle bağın sınanacak. Savaşmadan saygıyla sınır koyduğunda güç sana geçer.",
+   "love": "Sana saygı duyan bir eş gerekir. Aklınla seçer, sonra kalbini kaptırırsın. Eylemle sever, sözü unutursun. Hissettiğini söylemeyi öğren, sana yazılanı elinde tutarsın.",
+   "money": "Para yönetim ve mülkiyetten gelir. Kalıcı bir şey adını taşıyacak. Gelirin plan ve sağlam zemin ister: emlak, şirket, makam. Duyguyla riske girince kaybeder, hesaplayınca kazanırsın.",
+   "purpose": "Başkalarının yaslandığı direk olmak kaderin. Birçok kişi sana dayanacak, kararların evleri ayakta tutacak. Yerin burası, kaçma.",
+   "family": "Ailendeki erkeklerin yükü sana geçti ve sen onu daha iyi taşıyacaksın. Soyundan bir erkek itibarını ya da parasını kaybetti. Ad seninle yerine döner.",
+   "plus": "Kararlı, adil, güvenilir; temel üstüne kurarsın.",
+   "minus": "İnatçı, baskıcı ya da sorumluluktan kaçan.",
+   "advice": "Başkasını yönetmeden önce kendini yönet.",
+   "year": "Sorumluluk ve mevki yılları. Bir görev, bir alım ya da büyük aile kararı ellerine bırakılır."
+  },
+  "5": {
+   "name": "Aziz",
+   "self": "İlkelerinle yaşarsın. İnsanlar sağlam görüş için sana gelir. Kuralların var, ilkeni satmazsın. Yaşından büyük görülür, hassas işler sana emanet edilir.",
+   "gift": "İyi öğretir, iyi anlatırsın. Eğittiğin her zihinde iz bırakırsın. Zoru kolaylaştırırsın. Ders verecek, yazacak ya da kurs açacaksın; öğrencilerin sözlerini unutmayacak.",
+   "karma": "Dersin yargılamadan önce öğrenmek ve yolunu dayatmamak. İnandığın her şeye karşı çıkanlar olacak, asıl öğretmenlerin onlar. Farkı kabul ettiğinde yükselirsin.",
+   "love": "Aşkın ciddidir ve resmi bağa gider. Samimiyetle gelen senindir. Gelip geçici ilişkiler seni yorar ve sürmez. Senin için bağ bir ahittir, onu seninle taşıyacak biri bulunacak.",
+   "money": "Gelir eğitim, diploma ve danışmanlıktan gelir. Öğrendiğin her şey para olarak döner. Bir diploma, kurs ya da ustalaştığın konu dönüm noktası olur. Öğrenmeye harcadığın kat kat geri gelir.",
+   "purpose": "Bilgini sonrakilere aktarmak kaderin. Eskiyle yeni arasındaki halka sen olacaksın. Öğrettiğin sen yokken de tekrarlanacak.",
+   "family": "Sağlam değerler miras aldın, onları yenileyip iyisini koruyacaksın. Ailen katı geleneklere tutundu, bazıları sana ağır geldi. Asil olanı tutar, incitenin bırakırsın.",
+   "plus": "Dürüst, saygın, iyilikte birleştiren iyi bir danışman.",
+   "minus": "Vaaz veren, yargılayan, yalnız kendi görüşünü doğru sayan.",
+   "advice": "Nasıl dinlenmek istiyorsan öyle dinle.",
+   "year": "Öğrenme ve resmi bağ yılları. Eğitim, sözleşme ya da evlilik ve yoluna yön veren bilge biri."
+  },
+  "6": {
+   "name": "Âşıklar",
+   "self": "Hayatın seçimlerden oluşur, kalbin pusuladır. Sevdiklerin seni derinden etkiler, sevinç ve üzüntü yüzünden hemen okunur. Beğenilmeyi seversin ve beğenilecek çok yanın var.",
+   "gift": "İnsanları bir araya getirirsin. Ortaklık isteyen işlerde başarılı olursun. Güzellik, ses ve görüntü zevkin var, insanları rahatlatırsın. Halkla ilişkiler, güzellik, sanat ve danışmanlıkta başaracaksın.",
+   "karma": "Dersin tereddütsüz seçmek. Kaçtığın karar, verene dek geri döner. Bir üçgen yaşayacak ya da iki kişi, iki yol arasında kalacaksın. Kader sana başkalarının değil kendi istediğini öğretiyor.",
+   "love": "Aşk kaderinin başlığı. İki yol arasında kalacaksın, kalple seçmek sevinç getirir. İlk aşk uzun iz bırakır, ikincisi hayal ettiğini verir. Kusursuzu aramayı bırakınca onu karşında görürsün.",
+   "money": "Paran doğru ortak ve sevdiğin işle artar. Rahat bir işi sevdiğin iş için reddedeceksin, o karar gelir kapını açar. İş ortağını hayat arkadaşı gibi seç.",
+   "purpose": "İnsanlara içten sevgiyi göstermek kaderin. Çevrende kalpler barışacak, bağlar doğacak. Varlığın aşkın mümkün olduğunu hatırlatır.",
+   "family": "İnce bir kalp miras aldın, ailede kırılanı onaracaksın. Ailende sevgisiz bir evlilik ya da yasaklanan bir aşk oldu. Kalbinle seçip eski hikâyeyi kapatacaksın.",
+   "plus": "Sevilen, nazik, çekici, samimi.",
+   "minus": "Başkasının sözüne bağlı, kararsız, hep kendini kıyaslayan.",
+   "advice": "Seç ve arkana bakma.",
+   "year": "Aşk ve seçim yılları. Önemli bir karşılaşma ya da yol ayrımı; kalple verdiğin karar uzun süre seninle kalır."
+  },
+  "7": {
+   "name": "Savaş Arabası",
+   "self": "Yerinde durmazsın. Geçmek ve kazanmak için yaratıldın. Beklemek sana göre değil, yolu varmaktan çok seversin. Hedefin gözünün önündeyken yorgunluğu unutursun.",
+   "gift": "Yeteneğin itici güç. İmkânsız denene ulaşacaksın. Hareket ederek öğrenir, yürürken yol gösterirsin. Spor, liderlik, ulaşım, seyahat ve proje yönetimi senin alanın.",
+   "karma": "Dersin dizginleri kendi elinde tutmak. Ne istediğini bilince hiçbir şey durduramaz. Hedefsiz koşunca ya da düşmanın olmayanla savaşınca tökezlersin. Tek bir savaş seç, onu da kendini de kazanırsın.",
+   "love": "Aşk seni yoldayken bulur. İstediğinin peşinden gider, onu kazanırsın. Arkanda değil yanında yürüyen eş gerekir. Başka şehirden ya da planlamadığın yoldan gelir.",
+   "money": "Para yolculuk, hareket ve rekabetle gelir. Sen kımıldayınca o da kımıldar. Seyahat, taşınma ya da iş yeri değişikliği gelirini artırır. Tek yerde oturmak kapıyı kapatır.",
+   "purpose": "Yolu açıp varmanın mümkün olduğunu kanıtlamak kaderin. Önce sen varacak, sonra arkadakilere el uzatacaksın. Hikâyen, yapamazsın denenlere delil olacak.",
+   "family": "Savaşçı bir ruh miras aldın, bir atanın kaybettiği savaşı kazanacaksın. Soyunda bir göç, savaş ya da yolculuk yara bıraktı. Senin hareketin eski kaçışı zafere çevirir.",
+   "plus": "Cesur, iş bitiren, hedefi net; zafere götürür.",
+   "minus": "Atılgan, saldırgan, sevdiklerini unutacak kadar meşgul.",
+   "advice": "Önce yönü belirle, sonra bütün gücünle ilerle.",
+   "year": "Hareket yılları. Yolculuk, araç ya da yeni iş; beklediğinden hızlı ilerlersin."
+  },
+  "8": {
+   "name": "Adalet",
+   "self": "Terazin hassas, haksızlık karşısında uyuyamazsın. Kimseden önce kendini yargılar, haksız bir sözü unutmazsın. Yanında insanlar konuşmadan önce düşünür.",
+   "gift": "Hakkaniyetle çözümlersin. Başkalarının çözemediği için çağrılırsın. Sorunu parçalar, nedenini ilk bakışta görürsün. Hukuk, muhasebe, yönetim ve analiz aklına uyar.",
+   "karma": "Ne ekersen çabuk biçersin. Hakkın eksiksiz dönecek. Yaptığın sana başkalarından hızlı döner, iyisi de kötüsü de. Resmi bir belge ya da anlaşmazlıkla yüzleşeceksin, dürüstlüğün seni kurtarır.",
+   "love": "Dengeli bir aşk istersin. Senin kadar veren gelir, haksız olan gider. İçinde yalan olan bağ, çekimi ne güçlü olsa sende sürmez. Eşin açık sözlüdür ve yükün yarısını taşır.",
+   "money": "Para temiz iş, hukuk ve sözleşmeden gelir. İmzalamadan oku, hep kazanırsın. Şüpheli para alma, iki katı çıkar. Eski bir alacak ya da kayıp sandığın bir meblağ sana ulaşır.",
+   "purpose": "Hakları yerine koymak ve adaletin sesi olmak kaderin. Haksızlığa uğrayanı savunacak ya da büyük bir hatayı ortaya çıkaracaksın. Vaktinde söylediğin söz bir hükmü değiştirir.",
+   "family": "Ailede açık kalan bir mesele senin elinle adilce çözülür. Miras, kavga ya da küslük sonuçsuz kaldı. Taraf tutmadan doğruyu söylediğinde herkes rahatlar.",
+   "plus": "Adil, düzenli, dürüst, emanete sadık.",
+   "minus": "Yargıda sert, eleştiren, herkesten kusursuzluk bekleyen.",
+   "advice": "Başkalarına olduğu kadar kendine de adil ol.",
+   "year": "Hesap ve hak yılları. Evraklar, sözleşmeler, resmi kararlar; ektiğini biçersin."
+  },
+  "9": {
+   "name": "Ermiş",
+   "self": "Ruhun yaşından büyük. Derinliği sever, gürültüden bıkarsın. Az ama samimi dost sana yeter. Her yalnızlıktan daha derin bir düşünceyle dönersin.",
+   "gift": "Sabırla araştırırsın. Alanında başvurulan kişi olacaksın. Köklere iner, yüzeyle yetinmezsin. Araştırma, yazı, terapi ve kesin bilimler sana yakışır.",
+   "karma": "Dersin inzivadan çıkıp ışığını paylaşmak. Yardım ettiğin her kişi bir kapı açar. Herkesin uzaklaştığı sandığın yalnız bir dönem geçireceksin. Kendini orada bulursun, sonra sana benzeyenler gelir.",
+   "love": "Aşk geç ve olgun gelir. Beklemeye değer. Hızlı ilişkiler seni ürkütür, haklısın. Eşin dostluktan ya da işten sessizce gelir ve açıklamasız anlar.",
+   "money": "Gelirin yavaş büyür, sonra oturur. Uzmanlığın pahalıya alınır. Sana gürültü değil iyi ad gerekir. Adın kulaktan kulağa yayılır, boş saatin kalmaz.",
+   "purpose": "Karanlıktakilere lamba tutmak kaderin. Senden yaşlılar akıl danışacak. Kendi acı deneyimin başkalarına ilaç olacak.",
+   "family": "Atalardan eski bir bilgelik aldın, kuşağının bilmediğini bileceksin. Ailende yalnız yaşayan ya da uzaklaştırılan biri vardı. Onun bilgeliğini taşıyorsun, kendini severek yalnızlığını bitirirsin.",
+   "plus": "Derin, bilge, sabırlı, güvenilir.",
+   "minus": "İçine kapanan, duygusunda cimri, yakınlıktan korkan.",
+   "advice": "Gürültüyü kıs, bulduğunla insanlara dön.",
+   "year": "Düşünme ve olgunluk yılları. İnsan azalır, samimiler artar ve ekmeğini yiyeceğin bir beceri kazanırsın."
+  },
+  "10": {
+   "name": "Kader Çarkı",
+   "self": "Şans seninle yürür. Fırsatlar hiç ummadığın yerden gelir. Hayatın düz çizgide gitmez, her dönüşte daha zengin çıkarsın. İşlerinin son dakikada nasıl çözüldüğüne herkes şaşar.",
+   "gift": "Doğru anı yakalar, kısmet dağıtılırken orada olursun. Fırsatı herkesten önce koklar, ne zaman girip çıkacağını bilirsin. Ticaret, yatırım ve pazarlama şanslı alanların.",
+   "karma": "Dersin güvenmek ve bırakmak. Değişimle savaşmayı bırakınca çark lehine döner. Tutunduğun bir şeyin kontrolünü kaybedecek, kaybının seni kurtardığını göreceksin. Şansı bekleme, harekete geç.",
+   "love": "Kaderi belli bir buluşma seni bekliyor. Tesadüfen gelir, günlerini değiştirir. Ertelenen bir randevu ya da değişen yol seni yazılan kişiye götürür. Bu aşkı sen planlamazsın, o seni planlar.",
+   "money": "Para ani dalgalarla gelir. Her düşüşten sonra daha yükseğe çıkarsın. Bol günlerde hepsini harcama. Para fırsatı iki kez gelir: ilkini kaçırırsan ikinciyi yakala.",
+   "purpose": "Darlıktan sonra ferahlık geldiğini kanıtlamak kaderin. İnsanlar sende dünyanın döndüğünü görecek. Umudunu yitiren hikâyeni duyunca yeniden umutlanır.",
+   "family": "Öncekilerin dualarından bir şans miras aldın. Soyunda zenginlik, sonra kayıp oldu. Senin turun yükseliş turu.",
+   "plus": "İyimser, şanslı, esnek; değişimden kazanan.",
+   "minus": "Şans beklerken tembelleşen ya da her değişime direnen.",
+   "advice": "Akıntıyla git, elin dümende olsun.",
+   "year": "Lehine dönen yıllar. Yer, iş ya da durum aniden değişir ve nadir bir fırsat gelir."
+  },
+  "11": {
+   "name": "Güç",
+   "self": "İçinde sakin bir aslan yaşar. Sabrın başkasının sertliğini yener. Kimsenin kaldıramadığını kaldırır, yakınmazsın. Bittin sandıklarında daha güçlü dönersin.",
+   "gift": "Dayanır ve cesaret verirsin. Başkalarının yapamadığı bir projeyi ayağa kaldıracaksın. Enerjin sana ve çevrene yeter. Spor, liderlik, saha işi ve hayvan bakımı seni parlatır.",
+   "karma": "Dersin öfkeni dizginlemek. Kendine hâkim olunca istediğin sana verilir. Öfke büyük sınavın. Kırdığın kapı geri kapanır, sabırla çaldığın kapı açılır.",
+   "love": "Aşkın ateşli ve vefalı. Seçtiğini bırakmazsın. Kıskanır ve korursun, sevgin ortamı doldurur. Eşin sessizce güçlüdür; ateşinden korkmaz, söndürmeye de çalışmaz.",
+   "money": "Para kendi emeğin ve sabrından gelir. Servetini elinle kuracaksın. Önce yorulur, sonra büyük bir dalgayla kazanırsın. Tükenene kadar çalışma; dinlenmek rızkının parçası.",
+   "purpose": "Zayıfı korumak ve merhametli gücü öğretmek kaderin. Sesi olmayanlar arkanda duracak. Gücün yenmek için değil, ayakta tutmak için verildi.",
+   "family": "Ailenin sertliği sana geçti, onu merhamete çevireceksin. Soyunun kadın ve erkekleri zorluk yaşadı, susmayı öğrendi. Yeter diyen sen olacaksın.",
+   "plus": "Cesur, sabırlı, vefalı, kendine hâkim.",
+   "minus": "Çabuk öfkelenen, kendini ve başkasını sıkıştıran.",
+   "advice": "Güç, yapabilecekken nezaketi seçmektir.",
+   "year": "Çaba ve zafer yılları. Alıştığından fazlasını taşır, ne kadar güçlü olduğunu görür ve gurur duyacağın bir başarıyla bitirirsin."
+  },
+  "12": {
+   "name": "Asılan Adam",
+   "self": "Dünyayı kimsenin görmediği açıdan görürsün. Bütün yüzleri gördüğün için yavaş karar verirsin. Kalbin merhametli, istenmeden verirsin.",
+   "gift": "Hayal gücün zamanının önünde. Çözümler durup sakinleşince gelir. Sanat, tasarım, yazı ve insani çalışma ruhunu açar.",
+   "karma": "Dersin kurban olmamak. İlk kez hayır dediğinde hayatın yürür. Hayatın bir süre askıda kalacak, her şey durmuş gibi olacak. O duraklamada tekrarladığın hatayı görürsün, sonra işler hızlanır.",
+   "love": "Bütün varlığınla seversin. Değerini bildiğinde bunu takdir eden gelir. Sevdiklerini sevmek yerine kurtarırdın. Yazılan eşin kurtarılmak istemez, sana el uzatır.",
+   "money": "Para sanat, sıradışı fikir ve yardımdan gelir. Bedava çalışmayı bırak. Hizmetini ücretsiz isteyen rızkından alır. Emeğine fiyat koyduğun gün saygı görür ve ödenirsin.",
+   "purpose": "İnsanların bakışını değiştirmek kaderin. Kimsenin fark etmediği güzelliği göstereceksin. Bugün alay ettiklerini yarın taklit edecekler.",
+   "family": "Teşekkür edilmeyen fedakârlıklar miras aldın; onlara son verip kendin için de yaşayacaksın. Birisi aile için hayalinden vazgeçti. Sen kendininkini yaşayınca gönlü alınır.",
+   "plus": "Merhametli, yaratıcı, farklı bakışlı.",
+   "minus": "Kurban rolü oynayan, erteleyen, kurtarılmayı bekleyen.",
+   "advice": "Özür dilemeden hayır de ve hayatının değişimini izle.",
+   "year": "Duraklama ve sonra ferahlama yılları. Gecikmelerin sebebi var, bakışın değişir ve yeni bir görüşle çıkarsın."
+  },
+  "13": {
+   "name": "Dönüşüm",
+   "self": "Her sondan daha güçlü çıkarsın. Bir dönem biter ki yenisi başlasın; iki yıl görmeyen seni tanıyamaz. Acıtsa da gerçekten korkmazsın.",
+   "gift": "Bitti sanılanı yeniden kurarsın. Bir şeyin ne zaman bitmesi gerektiğini bilirsin, bu nadirdir. Projeyi yeniden başlatma, onarım, koçluk ve destekte başarırsın.",
+   "karma": "Dersin biteni bırakmak. Kader daha iyisini vermek için onu alır. Ömrün sandığın bir kapı kapanacak. Tekrar çalma; sonraki kapının ardında daha büyüğü var.",
+   "love": "Aşk hayatını altüst eder ve daha güzel bir dönem açar. Kaderin gelmeden eski bir ilişki kapanmalı. Geçmişi kalbinden silince kısa sürede gelir.",
+   "money": "Para yenilenme, değişim ve kendi işinden gelir. Her sonun ardından daha geniş gelir gelir. Sana parayı sevmediğine katlanmak değil, meslek değişimi açar. En az bir kez baştan başlayıp daha çok kazanacaksın.",
+   "purpose": "Başkalarını krizden çıkarmak kaderin. Her şeyini kaybeden sana gelecek, nasıl başlanacağını göstereceksin. Yaşadığın için sözün inandırır.",
+   "family": "Eski bir değişim korkusu miras aldın, onu sen aşacaksın. Soyunda konuşulmayan ani bir kayıp var. Konuşma cesaretin kuşaklara huzur verir.",
+   "plus": "Yenilenen, cesur, korkusuz yeniden başlayan.",
+   "minus": "Geçmişe tutunan, kaygılı ya da bağları sertçe koparan.",
+   "advice": "Biteni bugün bırak, yarına taşıma.",
+   "year": "Dönüşüm yılları. Bir iş, bağ ya da alışkanlık biter, sana daha layık olanı başlar ve yeni bir insan olarak çıkarsın."
+  },
+  "14": {
+   "name": "Denge",
+   "self": "Taraflar arasındaki teraziyesin. Sakinliğin kalpleri iyileştirir. Bağırış ve abartı seni yorar, her şeyde anlam ararsın. Varlığın öfkeliyi sözsüz yatıştırır.",
+   "gift": "Harmanlar, uzlaştırır, azdan güzel yaratırsın. Kimsenin birleşmez sandığını birleştirirsin. Müzik, mutfak, doğal terapi ve tasarım elinden uyumla çıkar.",
+   "karma": "Dersin sabır ve orta yol. Acele ettiğin tökezler, güvenle beklediğin tam gelir. Ortayı bulana dek bir uca, sonra tersine gideceksin. Fazla vermeyi ya da kısmayı bırakınca hayat oturur.",
+   "love": "Gün gün büyüyen sakin bir aşk. Nasibin kalbine huzur getirendir. Bir günde yanan ateşe inanma. Yazılan aşk sıradan başlar, sonra onsuz yapamadığını anlarsın.",
+   "money": "Gelirin dengeli ve süreklidir. Sabırla biriktirdiğin sermaye olur. Sana tek gelirden iki gelir yakışır. İki farklı işi birleştirecek, en büyük kazancı bu karışımdan alacaksın.",
+   "purpose": "İnsanları barıştırıp uyumu geri getirmek kaderin. Küskünler arasında köprü olacaksın. Oturduğun yerde sesler alçalır, çözüm başlar.",
+   "family": "Zıt huylar miras aldın, onları nimete çevireceksin. Baba evi ile anne evi iki ayrı dünya. İkisinin huzurla buluştuğu yer sensin.",
+   "plus": "Sakin, dengeli, zevkli, güzel ruhlu.",
+   "minus": "Duygusunu bastıran ya da her şeyde aşırıya giden.",
+   "advice": "Az ama sürekli, çok ama kesik olandan iyidir.",
+   "year": "Sükûnet ve onarım yılları. Dengeni bulur, ilişkiler düzelir, sabrettiğin meyve verir."
+  },
+  "15": {
+   "name": "Arzu",
+   "self": "Karşı konması zor bir çekim ve sınırsız hırsın var. Konuşmadan hissedilirsin; seni ya sever ya çekinirler, ortası yoktur. En iyisini ister, özür dilemezsin.",
+   "gift": "İnsanları okur, söylemeden ne istediklerini bilirsin. Anahtarlarını tanır, her fikri satarsın. Medya, finans, psikoloji ve pazarlama sana gerçek nüfuz verir.",
+   "karma": "Dersin arzularının sahibi olmak, esiri değil. Özgürleş, her şey gelir. Parlak, kestirme bir yol seni çağıracak. Giren iki kat öder, geçen kat kat fazlasını alır.",
+   "love": "Güçlü çekim ve kıskançlık. Sıkmayı bırakınca aşkın sürer. Aynı anda birden fazla kişi sana bağlanacak. Kalan, yanında özgür olduğundur; tutkuyu acıyla karıştırma.",
+   "money": "Para kapısı sana sonuna kadar açık. Yolun temiz kaldıkça çok kazanırsın. Parayı kolay çeker, kolay harcarsın. Harcama ve gösterişe sınır koyunca gerçek servet kurarsın.",
+   "purpose": "Önce kendini kurtarıp sonra yol göstermek kaderin. İnsanları günlerini yiyen bağımlılıktan çıkaracaksın. Zinciri bilen anahtarı da bilir.",
+   "family": "Paraya ya da insana bağlanma miras aldın, o bağı sen çözeceksin. Soyunda biri paraya, kıskançlığa ya da zor bir alışkanlığa teslimdi. Zincir sende durur.",
+   "plus": "Çekici, hırslı, etkili, insanı derinden anlayan.",
+   "minus": "Yapışan, yönlendiren, kıskanan ve denetleyen.",
+   "advice": "Bırakamadığın sana sahiptir; bırakmayı öğren.",
+   "year": "Cazibe, para ve güçlü arzu yılları. Çok teklif gelir, ilkelerin sınanır, temiz kalan kazanır."
+  },
+  "16": {
+   "name": "Büyük Değişim",
+   "self": "Daha yükseğe kurmak için yıkarsın. Sahteliğe katlanamazsın. Susmak kolayken bile doğru ağzından çıkar. Sana benzemeyen yerde uzun kalmazsın.",
+   "gift": "Duvar yıkılmadan çatlağı görür, onarmaya cesaret edersin. Arızanın yerini bilirsin, duvarda da insanda da. Mühendislik, inşaat, yazılım ve kriz yönetimi tam sana göre.",
+   "karma": "Dersin kendi isteğinle değişmek. Çatlak binaya tutunursan kader sallar, sonra daha sağlam zemin verir. Sabit sandığın bir şey düşecek: ev, iş ya da bağ. Sonra, düşmeseydi varamazdım, diyeceksin.",
+   "love": "Ani bir karşılaşma seni uyandırır, planlarını yeniden yazar. Nezakete dayalı her ilişki sende çabuk çöker. Nasibin girişsiz gelir, gerçeği söyler, bu yüzden kalır.",
+   "money": "Para inşa, onarım ve yeni girişimden gelir. Büyük bir sıçrama seni bekliyor. Krizin hemen ardından gelir. Bir kısmını ayır, sonra başkasının korktuğu projeye gir.",
+   "purpose": "İnsanları uyandırıp onlarla yeniden başlamak kaderin. Herkesin söylemekten korktuğunu söyleyeceksin. Sözünden sonra hiçbir şey eskisi gibi olmaz, gereken de bu.",
+   "family": "Eski kavgalar senin elinle biter, aile yeniden birleşir. Aile bir ev, mevki ya da birlik kaybetti. Sen taş taş yeniden kurarsın.",
+   "plus": "Gözü pek, dürüst, her krizden sonra yeniden kuran.",
+   "minus": "Düşüncesiz, keskin, düşünmeden yıkan.",
+   "advice": "Çatlağı küçükken onar.",
+   "year": "Sarsıntı ve ardından inşa yılları. Zayıf güçlüden ayrılır, ev, iş ya da inanç değiştirir, sağlam zemine kurarsın."
+  },
+  "17": {
+   "name": "Yıldız",
+   "self": "İçinde gözleri çeken bir ışık var. Umut seni bırakmaz. Tek karşılaşmadan hatırlanırsın. En zor günlerinde bile bir şey yanar ve oradan kalkarsın.",
+   "gift": "İlham verirsin, yerin insanların önü. Adın bilinecek. Kamera, sahne, yazı, tasarım ve içerik senin için. Tek bir yeteneğin yayımladığında hayatını değiştirmeye yeter.",
+   "karma": "Dersin görünmek. Yeteneğini saklarsan rızkın söner, gösterirsen parlar. Görünmekten ve elâlemden korkacaksın, tek kilit bu. Kusursuzu beklemeden ilk eserini paylaşınca kırılır.",
+   "love": "Biri seni görülmek istediğin gibi görecek. Rolün ya da imajın arkasına saklanma. Yazılan kişi şöhretine değil, gerçeğine âşık olur.",
+   "money": "Para yaratıcılık ve görünürlükten gelir. Adın tek başına kazandırır. İşin ekran ya da tanınan birinin tavsiyesiyle duyulur. O zaman fiyatını yükselt, değer senin.",
+   "purpose": "Umut veren örnek olmak kaderin. Tanımadığın biri yazacak: senin sayende vazgeçmedim. O an görevini anlarsın.",
+   "family": "Ailenin ertelediği hayalleri herkesin önünde gerçekleştireceksin. Ailende bir yetenekliye bu karın doyurmaz dendi. Cevap sensin.",
+   "plus": "İlham veren, yetenekli, alçakgönüllü, umut dağıtan.",
+   "minus": "Kibirli ya da görünmekten korkan, işsiz hayal kuran.",
+   "advice": "Yarım olsa da işini bugün göster.",
+   "year": "Görünürlük yılları. Yeteneğin tanınır, yeni insanlar adını öğrenir, eski bir dilek gerçekleşir."
+  },
+  "18": {
+   "name": "Ay",
+   "self": "İç dünyan geniş, rüyaların çıkar. Bütün odanın duygusunu alırsın, bu yüzden yalnız zamana ihtiyacın var. Gece zihnin durulur, en iyi fikirler gelir.",
+   "gift": "Yeteneklerin hayal, sezgi, söz ve görüntüyle etkilemek. Yazdığın ya da çizdiğin içten geldiği için dokunur. Rüyaların olaylardan önce uyarır.",
+   "karma": "Dersin korkularını yenmek. Hayal ettiğin olur, o yüzden istediğini hayal et. Kaygıları gerçek gibi büyüteceksin. Birine yüzleş, küçüklüğüne gül, gerisi düşer.",
+   "love": "Gizem ve özlem dolu bir aşk. Bulutlar dağılır, samimi olan kalır. Bir kez kendi çizdiğin resme aldanacaksın, kişiye değil. Sonrakinde onu olduğu gibi görüp seçersin.",
+   "money": "Gelir sanat, yazı, psikoloji ve astrolojiden gelir, özgüvenle artar. Her anlaşmayı oku, belirsize imza atma. Paran gece işi, yaratıcı iş ya da evden işle büyür.",
+   "purpose": "İnsanların korktuğunu aydınlatmak kaderin. Karanlıklarında korkmadan yürürsün. Seninle oturan kendini anlayarak kalkar.",
+   "family": "Aileden bir kaygı miras aldın, farkındalıkla dağıtacaksın. Annelerin tedirginliği sana çocukken geçti. Bugünkü huzurun öncekilere de sonrakilere de ulaşır.",
+   "plus": "Hassas, yaratıcı, sezgili, ruh okuyan.",
+   "minus": "Kuruntulu, değişken, hayale kaçan.",
+   "advice": "Korkuna sor: bu gerçekten oldu mu?",
+   "year": "Gizem ve rüya yılları. Biri ya da bir şey hakkındaki gerçek netleşir, yaratıcılığın açar, eski bir korkuyu yenersin."
+  },
+  "19": {
+   "name": "Güneş",
+   "self": "Sıcaklık ve neşesin. Olduğun yerde başarı olur. Yanında insanlar rahatlar, daha çok güler. İçinde büyümeyen bir çocuk var, şansının sırrı o.",
+   "gift": "Sevgiyle yönetir, insanları mutlu edersin. Her ortamı canlandırır, küçükle büyüğü buluşturursun. Öğretim, medya, yönetim ve çocuklarla çalışmak sana uyar.",
+   "karma": "Dersin kibirsiz parlamak. Başarını paylaş, ikiye katlanır. Işığın alkış istemediğini öğreneceksin. Övgü beklemek yorar; yürekten vermek onu istemeden getirir.",
+   "love": "Açık bir mutluluk ve kahkaha dolu bir ev seni bekler. Açıkça sever, saklamazsın. Eşin seninle gurur duyar, birlikteliğiniz hayatına uğur olur.",
+   "money": "Senin gibilere zenginlik yazılıdır. Yüreğini koyduğun yeşerir. Cömertlik paranı artırır. Başkalarına seninle çalışma fırsatı vereceksin.",
+   "purpose": "Başkalarının hayatını ışıkla doldurup çok kişiye önderlik etmek kaderin. Hüzün olan yere çağrılacaksın. Görevin insanlara sevinmeyi hatırlatmak.",
+   "family": "Bir onur miras aldın, aile adını yükselteceksin. Ailede yarım kalan sevinç seninle tamamlanır: herkesi toplayan düğün, başarı ya da doğum.",
+   "plus": "Parlak, cömert, başarılı, büyük küçük herkesin sevdiği.",
+   "minus": "Kibirli, denetlemeyi seven, ilgi görmeyince kızan.",
+   "advice": "Sevincini paylaş; bölüştükçe artar.",
+   "year": "Sevinç ve başarı yılları. Güzel haber, birliktelik, çocuk ya da ödül; kapılar açık."
+  },
+  "20": {
+   "name": "Uyanış",
+   "self": "Sana özel bir çağrı var. Bir gün uyanır, neden geldiğini bilirsin. Anlamsız hayatı kabul etmezsin. Bir an ömrünü öncesi ve sonrası diye böldü ya da yolda.",
+   "gift": "Umudu kesenleri diriltir, aile bağlarını anlarsın. Kuşaklar arası bağları okur, yaranın nerede başladığını bilirsin. Medya, tarih, aile danışmanlığı ve müzik güçlü yanların.",
+   "karma": "Dersin ailen ve kendini affetmek. Affettiğin gün yeni bir kader açılır. Anne ya da babanla söylenmemiş bir söz çok şeyi geciktiriyor. Söyle ya da içinden affet; ferahlık şaşırtıcı hızla gelir.",
+   "love": "Bir aşk geri döner ya da ezelden tanıdığın biri gelir. Hikâyeniz buluşmadan önce başlamış gibi gelir. Onunla eski bir ilişkinin bozduğunu onarırsın.",
+   "money": "Gelir aile, medya ve eskiyi canlandırmaya bağlı. Aile işi, eski bir ev ya da miras meslek rızık kapısı olur. Bu kapının önünden fark etmeden geçtin.",
+   "purpose": "Aileni toplayıp ayağa kaldırmak kaderin. Yıllarca ayrı kalanlar senin sayende buluşacak. İlk telefonun sebebi sen olacaksın.",
+   "family": "Soyunda eski kinleri bitirip temiz sayfa açmak için seçilen sensin. Bütün soyun gücü arkanda. Senden önce yorulan herkes seni ileri iter.",
+   "plus": "Bilinçli, affeden, uyandıran, ailesine sadık.",
+   "minus": "Geçmişe kinli, suçlayan, herkesin yükünü taşıyan.",
+   "advice": "Başkası rahatlasın diye değil, kendin özgürleşmek için affet.",
+   "year": "Uyanış ve haber yılları. Geçmişten biri döner, aile meselesi çözülür ve görmezden gelemeyeceğin bir çağrı gelir."
+  },
+  "21": {
+   "name": "Dünya",
+   "self": "Bütün dünya senin evin. Sınırlar seni tutamaz. Dünyan daralınca sıkılırsın. Başka kültürleri çabuk anlar, birbirine hiç benzemeyen dostlar edinirsin.",
+   "gift": "Her tür insanı anlar, başladığını bitirirsin. Diller, seyahat, uluslararası ticaret ve internet işi senin alanın. Projeyi sona vardıran az kişiden birisin.",
+   "karma": "Dersin ufkunu genişletmek. Yolculuk ve açıklık kaderini çözer. Korku ya da aile seni tutmaya çalışacak. Dünyanı büyüten karar, ertelediğin karardır.",
+   "love": "Aşk sana dünyayı açar, asla kapatmaz. Eşin uzak bir yerden ya da farklı bir kültürden gelir. Yolculukta ya da ekranda tanışır, tamamlandığını hissedersin.",
+   "money": "Para geniş ticaret, diller ve ülkeler arası işten gelir. Müşterilerin yalnız şehrinde değil. İşini dünyaya sun, gelirin katlanır.",
+   "purpose": "Mesajını hayal ettiğinden uzağa taşımak kaderin. Birçoklarının bitiremediğini bitireceksin. Eserin senin geçmediğin sınırları geçer.",
+   "family": "Ailenin özlediği yolculukları sen yaşayacaksın. Soyunda gitmek isteyip kalan biri vardı. Alışılmışın dışına ilk adımın onun da adımıdır.",
+   "plus": "Açık, başarılı, bitiren, birleştiren.",
+   "minus": "Korkuyla kapanan ya da her yerde yabancı hisseden.",
+   "advice": "Haritanı genişlet; kader alışkanlığının dışında bekliyor.",
+   "year": "Tamamlanma ve büyüme yılları. Büyük bir işi bitirir, yolculuk ya da yurtdışı işi gelir, daha geniş bir çevre açılır."
+  },
+  "22": {
+   "name": "Özgür Ruh",
+   "self": "Ruhun özgür bir çocuk. Sıfırdan korkusuzca başlarsın. Kimse seni kalıba sokamaz. Başkası ağlarken gülersin, bu yüzden hep kurtulursun.",
+   "gift": "Maceracısın, başkasının korktuğu fırsatları görürsün. Herkesin duvar gördüğünde açık kapı görürsün. Henüz kuralı olmayan her yeni işte başarırsın.",
+   "karma": "Dersin bilinçle atlamak. Yola güven, her adımda zemin belirir. Dağınıklık ve bağlanmaktan kaçış sınavın. Gerçek özgürlük bir sorumluluk seçip onu sevdiğinde gelir.",
+   "love": "Plansız, doğal bir aşk; kanatlarını bırakan biriyle. Seni sıkan bir gecede kaybeder. Eşin sana benzer: oynar, gezer, her adımını sorgulamaz.",
+   "money": "Para serbest iş, yeni fikir ve hareketten gelir, peşinden koşmayı bırakınca. Sabit iş seni boğar, bırakırsın. Kısa bir korkudan sonra keyif için yaptığın şeyden kazanırsın.",
+   "purpose": "Hayatın korkudan büyük olduğunu göstermek kaderin. Birçoğunun isteyip cesaret edemediği gibi yaşayacaksın. Seni görmek birini kafesinden çıkarır.",
+   "family": "Ağır gelenekler miras aldın, onlardan ilk kurtulan sensin. Ailenin kuralları senin için yazılmadı. Sevgiyle dışına çıktığında sonrakiler nefes alır.",
+   "plus": "Özgür, neşeli, iyimser, yeniye açık.",
+   "minus": "Sorumsuz, dağınık, başlayıp bağlanmayan.",
+   "advice": "Atla ama ayağını nereye bastığına bak.",
+   "year": "Havalanma yılları. Seni bağlayanı bırakır, beklenmedik bir maceraya başlarsın; acemi şansı yanında."
+  }
+ }
+}

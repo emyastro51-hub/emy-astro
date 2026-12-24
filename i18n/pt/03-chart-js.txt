@@ -41,8 +41,8 @@
 => Longitude
 @@ فرق التوقيت عن غرينتش (ساعات)
 => Diferença do UTC (horas)
-@@ ارسم الخريطة
-=> Gerar o mapa
+@@ استخرج الخريطة
+=> Ver meu mapa
 @@ خرائطي المحفوظة
 => Meus mapas salvos
 @@ جاري تجهيز الحسابات…
@@ -583,12 +583,12 @@
 => A calculadora usa o Swiss Ephemeris, uma das bibliotecas astronômicas mais precisas, funcionando direto no seu navegador. Os fusos horários e o horário de verão são calculados automaticamente a partir da sua data e cidade de nascimento, e você também pode inserir as coordenadas e a diferença de horário manualmente.
 @@ ما نظام البيوت المستخدم؟
 => Qual sistema de casas é usado?
-@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
-=> Placidus é o padrão. Você pode mudar para Whole Sign, Equal, Koch, Porphyry, Regiomontanus ou Campanus no menu “Sistema de casas” abaixo do mapa.
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Placidus é o sistema padrão. Você pode trocar para Signos inteiros, Casas iguais, Koch, Porfírio, Regiomontano ou Campanus no menu “Sistema de casas”, acima das tabelas.
 @@ هل الحاسبة مجانية؟
 => A calculadora é grátis?
-@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
-=> Sim. A calculadora e a interpretação curta das suas posições são totalmente grátis. Você pode salvar os seus mapas no navegador, compartilhá-los com um link e baixá-los como imagem.
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Sim. A calculadora e a breve interpretação das suas posições são totalmente grátis. Você pode salvar seus mapas no navegador e compartilhá-los por link.
 @@ قراءة 3 أسئلة
 => Leitura de 3 perguntas
 @@ باقة الدراسة والتخصص

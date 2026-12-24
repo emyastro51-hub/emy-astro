@@ -1,0 +1,34 @@
+@@ رقم مسار الحياة
+=> Con số chủ đạo
+@@ رقم الحياة
+=> Số chủ đạo
+@@ حاسبة رقم مسار الحياة
+=> Công cụ tính con số chủ đạo
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Nhập ngày sinh để tìm con số chủ đạo trong thần số học và xem nó nói gì về tính cách, tình yêu và công việc của bạn.
+@@ احسب رقمي
+=> Tìm số của tôi
+@@ معاني أرقام مسار الحياة
+=> Ý nghĩa các con số chủ đạo
+@@ عن رقم مسار الحياة
+=> Về con số chủ đạo
+@@ ما هو رقم مسار الحياة؟
+=> Con số chủ đạo là gì?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> Đây là con số quan trọng nhất trong thần số học, được tính từ đầy đủ ngày tháng năm sinh. Nó mô tả tính cách cốt lõi, cách bạn yêu và làm việc, cùng những bài học bạn học trong đời. Con số này không bao giờ đổi vì đến từ ngày bạn sinh ra.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> Con số chủ đạo được tính thế nào?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Cộng riêng từng phần của ngày sinh đến khi còn một chữ số: ngày, rồi tháng, rồi năm. Sau đó cộng ba kết quả và rút gọn tiếp đến khi được số từ 1 đến 9, trừ khi là 11, 22 hoặc 33 thì giữ nguyên.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Ví dụ: ngày 14 tháng 3 năm 1995. Ngày: 1 + 4 = 5, tháng: 3, năm: 1 + 9 + 9 + 5 = 24, rồi 2 + 4 = 6. Tổng là 5 + 3 + 6 = 14, rồi 1 + 4 = 5, vậy con số chủ đạo là 5.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> Số bậc thầy 11, 22 và 33 là gì?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> Đó là những số không rút gọn vì mang năng lượng kép. 11 là số của cảm hứng và trực giác, 22 là số của kiến tạo lớn lao, 33 là số của cho đi và dạy dỗ. Người mang các số này có phẩm chất của số 2, 4 và 6 với sức mạnh và trách nhiệm lớn hơn.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> Con số chủ đạo khác cung hoàng đạo thế nào?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Cung hoàng đạo đến từ vị trí Mặt Trời vào ngày bạn sinh, theo chiêm tinh học, còn con số chủ đạo đến từ các chữ số trong ngày sinh, theo thần số học. Cả hai mô tả tính cách từ góc khác nhau; muốn biết cung Mặt Trời, cung Mọc và cung Mặt Trăng, hãy lập bản đồ sao của bạn.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Lập bản đồ sao miễn phí

@@ -1,7 +1,7 @@
 // Language of the site: follows the visitor's choice, otherwise their phone or browser.
 // Loaded at the top of <head> so a visitor is moved to their language before the page paints.
 (function () {
-  var LANGS = ['ar', 'en', 'es', 'fr', 'pt', 'de', 'tr', 'it', 'id', 'ru', 'zh', 'ja', 'hi'];      // languages that have pages (tools/build-i18n.py)
+  var LANGS = ['ar', 'en', 'es', 'fr', 'pt', 'de', 'tr', 'it', 'id', 'ru', 'zh', 'ja', 'hi', 'ko', 'pl', 'vi'];      // languages that have pages (tools/build-i18n.py)
   var KEY = 'emy-lang';
   var html = document.documentElement;
   var current = (html.lang || 'ar').slice(0, 2).toLowerCase();
@@ -119,7 +119,7 @@
     if (!bar) return;
     // clean addresses (/daily) and file names (daily.html) both work
     var page = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
-    var group = /^(chart|signs|sign-)|calculator$/.test(page) ? 'chart' : /^compat$|compatibility$/.test(page) ? 'compat'
+    var group = /^(chart|signs|sign-|matrix$)|calculator$/.test(page) ? 'chart' : /^compat$|compatibility$/.test(page) ? 'compat'
       : /^(daily|today|numerology|tarot)$|retrograde|calendar|horoscope-today|life-path|tarot/.test(page) ? 'today' : /^(account|privacy)$/.test(page) ? 'account' : 'prices';
     var tabs = bar.querySelectorAll('.tab');
     for (var i = 0; i < tabs.length; i++) {

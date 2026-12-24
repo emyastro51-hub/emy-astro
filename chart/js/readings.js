@@ -53,6 +53,24 @@ function section(id, title, inner, open) {
   return `<details class="r-sec" id="${id}"${open ? ' open' : ''}><summary>${esc(title)}</summary><div class="r-body">${inner}</div></details>`;
 }
 
+// The reading of one table line: "cusp:4", "sign:venus" or "house:venus". '' when the book has none.
+export function rowReading(chart, book, key) {
+  if (!book) return '';
+  const [kind, id] = key.split(':');
+  let parts = [];
+  if (kind === 'cusp') {
+    const s = signOf(chart.cusps[id]);
+    const rh = chart.byId[RULERS[s]]?.house;
+    parts = [id === '1' ? book.asc?.[s] : '', book.signHouse?.[s]?.[id], rh ? book.ruler?.[id]?.[String(rh)] : ''];
+  } else {
+    const p = chart.byId[id];
+    parts = [kind === 'sign' ? book.sign?.[id]?.[signOf(p.lon)] : book.house?.[id]?.[String(p.house)]];
+  }
+  const dir = book.lang === 'ar' ? 'rtl' : 'ltr';
+  const body = parts.filter(Boolean).map((x) => `<p>${esc(x)}</p>`).join('');
+  return body && `<div class="row-text" dir="${dir}" lang="${book.lang}">${body}</div>`;
+}
+
 export function renderReport(chart, book) {
   if (!book) return '';
   const lang = getLang();

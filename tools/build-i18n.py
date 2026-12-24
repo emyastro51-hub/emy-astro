@@ -26,7 +26,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', 'chart.html', 'daily.html', 'compat.html', 'today.html', 'tarot.html', 'numerology.html', 'course.html', 'charts.html', 'booking.html', 'privacy.html', 'account.html']
+PAGES = ['index.html', 'chart.html', 'daily.html', 'compat.html', 'today.html', 'tarot.html', 'numerology.html', 'matrix.html', 'course.html', 'charts.html', 'booking.html', 'privacy.html', 'account.html']
 SCRIPTS = ['pricing.js', 'course.js', 'catalog.js', 'menu.js', 'guide.js', 'order.js',
            'currency.js', 'telegram-launch.js']
 # Every language that has pages on the site, in menu order. 'ar' is the original.
@@ -44,13 +44,16 @@ LANGS = {
     'zh': {'name': '中文', 'dir': 'ltr', 'code': '中'},
     'ja': {'name': '日本語', 'dir': 'ltr', 'code': '日'},
     'hi': {'name': 'हिन्दी', 'dir': 'ltr', 'code': 'हि'},
+    'ko': {'name': '한국어', 'dir': 'ltr', 'code': '한'},
+    'pl': {'name': 'Polski', 'dir': 'ltr', 'code': 'PL'},
+    'vi': {'name': 'Tiếng Việt', 'dir': 'ltr', 'code': 'VI'},
 }
 MENU_LABEL = {'ar': 'اللغة', 'en': 'Language', 'es': 'Idioma', 'fr': 'Langue', 'pt': 'Idioma', 'de': 'Sprache', 'tr': 'Dil',
-              'it': 'Lingua', 'id': 'Bahasa', 'ru': 'Язык', 'zh': '语言', 'ja': '言語', 'hi': 'भाषा'}
+              'it': 'Lingua', 'id': 'Bahasa', 'ru': 'Язык', 'zh': '语言', 'ja': '言語', 'hi': 'भाषा', 'ko': '언어', 'pl': 'Język', 'vi': 'Ngôn ngữ'}
 # the words on the language button (owner, 2026-12-22: one button that says "تغيير اللغة")
 CHANGE_LABEL = {'ar': 'تغيير اللغة', 'en': 'Change language', 'es': 'Cambiar idioma', 'fr': 'Changer de langue',
                 'pt': 'Mudar idioma', 'de': 'Sprache ändern', 'tr': 'Dili değiştir', 'it': 'Cambia lingua',
-                'id': 'Ganti bahasa', 'ru': 'Сменить язык', 'zh': '切换语言', 'ja': '言語を変更', 'hi': 'भाषा बदलें'}
+                'id': 'Ganti bahasa', 'ru': 'Сменить язык', 'zh': '切换语言', 'ja': '言語を変更', 'hi': 'भाषा बदलें', 'ko': '언어 변경', 'pl': 'Zmień język', 'vi': 'Đổi ngôn ngữ'}
 SITE = 'https://emyastro.com/'
 DEFAULT_LANG = 'en'   # for visitors whose language has no pages (x-default)
 
@@ -321,9 +324,9 @@ def seo_block(lang, page):
         graph.append({'@type': 'Course', 'name': c['name'], 'description': meta['description'], 'teaches': c['teaches'],
                       'inLanguage': 'ar', 'educationalLevel': 'Beginner', 'url': url,
                       'provider': {'@type': 'Person', 'name': site['person'], 'url': page_url(lang, 'index.html')}})
-    if page in ('chart.html', 'daily.html', 'compat.html', 'today.html', 'numerology.html', 'tarot.html'):
+    if page in ('chart.html', 'daily.html', 'compat.html', 'today.html', 'numerology.html', 'tarot.html', 'matrix.html'):
         app = SEO[{'chart.html': 'app', 'daily.html': 'dailyApp', 'compat.html': 'compatApp', 'today.html': 'todayApp',
-                   'numerology.html': 'numerologyApp', 'tarot.html': 'tarotApp'}[page]][lang]
+                   'numerology.html': 'numerologyApp', 'tarot.html': 'tarotApp', 'matrix.html': 'matrixApp'}[page]][lang]
         graph.append({'@type': 'WebApplication', 'name': app['name'], 'url': url, 'description': meta['description'],
                       'applicationCategory': 'LifestyleApplication', 'operatingSystem': 'Any', 'inLanguage': lang,
                       'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'},

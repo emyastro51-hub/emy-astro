@@ -1,0 +1,195 @@
+{
+ "ui": {
+  "steps": "Cách tính",
+  "day": "Ngày",
+  "month": "Tháng",
+  "year": "Năm",
+  "total": "Tổng",
+  "yourNumber": "Con số chủ đạo của bạn",
+  "master": "Số bậc thầy",
+  "personality": "Tính cách",
+  "love": "Tình yêu và quan hệ",
+  "work": "Công việc và tiền bạc",
+  "challenge": "Thử thách của bạn",
+  "advice": "Lời khuyên",
+  "match": "Những số hợp với bạn",
+  "share": "Chia sẻ số của tôi",
+  "again": "Thử ngày khác",
+  "copied": "Đã chép kết quả và liên kết",
+  "shareText": "Con số chủ đạo của tôi là {n}: {title} ✨ Xem số của bạn miễn phí trên Emy Astro",
+  "pick": "Vui lòng chọn ngày, tháng và năm sinh.",
+  "badDate": "Ngày này không tồn tại. Hãy kiểm tra ngày và tháng.",
+  "number": "Số {n}",
+  "readOther": "Chạm vào con số bất kỳ để đọc ý nghĩa."
+ },
+ "numbers": {
+  "1": {
+   "title": "Người dẫn đầu",
+   "keys": [
+    "Độc lập",
+    "Chủ động",
+    "Tham vọng",
+    "Can đảm"
+   ],
+   "personality": "Mang số chủ đạo 1, bạn là người lãnh đạo bẩm sinh. Bạn thích tự mình khởi xướng và tự quyết mà không chờ ai, ý chí mạnh và sự tự tin đưa bạn lên phía trước ở bất cứ đâu. Ý tưởng của bạn độc đáo, bạn không thích sao chép nên thà tự mở đường dù khó hơn. Bạn nhận trách nhiệm nhanh, và người khác nể bạn vì thẳng thắn và quyết đoán.",
+   "love": "Trong tình yêu, bạn cần người tôn trọng sự độc lập và không tìm cách kiểm soát bạn. Bạn yêu chân thành và che chở người mình thương, nhưng muốn giữ không gian và quyết định riêng. Mối quan hệ bền khi bạn thấy người ấy đứng bên cạnh chứ không chắn trước mặt.",
+   "work": "Bạn thành công trong lãnh đạo, quản lý, làm tự do và khởi nghiệp. Bạn không vui khi cứ làm theo lệnh người khác và tỏa sáng khi được tự quyết. Tiền đến từ sự chủ động và dám nắm cơ hội.",
+   "challenge": "Bướng bỉnh, thiếu kiên nhẫn và khó mở lời nhờ giúp. Luôn chắc mình đúng sẽ đẩy người yêu thương bạn ra xa.",
+   "advice": "Hãy lắng nghe trước khi quyết: người dẫn đầu thật sự làm người quanh mình mạnh hơn thay vì đứng một mình."
+  },
+  "2": {
+   "title": "Người hòa giải",
+   "keys": [
+    "Hợp tác",
+    "Nhạy cảm",
+    "Điềm tĩnh",
+    "Chung thủy"
+   ],
+   "personality": "Mang số chủ đạo 2, bạn điềm tĩnh, dịu dàng và hiểu cảm xúc người khác trước khi họ nói. Bạn yêu sự hài hòa, ghét xung đột, biết kéo các bên lại gần và tìm đáp án hợp lòng mọi người. Sức mạnh của bạn là kiên nhẫn, khéo léo và để ý chi tiết, trực giác đọc ý người rất tốt. Bạn làm tốt nhất khi có bạn đồng hành hay đội nhóm, và coi lòng trung thành hơn tất cả.",
+   "love": "Tình yêu là nền tảng đời bạn. Bạn lãng mạn, chung thủy, cho đi không tính toán, và cần lời ngọt cùng sự quan tâm đều đặn để thấy yên tâm. Bị thờ ơ làm bạn tổn thương nhanh, và bạn hạnh phúc nhất bên người rõ ràng, ấm áp.",
+   "work": "Bạn thành công trong hòa giải, tư vấn, nhân sự, thiết kế, làm việc nhóm và mọi việc cần gu cùng sự kiên nhẫn. Kết quả tốt nhất đến khi bạn là cộng sự hay cánh tay đắc lực, tiền đến đều đặn nhờ hợp tác.",
+   "challenge": "Quá nhạy cảm, do dự và làm vừa lòng người khác mà thiệt mình. Bạn khó nói lời từ chối.",
+   "advice": "Ý kiến của bạn cũng quan trọng như của bất kỳ ai: hãy nói ra bình tĩnh và đừng xếp mình sau cùng."
+  },
+  "3": {
+   "title": "Người sáng tạo",
+   "keys": [
+    "Biểu đạt",
+    "Niềm vui",
+    "Sáng tạo",
+    "Hòa đồng"
+   ],
+   "personality": "Mang số chủ đạo 3, bạn tràn đầy sức sống và ý tưởng. Bạn nói chuyện cuốn hút, dễ cười và mang niềm vui vào mọi nơi. Bạn có khiếu biểu đạt qua lời nói, chữ viết hay nghệ thuật, trí tưởng tượng rộng và ý tưởng không dứt. Bạn yêu con người, thích được chú ý và giữ lạc quan cả lúc khó.",
+   "love": "Trong tình yêu, bạn cần niềm vui, trò chuyện và những cuộc phiêu lưu nhỏ. Bạn bày tỏ bằng lời nói và bất ngờ, còn mối quan hệ im lìm hay nặng nề khiến bạn chán. Bạn hợp nhất với người cười cùng bạn và khích lệ tài năng.",
+   "work": "Bạn thành công trong truyền thông, viết, tiếp thị, thiết kế, giảng dạy, mạng xã hội và mọi việc với con người. Tài năng là vốn của bạn, tiền đến khi bạn biến ý tưởng thành dự án rõ ràng.",
+   "challenge": "Phân tán, bắt đầu nhiều mà ít kết thúc, và tâm trạng thất thường khi không được trân trọng.",
+   "advice": "Chọn một ý tưởng và làm đến cùng: tài năng cần sự bền chí mới tỏa sáng."
+  },
+  "4": {
+   "title": "Người xây dựng",
+   "keys": [
+    "Trật tự",
+    "Chăm chỉ",
+    "Ổn định",
+    "Trung thực"
+   ],
+   "personality": "Mang số chủ đạo 4, bạn thực tế, ngăn nắp và đáng tin. Bạn dựng đời mình từng bước trên nền vững và tránh rủi ro chưa tính kỹ. Bạn trung thực, giữ lời và làm việc chăm chỉ đến khi đạt mục tiêu dù đường dài. Người ta tin bạn vì vững vàng, rõ ràng, và tìm đến bạn để có lời giải thực tế.",
+   "love": "Trong tình yêu, bạn chung thủy, ổn định và thể hiện bằng hành động hơn lời nói. Bạn tìm mối quan hệ nghiêm túc dẫn đến ổn định và tổ ấm, cần sự thật thà và rõ ràng. Những bất ngờ rối rắm không dành cho bạn, và bạn vui nhất bên người điềm đạm biết quý công sức của bạn.",
+   "work": "Bạn thành công trong kỹ thuật, kế toán, quản lý, xây dựng, công nghệ, bất động sản và mọi việc cần chính xác, trật tự. Bạn tích lũy chậm mà chắc, biết tiết kiệm và lo cho tương lai.",
+   "challenge": "Cứng nhắc, lo nghĩ quá nhiều và làm đến kiệt sức. Bạn khó chấp nhận thay đổi đột ngột.",
+   "advice": "Kế hoạch của bạn rất tốt; hãy chừa chỗ cho linh hoạt và nghỉ ngơi."
+  },
+  "5": {
+   "title": "Tâm hồn tự do",
+   "keys": [
+    "Tự do",
+    "Thay đổi",
+    "Tò mò",
+    "Du lịch"
+   ],
+   "personality": "Mang số chủ đạo 5, bạn yêu tự do và trải nghiệm mới. Bạn thích đi đây đó, gặp nơi mới người mới, và mau chán sự lặp lại. Bạn thông minh, nhanh trí, thích nghi mọi hoàn cảnh, lời nói thuyết phục và duyên dáng. Bạn học từ cuộc sống nhiều hơn sách vở, và mỗi thay đổi mở ra một cánh cửa mới.",
+   "love": "Trong tình yêu, bạn cần người cho bạn không gian, tin tưởng và cùng phiêu lưu. Mối quan hệ gò bó làm bạn ngạt thở, còn mối quan hệ luôn đổi mới khiến bạn chung thủy và nồng nàn. Đam mê của bạn mạnh và sự nhàm chán là kẻ thù số một.",
+   "work": "Bạn thành công trong bán hàng, du lịch, truyền thông, tiếp thị, buôn bán và làm tự do. Bạn cần công việc đa dạng, nhiều di chuyển và con người. Tiền đến qua cơ hội nhanh, nhưng cần kiểm soát chi tiêu.",
+   "challenge": "Vội vàng, bồn chồn và cái gì cũng quá đà. Bạn bỏ dở khi thấy chán.",
+   "advice": "Tự do thật sự đến từ việc gắn bó với điều mình chọn: chọn cẩn thận và theo đến cùng."
+  },
+  "6": {
+   "title": "Người chăm sóc",
+   "keys": [
+    "Trách nhiệm",
+    "Gia đình",
+    "Dịu dàng",
+    "Cái đẹp"
+   ],
+   "personality": "Mang số chủ đạo 6, bạn có trái tim rộng và gánh trách nhiệm cho người mình thương. Gia đình, tổ ấm và bạn bè ở trung tâm đời bạn, bạn vui khi mọi người quanh mình được yên ổn. Bạn yêu cái đẹp và sự hài hòa, gu tinh tế trong nhà cửa, ăn mặc và nghệ thuật. Người ta tìm bạn để xin lời khuyên, chỗ dựa vì bạn chân thành và biết làm người khác thấy được ôm ấp.",
+   "love": "Với bạn, yêu là tận tâm trọn vẹn. Bạn tìm mối quan hệ nghiêm túc, hôn nhân và mái ấm, chăm lo cho người ấy không giới hạn. Bạn cần được trân trọng và chung thủy, và rất đau khi sự cho đi không được nhìn thấy.",
+   "work": "Bạn thành công trong y, điều dưỡng, giảng dạy, tư vấn, thiết kế, làm đẹp và mọi việc phục vụ con người hay thêm vẻ đẹp. Bạn muốn công việc có ý nghĩa, tiền đến từ uy tín và lòng tin.",
+   "challenge": "Can thiệp đời người khác, hy sinh quá mức và cầu toàn khiến bạn khắt khe với mình lẫn người.",
+   "advice": "Hãy chăm mình như chăm người khác: không ai rót được từ chiếc cốc rỗng."
+  },
+  "7": {
+   "title": "Người tìm kiếm",
+   "keys": [
+    "Tư duy",
+    "Trí tuệ",
+    "Tâm linh",
+    "Phân tích"
+   ],
+   "personality": "Mang số chủ đạo 7, bạn suy nghĩ sâu và tìm sự thật đằng sau mọi điều. Bạn không chấp nhận câu trả lời hời hợt, yêu đọc sách, chiêm nghiệm, nghiên cứu, trực giác mạnh và có mặt tâm linh rõ rệt. Bạn cần thời gian một mình để đầu óc trong trẻo, người khác thấy bạn trầm tĩnh hay bí ẩn. Trí tuệ của bạn lớn theo tuổi, ý kiến được tôn trọng vì chín chắn.",
+   "love": "Trong tình yêu, bạn cần lòng tin và chiều sâu trước hết. Bạn không mở lòng nhanh, nhưng đã yêu thì chân thành, chung thủy. Bạn hợp nhất với người thông minh, tôn trọng sự im lặng và không gian riêng, cùng bạn trò chuyện sâu sắc.",
+   "work": "Bạn thành công trong nghiên cứu, phân tích, công nghệ, lập trình, viết, y, chiêm tinh, tâm lý và lĩnh vực cần chuyên môn sâu. Chuyên môn là nguồn thu, và bạn kiếm nhiều nhất khi trở thành người đầu ngành.",
+   "challenge": "Cô lập, đa nghi và khó bày tỏ cảm xúc. Bạn thu mình khi bị tổn thương.",
+   "advice": "Hãy chia sẻ điều mình biết và cảm thấy: trí tuệ lớn lên khi đến được với người khác."
+  },
+  "8": {
+   "title": "Người quyền lực",
+   "keys": [
+    "Tham vọng",
+    "Tiền bạc",
+    "Uy quyền",
+    "Thành tựu"
+   ],
+   "personality": "Mang số chủ đạo 8, bạn tham vọng, mạnh mẽ và biết mình muốn gì. Bạn nghĩ thực tế và ở tầm lớn, có khiếu quản lý, kiếm tiền và biến ý tưởng thành kết quả. Khí chất mạnh khiến người khác tin, khó khăn không làm bạn bỏ cuộc mà khiến bạn quyết tâm hơn. Mục tiêu của bạn là thành công rõ ràng, sự nể trọng và độc lập tài chính.",
+   "love": "Trong tình yêu, bạn cần người mạnh mẽ, tôn trọng tham vọng và đứng cùng bạn. Bạn che chở người thương và cho họ sự đảm bảo vật chất, nhưng cần nhớ dịu dàng và dành thời gian bên nhau. Quan hệ bền khi có tôn trọng lẫn nhau và mục tiêu chung.",
+   "work": "Bạn thành công trong quản trị, buôn bán, tài chính, ngân hàng, luật, bất động sản và vị trí lãnh đạo. Bạn nhạy với tiền và đầu tư, của cải đến từ việc lớn, kiên nhẫn và quyết định táo bạo.",
+   "challenge": "Đặt công việc trên trái tim, muốn kiểm soát và đo mọi thứ bằng tiền.",
+   "advice": "Thành công trọn vẹn gồm cả mái ấm và trái tim: hãy cho người thương thời gian, không chỉ tiền bạc."
+  },
+  "9": {
+   "title": "Người nhân ái",
+   "keys": [
+    "Cho đi",
+    "Trí tuệ",
+    "Trắc ẩn",
+    "Lý tưởng"
+   ],
+   "personality": "Mang số chủ đạo 9, bạn là tâm hồn lớn gánh cả nỗi lo của người khác. Bạn rộng lượng, vị tha, nhìn được toàn cảnh và muốn để lại dấu ấn tốt cho đời. Bạn có sự từng trải như lớn hơn tuổi, hiểu biết rộng và cảm quan nghệ thuật tinh tế. Người ta thấy thoải mái bên bạn vì bạn chấp nhận họ như họ là, và đời bạn đầy những khởi đầu, kết thúc dạy bạn khôn ngoan.",
+   "love": "Trong tình yêu, bạn cho đi vô điều kiện, yêu sâu và lãng mạn. Bạn tìm mối quan hệ có ý nghĩa và tâm hồn, cần người chia sẻ giá trị và ước mơ lớn. Tình yêu dạy bạn khép cửa cũ để cửa mới mở ra.",
+   "work": "Bạn thành công trong nghệ thuật, giảng dạy, y, công việc nhân đạo, truyền thông, tư vấn và nghề phục vụ số đông. Tiền đến khi bạn làm vì điều mình tin, càng cho đi càng nhận lại.",
+   "challenge": "Khó buông quá khứ, cho đi đến kiệt sức và thất vọng khi người khác không như lý tưởng của bạn.",
+   "advice": "Hãy để điều đã qua ra đi bình yên: mỗi kết thúc mở ra một khởi đầu tốt hơn."
+  },
+  "11": {
+   "title": "Người truyền cảm hứng",
+   "keys": [
+    "Trực giác",
+    "Cảm hứng",
+    "Nhạy cảm",
+    "Tầm nhìn"
+   ],
+   "personality": "11 là số bậc thầy mang phẩm chất số 2 với năng lượng gấp đôi. Bạn rất nhạy cảm, trực giác mạnh đến mức cảm nhận trước điều sắp xảy ra. Bạn có tầm nhìn tâm linh và khả năng truyền cảm hứng bằng lời nói, sự hiện diện, thường là nguồn hy vọng cho người quanh mình. Bạn sống giữa thế giới mơ và thực, cần bình tĩnh để dùng món quà lớn ấy.",
+   "love": "Trong tình yêu, bạn tìm sự gắn kết tâm linh sâu sắc chứ không phải mối quan hệ tầm thường. Bạn hiểu người ấy không cần lời, và cần người điềm tĩnh, kiên nhẫn, hiểu sự nhạy cảm và cho bạn an tâm. Một tình cảm chân thành đưa ra phần đẹp nhất của bạn.",
+   "work": "Bạn thành công trong dẫn dắt, giảng dạy, nghệ thuật, viết, chữa lành, tư vấn, tâm linh và mọi việc truyền cảm hứng, thay đổi cuộc đời. Tiền đến khi bạn tin trực giác và mang thông điệp đến mọi người.",
+   "challenge": "Căng thẳng, lo âu nhiều và thấy mình khác mọi người. Áp lực thần kinh rút cạn năng lượng.",
+   "advice": "Tin trực giác và giữ sự yên tĩnh: khi bạn bình an, năng lượng của bạn là món quà cho mọi người."
+  },
+  "22": {
+   "title": "Bậc thầy kiến tạo",
+   "keys": [
+    "Tầm nhìn",
+    "Thành tựu",
+    "Lãnh đạo",
+    "Di sản"
+   ],
+   "personality": "22 là số bậc thầy mạnh nhất, mang phẩm chất số 4 với năng lượng gấp đôi. Bạn kết hợp ước mơ lớn với khả năng thực tế để biến nó thành sự thật. Bạn nghĩ đến những dự án phục vụ số đông, đủ kiên nhẫn và tổ chức để dựng từng viên gạch. Một khi tin vào mục tiêu, không gì cản được, và bạn để lại dấu ấn lâu dài.",
+   "love": "Trong tình yêu, bạn nghiêm túc, chung thủy, tìm bạn đời cùng tầm nhìn và đi đường dài. Bạn thể hiện tình yêu bằng sự đảm bảo và cùng xây dựng, cần dành thời gian cho cảm xúc giữa bộn bề.",
+   "work": "Bạn thành công trong dự án lớn, kỹ thuật, kiến trúc, quản lý cấp cao, tổ chức, công việc quốc tế và đời sống công chúng. Bạn có thể gây dựng của cải lớn và một tổ chức thành công khi tin vào mình và bắt tay làm.",
+   "challenge": "Áp lực nặng, sợ thất bại và đòi hỏi quá cao ở mình lẫn người.",
+   "advice": "Hãy bước bước đầu tiên hôm nay: ước mơ lớn được xây từng bước nhỏ."
+  },
+  "33": {
+   "title": "Bậc thầy dạy dỗ",
+   "keys": [
+    "Cho đi",
+    "Chữa lành",
+    "Trắc ẩn",
+    "Dạy dỗ"
+   ],
+   "personality": "33 là số bậc thầy hiếm, mang phẩm chất số 6 với năng lượng gấp đôi. Trái tim bạn rất rộng, bạn thấy có trách nhiệm với người quanh mình, như thể sứ mệnh là dạy, chữa lành và chăm sóc. Sự có mặt của bạn làm người ta dễ chịu, họ tìm thấy dịu dàng và khôn ngoan nơi bạn. Khi cho đi từ trái tim, bạn thật sự thay đổi đời người khác.",
+   "love": "Trong tình yêu, bạn cho đi tình sâu, sự che chở và chăm sóc lớn, tìm mối quan hệ dựa trên chân thành và giá trị chung. Bạn cần người biết đáp lại chứ không chỉ nhận, để trái tim luôn đầy.",
+   "work": "Bạn thành công trong giảng dạy, y, trị liệu, dẫn dắt, thiện nguyện và nghệ thuật có thông điệp. Thành công vật chất đến từ phục vụ chân thành, và tiếng thơm là tài sản lớn nhất của bạn.",
+   "challenge": "Gánh hết cho mọi người, quên chính mình và áy náy khi nghỉ ngơi.",
+   "advice": "Nghỉ ngơi là một phần sứ mệnh: hãy nhận phần của mình để còn tiếp tục cho đi."
+  }
+ }
+}

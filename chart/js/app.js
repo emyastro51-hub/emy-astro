@@ -6,8 +6,12 @@ import { localToUtc, fixedToUtc, formatOffset } from './tz.js';
 import { searchCities, loadMeta, placeLabel, visitorCity, NEW_YORK } from './cities.js';
 import { renderWheel } from './wheel.js';
 import { renderTables, describe } from './tables.js';
-import { loadReadings, renderReport } from './readings.js';
+import { loadReadings, renderReport, rowReading } from './readings.js';
 import { setMe, bump } from './me.js';
+
+// The chart wheel is switched off (owner, 2026-12-23): form, tables and readings only.
+// To bring it back set this to true (also restores the opening sky chart and the image download).
+const SHOW_WHEEL = false;
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -247,6 +251,8 @@ async function draw(p) {
     state.hsys = p.hs || 'P';
     $('#hsys').value = state.hsys;
     showChart();
+    $('#mx-link').hidden = !!p.sky;
+    if (!p.sky) $('#mx-link a').href = `matrix.html#${p.y}-${p.mo}-${p.d}`;
     $('#pro-box').hidden = !!p.sky;   // the readings offer follows the visitor's own chart, not the sky now
     $('#result').hidden = false;
     if (!p.sky) {
@@ -300,15 +306,16 @@ function showInfo() {
 function showChart() {
   const chart = state.chart;
   $('#head').innerHTML = headerHtml();
-  $('#wheel').innerHTML = renderWheel(chart, { selected: state.selected });
-  showInfo();
+  $('#wheel').innerHTML = SHOW_WHEEL ? renderWheel(chart, { selected: state.selected }) : '';
+  if (SHOW_WHEEL) showInfo();
+  $('#wheel').hidden = $('#infobar').hidden = $('#download').hidden = !SHOW_WHEEL;
   const notes = [];
   if (!chart.timeKnown) notes.push(t('noHouses'));
   if (chart.polarFallback) notes.push(t('polar'));
   $('#note').hidden = !notes.length;
   $('#note').textContent = notes.join(' ');
   $('#hsys-wrap').hidden = !chart.timeKnown;
-  $('#tables').innerHTML = renderTables(chart);
+  $('#tables').innerHTML = (SHOW_WHEEL || state.input?.sky ? '' : `<p class="tap-hint">${esc(t('tapRow'))}</p>`) + renderTables(chart);
   const report = $('#report');
   if (state.input?.sky) {
     // the sky chart is nobody's birth chart, so no reading: invite the visitor to enter theirs
@@ -317,8 +324,32 @@ function showChart() {
   }
   report.innerHTML = `<p class="loading">${t('rLoading')}</p>`;
   loadReadings().then((book) => {
-    if (state.chart === chart) report.innerHTML = renderReport(chart, book);
+    if (state.chart !== chart) return;
+    report.innerHTML = renderReport(chart, book);
+    armRows(chart, book);
   });
+}
+
+// each table line that has a reading opens it right under the line
+function armRows(chart, book) {
+  for (const tr of document.querySelectorAll('#tables tr[data-r]')) {
+    if (!rowReading(chart, book, tr.dataset.r)) continue;
+    tr.classList.add('can-read');
+    tr.tabIndex = 0;
+    tr.setAttribute('aria-expanded', 'false');
+    tr.onclick = () => toggleRow(tr, chart, book);
+    tr.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleRow(tr, chart, book); } };
+  }
+}
+
+function toggleRow(tr, chart, book) {
+  const open = tr.getAttribute('aria-expanded') === 'true';
+  tr.setAttribute('aria-expanded', String(!open));
+  if (open) { tr.nextElementSibling.remove(); return; }
+  const row = document.createElement('tr');
+  row.className = 'row-read';
+  row.innerHTML = `<td colspan="${tr.cells.length}">${rowReading(chart, book, tr.dataset.r)}</td>`;
+  tr.after(row);
 }
 
 // open the section that holds a reading, then scroll to it
@@ -615,7 +646,7 @@ function init() {
         $('#city').value = placeLabel(city, getLang());
         showPlace();
       }
-      if (!state.input) draw(skyNow(city));
+      if (SHOW_WHEEL && !state.input) draw(skyNow(city));
     });
   }
 

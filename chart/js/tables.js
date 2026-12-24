@@ -19,10 +19,10 @@ const signCell = (lon) => {
 const pointCell = (p) => `<span class="cell-pt">${icon(p.id, pointColor(p.id, p.kind))}${esc(nameOf(p.id))}</span>`;
 const pos = (p) => `<bdi dir="ltr" class="deg">${degText(p.lon)}</bdi>${p.retro ? ` <abbr class="retro" title="${esc(t('retro'))}">R</abbr>` : ''}`;
 
-function table(id, title, head, rows) {
+function table(id, title, head, rows, keys = []) {
   return `<section class="tbl" id="${id}"><h2>${esc(title)}</h2><div class="tbl-scroll"><table>` +
     `<thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>` +
-    `<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+    `<tbody>${rows.map((r, i) => `<tr${keys[i] ? ` data-r="${keys[i]}"` : ''}>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
 }
 
 function houseLabel(h) {
@@ -62,6 +62,12 @@ const GROUPS = {
     quincunx: 'クインカンクス', sesquiquadrate: 'セスキスクエア', semisquare: 'セミスクエア', semisextile: 'セミセクスタイル' },
   hi: { conjunction: 'युतियाँ', opposition: 'प्रतियुतियाँ', trine: 'त्रिकोण', square: 'वर्ग', sextile: 'षट्कोण',
     quincunx: 'क्विंकंक्स', sesquiquadrate: 'सार्ध-वर्ग', semisquare: 'अर्ध-वर्ग', semisextile: 'अर्ध-षट्कोण' },
+  ko: { conjunction: '컨정션', opposition: '어포지션', trine: '트라인', square: '스퀘어', sextile: '섹스타일',
+    quincunx: '퀸컹스', sesquiquadrate: '세스퀴스퀘어', semisquare: '세미스퀘어', semisextile: '세미섹스타일' },
+  pl: { conjunction: 'Koniunkcja', opposition: 'Opozycja', trine: 'Trygon', square: 'Kwadratura', sextile: 'Sekstyl',
+    quincunx: 'Kwinkunks', sesquiquadrate: 'Półtorakwadratura', semisquare: 'Półkwadratura', semisextile: 'Półsekstyl' },
+  vi: { conjunction: 'Trùng tụ', opposition: 'Đối đỉnh', trine: 'Tam hợp', square: 'Vuông góc', sextile: 'Lục hợp',
+    quincunx: 'Góc 150°', sesquiquadrate: 'Góc 135°', semisquare: 'Bán vuông', semisextile: 'Bán lục hợp' },
 };
 
 function aspectList(chart) {
@@ -96,14 +102,14 @@ export function renderTables(chart) {
   if (chart.cusps) {
     const rows = [];
     for (let h = 1; h <= 12; h++) rows.push([houseLabel(h), signCell(chart.cusps[h]), `<bdi dir="ltr" class="deg">${degText(chart.cusps[h])}</bdi>`]);
-    html += table('cusps', t('tCusps'), [t('house'), t('sign'), t('position')], rows);
+    html += table('cusps', t('tCusps'), [t('house'), t('sign'), t('position')], rows, rows.map((_, i) => `cusp:${i + 1}`));
   }
   const bodies = chart.points.filter((p) => p.kind !== 'angle');
   html += table('signs', t('tSigns'), [t('planet'), t('sign'), t('position')],
-    bodies.map((p) => [pointCell(p), signCell(p.lon), pos(p)]));
+    bodies.map((p) => [pointCell(p), signCell(p.lon), pos(p)]), bodies.map((p) => `sign:${p.id}`));
   if (chart.cusps) {
     html += table('houses', t('tHouses'), [t('planet'), t('house')],
-      bodies.map((p) => [pointCell(p), houseLabel(p.house)]));
+      bodies.map((p) => [pointCell(p), houseLabel(p.house)]), bodies.map((p) => `house:${p.id}`));
   }
   html += aspectList(chart);
   return html;

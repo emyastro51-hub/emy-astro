@@ -1,0 +1,32 @@
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Wróżba z tarota
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Wyciągnij darmową kartę tarota: kartę dnia, odpowiedź tak lub nie albo rozkład trzech kart na przeszłość, teraźniejszość i to, co nadchodzi.
+@@ جارٍ تجهيز الأوراق…
+=> Tasowanie kart…
+@@ معاني أوراق التاروت
+=> Znaczenia kart tarota
+@@ عن قراءة التاروت
+=> O wróżbie z tarota
+@@ ما هو التاروت؟
+=> Czym jest tarot?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> Tarot to talia 78 kart, z których każda ma własny obraz i znaczenie. Dzieli się na 22 karty Wielkich Arkanów, mówiące o wielkich zwrotach w życiu, i 56 kart Małych Arkanów w czterech kolorach: Buławy to energia i praca, Kielichy uczucia i miłość, Miecze myśli i wyzwania, a Denary pieniądze i sprawy materialne.
+@@ كيف تُسحب الأوراق هنا؟
+=> Jak losowane są tu karty?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> Strona tasuje wszystkie 78 kart całkowicie losowo przy każdym ciągnięciu, a karty czyta się w pozycji prostej. Karta dnia jest losowana raz dziennie i nie zmienia się do północy.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> Jak zadać pytanie typu tak lub nie?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Wybierz jedno jasne pytanie o własne życie, np. czy przyjąć tę pracę? Potem skup się na nim i wyciągnij jedną kartę. Każda karta niesie odpowiedź: tak, nie albo jeszcze nie.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> Co oznacza rozkład trzech kart?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> Pierwsza karta opisuje przeszłość i to, co cię tu doprowadziło, druga teraźniejszość i to, co dzieje się teraz, a trzecia to, co nadejdzie, jeśli sprawy potoczą się tak samo.
+@@ ما الأوراق التي يستخدمها الموقع؟
+=> Jakich kart używa strona?
+@@ يستخدم الموقع أوراق تاروت رايدر وايت الأصلية، وهي الأوراق التي يعتمدها أغلب قرّاء التاروت في العالم. رسمتها الفنانة باميلا كولمان سميث، ونُشرت أول مرة في لندن سنة 1909.
+=> Strona używa oryginalnych kart tarota Ridera-Waite’a, talii, z którą pracuje większość tarocistów na świecie. Namalowała je artystka Pamela Colman Smith, a po raz pierwszy wydano je w Londynie w 1909 roku.

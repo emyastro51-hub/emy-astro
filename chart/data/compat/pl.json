@@ -1,0 +1,227 @@
+{
+ "cats": {
+  "emotion": {
+   "title": "Więź emocjonalna",
+   "high": "Wasze uczucia łatwo się rozumieją, a każde z was czuje się przy drugim bezpiecznie i swobodnie. Ta harmonia emocji to mocny fundament związku.",
+   "mid": "Jest między wami spora dawka zgodności uczuć, z różnicami w sposobie ich okazywania i w tym, czego każde z was potrzebuje. Słuchanie i cierpliwość was zbliżają.",
+   "low": "Inaczej odczuwacie i wyrażacie emocje, a jedno z was czuje się nierozumiane. Ta strona związku wymaga szczerych rozmów i wzajemnej troski."
+  },
+  "love": {
+   "title": "Miłość i przyciąganie",
+   "high": "Przyciąganie między wami jest wyraźne i silne, z ciepłymi uczuciami i szczerą chęcią bliskości. Miłość rośnie tu łatwo, gdy się o nią dba.",
+   "mid": "Jest między wami prawdziwe przyciąganie, ale każde z was kocha i okazuje miłość inaczej. Im lepiej poznacie swój język miłości, tym będzie cieplej.",
+   "low": "Przyciąganie między wami jest spokojniejsze lub bardziej zmienne i chcecie od związku różnych rzeczy. Drobne gesty i jasno wyrażone uczucia robią wielką różnicę."
+  },
+  "mind": {
+   "title": "Porozumienie i komunikacja",
+   "high": "Szybko się rozumiecie, a rozmowa przychodzi łatwo i sprawia przyjemność. Dzięki temu rozwiązujecie spory słowami i planujecie razem.",
+   "mid": "Komunikacja zwykle jest dobra, choć różnicie się sposobem myślenia lub szybkością decyzji. Wyjaśnianie i niedomyślanie intencji zapobiega nieporozumieniom.",
+   "low": "Inaczej myślicie i mówicie, więc nieporozumienia się powtarzają. Wybranie dobrej chwili na rozmowę i zachowanie spokoju bardzo poprawiają porozumienie."
+  },
+  "future": {
+   "title": "Stabilność i przyszłość",
+   "high": "Macie podobne cele i chęć budowania czegoś trwałego. Ten związek trwa i pokonuje trudności, gdy oboje się angażujecie.",
+   "mid": "Macie rozsądne podstawy stabilności, z różnicami w priorytetach lub w wizji przyszłości. Uzgodnienie wspólnych celów wzmacnia związek.",
+   "low": "Inaczej patrzycie na zobowiązanie i przyszłość, a jedno z was czuje się bardziej ograniczone. Związek potrzebuje jasności, cierpliwości i ustalenia, czego każde z was chce."
+  }
+ },
+ "overall": [
+  "Wasze natury różnią się w ważnych sprawach, więc ten związek wymaga więcej cierpliwości i zrozumienia niż większość. Różnica nie oznacza porażki, ale wymaga świadomości i jasnych ustaleń.",
+  "Wasze dopasowanie jest umiarkowane: jedne rzeczy łączą was mocno, inne wymagają świadomego wysiłku. Powodzenie zależy tu w dużej mierze od chęci zrozumienia się.",
+  "Wasze dopasowanie jest dobre: w związku jest prawdziwa harmonia obok naturalnych różnic. Rozmowa i zrozumienie zmieniają te różnice w źródło równowagi.",
+  "Wasze dopasowanie jest mocne, z większą liczbą punktów zgody niż różnic. Przy odrobinie troski o słabsze obszary związek jest wygodny i spełniający dla obu stron.",
+  "Łączy was niezwykle harmonijna energia, a dopasowanie widać w większości obszarów związku. Ta naturalna harmonia sprawia, że miłość i porozumienie przychodzą łatwo."
+ ],
+ "verdicts": [
+  "Związek wymagający pracy",
+  "Umiarkowane dopasowanie",
+  "Dobre dopasowanie",
+  "Mocne dopasowanie",
+  "Wyjątkowe dopasowanie"
+ ],
+ "signs": {
+  "moon": [
+   "Macie bardzo podobne potrzeby emocjonalne, więc każde z was bez długich wyjaśnień rozumie, co przynosi drugiemu ukojenie.",
+   "Znaki sąsiadują, więc wasze potrzeby emocjonalne się różnią, ale z czasem je rozumiecie i się do nich dostosowujecie.",
+   "Znaki są w harmonii, więc łatwo wam wspierać się emocjonalnie i dawać sobie ukojenie.",
+   "Znaki kłócą się temperamentem, więc jedno z was potrzebuje tego, czego drugie się nie spodziewa; to wymaga cierpliwości i zrozumienia.",
+   "Znaki należą do tego samego żywiołu, co jest jedną z najpiękniejszych oznak zgodności uczuć: czujecie i wyrażacie podobnie.",
+   "Znaki mają mało wspólnego, więc inaczej szukacie poczucia bezpieczeństwa, co wymaga stałego rozumienia się.",
+   "Znaki są przeciwstawne, więc emocjonalnie się uzupełniacie: czego brakuje jednemu, ma drugie, z pewnym przeciąganiem liny."
+  ],
+  "sun": [
+   "Macie podobne natury i życiowe cele, więc idziecie w tym samym kierunku; zostawcie tylko sobie nawzajem miejsce, by błyszczeć.",
+   "Znaki sąsiadują, więc wasze natury się różnią, ale uczycie się od siebie tego, czego wam brakuje.",
+   "Znaki są w harmonii, więc każde z was wspiera cele drugiego, a wspólna praca przychodzi łatwo.",
+   "Znaki kłócą się temperamentem, więc inaczej dążycie do celów; potrzebna jest elastyczność z obu stron.",
+   "Znaki należą do tego samego żywiołu, więc podobnie patrzycie na życie i łatwo budujecie wspólną przyszłość.",
+   "Znaki różnią się temperamentem i tempem, więc aby iść razem naprzód, trzeba zrozumieć priorytety drugiej strony.",
+   "Znaki są przeciwstawne, więc pociąga was to, co w drugiej osobie inne, a piękną równowagę osiągacie, gdy zaakceptujecie tę różnicę."
+  ],
+  "mercury": [
+   "Myślicie podobnie, więc mówicie tym samym językiem i rozumiecie swoje pomysły w pół słowa.",
+   "Znaki sąsiadują, więc myślicie inaczej, ale rozmowy otwierają każdemu z was nową perspektywę.",
+   "Znaki są w harmonii, więc rozmowa płynie i jest pożyteczna, a pomysły wymieniacie z łatwością.",
+   "Wasze sposoby myślenia się ścierają i widzicie sprawy z zupełnie różnych stron; spokojna dyskusja jest tu konieczna.",
+   "Znaki należą do tego samego żywiołu, więc często zgadzacie się w opiniach i w podejściu do spraw.",
+   "Myślicie w różnym stylu, więc słowa bywają źle rozumiane; wyjaśnianie chroni związek przed drobnymi sprzeczkami.",
+   "Znaki są przeciwstawne, więc często macie różne zdania, a ta różnica czyni rozmowy bogatymi i przyjemnymi."
+  ],
+  "venusmars": [
+   "Jedno z was kocha w sposób pasujący do tego, jak drugie wyraża pragnienie: to silne i bezpośrednie przyciąganie.",
+   "Znaki sąsiadują, więc przyciąganie istnieje, ale potrzebuje czasu, by się ujawnić.",
+   "Znaki są w harmonii, więc przyciąganie między wami jest łagodne i lekkie, a każde z was czuje się doceniane.",
+   "Znaki kłócą się temperamentem, więc przyciąganie jest silne, ale niesie napięcie i czasem sprzeczki.",
+   "Znaki należą do tego samego żywiołu, więc przyciąganie jest naturalne i harmonijne, a pragnienia łatwo się zgadzają.",
+   "Znaki się różnią, więc jedno z was nie rozumie, co pociąga drugie, i trzeba poznać się głębiej.",
+   "Znaki są przeciwstawne, co daje jeden z najsilniejszych rodzajów przyciągania: uzupełniacie się i przyciągacie do siebie."
+  ]
+ },
+ "pairs": {
+  "sun-sun": {
+   "c": "Wasze osobowości i cele są bardzo podobne, więc łatwo rozumiecie swoje motywy. Uważajcie tylko na rywalizację i dawajcie sobie przestrzeń.",
+   "h": "Szanujecie swoją osobowość i zachęcacie się do bycia sobą. Ta harmonia daje związkowi zaufanie i lekkość.",
+   "t": "Oboje macie silną wolę i inny styl życia, więc ścieracie się o decyzje i o to, kto prowadzi. Dawanie i branie zmienia to napięcie w siłę."
+  },
+  "sun-moon": {
+   "c": "Jedna z najmocniejszych oznak dopasowania: osobowość ({p1}) współgra z uczuciami ({p2}), a każde z was daje drugiemu potrzebne ciepło i pewność.",
+   "h": "Osobowość ({p1}) i uczucia ({p2}) łatwo do siebie pasują, więc codzienność jest spokojna i oboje czujecie się rozumiani.",
+   "t": "Osobowość ({p1}) nie spełnia należycie potrzeb emocjonalnych ({p2}), więc jedno z was czuje się niedoceniane. Otwarte mówienie o potrzebach łagodzi to napięcie."
+  },
+  "sun-mercury": {
+   "c": "Umysł ({p2}) dobrze rozumie cele ({p1}), więc rozmowy dodają otuchy, a jedno z was ma pomysły wspierające plany drugiego.",
+   "h": "Rozmowa przychodzi łatwo i owocnie: pomysły ({p2}) wspierają ambicje ({p1}) i dobrze razem planujecie oraz decydujecie.",
+   "t": "Pomysły ({p2}) krytykują styl życia ({p1}) i jedno z was nie czuje się słuchane. Spokój w dyskusji zapobiega niepotrzebnym sporom."
+  },
+  "sun-venus": {
+   "c": "Ciepłe przyciąganie i wyraźna czułość: Wenus ({p2}) podziwia osobowość ({p1}), więc oboje czujecie się docenieni i kochani. To jedna z najpiękniejszych oznak miłości.",
+   "h": "Jest między wami czułość i wzajemny podziw: {p2} wnosi łagodność i piękno w życie drugiej osoby ({p1}), a komplementy i miłe słowa przychodzą łatwo.",
+   "t": "Podziw jest, ale macie inne gusta i sposoby okazywania miłości, więc jedno z was czuje się mniej docenione, niż by chciało. Uwaga na drobiazgi to naprawia."
+  },
+  "sun-mars": {
+   "c": "Mars ({p2}) wypełnia drugą osobę ({p1}) zapałem i energią, więc jest między wami przyciąganie i werwa, z ostrością prowadzącą do szybkich sprzeczek.",
+   "h": "Działacie razem z zapałem: energia ({p2}) wspiera cele ({p1}) i odnosicie sukcesy we wspólnych zajęciach i projektach, ze zdrowym przyciąganiem.",
+   "t": "Zapał zmienia się w upór i walkę charakterów, gdy impulsywność ({p2}) spotyka dumę ({p1}). Unikajcie prowokowania się i wybierajcie współpracę zamiast rywalizacji."
+  },
+  "sun-jupiter": {
+   "c": "Jowisz ({p2}) daje drugiej osobie ({p1}) wsparcie i optymizm, więc związek otwiera drzwi do rozwoju i szans, a między wami jest hojność i dobra wola.",
+   "h": "Hojnie się wspieracie: {p2} poszerza horyzonty i wzmacnia pewność siebie drugiej strony ({p1}), a związek przynosi optymizm i szanse.",
+   "t": "Jest optymizm i sympatia, ale jedno z was za dużo obiecuje lub oczekuje, a w niektórych sprawach macie inne wartości. Realne plany chronią tę piękną stronę."
+  },
+  "sun-saturn": {
+   "c": "Poważny związek z zobowiązaniem i odpowiedzialnością: Saturn ({p2}) daje mu stabilność, ale sprawia, że druga osoba ({p1}) czuje się ograniczona lub krytykowana. Zachęta zamiast wyrzutów utrzymuje równowagę.",
+   "h": "Saturn ({p2}) daje związkowi stabilność i cierpliwość i pomaga drugiej osobie ({p1}) osiągać dalekie cele. To znak związku, który trwa.",
+   "t": "Poczucie ograniczenia i nadmiar krytyki ciążą związkowi, bo powaga ({p2}) przytłacza spontaniczność ({p1}). Docenianie się i elastyczność zmniejszają ten ciężar."
+  },
+  "moon-moon": {
+   "c": "Wasze uczucia są bardzo bliskie, więc czujecie to samo w tym samym czasie i znajdujecie w związku dom i bezpieczeństwo. Uważajcie tylko, jak szybko udziela się wam zły nastrój.",
+   "h": "Piękna harmonia uczuć: łatwo rozumiecie swoje potrzeby, a codzienność jest spokojna i wygodna.",
+   "t": "Macie różne potrzeby emocjonalne i sposoby radzenia sobie z uczuciami, więc w trudnych chwilach dochodzi do nieporozumień. Szacunek dla nastrojów was zbliża."
+  },
+  "moon-mercury": {
+   "c": "Umysł ({p2}) dobrze rozumie uczucia ({p1}), więc łatwo rozmawiacie o najgłębszych emocjach i oboje czujecie się wysłuchani.",
+   "h": "Wasze rozmowy koją serce: słowa ({p2}) uspokajają drugą osobę ({p1}) i umiecie ubierać uczucia w słowa.",
+   "t": "Słowa ({p2}) wydają się suche lub zbyt logiczne wobec uczuć ({p1}), co rani niechcący. Delikatny dobór słów robi różnicę."
+  },
+  "moon-venus": {
+   "c": "Czułość i szczera sympatia: Wenus ({p2}) daje uczuciom ({p1}) ciepło i łagodność. To jedna z najpiękniejszych oznak miłości i ukojenia w związku.",
+   "h": "Jest między wami życzliwość i czułość, więc dobrze wam razem, a związek jest pełen ciepła i troski.",
+   "t": "Uczucie jest, ale to, co koi jedną stronę, nie pasuje do gustu i stylu kochania drugiej. Jasne mówienie o potrzebach usuwa tę różnicę."
+  },
+  "moon-mars": {
+   "c": "Silne przyciąganie i intensywne uczucia: Mars ({p2}) mocno porusza emocje ({p1}), więc związek jest żywy i gorący, a wybuchy ranią.",
+   "h": "Mars ({p2}) chroni uczucia ({p1}) i dodaje im odwagi, więc jest między wami zrównoważone ciepło i zapał, a naprzód idziecie razem i pewnie.",
+   "t": "Impulsywność ({p2}) rani wrażliwość ({p1}), więc sprzeczki emocjonalne się powtarzają. Chwila namysłu przed odpowiedzią i unikanie ostrych słów chronią związek."
+  },
+  "moon-jupiter": {
+   "c": "Jowisz ({p2}) daje uczuciom ({p1}) bezpieczeństwo i optymizm, więc razem czujecie radość i hojność, a związek jest stałym źródłem wsparcia.",
+   "h": "Wygodny, pogodny związek: serce ({p1}) znajduje przy drugiej osobie ({p2}) oparcie i spokój, a między wami panuje hojność i wyrozumiałość.",
+   "t": "Jest życzliwość i hojność, ale oczekiwania się różnią i jedno z was daje lub żąda zbyt wiele. Równowaga dawania i brania utrzymuje harmonię."
+  },
+  "moon-saturn": {
+   "c": "Poważna, długotrwała więź: Saturn ({p2}) daje uczuciom ({p1}) stabilność, ale wydaje się chłodny lub powściągliwy. Ciepło w okazywaniu uczuć równoważy tę powagę.",
+   "h": "Saturn ({p2}) daje związkowi stabilność i wierność, a serce ({p1}) wie, że ten związek zasługuje na zaufanie. To znak długiego zobowiązania.",
+   "t": "Powaga ({p2}) wydaje się uczuciom ({p1}) szorstka lub zimna, więc jedno z was czuje się w związku samotne. Codzienna czułość i docenianie to łagodzą."
+  },
+  "mercury-mercury": {
+   "c": "Myślicie bardzo podobnie, więc kończycie za siebie zdania, rozumiecie pomysły w pół słowa i nigdy nie brakuje wam tematów.",
+   "h": "Komunikacja jest płynna i przyjemna: łatwo wymieniacie pomysły i znajdujecie wspólne rozwiązania.",
+   "t": "Inaczej myślicie i mówicie, więc dyskusje zmieniają się w kłótnie. Wysłuchanie do końca przed odpowiedzią bardzo poprawia porozumienie."
+  },
+  "mercury-venus": {
+   "c": "Miłe słowa i łagodne zrozumienie: umysł ({p1}) odnajduje smak i piękno w Wenus ({p2}), więc uwielbiacie ze sobą rozmawiać, a komplementy przychodzą łatwo.",
+   "h": "Mówicie do siebie życzliwie i łatwo się rozumiecie, a wspólny gust czyni rozmowy szczególnie przyjemnymi.",
+   "t": "To, co mówi jedna strona, różni się od tego, co chce usłyszeć druga, więc słowa brzmią sucho lub bez uznania. Dobre słowo robi między wami wielką różnicę."
+  },
+  "mercury-mars": {
+   "c": "Żywe dyskusje i pomysły zamieniane w czyn: Mars ({p2}) popycha idee ({p1}) do realizacji, a rozmowy szybko robią się ostre.",
+   "h": "Aktywnie działacie razem: pomysły ({p1}) znajdują w drugiej osobie ({p2}) zapał do ich wykonania i odnosicie sukcesy w pracy i projektach.",
+   "t": "Rozmowy zmieniają się w ostre spory, bo odpowiedzi ({p2}) brzmią dla drugiej strony ({p1}) agresywnie. Odłożenie dyskusji w złości oszczędza słów, których byście żałowali."
+  },
+  "mercury-jupiter": {
+   "c": "Rozmowy o szerokich horyzontach: Jowisz ({p2}) poszerza idee ({p1}), więc uczycie się od siebie i lubicie mówić o planach i marzeniach.",
+   "h": "Dzielicie się wiedzą i pomysłami z optymizmem i znajdujecie w sobie zachętę i szersze spojrzenie.",
+   "t": "Różnicie się w kwestii zasad, a szczegóły ({p1}) wydają się drobne przy szerokim spojrzeniu ({p2}). Szacunek dla cudzego punktu widzenia czyni rozmowę owocną."
+  },
+  "mercury-saturn": {
+   "c": "Poważna, odpowiedzialna rozmowa: Saturn ({p2}) daje pomysłom ({p1}) głębię i porządek, ale brzmi krytycznie.",
+   "h": "Rozumiecie się w poważnych sprawach i planowaniu, a Saturn ({p2}) pomaga pomysłom ({p1}) stać się realnymi i solidnymi.",
+   "t": "Uwagi ({p2}) brzmią jak krytyka lub odrzucenie pomysłów ({p1}), więc mówicie mniej. Zachęta przed uwagą otwiera drzwi do rozmowy."
+  },
+  "venus-venus": {
+   "c": "Macie bardzo podobny gust w miłości i pięknie, więc cieszą was te same rzeczy i umiecie się uszczęśliwiać.",
+   "h": "Zgadzacie się w guście i w okazywaniu miłości, więc związek jest pełen pięknych wspólnych chwil.",
+   "t": "Macie inne gusta i style kochania, więc jedno z was okazuje miłość tak, że drugie tego nie zauważa. Poznanie swojego języka miłości zasypuje tę przepaść."
+  },
+  "venus-mars": {
+   "c": "Silne, wyraźne przyciąganie: łagodność Wenus ({p1}) spotyka namiętność Marsa ({p2}). To jedna z najmocniejszych oznak przyciągania i miłości.",
+   "h": "Harmonijne, gorące przyciąganie: namiętność ({p2}) dopełnia łagodność ({p1}), więc jest chęć bliskości i piękna równowaga czułości i pasji.",
+   "t": "Przyciąganie jest silne, ale niesie napięcie i przeciąganie liny, więc związek waha się między namiętnością a kłótniami. Cierpliwość zmienia tę iskrę w trwałą miłość."
+  },
+  "venus-jupiter": {
+   "c": "Hojny, czuły związek: Jowisz ({p2}) pomnaża miłość i radość ({p1}), więc razem czujecie szczęście i wdzięczność.",
+   "h": "Łączy was czułość, hojność i optymizm, więc razem cieszycie się życiem, a związek jest źródłem radości dla obu stron.",
+   "t": "Jest między wami miłość i hojność, ale jedno z was oczekuje zbyt wiele lub przesadza z wydatkami i przyjemnościami. Umiar chroni tę piękną stronę związku."
+  },
+  "venus-saturn": {
+   "c": "Poważna, wierna miłość: Saturn ({p2}) daje uczuciom ({p1}) stałość i zobowiązanie, ale powściągliwie okazuje uczucia.",
+   "h": "Znak trwałej miłości: Saturn ({p2}) chroni związek i daje mu wierność i stabilność, a uczucia dojrzewają z czasem.",
+   "t": "Związek wydaje się chłodny lub skrępowany, bo sposób okazywania miłości ({p2}) różni się od tego, na co czeka Wenus ({p1}). Ciepło i komplementy przełamują ten chłód."
+  },
+  "mars-mars": {
+   "c": "Macie podobną energię i napęd, więc razem pędzicie do celów, a upór się ściera, gdy oboje chcecie prowadzić.",
+   "h": "Poruszacie się w tym samym tempie, więc aktywnie razem działacie, lubicie wspólne zajęcia i łączy was zdrowe przyciąganie.",
+   "t": "Wasze energie łatwo się ścierają, więc kłótnie wybuchają szybko i trudno ustąpić. Skierowanie tej energii na wspólną pracę lub sport rozładowuje napięcie."
+  },
+  "mars-jupiter": {
+   "c": "Wspólna ambicja i wielki zapał: Jowisz ({p2}) wzmacnia napęd ({p1}), więc odnosicie razem sukcesy w przygodach i projektach.",
+   "h": "Wspieracie swoje ambicje z optymizmem i wiarą, znajdując sukces i radość we wspólnym działaniu.",
+   "t": "Popychacie się do przesady i pochopnych decyzji, a przekonania macie różne. Spokojne planowanie czyni zapał owocnym."
+  },
+  "mars-saturn": {
+   "c": "Związek z tarciami i powagą: Saturn ({p2}) hamuje napęd ({p1}), więc jedno z was czuje frustrację lub kontrolę. Ustalenie ról zmniejsza ten nacisk.",
+   "h": "Saturn ({p2}) daje zapałowi ({p1}) cierpliwość i strukturę, więc razem osiągacie wielkie, długofalowe rzeczy.",
+   "t": "Jeden z najtrudniejszych kontaktów między horoskopami: napęd ({p1}) zderza się z granicami ({p2}), więc spory o wolność i kontrolę się powtarzają. Cierpliwość i szacunek są tu niezbędne."
+  },
+  "sun-asc": {
+   "c": "Mocne pierwsze wrażenie i wyraźna bliskość: osobowość ({p1}) współgra z ascendentem ({p2}), więc od początku czujecie się znajomo.",
+   "h": "Osobowość ({p1}) harmonizuje z ascendentem ({p2}), więc dobrze wam razem i wspieracie swój wizerunek wśród ludzi.",
+   "t": "Osobowość ({p1}) ściera się ze sposobem bycia ({p2}), więc o harmonię z początku trudniej. Głębsze poznanie się łagodzi tę różnicę."
+  },
+  "moon-asc": {
+   "c": "Szybka zażyłość i wyraźna swoboda: uczucia ({p1}) współgrają z ascendentem ({p2}), więc od pierwszego spotkania czujecie bezpieczeństwo i bliskość.",
+   "h": "Oboje czujecie się razem dobrze i spokojnie, bo Księżyc ({p1}) harmonizuje z ascendentem ({p2}), co ułatwia wspólne życie.",
+   "t": "Uczucia ({p1}) nie pasują do sposobu bycia ({p2}), więc reakcje są źle rozumiane. Cierpliwość i poznawanie się was zbliżają."
+  },
+  "venus-asc": {
+   "c": "Wyraźny podziw od początku: Wenus ({p1}) pada na ascendent ({p2}), więc jest między wami urok, wzajemny zachwyt i łatwa sympatia.",
+   "h": "Jest podziw i łagodne przyciąganie, bo Wenus ({p1}) harmonizuje z ascendentem ({p2}), a komplementy i bliskość przychodzą łatwo.",
+   "t": "Podziw jest, ale gust ({p1}) nie w pełni pasuje do sposobu bycia ({p2}), więc związek wymaga zrozumienia różnych temperamentów."
+  },
+  "mars-asc": {
+   "c": "Silne przyciąganie i bezpośredni zapał: Mars ({p1}) mocno porusza ascendent ({p2}), więc jest energia i żywość, a sposób bycia bywa ostry.",
+   "h": "Mars ({p1}) daje ascendentowi ({p2}) zapał i odwagę, więc jesteście razem aktywni i czujecie w związku pełnię życia.",
+   "t": "Napęd ({p1}) wydaje się drugiej osobie ({p2}) drażniący lub agresywny, więc powtarzają się drobne starcia. Łagodniejszy sposób bycia zmniejsza to tarcie."
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "ui": {
+  "steps": "Jak to jest obliczone",
+  "day": "Dzień",
+  "month": "Miesiąc",
+  "year": "Rok",
+  "total": "Suma",
+  "yourNumber": "Twoja liczba drogi życia",
+  "master": "Liczba mistrzowska",
+  "personality": "Osobowość",
+  "love": "Miłość i związki",
+  "work": "Praca i pieniądze",
+  "challenge": "Twoje wyzwanie",
+  "advice": "Twoja rada",
+  "match": "Liczby, które do ciebie pasują",
+  "share": "Udostępnij moją liczbę",
+  "again": "Sprawdź inną datę",
+  "copied": "Wynik i link skopiowane",
+  "shareText": "Moja liczba drogi życia to {n}: {title} ✨ Sprawdź swoją za darmo na Emy Astro",
+  "pick": "Wybierz dzień, miesiąc i rok urodzenia.",
+  "badDate": "Taka data nie istnieje. Sprawdź dzień i miesiąc.",
+  "number": "Liczba {n}",
+  "readOther": "Dotknij dowolnej liczby, aby przeczytać jej znaczenie."
+ },
+ "numbers": {
+  "1": {
+   "title": "Przywództwo",
+   "keys": [
+    "Niezależność",
+    "Inicjatywa",
+    "Ambicja",
+    "Odwaga"
+   ],
+   "personality": "Jako droga życia 1 masz wrodzony talent przywódczy. Lubisz zaczynać rzeczy samodzielnie i podejmować decyzje bez czekania na innych, a silna wola i wyraźna pewność siebie wysuwają cię naprzód, gdziekolwiek jesteś. Twoje pomysły są oryginalne i nie znosisz kopiowania, więc wolisz własną drogę, nawet trudniejszą. Szybko bierzesz odpowiedzialność, a ludzie szanują twoją szczerość i zdecydowanie.",
+   "love": "W miłości potrzebujesz partnera, który szanuje twoją niezależność i nie próbuje cię kontrolować. Kochasz szczerze i chronisz bliskich, ale chcesz zachować własną przestrzeń i decyzje. Związek działa, gdy czujesz, że partner stoi obok ciebie, a nie przed tobą.",
+   "work": "Sukces przynoszą ci przywództwo, zarządzanie, praca na własny rachunek i zakładanie firm. Powtarzanie cudzych poleceń cię unieszczęśliwia, a błyszczysz, gdy decyzja należy do ciebie. Pieniądze przychodzą z inicjatywy i odwagi ryzyka.",
+   "challenge": "Upór, niecierpliwość i trudność w proszeniu o pomoc. Przekonanie, że zawsze masz rację, odpycha tych, którzy cię kochają.",
+   "advice": "Wysłuchaj, zanim zdecydujesz: prawdziwy przywódca wzmacnia ludzi wokół siebie, zamiast stać w pojedynkę."
+  },
+  "2": {
+   "title": "Rozjemca",
+   "keys": [
+    "Współpraca",
+    "Wrażliwość",
+    "Spokój",
+    "Lojalność"
+   ],
+   "personality": "Jako droga życia 2 masz spokojną, łagodną naturę i rozumiesz uczucia ludzi, zanim coś powiedzą. Kochasz harmonię, nie lubisz konfliktów i umiesz pogodzić strony oraz znaleźć odpowiedź dobrą dla wszystkich. Twoją siłą są cierpliwość, dyplomacja i oko do szczegółów, a intuicja dobrze czyta intencje. Najlepiej działasz z partnerem lub zespołem, a lojalność cenisz ponad wszystko.",
+   "love": "Miłość to fundament twojego życia. Kochasz romantycznie i wiernie, dajesz bez liczenia i potrzebujesz miłych słów oraz stałej uwagi, by czuć się bezpiecznie. Zaniedbanie szybko cię rani, a najlepiej ci z partnerem jasnym i czułym.",
+   "work": "Sukces przynoszą ci mediacja, doradztwo, kadry, projektowanie, praca zespołowa i każde zajęcie wymagające smaku i cierpliwości. Najlepsze wyniki osiągasz jako partner lub zaufana prawa ręka, a pieniądze przychodzą stabilnie dzięki współpracy.",
+   "challenge": "Nadwrażliwość, niezdecydowanie i zadowalanie innych własnym kosztem. Trudno ci powiedzieć „nie”.",
+   "advice": "Twoje zdanie liczy się tak samo jak każde inne: mów je spokojnie i przestań stawiać siebie na końcu."
+  },
+  "3": {
+   "title": "Twórca",
+   "keys": [
+    "Ekspresja",
+    "Radość",
+    "Kreatywność",
+    "Towarzyskość"
+   ],
+   "personality": "Jako droga życia 3 tryskasz życiem i pomysłami. Mówisz porywająco, łatwo się śmiejesz i wnosisz radość do każdego miejsca. Masz dar wyrażania siebie słowem, pismem lub sztuką, wyobraźnię szeroką, a pomysły nie mają końca. Kochasz ludzi, lubisz być widoczną częścią całości i zachowujesz optymizm nawet w trudnych chwilach.",
+   "love": "W miłości potrzebujesz zabawy, rozmowy i małych przygód. Okazujesz uczucia słowami i niespodziankami, a milczący lub ciężki związek cię nudzi. Najlepiej dogadujesz się z partnerem, który śmieje się z tobą i wspiera twoje talenty.",
+   "work": "Sukces przynoszą ci media, pisanie, marketing, projektowanie, nauczanie, media społecznościowe i każda praca z ludźmi. Talent to twój kapitał, a pieniądze przychodzą, gdy zmieniasz pomysły w jasny projekt.",
+   "challenge": "Rozproszona energia, wiele początków bez zakończeń i huśtawki nastroju, gdy nie czujesz uznania.",
+   "advice": "Wybierz jeden pomysł i doprowadź go do końca: talent potrzebuje wytrwałości, by zabłysnąć."
+  },
+  "4": {
+   "title": "Budowniczy",
+   "keys": [
+    "Porządek",
+    "Pracowitość",
+    "Stabilność",
+    "Uczciwość"
+   ],
+   "personality": "Jako droga życia 4 masz praktyczny, poukładany i solidny charakter. Budujesz życie krok po kroku na pewnym gruncie i unikasz nieprzemyślanego ryzyka. Cechują cię uczciwość i słowność, a do celu pracujesz wytrwale, choćby droga była długa. Ludzie ufają ci za stałość i jasność i przychodzą po praktyczne rozwiązanie każdego problemu.",
+   "love": "W miłości jesteś osobą wierną i stałą, a uczucia okazujesz czynami bardziej niż słowami. Szukasz poważnego związku prowadzącego do stabilności i domu i potrzebujesz szczerości oraz jasności. Zaskakujące zamieszanie nie jest dla ciebie, a najlepiej ci ze spokojnym partnerem, który docenia twój wysiłek.",
+   "work": "Sukces przynoszą ci inżynieria, księgowość, zarządzanie, budownictwo, technologia, nieruchomości i każda praca wymagająca precyzji i porządku. Majątek budujesz powoli i pewnie, umiesz oszczędzać i planować.",
+   "challenge": "Sztywność, nadmierne zamartwianie się i praca do wyczerpania. Trudno ci przyjąć nagłą zmianę.",
+   "advice": "Twój plan jest świetny; zostaw w nim miejsce na elastyczność i odpoczynek."
+  },
+  "5": {
+   "title": "Wolny duch",
+   "keys": [
+    "Wolność",
+    "Zmiana",
+    "Ciekawość",
+    "Podróże"
+   ],
+   "personality": "Jako droga życia 5 kochasz wolność i nowe doświadczenia. Uwielbiasz podróże, nowe miejsca i ludzi, a rutyna szybko cię nudzi. Masz bystry umysł, dostosowujesz się do każdej sytuacji, a twoje słowa przekonują i czarują. Uczysz się z życia bardziej niż z książek, a każda zmiana otwiera nowe drzwi.",
+   "love": "W miłości potrzebujesz partnera, który daje przestrzeń i zaufanie i dzieli twoje przygody. Ograniczający związek cię dusi, a pełen ruchu i odnowy czyni cię osobą wierną i namiętną. Twoja namiętność jest silna, a nuda to twój największy wróg.",
+   "work": "Sukces przynoszą ci sprzedaż, turystyka, media, marketing, handel i praca na własny rachunek. Potrzebujesz zajęcia różnorodnego, z ruchem i ludźmi. Pieniądze przychodzą z szybkich okazji, ale pilnuj wydatków.",
+   "challenge": "Pośpiech, niepokój i przesada we wszystkim. Gdy się nudzisz, porzucasz sprawy w połowie.",
+   "advice": "Prawdziwa wolność bierze się z wierności temu, co wybierasz: wybieraj uważnie i doprowadzaj do końca."
+  },
+  "6": {
+   "title": "Opiekun",
+   "keys": [
+    "Odpowiedzialność",
+    "Rodzina",
+    "Czułość",
+    "Piękno"
+   ],
+   "personality": "Jako droga życia 6 masz wielkie serce i niesiesz odpowiedzialność za bliskich. Rodzina, dom i przyjaciele są w centrum twojego życia, a szczęście daje ci spokój wszystkich wokół. Kochasz piękno i harmonię i masz wyrafinowany gust w domu, ubiorze i sztuce. Ludzie przychodzą po radę i wsparcie, bo masz w sobie szczerość, wierność i umiesz otoczyć troską.",
+   "love": "Miłość to dla ciebie pełne zaangażowanie. Szukasz poważnego związku, małżeństwa i ciepłego domu i dajesz partnerowi troskę i uwagę bez granic. Potrzebujesz uznania i lojalności, a niedostrzeganie twojego dawania mocno boli.",
+   "work": "Sukces przynoszą ci medycyna, pielęgniarstwo, nauczanie, doradztwo, projektowanie, branża urody i każda praca służąca ludziom lub dodająca piękna. Chcesz, by praca miała sens, a pieniądze przychodzą z dobrego imienia i zaufania.",
+   "challenge": "Wtrącanie się w cudze życie, nadmierne poświęcanie się i perfekcjonizm, który czyni cię krytyczną osobą wobec siebie i innych.",
+   "advice": "Dbaj o siebie tak, jak dbasz o innych: z pustego dzbana nikt nie naleje."
+  },
+  "7": {
+   "title": "Poszukiwacz",
+   "keys": [
+    "Myśl",
+    "Mądrość",
+    "Duchowość",
+    "Analiza"
+   ],
+   "personality": "Jako droga życia 7 masz głęboki umysł szukający prawdy za wszystkim. Nie przyjmujesz płytkich odpowiedzi; kochasz czytanie, refleksję i badanie, masz silną intuicję i wyraźną stronę duchową. Potrzebujesz czasu w samotności, by oczyścić myśli, a inni widzą w tobie spokój lub tajemnicę. Mądrość rośnie z wiekiem, a twoje przemyślane zdanie budzi szacunek.",
+   "love": "W miłości potrzebujesz przede wszystkim zaufania i głębi. Nie otwierasz serca szybko, ale gdy kochasz, to szczerze i wiernie. Najlepiej ci z inteligentnym partnerem, który szanuje twoją ciszę i prywatność i dzieli z tobą głębokie rozmowy.",
+   "work": "Sukces przynoszą ci badania naukowe, analiza, technologia, programowanie, pisanie, medycyna, astrologia, psychologia i każda dziedzina wymagająca specjalistycznego myślenia. Dochód daje głęboka wiedza, a najwięcej zarabiasz, gdy stajesz się autorytetem.",
+   "challenge": "Izolacja, nadmiar wątpliwości i trudność w wyrażaniu uczuć. Po zranieniu zamykasz się w sobie.",
+   "advice": "Dziel się tym, co wiesz i czujesz: twoja mądrość rośnie, gdy trafia do ludzi."
+  },
+  "8": {
+   "title": "Siłacz",
+   "keys": [
+    "Ambicja",
+    "Pieniądze",
+    "Autorytet",
+    "Osiągnięcia"
+   ],
+   "personality": "Jako droga życia 8 masz ambicję i siłę i wiesz, czego chcesz. Myślisz praktycznie i z rozmachem, masz naturalny talent do zarządzania, zarabiania i zmieniania pomysłów w wyniki. Twoja mocna obecność budzi zaufanie, a trudności nie łamią cię, lecz dodają determinacji. Twoim celem są wyraźny sukces, szacunek i niezależność finansowa.",
+   "love": "W miłości potrzebujesz silnego partnera, który szanuje twoją ambicję i stoi przy tobie. Chronisz bliskich i dajesz im materialne bezpieczeństwo, ale pamiętaj o czułości i wspólnym czasie. Związek działa przy wzajemnym szacunku i wspólnych celach.",
+   "work": "Sukces przynoszą ci zarządzanie firmą, handel, finanse, bankowość, prawo, nieruchomości i stanowiska kierownicze. Masz mocne wyczucie pieniędzy i inwestycji, a majątek bierze się z wielkiej pracy, cierpliwości i śmiałych decyzji.",
+   "challenge": "Stawianie pracy przed sercem, chęć kontroli i mierzenie wszystkiego pieniędzmi.",
+   "advice": "Pełny sukces obejmuje dom i serce: daj bliskim swój czas, nie tylko pieniądze."
+  },
+  "9": {
+   "title": "Humanista",
+   "keys": [
+    "Dawanie",
+    "Mądrość",
+    "Współczucie",
+    "Idealizm"
+   ],
+   "personality": "Jako droga życia 9 masz wielką duszę, która niesie troski innych. Cechują cię hojność i wyrozumiałość, widzisz całość i chcesz zostawić po sobie dobry ślad. Masz doświadczenie jakby starsze niż twoje lata, szeroką kulturę i wyczucie sztuki. Ludziom jest przy tobie dobrze, bo przyjmujesz ich takimi, jacy są, a życie pełne początków i końców uczy cię mądrości.",
+   "love": "W miłości dajesz bez warunków i kochasz głęboko i romantycznie. Szukasz związku z sensem i duszą i potrzebujesz partnera dzielącego twoje wartości i wielkie marzenia. Miłość uczy cię zamykać stare drzwi, by mogły otworzyć się nowe.",
+   "work": "Sukces przynoszą ci sztuka, nauczanie, medycyna, praca humanitarna, media, doradztwo i każdy zawód służący ludziom na dużą skalę. Pieniądze przychodzą, gdy pracujesz dla tego, w co wierzysz, a im więcej dajesz, tym więcej wraca.",
+   "challenge": "Puszczanie przeszłości, dawanie do wyczerpania i rozczarowanie, gdy ludzie nie dorastają do twoich ideałów.",
+   "advice": "Pozwól odejść w spokoju temu, co się skończyło: każdy koniec otwiera lepszy początek."
+  },
+  "11": {
+   "title": "Natchnienie",
+   "keys": [
+    "Intuicja",
+    "Inspiracja",
+    "Wrażliwość",
+    "Wizja"
+   ],
+   "personality": "11 to liczba mistrzowska niosąca cechy 2 z podwójną energią. Masz wielką wrażliwość i intuicję tak silną, że wyczuwasz rzeczy, zanim się zdarzą. Masz duchową wizję i moc inspirowania słowem i obecnością, często dajesz nadzieję otoczeniu. Żyjesz między światem marzeń a rzeczywistością i potrzebujesz spokoju, by korzystać ze swojego daru.",
+   "love": "W miłości szukasz głębokiej duchowej więzi, a nie zwykłej relacji. Czujesz partnera bez słów i potrzebujesz osoby spokojnej i cierpliwej, która rozumie twoją wrażliwość i daje bezpieczeństwo. Szczery związek wydobywa z ciebie to, co najlepsze.",
+   "work": "Sukces przynoszą ci przewodnictwo, nauczanie, sztuka, pisanie, uzdrawianie, doradztwo, dziedziny duchowe i każda praca, która inspiruje ludzi i zmienia ich życie. Pieniądze przychodzą, gdy ufasz intuicji i niesiesz ludziom swoje przesłanie.",
+   "challenge": "Napięcie, nadmierny lęk i poczucie inności. Przeciążone nerwy wysysają energię.",
+   "advice": "Ufaj intuicji i chroń swój spokój: twoja energia jest darem dla ludzi, gdy masz w sobie ciszę."
+  },
+  "22": {
+   "title": "Mistrz budowniczy",
+   "keys": [
+    "Wizja",
+    "Osiągnięcia",
+    "Przywództwo",
+    "Dziedzictwo"
+   ],
+   "personality": "22 to najpotężniejsza liczba mistrzowska, niosąca cechy 4 z podwójną energią. Łączysz wielkie marzenie z praktyczną umiejętnością urzeczywistnienia go. Myślisz o projektach służących wielu ludziom i masz cierpliwość i organizację, by budować je kamień po kamieniu. Gdy uwierzysz w cel, nic cię nie zatrzyma, a zostawiasz ślad trwalszy od ciebie.",
+   "love": "W miłości cechują cię powaga i wierność; szukasz towarzysza życia, który dzieli twoją wizję i idzie z tobą długą drogą. Okazujesz miłość przez bezpieczeństwo i wspólne budowanie; w zabieganym życiu znajdź czas na uczucia.",
+   "work": "Sukces przynoszą ci wielkie projekty, inżynieria, architektura, wysokie kierownictwo, instytucje, praca międzynarodowa i życie publiczne. Możesz zbudować duży majątek i udaną organizację, gdy uwierzysz w siebie i zaczniesz.",
+   "challenge": "Ciężka presja, lęk przed porażką i bardzo wysokie wymagania wobec siebie i innych.",
+   "advice": "Zrób dziś pierwszy krok: wielkie marzenia buduje się małymi krokami."
+  },
+  "33": {
+   "title": "Mistrz nauczyciel",
+   "keys": [
+    "Dawanie",
+    "Uzdrawianie",
+    "Współczucie",
+    "Nauczanie"
+   ],
+   "personality": "33 to rzadka liczba mistrzowska, niosąca cechy 6 z podwójną energią. Masz bardzo szerokie serce i czujesz odpowiedzialność za ludzi wokół, jakby twoją misją w życiu było uczyć, leczyć i otaczać troską. Twoja obecność koi, a ludzie znajdują w tobie czułość i mądrość. Gdy dajesz z serca, naprawdę zmieniasz cudze życie.",
+   "love": "W miłości dajesz głębokie uczucie, ochronę i wielką troskę i szukasz związku opartego na szczerości i wspólnych wartościach. Potrzebujesz partnera, który oddaje, a nie tylko bierze, by twoje serce pozostało pełne.",
+   "work": "Sukces przynoszą ci nauczanie, medycyna, terapia, przewodnictwo, działalność dobroczynna i sztuka z przesłaniem. Materialne powodzenie bierze się ze szczerej służby ludziom, a dobre imię to twój największy majątek.",
+   "challenge": "Dźwiganie cudzych ciężarów, zapominanie o sobie i poczucie winy przy odpoczynku.",
+   "advice": "Odpoczynek to część twojej misji: weź z niego swoją część, by móc dalej dawać."
+  }
+ }
+}

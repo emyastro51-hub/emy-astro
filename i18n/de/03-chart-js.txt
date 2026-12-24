@@ -41,8 +41,8 @@
 => Längengrad
 @@ فرق التوقيت عن غرينتش (ساعات)
 => Abweichung von UTC (Stunden)
-@@ ارسم الخريطة
-=> Horoskop erstellen
+@@ استخرج الخريطة
+=> Horoskop anzeigen
 @@ خرائطي المحفوظة
 => Meine gespeicherten Horoskope
 @@ جاري تجهيز الحسابات…
@@ -583,12 +583,12 @@
 => Der Rechner nutzt die Swiss Ephemeris, eine der genauesten astronomischen Bibliotheken, direkt in deinem Browser. Zeitzonen und Sommerzeit werden automatisch aus deinem Geburtsdatum und deiner Stadt ermittelt, und du kannst Koordinaten und Zeitverschiebung auch von Hand eingeben.
 @@ ما نظام البيوت المستخدم؟
 => Welches Häusersystem wird verwendet?
-@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
-=> Standard ist Placidus. Im Menü „Häusersystem“ unter dem Horoskop kannst du zu Whole Sign, Equal, Koch, Porphyry, Regiomontanus oder Campanus wechseln.
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Standard ist Placidus. Über das Menü „Häusersystem“ über den Tabellen kannst du zu Ganzzeichen, äqualen Häusern, Koch, Porphyr, Regiomontanus oder Campanus wechseln.
 @@ هل الحاسبة مجانية؟
 => Ist der Rechner kostenlos?
-@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
-=> Ja. Der Rechner und die kurze Deutung deiner Stellungen sind völlig kostenlos. Du kannst deine Horoskope im Browser speichern, per Link teilen und als Bild herunterladen.
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Ja. Der Rechner und die kurze Deutung deiner Stellungen sind völlig kostenlos. Du kannst deine Horoskope im Browser speichern und per Link teilen.
 @@ قراءة 3 أسئلة
 => Legung mit 3 Fragen
 @@ باقة الدراسة والتخصص

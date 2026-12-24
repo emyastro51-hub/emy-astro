@@ -1,0 +1,556 @@
+{
+ "ui": {
+  "tap": "Tippe auf eine Zahl, und ihre Deutung erscheint unter der Matrix.",
+  "your": "Deine Schicksalsmatrix",
+  "share": "Meine Matrix teilen",
+  "again": "Anderes Datum",
+  "copied": "Link kopiert",
+  "pick": "Wähle Tag, Monat und Jahr.",
+  "badDate": "Dieses Datum gibt es nicht.",
+  "book": "Für eine ausführliche Deutung deiner Matrix schreib @iplan4 auf Telegram.",
+  "shareText": "Das ist meine Schicksalsmatrix. Finde deine:",
+  "chart": "Zu deinem Geburtshoroskop",
+  "main": "Kernzahlen",
+  "self": "Du und deine Gaben",
+  "lm": "Liebe und Geld",
+  "dad": "Vaterlinie",
+  "mom": "Mutterlinie",
+  "aim": "Deine Lebensaufgaben",
+  "ages": "Die Jahre deines Lebens",
+  "agesNote": "Jede Lebensphase hat ihre Energie. Tippe eine an und lies, was sie bereithält.",
+  "plus": "Wenn die Energie für dich wirkt",
+  "minus": "Wenn sie sich gegen dich wendet",
+  "advice": "Rat des Schicksals",
+  "years": "Jahre",
+  "range": "Alter {a} bis {b}",
+  "at": "Alter {a}",
+  "now": "Du bist jetzt in der Energie",
+  "period": "Was diese Phase bereithält",
+  "reading": "Was für dich geschrieben steht",
+  "decade": "Alter {a} bis {b}",
+  "dadLine": "Vaterlinie",
+  "momLine": "Mutterlinie"
+ },
+ "pos": {
+  "E": {
+   "name": "Mitte: dein Kern",
+   "about": "Das Herz der Matrix und deine Grundenergie. Du kehrst bei Müdigkeit dorthin zurück, und dein Leben geht davon aus.",
+   "field": "self",
+   "group": "main"
+  },
+  "A": {
+   "name": "Persönlichkeit: wie man dich sieht",
+   "about": "Die Energie deines Geburtstags: dein sichtbares Gesicht und erstes Wesen.",
+   "field": "self",
+   "group": "main"
+  },
+  "B": {
+   "name": "Gaben von oben",
+   "about": "Die Energie deines Geburtsmonats: was dir frei gegeben wurde und du zeigen sollst.",
+   "field": "gift",
+   "group": "main"
+  },
+  "C": {
+   "name": "Materie und Leistung",
+   "about": "Die Energie deines Geburtsjahres: was du in der Welt schaffst und besitzt.",
+   "field": "money",
+   "group": "main"
+  },
+  "D": {
+   "name": "Karmische Lektion",
+   "about": "Die größte Lektion, die du lernen sollst. Sie wiederholt sich, bis du sie verstehst.",
+   "field": "karma",
+   "group": "main"
+  },
+  "E2": {
+   "name": "Deine Energie in der Familie",
+   "about": "Was du aus Vater- und Mutterlinie sammelst, und die für dich geschriebene Rolle.",
+   "field": "family",
+   "group": "main"
+  },
+  "E3": {
+   "name": "Deine volle Kraft",
+   "about": "Dein Kern vereint mit der Familienkraft. Das Höchste, wozu du fähig bist.",
+   "field": "gift",
+   "group": "main"
+  },
+  "A2": {
+   "name": "Du und deine Eltern",
+   "about": "Was du mit den Eltern lernen und zwischen euch heilen sollst.",
+   "field": "family",
+   "group": "self"
+  },
+  "A3": {
+   "name": "Deine Stimme",
+   "about": "Wie du dich ausdrückst und wie deine Stimme ankommt.",
+   "field": "self",
+   "group": "self"
+  },
+  "A4": {
+   "name": "Dein Herz mit Menschen",
+   "about": "Wie du liebst, dich bindest und gibst in nahen Beziehungen.",
+   "field": "love",
+   "group": "self"
+  },
+  "B2": {
+   "name": "Zweite Gabe: Einsicht",
+   "about": "Eine Gabe, die mit dem Alter reift und erscheint, wenn du dir vertraust.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B3": {
+   "name": "Gabe von Wort und Schöpfung",
+   "about": "Was du durch Sprache, Kunst und Ideen gibst.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B4": {
+   "name": "Der Ruf deines Herzens",
+   "about": "Was dein Herz wirklich freut und deinen Weg zeigt.",
+   "field": "purpose",
+   "group": "self"
+  },
+  "L": {
+   "name": "Tür zur Liebe",
+   "about": "Was dir eine Beziehung öffnet, und die erste Lehre der Liebe.",
+   "field": "love",
+   "group": "lm"
+  },
+  "LP": {
+   "name": "Dein bestimmter Partner",
+   "about": "Partner und Beziehung, die für dich geschrieben sind.",
+   "field": "love",
+   "group": "lm"
+  },
+  "K": {
+   "name": "Balance von Liebe und Geld",
+   "about": "Wo Herz und Auskommen sich treffen. Im Gleichgewicht fließen beide.",
+   "field": "self",
+   "group": "lm"
+  },
+  "MP": {
+   "name": "Deine bestimmte Arbeit",
+   "about": "Das Feld, aus dem deine Fülle kommt.",
+   "field": "money",
+   "group": "lm"
+  },
+  "M": {
+   "name": "Tür zum Geld",
+   "about": "Was dir Einkommen öffnet.",
+   "field": "money",
+   "group": "lm"
+  },
+  "C2": {
+   "name": "Deine Geldlektion",
+   "about": "Was dein Einkommen hemmt und was es löst.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "D2": {
+   "name": "Dein alter Knoten",
+   "about": "Was aus der Vergangenheit offen blieb und sich löst, wenn du dich stellst.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "F": {
+   "name": "Vaterlinie: ererbte Gabe",
+   "about": "Kraft von der Seite deines Vaters.",
+   "field": "family",
+   "group": "dad"
+  },
+  "F2": {
+   "name": "Vaterlinie: natürliches Können",
+   "about": "Eine Fertigkeit von den Ahnen deines Vaters.",
+   "field": "gift",
+   "group": "dad"
+  },
+  "F3": {
+   "name": "Vaterlinie: was du vollendest",
+   "about": "Was die Vaterfamilie begann und du beenden wirst.",
+   "field": "purpose",
+   "group": "dad"
+  },
+  "H": {
+   "name": "Vaterlinie: Familienschuld",
+   "about": "Was du auf der Vaterseite heilen sollst.",
+   "field": "karma",
+   "group": "dad"
+  },
+  "H2": {
+   "name": "Vaterlinie: Geld in der Familie",
+   "about": "Wie die Vaterfamilie Geld sah und wie du es änderst.",
+   "field": "money",
+   "group": "dad"
+  },
+  "H3": {
+   "name": "Vaterlinie: was bei dir endet",
+   "about": "Ein alter Zug vom Vater, der in dir zur Stärke wird.",
+   "field": "self",
+   "group": "dad"
+  },
+  "G": {
+   "name": "Mutterlinie: ererbte Gabe",
+   "about": "Kraft von der Seite deiner Mutter.",
+   "field": "family",
+   "group": "mom"
+  },
+  "G2": {
+   "name": "Mutterlinie: Liebe in der Familie",
+   "about": "Wie die Mutterfamilie liebte und was du schöner leben wirst.",
+   "field": "love",
+   "group": "mom"
+  },
+  "G3": {
+   "name": "Mutterlinie: was du vollendest",
+   "about": "Was die Frauen der Mutterfamilie wünschten und du erreichen wirst.",
+   "field": "purpose",
+   "group": "mom"
+  },
+  "I": {
+   "name": "Mutterlinie: Familienschuld",
+   "about": "Was du auf der Mutterseite heilen sollst.",
+   "field": "karma",
+   "group": "mom"
+  },
+  "I2": {
+   "name": "Mutterlinie: Geld in der Familie",
+   "about": "Wie die Mutterfamilie Geld sah und wie du es änderst.",
+   "field": "money",
+   "group": "mom"
+  },
+  "I3": {
+   "name": "Mutterlinie: was bei dir endet",
+   "about": "Ein alter Zug von der Mutter, der in dir zur Stärke wird.",
+   "field": "self",
+   "group": "mom"
+  },
+  "P1": {
+   "name": "Persönliche Aufgabe (bis 40)",
+   "about": "Was du in der ersten Lebenshälfte für dich erreichen musst.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P2": {
+   "name": "Soziale Aufgabe (40 bis 60)",
+   "about": "Was du Familie und Gemeinschaft gibst.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P3": {
+   "name": "Spirituelle Aufgabe",
+   "about": "Die Summe deiner ganzen Reise.",
+   "field": "purpose",
+   "group": "aim"
+  }
+ },
+ "arcana": {
+  "1": {
+   "name": "Der Magier",
+   "self": "Du wurdest gemacht, um anzufangen. Dein Wort setzt Dinge in Bewegung, und was du fest willst, nimmt Gestalt an. Du erträgst es nicht, nur zu folgen, und hinterlässt überall deine Spur. Ein Tag kommt, an dem du allein vor einer großen Entscheidung stehst, dort beginnt dein wahres Leben.",
+   "gift": "Du überzeugst und lernst schnell. Man wird dich für eine Idee kennen, die von dir ausgeht. Du meisterst in Monaten, wofür andere Jahre brauchen. Sprache, Handel, Technik und Marketing sind deine Türen, und man fragt dich vor dem Start um Rat.",
+   "karma": "Deine Lektion ist, den Verstand ehrlich zu nutzen. Jedes Aufschieben schließt eine Tür, jedes Handeln öffnet zwei. Dein Schicksal trägt unerfüllte Versprechen. Dieselbe Chance kommt mit anderen Gesichtern wieder, bis du eine zu Ende führst.",
+   "love": "Die Liebe erreicht dich über ein Gespräch. Du machst den ersten Schritt, und er gelingt. Du ziehst Menschen an, die Witz und Sicherheit lieben. Gewinnst du ein Herz mit Worten und vernachlässigst es dann, verlierst du es: Dein Partner will Taten.",
+   "money": "Dein Geld kommt aus Stimme und Kopf. Was du selbst beginnst, zahlt mehr als jedes Gehalt. Mit fremden Ideen wirst du nicht reich. An dem Tag, an dem dein Name auf deiner Arbeit steht, ändert sich dein Einkommen, und der erste große Gewinn kommt aus einem Gespräch.",
+   "purpose": "Du bist bestimmt, voranzugehen und Wege zu öffnen. Du wirst eine Tür öffnen, die niemand in Familie oder Stadt geöffnet hat. Später sagt man: Mit dir begann es.",
+   "family": "Du hast schnellen Witz geerbt. Du erreichst, was deine Familie wünschte und nie zu beginnen wagte. Jemand aus deiner Familie war begabt und bekam keine Chance; diese Gabe ging auf dich über, und dein Erfolg macht es wieder gut.",
+   "plus": "Kühn, redegewandt, schnell mit Lösungen, du ziehst an, was du willst.",
+   "minus": "Zögerlich oder wortgewandt ausweichend, du beginnst viel und beendest wenig.",
+   "advice": "Fang heute mit dem an, was du hast. Warte nicht auf perfekte Bedingungen.",
+   "year": "Jahre neuer Anfänge. Eine Tür in Arbeit oder Lernen geht auf, dein Mut wird geprüft, und was du beginnst, trägt lange."
+  },
+  "2": {
+   "name": "Die Hohepriesterin",
+   "self": "Etwas in dir sieht, was nie gesagt wird. Dein erstes Gefühl stimmt. Du erkennst Lügner auf einen Blick und spürst Nachrichten, bevor sie kommen. Man sieht Ruhe; wenige sehen das Meer darin.",
+   "gift": "Deine Gabe ist Intuition. Du wirst Hüter der Geheimnisse und Wegweiser deiner Umgebung. Deine Träume sind Botschaften, dein Gespür für Menschen ein Beweis. Du glänzt in Astrologie, Tarot, Psychologie und allem, was Einsicht braucht.",
+   "karma": "Deine Lektion ist, deiner inneren Stimme zu glauben. Das Schicksal wiederholt die Prüfung, bis du hörst. Es stellt dir Geheimnisse und Menschen mit zwei Gesichtern in den Weg. Wer die Wahrheit verbirgt, verrät sich selbst, und du sollst schweigen können.",
+   "love": "Deine Liebe ist tief und still. Es kommt jemand, der dein Schweigen liest, und erst dann ruhst du. Du öffnest dein Herz nicht leicht, und wer drängt, verliert dich. Du erkennst deinen Menschen an einem seltsamen Frieden beim ersten Treffen.",
+   "money": "Geld kommt durch Wissen und seltenes Können. Dein Einkommen ist ruhig und stetig. Halte Geldpläne geheim, bis sie stehen. Ein Angebot kommt von jemandem, der deinem Wissen vertraut, und beginnt ein festes Einkommen.",
+   "purpose": "Du bist bestimmt, Verborgenes zu enthüllen und Verirrte zu führen. Menschen kommen an ihren schwersten Tagen zu dir, und ein Wort von dir ändert ihren Lauf. Dafür wurde dir dieser Sinn gegeben.",
+   "family": "Du hast die Intuition der Frauen vor dir geerbt und machst Weisheit daraus. Ein altes Familiengeheimnis hat dich unbemerkt geprägt. Es taucht zu seiner Zeit auf, und etwas in dir wird still.",
+   "plus": "Weise, verschwiegen, treffsicher im Gefühl, du hörst das Ungesagte.",
+   "minus": "Misstrauisch, verschlossen, mit Geheimnissen und Gerede beschäftigt.",
+   "advice": "Sagt dein Herz Nein, ist die Antwort Nein. Verlange keinen weiteren Beweis.",
+   "year": "Jahre der Enthüllung. Eine verborgene Wahrheit zeigt sich, dein Gespür schärft sich und ein Studium ändert deinen Blick aufs Leben."
+  },
+  "3": {
+   "name": "Die Herrscherin",
+   "self": "Du bist eine Quelle von Güte und Schönheit. Was du berührst, wächst. Jemand braucht immer deine Wärme, und ohne dich ist das Zuhause nicht vollständig. Verschwindet die Schönheit um dich, welkt dein Geist.",
+   "gift": "Deine Gaben sind Geschmack, Fürsorge und das Schaffen von Schönem. Du glänzt in dem, was deine Hände lieben. Sie sind gesegnet: Kochen, Gestaltung, Schönheit, Garten, Kinder. Man verlangt deine Arbeit mit Namen.",
+   "karma": "Deine Lektion ist, zu geben ohne zu erdrücken und dich selbst zu lieben. Dann regnet Fülle. Du wirst über deine Mutter oder die Frauen um dich geprüft. Heilst du dieses Band, löst sich eine lange Verzögerung.",
+   "love": "Eine warme Liebe und ein volles Haus sind für dich geschrieben. Wer in dein Leben kommt, geht schwer wieder. Du liebst durch Fürsorge und wartest auf dasselbe. Dein Partner ist großzügig, und mit ihm mehrt sich das Gute.",
+   "money": "Fülle ist dein Anteil. Schönheit, Essen, Mode und Immobilien sind weite Türen. Geld liebt dich, wenn du dich schätzt und den vollen Preis verlangst. Es wächst mit Heim, Ehe oder Arbeit in der Schönheit.",
+   "purpose": "Du bist bestimmt, ein Heim oder Werk zu bauen, das Menschen schützt. Du wirst großziehen oder bauen, was dich überlebt. Deine Spur sind die, die unter deinem Flügel wuchsen.",
+   "family": "Du hast die Großzügigkeit einer Mutter geerbt und wirst das Herz der Familie. Die Frauen deiner Linie gaben viel und nahmen wenig. Du nimmst dir deinen Teil Ruhe und beendest die Gewohnheit.",
+   "plus": "Großzügig, warm, geschmackvoll, du machst das Leben schöner.",
+   "minus": "Du kontrollierst im Namen der Liebe, gibst maßlos aus oder vergisst dich.",
+   "advice": "Sorge zuerst für dich. Ein leerer Becher tränkt niemanden.",
+   "year": "Fruchtbare, reiche Jahre. Liebe, Bindung, neues Heim oder wachsendes Projekt und das Gefühl, am Platz zu sein."
+  },
+  "4": {
+   "name": "Der Herrscher",
+   "self": "Du wurdest zum Führen geboren. Deine Gegenwart bringt Ordnung. Du magst Klarheit und hasst Chaos und leere Versprechen. Manche fürchten dich von fern; wer näher kommt, findet ein schützendes Herz.",
+   "gift": "Du organisierst und entscheidest. Man gibt dir Verantwortung, weil du sie tragen kannst. Du siehst das ganze Projekt vor dem Start und weißt, wer zu welcher Aufgabe passt. Du leitest ein Team, ein Geschäft oder Besitz.",
+   "karma": "Deine Lektion ist, gerecht statt hart zu führen. Je weicher dein Herz, desto fester deine Herrschaft. Dein Band zum Vater oder zur Autorität wird geprüft. Setzt du Grenzen mit Respekt und ohne Krieg, geht die Macht auf dich über.",
+   "love": "Du brauchst einen Partner, der dich achtet. Du wählst mit dem Kopf, dann nimmt er dein Herz. Du liebst durch Taten und vergisst Worte. Lerne zu sagen, was du fühlst, und du behältst den, der für dich bestimmt ist.",
+   "money": "Geld kommt durch Leitung und Besitz. Etwas Dauerhaftes trägt deinen Namen. Dein Einkommen braucht Plan und festen Grund: Immobilie, Firma, Amt. Du verlierst, wenn du aus Gefühl setzt, und gewinnst, wenn du rechnest.",
+   "purpose": "Du bist bestimmt, die Säule zu sein. Viele lehnen sich an dich, und deine Entscheidungen festigen ganze Häuser. Das ist dein Platz, flieh nicht davor.",
+   "family": "Du hast die Last der Männer deiner Familie geerbt und trägst sie besser. Ein Mann deiner Linie verlor Stand oder Geld. Durch dich kehrt der Name an seinen Platz zurück.",
+   "plus": "Fest, gerecht, verlässlich, du baust auf Fundamenten.",
+   "minus": "Stur, herrisch oder vor Verantwortung fliehend.",
+   "advice": "Beherrsche dich, bevor du andere lenkst.",
+   "year": "Jahre der Verantwortung und Stellung. Ein Posten, ein Kauf oder eine große Familienentscheidung liegt in deinen Händen."
+  },
+  "5": {
+   "name": "Der Hierophant",
+   "self": "Du lebst nach Grundsätzen. Menschen suchen deinen Rat. Du hast deine Regeln und verkaufst nie ein Prinzip. Man hält dich für älter und vertraut dir heikle Dinge an.",
+   "gift": "Du lehrst und erklärst gut. Du hinterlässt Spuren in jedem, den du unterrichtest. Du machst Schweres leicht. Du wirst lehren, schreiben oder Kurse geben, und Schüler merken sich deine Worte.",
+   "karma": "Deine Lektion ist, zu lernen, bevor du urteilst, und niemandem deinen Weg aufzuzwingen. Menschen widersprechen allem, woran du glaubst, und sind deine wahren Lehrer. Nimmst du den Unterschied an, steigst du.",
+   "love": "Deine Liebe ist ernst und führt zur Bindung. Wer ehrlich kommt, gehört zu dir. Flüchtige Affären ermüden dich und halten nicht. Für dich ist das Band ein Gelübde, und du findest jemanden, der es mitträgt.",
+   "money": "Einkommen kommt aus Studium, Abschlüssen und Beratung. Alles Gelernte kehrt als Geld zurück. Ein Abschluss, ein Kurs oder ein beherrschtes Fach wird die Wende. Geld fürs Lernen kommt vielfach zurück.",
+   "purpose": "Du bist bestimmt, dein Wissen weiterzugeben. Du wirst das Glied zwischen Alt und Neu. Was du lehrst, wird wiederholt, auch wenn du fort bist.",
+   "family": "Du hast feste Werte geerbt, erneuerst sie und bewahrst das Gute. Deine Familie hielt an strengen Bräuchen, manche drückten dich. Du behältst das Edle und lässt das Verletzende.",
+   "plus": "Ehrlich, geachtet, ein Ratgeber, der zum Guten vereint.",
+   "minus": "Du predigst, urteilst und hältst nur deine Sicht für richtig.",
+   "advice": "Höre zu, wie du gehört werden willst.",
+   "year": "Jahre des Lernens und förmlicher Bindungen. Studium, Vertrag oder Ehe, und ein weiser Mensch lenkt deinen Weg."
+  },
+  "6": {
+   "name": "Die Liebenden",
+   "self": "Dein Leben besteht aus Entscheidungen, dein Herz ist der Kompass. Wen du liebst, der trifft dich tief, Freude und Kummer stehen sofort im Gesicht. Du wirst gern bewundert, und es gibt viel zu bewundern.",
+   "gift": "Du bringst Menschen zusammen. Arbeit in Partnerschaft gelingt dir. Du hast Sinn für Schönheit, Klang und Bild und nimmst Menschen die Scheu. Du hast Erfolg in Öffentlichkeitsarbeit, Schönheit, Kunst und Beratung.",
+   "karma": "Deine Lektion ist, ohne Zögern zu wählen. Die gemiedene Entscheidung kehrt wieder, bis du sie triffst. Du erlebst ein Dreieck oder stehst zwischen zwei Menschen oder Wegen. Das Schicksal lehrt dich, was du willst, nicht was andere wollen.",
+   "love": "Liebe ist die Überschrift deines Schicksals. Du stehst zwischen zwei Wegen, und die Wahl des Herzens bringt Freude. Die erste Liebe hinterlässt eine lange Spur, die zweite gibt das Erträumte. Hörst du auf, Vollkommenheit zu suchen, steht sie vor dir.",
+   "money": "Dein Geld wächst mit dem richtigen Partner und geliebter Arbeit. Du lehnst eine bequeme Stelle für eine geliebte ab, und das öffnet dein Einkommen. Wähle den Geschäftspartner wie den Lebenspartner.",
+   "purpose": "Du bist bestimmt zu zeigen, was aufrichtige Liebe heißt. Um dich versöhnen sich Herzen und entstehen Bande. Deine Gegenwart erinnert: Liebe ist möglich.",
+   "family": "Du hast ein zartes Herz geerbt und heilst, was in der Familie zerbrach. Es gab eine Ehe ohne Liebe oder eine verbotene Liebe. Du wählst mit dem Herzen und schließt die alte Geschichte.",
+   "plus": "Beliebt, liebevoll, anziehend, aufrichtig.",
+   "minus": "Abhängig von Meinungen, unentschlossen, ständig vergleichend.",
+   "advice": "Wähle und schau nicht zurück.",
+   "year": "Jahre der Liebe und Wahl. Eine wichtige Begegnung oder Weggabelung, und die Entscheidung des Herzens begleitet dich lange."
+  },
+  "7": {
+   "name": "Der Wagen",
+   "self": "Du stehst nicht still. Du wurdest geboren, um zu überholen und zu siegen. Warten liegt dir nicht, du liebst den Weg mehr als die Ankunft. Mit dem Ziel vor Augen vergisst du die Müdigkeit.",
+   "gift": "Deine Gabe ist Antrieb. Du erreichst, was andere unmöglich nennen. Du lernst in Bewegung und führst im Gehen. Sport, Führung, Verkehr, Reisen und Projekte sind deine Felder.",
+   "karma": "Deine Lektion ist, die eigenen Zügel zu halten. Weißt du, was du willst, hält dich nichts. Du stolperst, wenn du ziellos rennst oder gegen Nicht-Feinde kämpfst. Wähle eine Schlacht, und du gewinnst sie und dich.",
+   "love": "Die Liebe findet dich unterwegs. Du verfolgst, wen du willst, und eroberst ihn. Du brauchst einen Partner neben dir, nicht hinter dir. Er kommt aus einer anderen Stadt oder auf ungeplantem Weg.",
+   "money": "Geld folgt Reisen, Bewegung und Wettbewerb. Bewegst du dich, bewegt es sich. Reise, Umzug oder Arbeitswechsel heben dein Einkommen. An einem Ort zu sitzen schließt die Tür.",
+   "purpose": "Du bist bestimmt, den Weg freizumachen und zu zeigen, dass Ankommen geht. Du kommst zuerst an und reichst dann die Hand zurück. Deine Geschichte ist Beweis für jeden, dem man sagte, er schaffe es nicht.",
+   "family": "Du hast Kampfgeist geerbt und gewinnst eine Schlacht, die ein Ahne verlor. Auswanderung, Krieg oder Reise hinterließ eine Wunde. Deine Bewegung macht aus der alten Flucht einen Sieg.",
+   "plus": "Mutig, wirksam, klar im Ziel, du führst zum Sieg.",
+   "minus": "Impulsiv, aggressiv, so beschäftigt, dass du Liebste vergisst.",
+   "advice": "Lege erst das Ziel fest, dann geh mit ganzer Kraft.",
+   "year": "Jahre der Bewegung. Reise, Fahrzeug oder neue Stelle, und du kommst schneller voran als gedacht."
+  },
+  "8": {
+   "name": "Die Gerechtigkeit",
+   "self": "Deine Waage ist genau, bei Unrecht schläfst du nicht. Du richtest dich selbst zuerst und vergisst kein unfaires Wort. In deiner Nähe überlegt man, bevor man spricht.",
+   "gift": "Du analysierst gerecht. Man ruft dich, wo andere nicht weiterkamen. Du zerlegst ein Problem und siehst sofort die Ursache. Recht, Buchhaltung, Verwaltung und Analyse passen zu deinem Kopf.",
+   "karma": "Was du säst, erntest du rasch. Dein Recht kehrt ganz zurück. Dein Tun kommt schneller zu dir zurück als bei anderen, im Guten wie im Bösen. Du stehst vor einem amtlichen Papier oder Streit, und Ehrlichkeit rettet dich.",
+   "love": "Du willst Liebe auf Augenhöhe. Es kommt, wer so viel gibt wie du, der Ungerechte geht. Keine Bindung mit Lüge hält bei dir, so stark sie zieht. Dein Partner ist klar und trägt die halbe Last.",
+   "money": "Geld kommt aus sauberer Arbeit, Recht und Verträgen. Lies vor dem Unterschreiben, dann gewinnst du. Nimm nie zweifelhaftes Geld: Es geht doppelt fort. Ein alter Anspruch oder verloren geglaubter Betrag erreicht dich.",
+   "purpose": "Du bist bestimmt, Rechte herzustellen und für Fairness zu sprechen. Du verteidigst einen Benachteiligten oder deckst einen Fehler auf. Dein Wort zur rechten Zeit ändert ein Urteil.",
+   "family": "Eine offene Familiensache wird durch dich gerecht geregelt. Erbe, Streit oder Schweigen blieb ungeklärt. Sprichst du ohne Partei die Wahrheit, ruhen alle.",
+   "plus": "Gerecht, geordnet, ehrlich, vertrauenswürdig.",
+   "minus": "Hart im Urteil, kritisch, du verlangst von allen Vollkommenheit.",
+   "advice": "Sei zu dir so gerecht wie zu anderen.",
+   "year": "Jahre der Abrechnung und Gerechtigkeit. Papiere, Verträge und amtliche Beschlüsse, du erntest, was du gesät hast."
+  },
+  "9": {
+   "name": "Der Eremit",
+   "self": "Deine Seele ist älter als deine Jahre. Du liebst Tiefe und wirst Lärm leid. Wenige ehrliche Freunde genügen. Aus jeder Einsamkeit kehrst du mit tieferem Gedanken zurück.",
+   "gift": "Du forschst geduldig. Du wirst zur Instanz deines Fachs. Du gehst an die Wurzeln und begnügst dich nie mit der Oberfläche. Forschung, Schreiben, Therapie und exakte Wissenschaften passen.",
+   "karma": "Deine Lektion ist, aus dem Rückzug zu treten und dein Licht zu teilen. Jeder Mensch, dem du hilfst, öffnet eine Tür. Du durchlebst eine einsame Zeit, in der alle fern scheinen. Dort findest du dich, dann kommen Menschen wie du.",
+   "love": "Die Liebe kommt spät und reif. Das Warten lohnt sich. Schnelle Beziehungen beunruhigen dich, zu Recht. Dein Mensch kommt leise aus Freundschaft oder Arbeit und versteht dich ohne Erklärung.",
+   "money": "Dein Einkommen wächst langsam und bleibt dann. Deine Erfahrung wird teuer bezahlt. Du brauchst guten Ruf statt Lärm. Die Empfehlung wandert, bis keine freie Stunde bleibt.",
+   "purpose": "Du bist bestimmt, die Lampe zu tragen für die im Dunkeln. Ältere fragen dich um Rat. Deine eigene schmerzliche Erfahrung wird anderen zur Arznei.",
+   "family": "Du hast alte Weisheit geerbt und weißt, was deine Generation nicht weiß. Jemand in deiner Familie lebte allein oder wurde fortgeschickt. Du trägst seine Weisheit, und indem du dich liebst, endet seine Einsamkeit.",
+   "plus": "Tief, weise, geduldig, vertrauenswürdig.",
+   "minus": "Zurückgezogen, geizig mit Gefühlen, scheu vor Nähe.",
+   "advice": "Dreh den Lärm leiser und kehre mit deinem Fund zu den Menschen zurück.",
+   "year": "Jahre der Besinnung und Reife. Weniger Menschen, ehrlichere, und ein Können, von dem du lebst."
+  },
+  "10": {
+   "name": "Das Rad des Schicksals",
+   "self": "Das Glück geht mit dir. Chancen kommen aus dem Nichts. Dein Leben läuft nicht gerade, jede Runde macht dich reicher. Man staunt, wie sich alles in letzter Minute fügt.",
+   "gift": "Du fängst den rechten Augenblick und bist da, wenn Glück verteilt wird. Du riechst die Gelegenheit früher und weißt, wann ein- und aussteigen. Handel, Anlage und Marketing sind deine Glücksfelder.",
+   "karma": "Deine Lektion ist vertrauen und loslassen. Kämpfst du nicht mehr gegen den Wandel, dreht sich das Rad für dich. Du verlierst die Kontrolle über etwas und merkst, dass der Verlust dich rettete. Handle, warte nicht: Glück kommt zu dem, der sich bewegt.",
+   "love": "Ein schicksalhaftes Treffen wartet. Es kommt zufällig und ändert deine Tage. Ein verschobener Termin oder Umweg führt zum Geschriebenen. Du planst diese Liebe nicht, sie plant dich.",
+   "money": "Geld kommt in plötzlichen Wellen. Nach jedem Fall steigst du höher. Gib in fetten Tagen nicht alles aus. Die Geldchance kommt zweimal: Verpasst du die erste, greif die zweite.",
+   "purpose": "Du bist bestimmt zu beweisen, dass nach der Not die Erleichterung folgt. Man sieht an dir, dass die Welt sich dreht. Verzagte hoffen wieder, wenn sie dich hören.",
+   "family": "Du hast Glück aus den Gebeten der Vorfahren geerbt. In deiner Linie gab es Reichtum und Verlust. Deine Runde ist die aufwärts.",
+   "plus": "Zuversichtlich, glücklich, biegsam, du gewinnst am Wandel.",
+   "minus": "Träge im Warten auf Glück oder gegen jeden Wandel.",
+   "advice": "Geh mit dem Strom, die Hand am Ruder.",
+   "year": "Jahre, die sich zu deinen Gunsten drehen. Ort, Arbeit oder Lage ändern sich plötzlich, und eine seltene Chance kommt."
+  },
+  "11": {
+   "name": "Die Kraft",
+   "self": "Ein ruhiger Löwe lebt in dir. Deine Geduld schlägt fremde Gewalt. Du trägst, was andere nicht tragen, und klagst nicht. Hält man dich für erledigt, kommst du stärker zurück.",
+   "gift": "Du hältst durch und machst Mut. Du stemmst ein Projekt, an dem andere scheiterten. Deine Energie reicht für dich und deine Leute. Sport, Führung, Außendienst und Tierpflege lassen dich glänzen.",
+   "karma": "Deine Lektion ist, den Zorn zu zähmen. Beherrschst du dich, wird dir gegeben, was du willst. Zorn ist deine große Prüfung. Jede eingetretene Tür schließt sich wieder, jede geduldig beklopfte öffnet sich.",
+   "love": "Deine Liebe ist feurig und treu. Wen du wählst, lässt du nicht. Du bist eifersüchtig und beschützend, deine Liebe füllt den Raum. Dein Partner ist still stark und fürchtet dein Feuer nicht noch löscht er es.",
+   "money": "Geld kommt aus eigener Mühe und Ausdauer. Du baust deinen Wohlstand selbst. Erst schuftest du, dann kommt eine große Welle. Arbeite nicht bis zur Erschöpfung: Ruhe gehört zum Einkommen.",
+   "purpose": "Du bist bestimmt, Schwache zu schützen und sanfte Stärke zu lehren. Wer keine Stimme hat, steht hinter dir. Deine Kraft soll stützen, nicht besiegen.",
+   "family": "Du hast die Härte der Familie geerbt und machst Mitgefühl daraus. Männer und Frauen deiner Linie lebten Strenge und lernten zu schweigen. Du sagst: genug.",
+   "plus": "Mutig, geduldig, treu, Herr deiner selbst.",
+   "minus": "Jähzornig, hart zu dir und anderen.",
+   "advice": "Stärke ist, zu können und dennoch Güte zu wählen.",
+   "year": "Jahre von Anstrengung und Sieg. Du trägst mehr als sonst, merkst deine Stärke und endest mit einem stolzen Erfolg."
+  },
+  "12": {
+   "name": "Der Gehängte",
+   "self": "Du siehst die Welt aus einem Winkel, den sonst keiner sieht. Du entscheidest langsam, weil du alle Seiten siehst. Dein Herz ist barmherzig und gibt, ehe man bittet.",
+   "gift": "Deine Fantasie ist ihrer Zeit voraus. Lösungen kommen, wenn du anhältst und still wirst. Kunst, Design, Schreiben und Hilfsarbeit öffnen deine Seele.",
+   "karma": "Deine Lektion ist, kein Opfer zu sein. Beim ersten Nein kommt dein Leben in Gang. Dein Leben hängt eine Weile, alles scheint zu stehen. In der Pause siehst du den wiederholten Fehler, dann geht es schnell.",
+   "love": "Du liebst mit allem. Wer das schätzt, kommt, wenn du deinen Wert kennst. Du hast Geliebte gerettet statt geliebt. Der bestimmte Partner braucht keine Rettung und reicht dir die Hand.",
+   "money": "Geld kommt aus Kunst, ungewöhnlichen Ideen und Helfen. Arbeite nicht mehr umsonst. Wer deinen Dienst gratis will, nimmt von deinem Einkommen. Setzt du einen Preis, achtet man dich und zahlt.",
+   "purpose": "Du bist bestimmt, die Sichtweise der Menschen zu ändern. Du zeigst Schönheit, die keiner bemerkte. Was man heute verspottet, ahmt man morgen nach.",
+   "family": "Du hast unbedankte Opfer geerbt, beendest sie und lebst auch für dich. Jemand gab seinen Traum für die Familie auf. Lebst du deinen, heilt sein Herz.",
+   "plus": "Mitfühlend, schöpferisch, mit anderem Blick.",
+   "minus": "Du spielst das Opfer, verschiebst, wartest auf Rettung.",
+   "advice": "Sag Nein ohne Entschuldigung und sieh dein Leben sich ändern.",
+   "year": "Jahre des Stillstands und dann der Lösung. Verzögerungen haben Gründe, dein Blick ändert sich und du gehst mit neuer Sicht heraus."
+  },
+  "13": {
+   "name": "Die Wandlung",
+   "self": "Aus jedem Ende gehst du stärker hervor. Eine Phase endet, damit eine neue beginnt, und wer dich zwei Jahre nicht sah, erkennt dich kaum. Du fürchtest die Wahrheit nicht, auch wenn sie schmerzt.",
+   "gift": "Du baust wieder auf, was andere abschrieben. Du weißt, wann etwas enden muss, das ist selten. Neustart von Projekten, Sanierung, Coaching und Beistand gelingen dir.",
+   "karma": "Deine Lektion ist, Beendetes loszulassen. Das Schicksal nimmt es, um Besseres zu geben. Eine Tür, die du für dein Leben hieltest, schließt sich. Klopfe nicht wieder: Hinter der nächsten wartet Größeres.",
+   "love": "Die Liebe stellt dein Leben um und öffnet eine bessere Zeit. Eine alte Beziehung muss enden, ehe dein Mensch kommt. Räum die Vergangenheit aus dem Herzen, und er kommt bald.",
+   "money": "Geld kommt aus Erneuerung, Wandel und eigenem Geschäft. Jedes Ende bringt ein größeres Einkommen. Ein Berufswechsel öffnet dir das Geld, nicht das Aushalten. Du fängst mindestens einmal neu an und verdienst mehr.",
+   "purpose": "Du bist bestimmt, andere aus Krisen zu führen. Wer alles verlor, kommt, und du zeigst ihm den Anfang. Du überzeugst, weil du es erlebt hast.",
+   "family": "Du hast eine alte Angst vor Wandel geerbt und überwindest sie. In deiner Linie gab es einen plötzlichen Verlust, von dem niemand sprach. Dein Mut zu reden bringt Generationen Ruhe.",
+   "plus": "Erneuert, mutig, fähig zum angstfreien Neubeginn.",
+   "minus": "Am Alten klammernd, ängstlich oder schroff abbrechend.",
+   "advice": "Lass heute, was vorbei ist, und trag es nicht ins Morgen.",
+   "year": "Jahre der Verwandlung. Job, Bindung oder Gewohnheit endet, Würdigeres tritt ein, und du wirst ein neuer Mensch."
+  },
+  "14": {
+   "name": "Die Mäßigung",
+   "self": "Du bist das Gleichgewicht zwischen den Seiten. Deine Ruhe heilt. Geschrei und Übermaß ermüden dich, du suchst überall Sinn. Deine Gegenwart beruhigt Zornige ohne Worte.",
+   "gift": "Du mischst, versöhnst und schaffst Feines aus wenig. Du verbindest, was keiner für vereinbar hält. Musik, Küche, Naturheilkunde und Design kommen harmonisch aus deinen Händen.",
+   "karma": "Deine Lektion ist Geduld. Was du drängst, stolpert; was du vertrauend erwartest, kommt ganz. Du schwankst zwischen Extremen, bis du die Mitte findest. Gib nicht zu viel und halte nicht zu viel zurück, dann ruht das Leben.",
+   "love": "Eine stille Liebe, die täglich wächst. Dein Partner bringt deinem Herzen Frieden. Trau keinem Feuer eines Tages. Die bestimmte Liebe beginnt gewöhnlich, dann kannst du nicht ohne sie.",
+   "money": "Einkommen ist ausgewogen und stetig. Geduldig Erspartes wird Kapital. Zwei Einkommen passen besser als eines. Du verbindest zwei Tätigkeiten, und aus der Mischung kommt der größte Gewinn.",
+   "purpose": "Du bist bestimmt zu versöhnen und Harmonie zu schaffen. Du wirst die Brücke zwischen Streitenden. Wo du sitzt, werden Stimmen leiser und Lösungen beginnen.",
+   "family": "Du hast gegensätzliche Züge geerbt und machst einen Segen daraus. Vaters Haus und Mutters Haus sind zwei Welten. Bei dir treffen sie sich in Frieden.",
+   "plus": "Ruhig, ausgeglichen, geschmackvoll, mit schöner Seele.",
+   "minus": "Du unterdrückst Gefühle oder gehst ins Extrem.",
+   "advice": "Wenig und dauerhaft ist besser als viel und abgebrochen.",
+   "year": "Jahre der Ruhe und Heilung. Du findest dein Gleichgewicht, Beziehungen bessern sich und Geduld trägt Frucht."
+  },
+  "15": {
+   "name": "Das Verlangen",
+   "self": "Du hast eine Anziehung, der man schwer widersteht, und grenzenlosen Ehrgeiz. Man spürt dich, ehe du sprichst, liebt oder fürchtet dich, nichts dazwischen. Du willst das Beste und entschuldigst dich nicht.",
+   "gift": "Du liest Menschen und weißt, was sie wollen, ehe sie es sagen. Du kennst ihre Schlüssel und verkaufst jede Idee. Medien, Finanzen, Psychologie und Marketing geben dir echten Einfluss.",
+   "karma": "Deine Lektion ist, deine Wünsche zu besitzen statt von ihnen besessen zu sein. Befreie dich, und alles kommt. Ein schneller, glänzender Weg lockt. Wer ihn geht, zahlt doppelt; wer vorbeigeht, erhält weit mehr.",
+   "love": "Starke Anziehung und Eifersucht. Deine Liebe hält, wenn du sie nicht erdrückst. Mehrere hängen gleichzeitig an dir. Es bleibt, bei wem du frei bist; verwechsle Leidenschaft nicht mit Schmerz.",
+   "money": "Die Tür zum Geld steht weit offen. Du verdienst gut, solange dein Weg sauber bleibt. Geld kommt leicht und geht ebenso. Begrenze Ausgaben und Schein, dann baust du echten Reichtum.",
+   "purpose": "Du bist bestimmt, dich zu befreien und den Weg zu zeigen. Du holst Menschen aus Bindungen, die ihre Tage fraßen. Wer die Kette kannte, kennt den Schlüssel.",
+   "family": "Du hast eine Anhaftung an Geld oder Menschen geerbt und brichst sie. Jemanden deiner Linie beherrschten Geld, Eifersucht oder eine schwere Gewohnheit. Die Kette endet bei dir.",
+   "plus": "Magnetisch, ehrgeizig, einflussreich, ein tiefer Menschenkenner.",
+   "minus": "Du klammerst, manipulierst, bist eifersüchtig und beherrschend.",
+   "advice": "Was du nicht lassen kannst, besitzt dich: Lerne loszulassen.",
+   "year": "Jahre von Versuchung, Geld und starkem Verlangen. Viele Angebote kommen, deine Grundsätze werden geprüft, und wer sauber bleibt, gewinnt."
+  },
+  "16": {
+   "name": "Der große Umbruch",
+   "self": "Du reißt ein, um höher zu bauen. Verstellung erträgst du nicht. Die Wahrheit kommt aus dir, auch wenn Schweigen leichter wäre. Du bleibst nicht lange, wo nichts zu dir passt.",
+   "gift": "Du siehst den Riss, bevor die Mauer fällt, und wagst die Reparatur. Du weißt, wo der Fehler liegt, in Wänden und in Menschen. Ingenieurwesen, Bau, Programmierung und Krisenarbeit passen genau.",
+   "karma": "Deine Lektion ist, freiwillig zu ändern. Klammerst du dich an ein rissiges Haus, rüttelt das Schicksal daran und gibt dir festeren Grund. Etwas Sicher-Geglaubtes fällt: Haus, Arbeit oder Bindung. Später sagst du: Ohne den Fall wäre ich nicht angekommen.",
+   "love": "Eine plötzliche Begegnung weckt dich und schreibt deine Pläne um. Jede Höflichkeitsbeziehung bricht bei dir rasch. Dein Partner kommt ohne Vorrede und sagt die Wahrheit, darum bleibt er.",
+   "money": "Geld kommt aus Bauen, Reparieren und neuen Vorhaben. Ein großer Sprung wartet. Er folgt direkt auf eine Krise. Leg einen Teil zurück und geh ins Projekt, das andere fürchten.",
+   "purpose": "Du bist bestimmt, Menschen zu wecken und mit ihnen neu zu beginnen. Du sagst, was alle zu sagen fürchten. Nach deinem Wort ist nichts wie zuvor, und das ist der Sinn.",
+   "family": "Alte Streitigkeiten enden durch dich, die Familie findet zusammen. Sie verlor Haus, Stand oder Einheit. Du baust sie Stein für Stein wieder auf.",
+   "plus": "Kühn, ehrlich, du baust nach jeder Krise neu.",
+   "minus": "Leichtsinnig, scharf, du reißt ein, ehe du denkst.",
+   "advice": "Flicke den Riss, solange er klein ist.",
+   "year": "Jahre der Erschütterung und dann des Aufbaus. Schwaches trennt sich vom Starken, du wechselst Haus, Arbeit oder Überzeugung und baust auf festem Grund."
+  },
+  "17": {
+   "name": "Der Stern",
+   "self": "In dir ist ein Licht, das Blicke zieht. Die Hoffnung verlässt dich nicht. Man erinnert sich nach einer Begegnung an dich. Selbst an schwersten Tagen bleibt etwas hell, daraus stehst du auf.",
+   "gift": "Du inspirierst und gehörst vor Menschen. Dein Name wird bekannt. Kamera, Bühne, Schreiben, Design und Inhalte sind für dich gemacht. Ein Talent genügt, dein Leben zu ändern, wenn du es veröffentlichst.",
+   "karma": "Deine Lektion ist, gesehen zu werden. Versteckst du die Gabe, erlischt das Geld; zeigst du sie, strahlt es. Du fürchtest Auftritt und Gerede, das einzige Schloss. Es bricht, wenn du das erste Werk zeigst, ohne auf Vollkommenheit zu warten.",
+   "love": "Jemand sieht dich, wie du gesehen werden willst. Versteck dich nicht hinter Rolle oder Bild. Der Bestimmte liebt dein wahres Ich, nicht deinen Ruhm.",
+   "money": "Geld kommt aus Kreativität und Sichtbarkeit. Dein Name allein verdient. Deine Arbeit wird über einen Bildschirm oder eine bekannte Empfehlung bekannt. Hebe dann den Preis: Der Wert ist deiner.",
+   "purpose": "Du bist bestimmt, ein Vorbild der Hoffnung zu sein. Ein Fremder schreibt dir: Wegen dir gab ich nicht auf. Dann verstehst du deine Sendung.",
+   "family": "Du erfüllst vor allen die Träume, die deine Familie verschob. Einem Begabten sagte man, Talent mache nicht satt. Du bist die Antwort.",
+   "plus": "Inspirierend, begabt, bescheiden, ein Hoffnungsbringer.",
+   "minus": "Eitel oder ängstlich vor dem Zeigen, du träumst ohne Tun.",
+   "advice": "Zeig deine Arbeit heute, auch unfertig.",
+   "year": "Jahre der Sichtbarkeit. Dein Talent wird anerkannt, neue Menschen kennen dich, und ein alter Wunsch erfüllt sich."
+  },
+  "18": {
+   "name": "Der Mond",
+   "self": "Deine Innenwelt ist weit, und Träume werden wahr. Du nimmst die Gefühle eines ganzen Raums auf, darum brauchst du Zeit für dich. Nachts klärt sich der Geist und die besten Ideen kommen.",
+   "gift": "Deine Gaben sind Fantasie, Intuition und Bewegen durch Wort und Bild. Was du schreibst oder zeichnest, berührt, weil es echt ist. Träume warnen dich vor Ereignissen.",
+   "karma": "Deine Lektion ist, die Ängste zu besiegen. Was du dir vorstellst, geschieht: Stell dir vor, was du willst. Du vergrößerst Sorgen, bis sie echt wirken. Stell dich einer, lache über ihre Kleinheit, und die anderen fallen.",
+   "love": "Eine Liebe voll Geheimnis und Sehnsucht. Die Wolken reißen auf, der Aufrichtige bleibt. Einmal täuscht dich ein Bild, das du selbst maltest, nicht der Mensch. Beim nächsten Mal siehst du ihn, wie er ist.",
+   "money": "Einkommen kommt aus Kunst, Schreiben, Psychologie und Astrologie und wächst mit Selbstvertrauen. Lies jede Abmachung und unterschreibe nichts Unklares. Geld wächst durch Nachtarbeit, Kreatives oder Arbeit daheim.",
+   "purpose": "Du bist bestimmt, zu erhellen, wovor Menschen sich fürchten. Du gehst furchtlos mit ihnen durchs Dunkel. Wer bei dir sitzt, versteht sich danach.",
+   "family": "Du hast die Sorge der Familie geerbt und löst sie durch Bewusstsein. Die Unruhe der Mütter erreichte dich als Kind. Dein Frieden heute erreicht Vorfahren und Nachkommen.",
+   "plus": "Sensibel, schöpferisch, intuitiv, ein Seelenleser.",
+   "minus": "Voller Verdacht, wechselhaft, in Fantasie flüchtend.",
+   "advice": "Frag deine Angst: Ist das wirklich geschehen?",
+   "year": "Jahre von Geheimnis und Traum. Die Wahrheit über jemanden wird klar, deine Kreativität blüht, und eine alte Angst fällt."
+  },
+  "19": {
+   "name": "Die Sonne",
+   "self": "Du bist Wärme und Freude. Erfolg ist, wo du bist. Neben dir entspannt man sich und lacht mehr. In dir lebt ein Kind, das nicht alt wird, das Geheimnis deines Glücks.",
+   "gift": "Du führst mit Liebe und machst Menschen froh. Du hebst jeden Raum und verbindest Jung und Alt. Lehre, Medien, Führung und Arbeit mit Kindern passen.",
+   "karma": "Deine Lektion ist, ohne Stolz zu strahlen. Teile deinen Erfolg, und er verdoppelt sich. Du lernst: Licht braucht keinen Applaus. Auf Lob zu warten ermüdet; von Herzen geben bringt es ungebeten.",
+   "love": "Offenes Glück wartet, ein Haus voll Lachen. Du liebst offen und verbirgst nichts. Dein Partner ist stolz auf dich, und eure Verbindung wird ein Glückspunkt.",
+   "money": "Reichtum ist für Menschen wie dich geschrieben. Wo dein Herz ist, blüht es. Großzügigkeit mehrt dein Geld. Du gibst anderen die Chance, mit dir zu arbeiten.",
+   "purpose": "Du bist bestimmt, Leben mit Licht zu füllen und viele zu führen. Wo Trauer ist, ruft man dich. Deine Aufgabe ist, ans Frohsein zu erinnern.",
+   "family": "Du hast Würde geerbt und hebst den Familiennamen. Eine unvollendete Freude wird durch dich vollkommen: Hochzeit, Erfolg oder Geburt, die alle vereint.",
+   "plus": "Strahlend, großzügig, erfolgreich, bei Jung und Alt beliebt.",
+   "minus": "Stolz, kontrollierend, beleidigt, wenn man dich übersieht.",
+   "advice": "Teile deine Freude: Sie wächst beim Teilen.",
+   "year": "Jahre von Freude und Erfolg. Frohe Nachricht, Bindung, Kind oder Ehrung, und offene Türen."
+  },
+  "20": {
+   "name": "Das Erwachen",
+   "self": "Du hast eine eigene Berufung. Eines Tages erwachst du und weißt, wozu du kamst. Ein sinnloses Leben nimmst du nicht an. Ein Augenblick teilte deine Jahre in davor und danach, oder er kommt.",
+   "gift": "Du belebst Menschen und verstehst Familienbande. Du liest die Fäden zwischen Generationen und weißt, wo eine Wunde begann. Medien, Geschichte, Familienberatung und Musik sind deine Stärke.",
+   "karma": "Deine Lektion ist, Familie und dir zu vergeben. An dem Tag öffnet sich ein neues Schicksal. Ein ungesagtes Wort zu einem Elternteil verzögert vieles. Sag es oder vergib im Herzen, und Erleichterung kommt erstaunlich schnell.",
+   "love": "Eine Liebe kehrt zurück oder jemand, den du ewig zu kennen glaubst. Die Geschichte scheint vor dem Treffen begonnen zu haben. Mit ihm heilst du, was eine alte Beziehung verdarb.",
+   "money": "Einkommen hängt an Familie, Medien und dem Beleben des Alten. Familienbetrieb, altes Haus oder ererbtes Handwerk wird zur Quelle. Du bist an dieser Tür schon vorbeigegangen.",
+   "purpose": "Du bist bestimmt, deine Familie zu vereinen und aufzurichten. Jahrelang Getrennte treffen sich deinetwegen. Du bist der Grund für den ersten Anruf.",
+   "family": "Du bist erwählt, alten Groll zu beenden und eine neue Seite zu beginnen. Die Kraft der ganzen Linie steht hinter dir. Alle, die vor dir kämpften, schieben dich voran.",
+   "plus": "Bewusst, vergebend, weckend, der Familie treu.",
+   "minus": "Nachtragend, anklagend, die Last aller tragend.",
+   "advice": "Vergib, um frei zu sein, nicht damit andere sich wohlfühlen.",
+   "year": "Jahre des Erwachens und der Nachrichten. Jemand von früher kehrt zurück, eine Familiensache klärt sich, und ein Ruf kommt, den du nicht überhörst."
+  },
+  "21": {
+   "name": "Die Welt",
+   "self": "Die ganze Welt ist dein Zuhause. Grenzen halten dich nicht. Wird deine Welt klein, wird dir eng. Du verstehst fremde Kulturen schnell und hast sehr verschiedene Freunde.",
+   "gift": "Du verstehst jede Art Mensch und beendest, was du beginnst. Sprachen, Reisen, Welthandel und Onlinearbeit sind deine Felder. Du gehörst zu den wenigen, die ein Projekt ins Ziel bringen.",
+   "karma": "Deine Lektion ist, den Horizont zu weiten. Reisen und Offenheit entriegeln dein Schicksal. Angst oder Familie wollen dich halten. Die Entscheidung, die deine Welt weitet, ist die aufgeschobene.",
+   "love": "Die Liebe öffnet dir die Welt und verschließt sie nie. Dein Mensch kommt aus der Ferne oder einer anderen Kultur. Ihr trefft euch auf Reisen oder am Bildschirm, und du fühlst dich ganz.",
+   "money": "Geld kommt aus weitem Handel, Sprachen und Arbeit über Länder. Deine Kunden sind nicht nur in deiner Stadt. Biete der Welt an, und das Einkommen vervielfacht sich.",
+   "purpose": "Du bist bestimmt, deine Botschaft weiter zu tragen, als du denkst. Du vollendest, was viele nicht schafften. Dein Werk überquert Grenzen, die du nie überquerst.",
+   "family": "Du lebst die Reisen, die deine Familie ersehnte. Jemand wollte fort und blieb. Dein erster Schritt ins Ungewohnte ist auch seiner.",
+   "plus": "Offen, erfolgreich, du vollendest und vereinst.",
+   "minus": "Aus Angst verschlossen oder überall fremd.",
+   "advice": "Weite deine Karte. Das Schicksal wartet außerhalb der Gewohnheit.",
+   "year": "Jahre der Vollendung und Weitung. Du beendest Großes, Reise oder Auslandsarbeit kommt, ein weiterer Kreis öffnet sich."
+  },
+  "22": {
+   "name": "Der freie Geist",
+   "self": "Deine Seele ist ein freies Kind. Du beginnst bei null ohne Angst. Niemand presst dich in eine Form. Du lachst, wo andere weinen, und kommst darum immer durch.",
+   "gift": "Du bist abenteuerlustig und siehst Chancen, die andere fürchten. Du siehst eine offene Tür, wo andere eine Wand sehen. In neuer Arbeit ohne Regeln hast du Erfolg.",
+   "karma": "Deine Lektion ist, bewusst zu springen. Vertrau dem Weg, unter jedem Schritt erscheint Boden. Chaos und Flucht vor Bindung sind deine Prüfung. Wahre Freiheit kommt, wenn du eine Bindung wählst und liebst.",
+   "love": "Eine spontane, ungeplante Liebe mit jemandem, der dir die Flügel lässt. Wer dich einengt, verliert dich über Nacht. Dein Partner ist eine verwandte Seele, die mit dir spielt und reist, ohne jeden Schritt zu prüfen.",
+   "money": "Geld kommt aus freier Arbeit, neuen Ideen und Bewegung, wenn du ihm nicht nachjagst. Die feste Stelle erstickt dich, du gehst. Nach kurzer Angst kommt Einkommen aus dem Spaß.",
+   "purpose": "Du bist bestimmt zu zeigen, dass das Leben größer als die Angst ist. Du lebst, wie viele wollen und nicht wagen. Dein Anblick treibt jemanden aus dem Käfig.",
+   "family": "Du hast schwere Bräuche geerbt und löst dich als Erster. Die Regeln der Familie wurden nicht für dich geschrieben. Gehst du in Liebe hinaus, atmen die Nachkommen.",
+   "plus": "Frei, verspielt, zuversichtlich, offen für Neues.",
+   "minus": "Verantwortungslos, zerstreut, ohne Bindung beginnend.",
+   "advice": "Spring, aber sieh, wohin du trittst.",
+   "year": "Jahre des Aufbruchs. Du verlässt, was hielt, beginnst ein unerwartetes Abenteuer, mit Anfängerglück."
+  }
+ }
+}

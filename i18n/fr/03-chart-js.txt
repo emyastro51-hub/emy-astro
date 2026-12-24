@@ -41,8 +41,8 @@
 => Longitude
 @@ فرق التوقيت عن غرينتش (ساعات)
 => Décalage par rapport à UTC (heures)
-@@ ارسم الخريطة
-=> Calculer le thème
+@@ استخرج الخريطة
+=> Voir mon thème
 @@ خرائطي المحفوظة
 => Mes thèmes enregistrés
 @@ جاري تجهيز الحسابات…
@@ -583,12 +583,12 @@
 => Le calcul utilise la Swiss Ephemeris, l'une des bibliothèques astronomiques les plus précises, directement dans votre navigateur. Les fuseaux horaires et l'heure d'été sont déterminés automatiquement à partir de votre date et de votre ville de naissance, et vous pouvez aussi saisir à la main les coordonnées et le décalage horaire.
 @@ ما نظام البيوت المستخدم؟
 => Quel système de maisons est utilisé ?
-@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
-=> Placidus est le système par défaut. Vous pouvez passer à Whole Sign, Equal, Koch, Porphyry, Regiomontanus ou Campanus depuis le menu « Système de maisons » sous le thème.
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Placidus est le système par défaut. Vous pouvez choisir Signes entiers, Maisons égales, Koch, Porphyre, Regiomontanus ou Campanus dans le menu « Système de maisons », au-dessus des tableaux.
 @@ هل الحاسبة مجانية؟
 => Le calcul est-il gratuit ?
-@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
-=> Oui. Le calcul et la courte interprétation de vos positions sont entièrement gratuits. Vous pouvez enregistrer vos thèmes dans votre navigateur, les partager par un lien et les télécharger en image.
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Oui. Le calcul et la courte interprétation de vos positions sont entièrement gratuits. Vous pouvez enregistrer vos thèmes dans le navigateur et les partager par un lien.
 @@ قراءة 3 أسئلة
 => Lecture de 3 questions
 @@ باقة الدراسة والتخصص

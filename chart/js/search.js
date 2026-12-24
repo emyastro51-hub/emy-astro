@@ -6,7 +6,7 @@
 // The index is chart/data/search/<lang>.json, built by tools/build-search.py.
 
 const LANG = document.documentElement.lang || 'ar';
-const up = /\/(en|es|fr|pt|de|tr|it|id|ru|zh|ja|hi)\//.test(location.pathname) ? '../' : '';
+const up = /\/(en|es|fr|pt|de|tr|it|id|ru|zh|ja|hi|ko|pl|vi)\//.test(location.pathname) ? '../' : '';
 const RECENT = 'emy-search';
 
 const TEXTS = {
@@ -62,6 +62,18 @@ const TEXTS = {
     clear: 'मिटाएँ', popular: 'सबसे ज़्यादा खोजे गए', none: '“{q}” के लिए कोई नतीजा नहीं मिला', noneHint: 'कोई दूसरा शब्द आज़माएँ या हमसे सीधे पूछें:',
     contact: 'Telegram पर संपर्क करें', mine: 'आपकी राशि: {name}', mineSub: 'आपकी सहेजी गई जन्म तिथि के अनुसार',
     popularList: ['आज का राशिफल', 'जन्म कुंडली', 'अनुकूलता', 'दाम', 'राशियाँ', 'कोर्स'] },
+  ko: { label: '검색', placeholder: '검색: 내 별자리, 가격, 궁합…', cancel: '취소', recent: '최근 검색',
+    clear: '지우기', popular: '인기', none: '“{q}” 검색 결과가 없습니다', noneHint: '다른 단어로 검색하거나 직접 문의하세요:',
+    contact: '텔레그램 문의', mine: '내 별자리: {name}', mineSub: '저장한 생년월일 기준',
+    popularList: ['오늘의 운세', '출생 차트', '궁합', '가격', '별자리', '강좌'] },
+  pl: { label: 'Szukaj', placeholder: 'Szukaj: mój znak, ceny, dopasowanie…', cancel: 'Anuluj', recent: 'Ostatnie wyszukiwania',
+    clear: 'Wyczyść', popular: 'Popularne', none: 'Brak wyników dla „{q}”', noneHint: 'Spróbuj innego słowa lub napisz do nas:',
+    contact: 'Kontakt na Telegramie', mine: 'Mój znak: {name}', mineSub: 'Na podstawie zapisanej daty urodzenia',
+    popularList: ['Horoskop na dziś', 'Horoskop urodzeniowy', 'Dopasowanie', 'Ceny', 'Znaki zodiaku', 'Kurs'] },
+  vi: { label: 'Tìm kiếm', placeholder: 'Tìm: cung của tôi, giá, hợp đôi…', cancel: 'Hủy', recent: 'Tìm kiếm gần đây',
+    clear: 'Xóa', popular: 'Phổ biến', none: 'Không có kết quả cho “{q}”', noneHint: 'Thử từ khác hoặc nhắn cho chúng tôi:',
+    contact: 'Liên hệ qua Telegram', mine: 'Cung của tôi: {name}', mineSub: 'Theo ngày sinh đã lưu',
+    popularList: ['Tử vi hôm nay', 'Bản đồ sao', 'Hợp đôi', 'Giá', 'Cung hoàng đạo', 'Khóa học'] },
 };
 const T = TEXTS[LANG] || TEXTS.en;
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

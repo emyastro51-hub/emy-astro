@@ -1,0 +1,556 @@
+{
+ "ui": {
+  "tap": "Chạm vào con số bất kỳ, bài đọc sẽ hiện dưới ma trận.",
+  "your": "Ma trận định mệnh của bạn",
+  "share": "Chia sẻ ma trận của tôi",
+  "again": "Ngày khác",
+  "copied": "Đã chép liên kết",
+  "pick": "Chọn ngày, tháng và năm.",
+  "badDate": "Ngày này không tồn tại.",
+  "book": "Để được đọc ma trận chi tiết, nhắn @iplan4 trên Telegram.",
+  "shareText": "Đây là Ma trận định mệnh của tôi. Xem của bạn:",
+  "chart": "Lập bản đồ sao của bạn",
+  "main": "Các số cốt lõi",
+  "self": "Bạn và thiên phú",
+  "lm": "Tình yêu và tiền bạc",
+  "dad": "Dòng cha",
+  "mom": "Dòng mẹ",
+  "aim": "Sứ mệnh đời bạn",
+  "ages": "Những năm trong đời",
+  "agesNote": "Mỗi giai đoạn đời có năng lượng riêng. Chạm vào để đọc điều nó mang.",
+  "plus": "Khi năng lượng thuận cho bạn",
+  "minus": "Khi nó quay lưng với bạn",
+  "advice": "Lời khuyên của số phận",
+  "years": "tuổi",
+  "range": "Từ {a} đến {b} tuổi",
+  "at": "{a} tuổi",
+  "now": "Hiện bạn đang ở năng lượng",
+  "period": "Giai đoạn này mang gì",
+  "reading": "Điều được viết cho bạn",
+  "decade": "Từ {a} đến {b} tuổi",
+  "dadLine": "dòng cha",
+  "momLine": "dòng mẹ"
+ },
+ "pos": {
+  "E": {
+   "name": "Trung tâm: cốt lõi của bạn",
+   "about": "Trái tim của ma trận và năng lượng gốc của bạn. Bạn trở về đó khi mệt, và cả đời bạn khởi đi từ đó.",
+   "field": "bản ngã",
+   "group": "chính"
+  },
+  "A": {
+   "name": "Tính cách: người khác thấy bạn ra sao",
+   "about": "Năng lượng ngày sinh: gương mặt lộ ra và bản tính đầu tiên của bạn.",
+   "field": "bản ngã",
+   "group": "chính"
+  },
+  "B": {
+   "name": "Món quà từ trên cao",
+   "about": "Năng lượng tháng sinh: điều được trao cho bạn không điều kiện, và bạn phải thể hiện nó.",
+   "field": "quà",
+   "group": "chính"
+  },
+  "C": {
+   "name": "Vật chất và thành tựu",
+   "about": "Năng lượng năm sinh: điều bạn làm ra và sở hữu trên đời.",
+   "field": "tiền",
+   "group": "chính"
+  },
+  "D": {
+   "name": "Bài học nghiệp",
+   "about": "Bài học lớn nhất bạn đến để học. Nó lặp lại đến khi bạn hiểu.",
+   "field": "nghiệp",
+   "group": "chính"
+  },
+  "E2": {
+   "name": "Năng lượng của bạn trong gia đình",
+   "about": "Điều bạn gom từ dòng cha và dòng mẹ, và vai trò được viết cho bạn.",
+   "field": "gia đình",
+   "group": "chính"
+  },
+  "E3": {
+   "name": "Sức mạnh trọn vẹn",
+   "about": "Cốt lõi của bạn hợp với sức mạnh gia tộc. Đây là mức cao nhất bạn làm được.",
+   "field": "quà",
+   "group": "chính"
+  },
+  "A2": {
+   "name": "Bạn và cha mẹ",
+   "about": "Điều bạn đến để học cùng cha mẹ và hàn gắn giữa hai thế hệ.",
+   "field": "gia đình",
+   "group": "bản ngã"
+  },
+  "A3": {
+   "name": "Tiếng nói của bạn",
+   "about": "Cách bạn thể hiện mình và tiếng nói đến với người khác.",
+   "field": "bản ngã",
+   "group": "bản ngã"
+  },
+  "A4": {
+   "name": "Trái tim bạn với mọi người",
+   "about": "Cách bạn yêu, gắn bó và cho đi trong quan hệ thân thiết.",
+   "field": "tình",
+   "group": "bản ngã"
+  },
+  "B2": {
+   "name": "Món quà thứ hai: thấu suốt",
+   "about": "Món quà chín theo tuổi và hiện ra khi bạn tin trực giác.",
+   "field": "quà",
+   "group": "bản ngã"
+  },
+  "B3": {
+   "name": "Món quà ngôn từ và sáng tạo",
+   "about": "Điều bạn trao cho đời qua lời nói, nghệ thuật và ý tưởng.",
+   "field": "quà",
+   "group": "bản ngã"
+  },
+  "B4": {
+   "name": "Tiếng gọi của trái tim",
+   "about": "Điều thật sự làm tim bạn vui và chỉ ra con đường.",
+   "field": "sứ mệnh",
+   "group": "bản ngã"
+  },
+  "L": {
+   "name": "Cửa đến tình yêu",
+   "about": "Điều mở ra một mối tình cho bạn, và bài học đầu tiên tình yêu dạy bạn.",
+   "field": "tình",
+   "group": "ty"
+  },
+  "LP": {
+   "name": "Người bạn đời định sẵn",
+   "about": "Người và mối quan hệ được viết cho bạn.",
+   "field": "tình",
+   "group": "ty"
+  },
+  "K": {
+   "name": "Cân bằng tình và tiền",
+   "about": "Nơi trái tim và sinh kế gặp nhau. Khi cân bằng, cả hai đều trôi chảy.",
+   "field": "bản ngã",
+   "group": "ty"
+  },
+  "MP": {
+   "name": "Công việc định sẵn",
+   "about": "Lĩnh vực mang lại sung túc cho bạn.",
+   "field": "tiền",
+   "group": "ty"
+  },
+  "M": {
+   "name": "Cửa đến tiền",
+   "about": "Điều mở ra thu nhập cho bạn.",
+   "field": "tiền",
+   "group": "ty"
+  },
+  "C2": {
+   "name": "Bài học tiền bạc",
+   "about": "Điều kìm thu nhập của bạn, và điều tháo nó ra.",
+   "field": "nghiệp",
+   "group": "ty"
+  },
+  "D2": {
+   "name": "Nút thắt cũ",
+   "about": "Điều còn dang dở từ quá khứ, gỡ ra khi bạn đối diện.",
+   "field": "nghiệp",
+   "group": "ty"
+  },
+  "F": {
+   "name": "Dòng cha: món quà thừa hưởng",
+   "about": "Sức mạnh bạn nhận từ phía cha.",
+   "field": "gia đình",
+   "group": "cha"
+  },
+  "F2": {
+   "name": "Dòng cha: kỹ năng bẩm sinh",
+   "about": "Một tài nghề đến với bạn từ tổ tiên bên cha.",
+   "field": "quà",
+   "group": "cha"
+  },
+  "F3": {
+   "name": "Dòng cha: điều bạn hoàn tất",
+   "about": "Điều gia đình bên cha khởi đầu và bạn định sẵn sẽ kết thúc.",
+   "field": "sứ mệnh",
+   "group": "cha"
+  },
+  "H": {
+   "name": "Dòng cha: món nợ gia tộc",
+   "about": "Điều bạn đến để hàn gắn ở phía cha.",
+   "field": "nghiệp",
+   "group": "cha"
+  },
+  "H2": {
+   "name": "Dòng cha: tiền bạc gia tộc",
+   "about": "Gia đình bên cha nhìn tiền ra sao, và bạn đổi thay thế nào.",
+   "field": "tiền",
+   "group": "cha"
+  },
+  "H3": {
+   "name": "Dòng cha: điều kết thúc ở bạn",
+   "about": "Một nét cũ bên cha trở thành sức mạnh trong bạn.",
+   "field": "bản ngã",
+   "group": "cha"
+  },
+  "G": {
+   "name": "Dòng mẹ: món quà thừa hưởng",
+   "about": "Sức mạnh bạn nhận từ phía mẹ.",
+   "field": "gia đình",
+   "group": "mẹ"
+  },
+  "G2": {
+   "name": "Dòng mẹ: tình yêu trong nhà",
+   "about": "Gia đình bên mẹ yêu thế nào, và bạn sẽ sống đẹp hơn điều gì.",
+   "field": "tình",
+   "group": "mẹ"
+  },
+  "G3": {
+   "name": "Dòng mẹ: điều bạn hoàn tất",
+   "about": "Điều những người phụ nữ bên mẹ ước mong và bạn định sẵn sẽ đạt.",
+   "field": "sứ mệnh",
+   "group": "mẹ"
+  },
+  "I": {
+   "name": "Dòng mẹ: món nợ gia tộc",
+   "about": "Điều bạn đến để hàn gắn ở phía mẹ.",
+   "field": "nghiệp",
+   "group": "mẹ"
+  },
+  "I2": {
+   "name": "Dòng mẹ: tiền bạc gia tộc",
+   "about": "Gia đình bên mẹ nhìn tiền ra sao, và bạn đổi thay thế nào.",
+   "field": "tiền",
+   "group": "mẹ"
+  },
+  "I3": {
+   "name": "Dòng mẹ: điều kết thúc ở bạn",
+   "about": "Một nét cũ bên mẹ trở thành sức mạnh trong bạn.",
+   "field": "bản ngã",
+   "group": "mẹ"
+  },
+  "P1": {
+   "name": "Sứ mệnh cá nhân (đến 40)",
+   "about": "Điều bạn phải đạt cho chính mình ở nửa đầu đời.",
+   "field": "sứ mệnh",
+   "group": "đích"
+  },
+  "P2": {
+   "name": "Sứ mệnh xã hội (40 đến 60)",
+   "about": "Điều bạn trao cho gia đình và cộng đồng.",
+   "field": "sứ mệnh",
+   "group": "đích"
+  },
+  "P3": {
+   "name": "Sứ mệnh tâm linh",
+   "about": "Tổng kết cả hành trình.",
+   "field": "sứ mệnh",
+   "group": "đích"
+  }
+ },
+ "arcana": {
+  "1": {
+   "name": "Ảo Thuật Gia",
+   "self": "Bạn sinh ra để khởi đầu. Lời bạn nói làm mọi việc chuyển động, điều bạn quyết sẽ thành hình. Bạn không chịu được cảnh đi theo, và để lại dấu ở mọi nơi. Sẽ đến ngày bạn đứng một mình trước quyết định lớn, và đời thật của bạn bắt đầu từ đó.",
+   "gift": "Bạn thuyết phục giỏi và học nhanh. Bạn sẽ được biết đến vì một ý tưởng khởi từ mình. Bạn nắm trong vài tháng điều người khác mất nhiều năm. Lời nói, buôn bán, công nghệ và tiếp thị là cửa của bạn, và người ta sẽ hỏi ý bạn trước khi làm.",
+   "karma": "Bài học của bạn là dùng trí óc trung thực. Mỗi lần trì hoãn, một cửa khép; mỗi lần hành động, hai cửa mở. Số phận bạn giữ những lời hứa còn dở. Cùng một cơ hội sẽ quay lại với gương mặt khác đến khi bạn theo một việc đến cùng.",
+   "love": "Tình yêu đến qua một cuộc trò chuyện. Bạn sẽ chủ động trước, và thành công. Người thích sự dí dỏm và tự tin bị bạn hút. Chiếm tim bằng lời rồi bỏ bê thì sẽ mất; người định sẵn của bạn muốn hành động.",
+   "money": "Tiền đến từ tiếng nói và trí óc. Việc tự bạn khởi sự sẽ trả hơn mọi đồng lương. Bạn không giàu nhờ làm theo ý người khác. Ngày tên bạn gắn với công việc, thu nhập đổi khác, và khoản lớn đầu tiên đến từ một cuộc trò chuyện.",
+   "purpose": "Bạn định sẵn đi đầu và mở đường cho người sau. Bạn sẽ mở cánh cửa chưa ai trong nhà hay trong vùng từng mở. Sau này người ta sẽ nói: mọi chuyện bắt đầu từ bạn.",
+   "family": "Bạn thừa hưởng trí nhanh nhạy. Bạn sẽ đạt điều gia đình ước mà chưa dám bắt đầu. Có người trong nhà tài năng mà không có cơ hội. Tài đó truyền sang bạn, và thành công của bạn đền đáp họ.",
+   "plus": "Táo bạo, hùng biện, nhanh tìm lời giải, bạn thu hút điều mình muốn.",
+   "minus": "Lưỡng lự hay dùng lời khéo lách, bạn bắt đầu nhiều mà xong ít.",
+   "advice": "Bắt đầu bằng cái mình có hôm nay. Đừng chờ điều kiện hoàn hảo.",
+   "year": "Những năm khởi đầu mới. Một cửa mở ở việc làm hay học hành, lòng can đảm bị thử, và điều bạn bắt đầu đặt nền cho lâu dài."
+  },
+  "2": {
+   "name": "Nữ Tư Tế",
+   "self": "Trong bạn có điều thấy được cái không ai nói. Cảm giác đầu tiên của bạn là đúng. Bạn nhìn một cái là ra kẻ nói dối, và cảm được tin trước khi nó đến. Người ta thấy sự điềm tĩnh; ít ai thấy biển bên trong.",
+   "gift": "Món quà của bạn là trực giác. Bạn sẽ thành người giữ bí mật và dẫn lối cho người quanh mình. Giấc mơ là tin nhắn, cảm nhận về người là bằng chứng. Bạn sẽ giỏi chiêm tinh, Tarot, tâm lý và mọi việc cần thấu suốt.",
+   "karma": "Bài học của bạn là tin tiếng nói bên trong. Số phận lặp lại phép thử đến khi bạn chịu nghe. Sẽ có bí mật và người hai mặt trước bạn. Kẻ giấu sự thật sẽ tự lộ, việc của bạn là giữ miệng.",
+   "love": "Tình yêu của bạn sâu và lặng. Người đọc được sự im lặng của bạn sẽ đến, và lúc đó bạn mới yên. Bạn không dễ mở lòng, ai vội vã sẽ mất bạn. Bạn nhận ra người của mình bằng cảm giác bình yên lạ từ lần gặp đầu.",
+   "money": "Tiền đến nhờ kiến thức và tài hiếm. Thu nhập êm và ổn. Giữ kín kế hoạch tiền đến khi xong. Sẽ có lời mời từ người tin vào hiểu biết của bạn, và mở ra nguồn thu đều.",
+   "purpose": "Bạn định sẵn để hé lộ điều ẩn và dẫn người lạc lối. Người ta tìm đến bạn lúc khó nhất, một lời của bạn đổi hướng đời họ. Vì thế bạn được trao giác quan này.",
+   "family": "Bạn thừa hưởng trực giác của những người phụ nữ đi trước, và sẽ biến nó thành trí tuệ. Một bí mật gia đình cũ đã định hình bạn mà bạn không hay. Đúng lúc nó lộ ra, và trong bạn có điều lắng xuống.",
+   "plus": "Khôn ngoan, kín đáo, tình thật, bạn nghe được điều không nói.",
+   "minus": "Nghi ngờ mọi thứ, khép kín, bận tâm bí mật và lời đồn.",
+   "advice": "Khi tim nói không, câu trả lời là không. Đừng đòi thêm bằng chứng.",
+   "year": "Những năm hé lộ. Một sự thật ẩn lộ ra, trực giác sắc hơn, và một môn học đổi cách bạn nhìn đời."
+  },
+  "3": {
+   "name": "Hoàng Hậu",
+   "self": "Bạn là nguồn của điều tốt và cái đẹp. Thứ bạn chạm vào đều lớn lên. Luôn có người cần hơi ấm của bạn, và nhà không trọn nếu thiếu bạn. Khi cái đẹp rời khỏi quanh mình, tâm hồn bạn héo đi.",
+   "gift": "Món quà của bạn là gu, sự chăm chút và tạo ra cái đẹp. Bạn sẽ tỏa sáng ở điều đôi tay yêu. Tay bạn có phước: nấu ăn, thiết kế, làm đẹp, làm vườn, nuôi dạy trẻ. Người ta sẽ tìm đúng tên bạn để đặt hàng.",
+   "karma": "Bài học của bạn là cho mà không bóp nghẹt, và yêu cả mình. Khi đó sung túc tuôn về. Bạn sẽ bị thử qua mẹ hay những người phụ nữ quanh mình. Khi hàn gắn mối đó, một sự trì trệ lâu được gỡ.",
+   "love": "Một tình yêu ấm và mái nhà đầy đã viết cho bạn. Ai bước vào đời bạn khó rời. Bạn yêu bằng chăm sóc và chờ được chăm lại. Người của bạn rộng lượng, bên họ điều tốt nhân lên.",
+   "money": "Sung túc là phần của bạn. Làm đẹp, ẩm thực, thời trang, bất động sản là cửa rộng. Tiền thích bạn khi bạn trọng mình và đòi đúng giá. Nó lớn theo mái ấm, hôn nhân hay việc liên quan cái đẹp.",
+   "purpose": "Bạn định sẵn xây một mái nhà hay công việc che chở người khác. Bạn sẽ nuôi dạy hay dựng điều sống lâu hơn mình. Dấu ấn của bạn là những người lớn lên dưới cánh bạn.",
+   "family": "Bạn thừa hưởng lòng rộng của người mẹ, và sẽ là trái tim gia đình. Phụ nữ trong dòng họ cho nhiều nhận ít. Bạn là người biết lấy phần nghỉ ngơi và chấm dứt thói đó.",
+   "plus": "Rộng rãi, ấm áp, có gu, bạn làm đời đẹp hơn.",
+   "minus": "Kiểm soát nhân danh yêu thương, tiêu không tính, hay bỏ bê chính mình.",
+   "advice": "Chăm mình trước. Cốc rỗng không tưới được ai.",
+   "year": "Những năm sinh sôi, sung túc. Tình yêu, cam kết, nhà mới hay dự án lớn dần, và cảm giác mình ở đúng chỗ."
+  },
+  "4": {
+   "name": "Hoàng Đế",
+   "self": "Bạn sinh ra để dẫn dắt. Sự có mặt của bạn đem lại trật tự. Bạn thích rõ ràng, ghét hỗn loạn và lời hứa suông. Người ở xa có thể sợ bạn; ai lại gần thấy một trái tim che chở.",
+   "gift": "Bạn tổ chức và quyết định. Trách nhiệm sẽ được trao vì bạn gánh được. Bạn thấy cả dự án trước khi bắt đầu và biết ai hợp việc gì. Bạn sẽ điều hành một đội, một cơ sở hay một tài sản.",
+   "karma": "Bài học của bạn là lãnh đạo công bằng, không hà khắc. Tim càng mềm, luật càng vững. Quan hệ với cha hay với quyền lực sẽ bị thử. Khi bạn đặt giới hạn với sự tôn trọng và không gây chiến, quyền uy về tay bạn.",
+   "love": "Bạn cần người tôn trọng mình. Bạn chọn bằng lý trí, rồi người ấy lấy trái tim bạn. Bạn yêu bằng hành động và quên lời nói. Học nói ra điều mình cảm, bạn sẽ giữ được người viết cho mình.",
+   "money": "Tiền đến qua quản lý và sở hữu. Một điều bền vững sẽ mang tên bạn. Thu nhập cần kế hoạch và nền chắc: đất đai, công ty, chức vụ. Bạn mất khi đánh cược theo cảm xúc và được khi tính toán.",
+   "purpose": "Bạn định sẵn làm trụ cột cho người khác tựa vào. Nhiều người sẽ dựa bạn, và quyết định của bạn giữ vững cả gia đình. Đây là chỗ của bạn, đừng chạy trốn.",
+   "family": "Bạn thừa hưởng gánh nặng đàn ông trong nhà từng mang, và sẽ mang tốt hơn. Một người đàn ông trong dòng họ mất địa vị hay tiền của. Qua bạn, tên tuổi trở về đúng chỗ.",
+   "plus": "Vững, công bằng, đáng tin, bạn xây trên nền móng.",
+   "minus": "Bướng bỉnh, áp đặt, hay trốn trách nhiệm.",
+   "advice": "Tự làm chủ mình trước khi làm chủ người khác.",
+   "year": "Những năm trách nhiệm và vị thế. Một chức vụ, một món mua lớn hay quyết định gia đình quan trọng đặt vào tay bạn."
+  },
+  "5": {
+   "name": "Giáo Hoàng",
+   "self": "Bạn sống theo nguyên tắc. Người ta tìm bạn để xin lời khuyên đúng. Bạn có luật riêng và không bao giờ bán nguyên tắc. Người ta thấy bạn già dặn hơn tuổi và gửi gắm chuyện tế nhị.",
+   "gift": "Bạn dạy và giải thích giỏi. Bạn sẽ để dấu ở mỗi người mình dạy. Bạn làm chuyện khó thành dễ. Bạn sẽ dạy học, viết hay mở khóa, và học trò nhớ lời bạn.",
+   "karma": "Bài học của bạn là tìm hiểu trước khi phán xét và không ép người theo mình. Sẽ có người chống lại điều bạn tin, và họ là thầy thật sự. Khi chấp nhận khác biệt, bạn lên cao.",
+   "love": "Tình yêu của bạn nghiêm túc, hướng đến cam kết. Người đến chân thành là của bạn. Chuyện thoáng qua làm bạn mệt và chẳng bền. Với bạn gắn bó là lời thề, và sẽ có người cùng giữ.",
+   "money": "Thu nhập đến từ học vấn, bằng cấp và tư vấn. Mọi điều học được sẽ thành tiền. Một bằng, một khóa hay môn thành thạo là bước ngoặt thu nhập. Tiền chi cho học quay về gấp bội.",
+   "purpose": "Bạn định sẵn truyền kiến thức cho người sau. Bạn là cầu nối cũ và mới. Điều bạn dạy vẫn được nhắc khi bạn vắng.",
+   "family": "Bạn thừa hưởng giá trị vững chắc, sẽ làm mới và giữ cái hay. Gia đình giữ lề thói nghiêm, vài điều đè nặng bạn. Bạn giữ điều cao quý và bỏ điều làm đau.",
+   "plus": "Trung thực, được nể, khuyên giỏi, quy tụ người quanh điều đúng.",
+   "minus": "Thuyết giáo, xét đoán, chắc chỉ mình đúng.",
+   "advice": "Hãy lắng nghe như cách mình muốn được nghe.",
+   "year": "Những năm học hỏi và gắn kết chính thức. Học tập, hợp đồng hay hôn nhân, và một người khôn ngoan chỉ đường."
+  },
+  "6": {
+   "name": "Tình Nhân",
+   "self": "Đời bạn làm từ những lựa chọn, trái tim là la bàn. Người bạn yêu ảnh hưởng bạn sâu, vui buồn hiện ngay trên mặt. Bạn thích được ngưỡng mộ, và có nhiều điều đáng ngưỡng mộ.",
+   "gift": "Bạn kéo người lại với nhau. Việc dựa trên hợp tác sẽ thành. Bạn có gu về cái đẹp, âm thanh, hình ảnh và khiến người ta dễ chịu. Bạn sẽ thành công trong quan hệ công chúng, làm đẹp, nghệ thuật và tư vấn.",
+   "karma": "Bài học của bạn là chọn không do dự. Quyết định né tránh sẽ quay lại đến khi bạn đưa ra. Bạn sẽ sống cảnh tay ba, hay giằng xé giữa hai người, hai ngả. Số phận dạy bạn biết mình muốn gì, không phải người khác muốn gì.",
+   "love": "Tình yêu là tiêu đề số phận bạn. Bạn sẽ đứng giữa hai đường, chọn theo tim sẽ vui. Mối đầu để dấu lâu; mối sau cho điều bạn mơ. Khi thôi tìm hoàn hảo, bạn thấy nó đứng trước mặt.",
+   "money": "Tiền của bạn lớn cùng đúng bạn đời và công việc mình yêu. Bạn sẽ bỏ việc nhàn để làm việc mình thích, quyết định đó mở thu nhập. Chọn đối tác làm ăn như chọn bạn đời.",
+   "purpose": "Bạn định sẵn cho người khác thấy tình chân thành là gì. Quanh bạn lòng người hòa giải, duyên bắt đầu. Sự có mặt của bạn nhắc rằng yêu là có thể.",
+   "family": "Bạn thừa hưởng trái tim dịu dàng, sẽ hàn gắn điều vỡ trong gia đình. Nhà bạn từng có hôn nhân không tình, hay tình bị cấm. Bạn chọn theo tim và khép lại chuyện cũ.",
+   "plus": "Được yêu, tử tế, hấp dẫn, chân thành.",
+   "minus": "Lệ thuộc ý kiến, do dự, cứ so mình.",
+   "advice": "Chọn rồi đừng ngoái lại.",
+   "year": "Những năm yêu và lựa chọn. Một cuộc gặp quan trọng hay ngã rẽ, và quyết định từ trái tim ở lại cùng bạn."
+  },
+  "7": {
+   "name": "Cỗ Xe",
+   "self": "Bạn không đứng yên. Bạn sinh ra để vượt lên và thắng. Chờ đợi không hợp, bạn yêu đường đi hơn đích. Có mục tiêu trước mắt là quên mệt.",
+   "gift": "Món quà của bạn là động lực. Bạn sẽ đến nơi người khác bảo không thể. Bạn học khi di chuyển và dẫn người khác theo. Thể thao, lãnh đạo, vận tải, du lịch và dự án là đất của bạn.",
+   "karma": "Bài học của bạn là tự cầm cương. Một khi biết mình muốn gì, không gì cản. Bạn vấp mỗi khi chạy không đích hay đánh người không phải địch. Chọn một trận, bạn thắng nó và thắng mình.",
+   "love": "Tình yêu tìm bạn khi đang di chuyển. Bạn sẽ theo đuổi người mình muốn và chiếm được. Bạn cần người đi bên cạnh, không phải phía sau. Họ đến từ thành phố khác hay con đường bạn không tính.",
+   "money": "Tiền theo chân di chuyển và cạnh tranh. Bạn động thì tiền động. Một chuyến đi, chuyển chỗ hay đổi nơi làm nâng thu nhập. Ở mãi một chỗ là đóng cửa.",
+   "purpose": "Bạn định sẵn dọn đường và chứng minh tới được. Bạn đến trước rồi quay lại đón người sau. Câu chuyện của bạn là bằng chứng cho ai từng bị bảo không thể.",
+   "family": "Bạn thừa hưởng tinh thần chiến đấu và sẽ thắng trận tổ tiên đã thua. Di cư, chiến tranh hay một chuyến đi để lại vết thương trong dòng họ. Bước đi của bạn biến cuộc chạy trốn xưa thành chiến thắng.",
+   "plus": "Can đảm, hiệu quả, rõ mục tiêu, bạn dẫn đến thắng lợi.",
+   "minus": "Bốc đồng, hung hăng, bận đến quên người mình yêu.",
+   "advice": "Định đích trước, rồi dốc hết sức mà đi.",
+   "year": "Những năm chuyển động. Du lịch, xe cộ hay việc mới, bạn tiến nhanh hơn mình nghĩ."
+  },
+  "8": {
+   "name": "Công Lý",
+   "self": "Cán cân của bạn rất chuẩn, bạn không ngủ được trên một bất công. Bạn tự xét mình trước ai khác và không quên lời bất công. Quanh bạn người ta nghĩ trước khi nói.",
+   "gift": "Bạn phân tích công tâm. Bạn sẽ được gọi giải điều người khác bó tay. Bạn tách vấn đề và thấy ngay nguyên nhân. Luật, kế toán, quản lý và phân tích hợp đầu óc bạn.",
+   "karma": "Gieo gì bạn gặt nhanh. Quyền lợi sẽ về đủ. Việc bạn làm quay lại nhanh hơn người khác, tốt lẫn xấu. Bạn sẽ gặp giấy tờ chính thức hay tranh chấp, sự trung thực cứu bạn.",
+   "love": "Bạn muốn tình yêu ngang nhau. Người cho nhiều như bạn sẽ đến, người bất công sẽ đi. Mối nào có dối trá đều không bền với bạn, dù hút đến đâu. Người định sẵn rõ ràng và gánh một nửa.",
+   "money": "Tiền đến từ việc sạch, luật và hợp đồng. Đọc trước khi ký sẽ được. Đừng nhận tiền mờ ám; nó đi mất gấp đôi. Khoản nợ cũ hay số tiền tưởng mất sẽ về.",
+   "purpose": "Bạn định sẵn trả lại quyền và nói cho lẽ công. Bạn sẽ bênh người bị oan hay phơi một sai lầm lớn. Lời bạn đúng lúc đổi một phán quyết.",
+   "family": "Chuyện gia đình bỏ ngỏ sẽ được giải quyết công bằng qua bạn. Thừa kế, cãi vã hay im lặng còn dang dở. Khi bạn nói thật mà không thiên vị, mọi người yên lòng.",
+   "plus": "Công bằng, ngăn nắp, trung thực, đáng tin.",
+   "minus": "Xét nét, hay phê, đòi mọi người hoàn hảo.",
+   "advice": "Hãy công bằng với mình như với người.",
+   "year": "Những năm tính sổ và công bằng. Giấy tờ, hợp đồng, quyết định chính thức, và bạn gặt điều đã gieo."
+  },
+  "9": {
+   "name": "Ẩn Sĩ",
+   "self": "Tâm hồn bạn già hơn tuổi. Bạn yêu chiều sâu và mệt với ồn ào. Vài người chân thành là đủ. Mỗi lần ở một mình bạn trở ra với suy nghĩ sâu hơn.",
+   "gift": "Bạn nghiên cứu kiên nhẫn. Bạn sẽ thành người đầu ngành. Bạn đến tận gốc, không dừng ở bề mặt. Nghiên cứu, viết, trị liệu và khoa học chính xác hợp bạn.",
+   "karma": "Bài học của bạn là rời cô đơn và chia sẻ ánh sáng. Mỗi người bạn giúp mở một cửa. Bạn sẽ qua quãng lẻ loi khi ai cũng như lùi lại. Đó là nơi bạn tìm thấy mình, rồi người giống bạn đến.",
+   "love": "Tình yêu đến muộn và chín. Đáng để chờ. Quan hệ vội làm bạn bất an, và bạn đúng. Người của bạn đến lặng lẽ từ tình bạn hay công việc, hiểu bạn không cần giải thích.",
+   "money": "Thu nhập lớn chậm rồi vững. Chuyên môn của bạn được mua giá cao. Bạn cần tiếng tốt, không cần ồn. Lời truyền miệng đến khi bạn kín lịch.",
+   "purpose": "Bạn định sẵn cầm đèn cho người trong bóng tối. Người lớn tuổi hơn sẽ xin lời khuyên. Trải nghiệm đau của bạn là thuốc cho ai đó.",
+   "family": "Bạn thừa hưởng trí tuệ xưa, biết điều thế hệ mình không biết. Có người trong nhà sống một mình hay bị đẩy đi. Bạn mang sự khôn ngoan của họ, và yêu mình là chấm dứt nỗi cô đơn đó.",
+   "plus": "Sâu sắc, khôn ngoan, kiên nhẫn, được tin.",
+   "minus": "Thu mình, keo kiệt cảm xúc, sợ gần gũi.",
+   "advice": "Vặn nhỏ ồn ào, rồi trở về với người bằng điều mình tìm được.",
+   "year": "Những năm suy ngẫm và trưởng thành. Ít người hơn mà thật hơn, và một tài nghề để sống bằng nó."
+  },
+  "10": {
+   "name": "Bánh Xe Số Phận",
+   "self": "May mắn đi cùng bạn. Cơ hội từ đâu đâu đến. Đời bạn không đi đường thẳng, mỗi vòng để bạn giàu hơn. Người ta ngạc nhiên vì phút chót mọi việc lại êm với bạn.",
+   "gift": "Bạn bắt đúng thời điểm và có mặt khi vận may chia phần. Bạn đánh hơi cơ hội trước người khác, biết lúc vào lúc ra. Buôn bán, đầu tư, tiếp thị là đất may.",
+   "karma": "Bài học của bạn là tin và buông. Khi thôi chống lại đổi thay, bánh xe quay về phía bạn. Bạn sẽ tuột điều mình níu và nhận ra mất nó là được cứu. Hãy làm, đừng chờ, vì may đến với người đi.",
+   "love": "Một cuộc gặp định mệnh đang chờ. Nó đến tình cờ và đổi ngày tháng của bạn. Một cuộc hẹn trễ hay đổi đường đưa bạn đến người viết cho mình. Bạn không tính được tình này; nó tính bạn.",
+   "money": "Tiền đến từng đợt bất ngờ. Sau mỗi lần ngã bạn lên cao hơn. Đừng tiêu hết ngày dư dả. Cơ hội tiền đến hai lần, lỡ lần đầu thì chộp lần sau.",
+   "purpose": "Bạn định sẵn chứng minh sau cơn mưa trời lại sáng. Người ta thấy ở bạn bằng chứng đời xoay vần. Ai tuyệt vọng nghe chuyện bạn sẽ hy vọng lại.",
+   "family": "Bạn thừa hưởng phúc từ lời cầu của người đi trước. Dòng họ từng giàu rồi mất. Lượt của bạn là đi lên.",
+   "plus": "Lạc quan, may mắn, linh hoạt, hưởng lợi từ đổi thay.",
+   "minus": "Lười chờ vận, hay chống mọi thay đổi.",
+   "advice": "Đi theo dòng, tay vẫn giữ lái.",
+   "year": "Những năm xoay chiều có lợi. Chỗ ở, công việc hay hoàn cảnh đổi bất ngờ, và cơ hội hiếm đến."
+  },
+  "11": {
+   "name": "Sức Mạnh",
+   "self": "Trong bạn có con sư tử điềm tĩnh. Kiên nhẫn của bạn thắng sức của người. Bạn chịu được điều người khác không chịu nổi và không than. Khi người ta tưởng bạn xong rồi, bạn trở lại mạnh hơn.",
+   "gift": "Bạn bền và truyền can đảm. Bạn sẽ nâng một dự án người khác không nổi. Bạn đủ sức cho mình và cho người bên cạnh. Thể thao, lãnh đạo, việc thực địa và chăm thú nuôi làm bạn tỏa sáng.",
+   "karma": "Bài học của bạn là thuần phục cơn giận. Khi làm chủ mình, điều bạn muốn được trao. Giận là kỳ thi lớn. Cửa bạn đạp sẽ đóng lại; cửa bạn kiên nhẫn gõ sẽ mở.",
+   "love": "Tình yêu của bạn nồng cháy và chung thủy. Bạn không bỏ người mình chọn. Bạn hay ghen, hay che chở, tình yêu đầy căn phòng. Người của bạn mạnh một cách lặng, không sợ lửa bạn cũng không dập nó.",
+   "money": "Tiền đến từ công sức và sức bền của bạn. Bạn tự dựng cơ nghiệp. Bạn cực trước, rồi tiền về một đợt lớn. Đừng làm đến kiệt; nghỉ cũng là một phần thu nhập.",
+   "purpose": "Bạn định sẵn che chở người yếu và dạy sức mạnh dịu dàng. Người không có tiếng nói sẽ đứng sau bạn. Sức mạnh được trao để đỡ người, không để đè họ.",
+   "family": "Bạn thừa hưởng sự cứng cỏi của gia đình và sẽ biến khắc nghiệt thành lòng thương. Người trong dòng họ sống giữa khắc nghiệt và học im lặng. Bạn là người nói: đủ rồi.",
+   "plus": "Can đảm, kiên nhẫn, chung thủy, làm chủ bản thân.",
+   "minus": "Dễ nóng, khắt khe với mình và người.",
+   "advice": "Mạnh là làm được, rồi vẫn chọn tử tế.",
+   "year": "Những năm nỗ lực và chiến thắng. Bạn gánh nhiều hơn thường, thấy mình mạnh hơn tưởng, và kết thúc với điều đáng tự hào."
+  },
+  "12": {
+   "name": "Người Treo",
+   "self": "Bạn nhìn đời từ góc không ai thấy. Bạn quyết chậm vì thấy mọi mặt. Trái tim nhân hậu, cho trước khi được xin.",
+   "gift": "Trí tưởng tượng của bạn đi trước thời đại. Lời giải đến khi bạn dừng và lặng. Nghệ thuật, thiết kế, viết và việc nhân đạo mở tâm hồn bạn.",
+   "karma": "Bài học của bạn là đừng làm nạn nhân. Lần đầu nói không, đời bạn bắt đầu chuyển. Đời bạn sẽ treo một quãng, mọi thứ như đứng yên. Trong khoảng lặng đó bạn thấy lỗi mình cứ lặp, rồi mọi việc đi rất nhanh.",
+   "love": "Bạn yêu bằng cả con người. Người biết quý sẽ đến khi bạn biết giá mình. Bạn từng cứu người mình yêu thay vì yêu họ. Người viết cho bạn không cần cứu, mà đưa tay đỡ bạn.",
+   "money": "Tiền đến từ nghệ thuật, ý lạ và giúp người. Đừng làm không công nữa. Ai xin dịch vụ miễn phí là lấy bớt thu nhập. Ngày bạn đặt giá, người ta nể và trả.",
+   "purpose": "Bạn định sẵn thay đổi cách người ta nhìn. Bạn chỉ ra cái đẹp họ chưa để ý. Điều hôm nay họ cười, mai họ bắt chước.",
+   "family": "Bạn thừa hưởng những hy sinh không được cảm ơn, và sẽ chấm dứt, sống cho cả mình. Có người bỏ ước mơ vì gia đình. Khi bạn sống ước mơ của mình, lòng họ được lành.",
+   "plus": "Nhân ái, sáng tạo, nhìn đời khác.",
+   "minus": "Đóng vai nạn nhân, hoãn, chờ được cứu.",
+   "advice": "Nói không mà không xin lỗi, rồi xem đời mình đổi.",
+   "year": "Những năm tạm dừng rồi giải thoát. Chậm trễ có lý do, góc nhìn đổi, và bạn bước ra với tầm nhìn mới."
+  },
+  "13": {
+   "name": "Chuyển Hóa",
+   "self": "Sau mỗi kết thúc bạn mạnh hơn. Một chặng trong bạn hết để chặng khác bắt đầu, ai xa hai năm sẽ không nhận ra. Bạn không sợ sự thật, dù đau.",
+   "gift": "Bạn dựng lại điều người khác tưởng đã hết. Bạn biết lúc nào một việc phải dừng, điều hiếm có. Bạn thành công khi vực lại dự án, phục chế, huấn luyện và nâng đỡ tinh thần.",
+   "karma": "Bài học của bạn là buông điều đã hết. Số phận lấy đi để trao cái tốt hơn. Một cánh cửa bạn tưởng là cả đời sẽ đóng. Đừng gõ lại, vì sau cửa kế tiếp là điều lớn hơn.",
+   "love": "Tình yêu xoay đời bạn và mở thời đẹp hơn. Mối cũ phải khép trước khi người của bạn đến. Dọn quá khứ khỏi tim, họ sẽ đến ngay sau.",
+   "money": "Tiền đến từ đổi mới, thay đổi và việc riêng. Mỗi kết thúc mở nguồn thu rộng hơn. Đổi nghề mở tiền cho bạn, không phải chịu đựng điều mình ghét. Bạn sẽ làm lại ít nhất một lần và kiếm hơn.",
+   "purpose": "Bạn định sẵn dẫn người qua khủng hoảng. Người mất tất cả sẽ tìm bạn, và bạn chỉ họ cách bắt đầu. Lời bạn thuyết phục vì bạn đã sống qua.",
+   "family": "Bạn thừa hưởng nỗi sợ đổi thay và sẽ là người vượt qua. Dòng họ từng có mất mát đột ngột không ai nhắc. Can đảm nói ra của bạn cho nhiều đời được nghỉ.",
+   "plus": "Đổi mới, can đảm, làm lại không sợ.",
+   "minus": "Bám quá khứ, lo âu, hay cắt đứt người gay gắt.",
+   "advice": "Điều đã xong thì để lại hôm nay, đừng vác sang mai.",
+   "year": "Những năm chuyển hóa. Một việc, mối quan hệ hay thói quen kết thúc, điều xứng hơn thế chỗ, và bạn thành người mới."
+  },
+  "14": {
+   "name": "Tiết Độ",
+   "self": "Bạn là điểm cân bằng giữa các phía. Sự điềm tĩnh của bạn chữa lành. La hét và quá đà làm bạn mệt, bạn tìm ý nghĩa ở mọi nơi. Có bạn, người đang giận dịu lại không cần lời.",
+   "gift": "Bạn pha trộn, hòa giải và làm điều hay từ ít ỏi. Bạn ghép những thứ không ai nghĩ đi cùng. Âm nhạc, nấu ăn, liệu pháp tự nhiên và thiết kế ra từ tay bạn hài hòa.",
+   "karma": "Bài học của bạn là kiên nhẫn. Điều vội thì vấp; điều chờ bằng lòng tin thì đến trọn. Bạn sẽ ngả sang một bên rồi bên kia đến khi tìm được giữa. Thôi cho quá nhiều hay giữ quá chặt, đời sẽ yên.",
+   "love": "Tình êm lớn từng ngày. Người của bạn đem bình yên cho tim. Đừng tin lửa nhóm trong một ngày. Tình định sẵn bắt đầu bình thường, rồi bạn thấy không thể thiếu.",
+   "money": "Thu nhập cân bằng, ổn. Điều bạn kiên nhẫn dành dụm thành vốn thật. Hai nguồn thu hợp bạn hơn một. Bạn sẽ ghép hai loại việc, và lãi lớn nhất đến từ sự pha trộn.",
+   "purpose": "Bạn định sẵn giải hòa và trả lại hài hòa. Bạn là cầu nối giữa những người bất hòa. Bạn ngồi đâu, giọng ở đó dịu và lời giải bắt đầu.",
+   "family": "Bạn thừa hưởng những nét trái ngược và sẽ pha thành phúc. Nhà cha và nhà mẹ là hai thế giới. Bạn là nơi chúng gặp nhau trong bình yên.",
+   "plus": "Điềm tĩnh, cân bằng, có gu, tâm hồn đẹp.",
+   "minus": "Nén cảm xúc, hay cái gì cũng cực đoan.",
+   "advice": "Ít mà bền hơn nhiều mà dừng.",
+   "year": "Những năm yên và hàn gắn. Bạn lấy lại thăng bằng, quan hệ khá lên, điều chờ đợi sinh quả."
+  },
+  "15": {
+   "name": "Khát Vọng",
+   "self": "Bạn có sức hút khó cưỡng và tham vọng không giới hạn. Người ta cảm thấy bạn trước khi bạn nói, yêu hoặc sợ, không có ở giữa. Bạn muốn điều tốt nhất và không xin lỗi vì thế.",
+   "gift": "Bạn đọc người và biết họ muốn gì trước khi họ nói. Bạn biết điều gì mở lòng người và bán được mọi ý tưởng. Truyền thông, tài chính, tâm lý, tiếp thị cho bạn ảnh hưởng thật.",
+   "karma": "Bài học của bạn là làm chủ ham muốn, không để nó làm chủ. Tự giải thoát thì mọi thứ đến. Một con đường nhanh, hào nhoáng sẽ cám dỗ. Ai đi trả gấp đôi; ai lướt qua được cho nhiều hơn.",
+   "love": "Sức hút mạnh và ghen. Tình bạn bền khi thôi siết quá chặt. Sẽ có hơn một người bám lấy bạn cùng lúc. Người ở lại là người bên họ bạn tự do, đừng nhầm đam mê với đau khổ.",
+   "money": "Cửa tiền rộng mở. Bạn kiếm tốt khi đường còn sạch. Bạn hút tiền dễ, tiền cũng đi dễ. Đặt giới hạn chi tiêu và phô trương, bạn dựng của cải thật.",
+   "purpose": "Bạn định sẵn tự giải thoát rồi chỉ đường cho người. Bạn sẽ kéo người ra khỏi sự bám víu hay thói quen ăn mòn ngày tháng. Ai từng biết xiềng mới biết chìa.",
+   "family": "Bạn thừa hưởng sự bám víu vào tiền hay người, và sẽ bẻ nó. Trong dòng họ có người bị tiền, ghen hay thói xấu chi phối. Xiềng dừng ở bạn.",
+   "plus": "Cuốn hút, tham vọng, có ảnh hưởng, hiểu người sâu.",
+   "minus": "Bám riết, thao túng, ghen và kiểm soát.",
+   "advice": "Điều bạn không rời được sẽ sở hữu bạn, hãy học rời.",
+   "year": "Những năm cám dỗ, tiền bạc và ham muốn mạnh. Nhiều lời mời đến, nguyên tắc bị thử, giữ sạch là bạn thắng."
+  },
+  "16": {
+   "name": "Đại Biến",
+   "self": "Bạn phá để xây cao hơn. Bạn không chịu được giả tạo. Sự thật bật ra khỏi bạn dù im lặng dễ hơn. Bạn không ở lâu nơi không giống mình.",
+   "gift": "Bạn thấy vết nứt trước khi tường đổ và dám sửa. Bạn biết lỗi nằm đâu, ở tường lẫn ở người. Kỹ thuật, xây dựng, lập trình và xử lý khủng hoảng rất hợp.",
+   "karma": "Bài học của bạn là tự chọn thay đổi. Bám tòa nhà nứt, số phận sẽ lay nó rồi trao nền chắc hơn. Điều bạn tưởng cố định sẽ đổ: nhà, việc hay một mối. Sau này bạn nói nếu không đổ thì đã không tới nơi.",
+   "love": "Một cuộc gặp bất ngờ đánh thức và viết lại kế hoạch. Mối nào xây trên khách sáo sụp nhanh với bạn. Người của bạn đến không cần giới thiệu, nói thật, nên họ ở lại.",
+   "money": "Tiền đến từ xây dựng, sửa chữa và việc mới. Một cú nhảy lớn đang chờ. Bước nhảy tài chính đến ngay sau khủng hoảng. Để dành một phần, rồi vào dự án người khác sợ.",
+   "purpose": "Bạn định sẵn đánh thức người và làm lại cùng họ. Bạn nói điều ai cũng sợ nói. Sau lời bạn không gì như cũ, và đó là chủ đích.",
+   "family": "Oán cũ kết thúc qua bạn, gia đình nối lại. Nhà từng mất cửa, mất vị thế hay sự đoàn kết. Bạn là người xây lại từng viên đá.",
+   "plus": "Dám, thật, dựng lại sau mọi khủng hoảng.",
+   "minus": "Liều, gắt, phá trước khi nghĩ.",
+   "advice": "Vá vết nứt khi còn nhỏ.",
+   "year": "Những năm rung chuyển rồi xây dựng. Cái yếu tách khỏi cái mạnh, bạn đổi nhà, việc hay niềm tin, và xây trên nền chắc hơn."
+  },
+  "17": {
+   "name": "Ngôi Sao",
+   "self": "Trong bạn có ánh sáng thu hút ánh nhìn. Hy vọng không rời bạn. Người ta nhớ bạn chỉ sau một lần gặp. Ngày tệ nhất vẫn có gì đó còn sáng, và từ đó bạn đứng dậy.",
+   "gift": "Bạn truyền cảm hứng và thuộc về nơi trước mọi người. Tên bạn sẽ được biết. Máy quay, sân khấu, viết, thiết kế và sáng tạo nội dung là dành cho bạn. Một tài của bạn đủ đổi đời khi bạn công bố.",
+   "karma": "Bài học của bạn là để được nhìn thấy. Giấu tài thì tiền nhạt; bày ra thì sáng. Bạn sợ bị nhìn và lời người, nỗi sợ đó là ổ khóa duy nhất. Nó vỡ khi bạn đăng tác phẩm đầu mà không chờ hoàn hảo.",
+   "love": "Sẽ có người thấy bạn như bạn mơ được thấy. Đừng nấp sau vai hay hình ảnh. Người viết cho bạn yêu con người thật, không yêu danh tiếng.",
+   "money": "Tiền đến từ sáng tạo và xuất hiện. Chỉ tên bạn đã kiếm được. Việc của bạn được biết qua màn hình hay lời giới thiệu của người nổi tiếng. Sau đó hãy tăng giá, vì giá trị là của bạn.",
+   "purpose": "Bạn định sẵn làm tấm gương gieo hy vọng. Người lạ sẽ viết: nhờ bạn mà tôi không bỏ cuộc. Lúc đó bạn hiểu sứ mệnh.",
+   "family": "Bạn sẽ đạt những ước mơ gia đình gác lại, trước mắt mọi người. Có người tài trong nhà từng bị bảo tài không nuôi nổi ai. Bạn là câu trả lời.",
+   "plus": "Truyền cảm hứng, tài năng, khiêm nhường, gieo hy vọng.",
+   "minus": "Phù phiếm hay sợ bị nhìn, sống trong mơ mà không làm.",
+   "advice": "Đăng tác phẩm hôm nay, dù chưa xong.",
+   "year": "Những năm được nhìn thấy. Tài năng được công nhận, người mới biết tên bạn, và ước cũ thành thật."
+  },
+  "18": {
+   "name": "Mặt Trăng",
+   "self": "Thế giới bên trong bạn mênh mông, và giấc mơ thành thật. Bạn hứng cảm xúc cả căn phòng nên cần ở một mình. Đêm đến đầu óc trong và ý hay nhất xuất hiện.",
+   "gift": "Món quà của bạn là tưởng tượng, trực giác và lay động bằng lời, hình. Điều bạn viết hay vẽ chạm người vì đến từ chỗ thật. Giấc mơ báo trước sự việc.",
+   "karma": "Bài học của bạn là thắng nỗi sợ. Điều bạn hình dung sẽ xảy ra, nên hãy hình dung điều mình muốn. Bạn phóng đại nỗi sợ đến như thật. Đối mặt một cái, cười vì nó nhỏ, những cái khác lùi theo.",
+   "love": "Một tình yêu nhiều bí ẩn và nhớ mong. Mây tan và người chân thành ở lại. Một lần bạn bị lừa bởi bức tranh mình tự vẽ chứ không phải bởi người. Lần sau bạn thấy đúng họ và chọn với mắt mở.",
+   "money": "Thu nhập đến từ nghệ thuật, viết, tâm lý, chiêm tinh, và lớn theo tự tin. Đọc mọi thỏa thuận, đừng ký điều mơ hồ. Thu nhập tăng từ việc đêm, việc sáng tạo hay làm tại nhà.",
+   "purpose": "Bạn định sẵn soi sáng điều người ta sợ. Bạn đi cùng họ qua bóng tối không sợ. Ai ngồi với bạn ra về hiểu mình hơn.",
+   "family": "Bạn thừa hưởng nỗi lo gia đình và sẽ hóa giải bằng tỉnh thức. Nỗi lo của các mẹ đến với bạn từ bé. Bình an của bạn hôm nay chạm đến người trước và người sau.",
+   "plus": "Nhạy cảm, sáng tạo, trực giác, đọc được tâm hồn.",
+   "minus": "Đầy nghi ngờ, hay đổi, trốn vào ảo tưởng.",
+   "advice": "Hỏi nỗi sợ: chuyện này đã thật sự xảy ra chưa?",
+   "year": "Những năm bí ẩn và giấc mơ. Sự thật về một người hay việc sáng ra, sáng tạo nở, và bạn thắng nỗi sợ cũ."
+  },
+  "19": {
+   "name": "Mặt Trời",
+   "self": "Bạn là ấm áp và niềm vui. Bạn ở đâu, thành công ở đó. Người ta thư giãn và cười nhiều hơn bên bạn. Trong bạn có đứa trẻ không già, đó là bí mật vận may.",
+   "gift": "Bạn dẫn dắt bằng tình thương và làm người vui. Bạn làm sáng mọi căn phòng, kéo già trẻ lại gần. Giảng dạy, truyền thông, quản lý và việc với trẻ em hợp bạn.",
+   "karma": "Bài học của bạn là tỏa sáng mà không kiêu. Chia thành công thì nó nhân đôi. Bạn sẽ học rằng ánh sáng không cần vỗ tay. Chờ khen làm mệt; cho từ tim thì lời khen tự đến.",
+   "love": "Hạnh phúc rộng mở đang chờ, với mái nhà đầy tiếng cười. Bạn yêu công khai, không giấu. Người của bạn tự hào về bạn, và cuộc kết hợp là điểm may trong đời.",
+   "money": "Giàu có được viết cho người như bạn. Điều bạn đặt tim vào sẽ nở. Rộng lượng làm tiền tăng. Bạn sẽ đến lúc trao người khác cơ hội làm việc cùng mình.",
+   "purpose": "Bạn định sẵn thắp sáng đời người và dẫn dắt nhiều người. Nơi có buồn bạn sẽ được gọi. Việc của bạn là nhắc người ta cách vui.",
+   "family": "Bạn thừa hưởng phẩm giá và sẽ làm rạng tên dòng họ. Niềm vui dang dở trong nhà được bạn làm trọn: hôn lễ, thành công hay đứa trẻ ra đời quy tụ mọi người.",
+   "plus": "Rạng rỡ, rộng lượng, thành công, già trẻ đều mến.",
+   "minus": "Kiêu, kiểm soát, giận khi bị lờ.",
+   "advice": "Chia niềm vui; càng chia càng lớn.",
+   "year": "Những năm vui và thành đạt. Tin mừng, kết hợp, con trẻ hay vinh dự, và cảm giác mọi cửa đều mở."
+  },
+  "20": {
+   "name": "Thức Tỉnh",
+   "self": "Bạn có tiếng gọi riêng. Một ngày tỉnh dậy bạn biết vì sao mình đến đời. Bạn không chấp nhận sống vô nghĩa. Một khoảnh khắc đã chia đời bạn thành trước và sau, hoặc nó đang trên đường đến.",
+   "gift": "Bạn làm hồi sinh tinh thần và hiểu sợi dây gia đình. Bạn đọc được mối nối giữa các thế hệ, biết vết thương bắt đầu từ đâu. Truyền thông, lịch sử, tư vấn gia đình và âm nhạc là thế mạnh.",
+   "karma": "Bài học của bạn là tha thứ cho gia đình và chính mình. Ngày làm được, một số phận mới mở. Lời chưa nói giữa bạn và cha mẹ làm trễ nhiều việc. Nói ra, hoặc tha thứ trong lòng, thì nhẹ nhõm đến nhanh lạ.",
+   "love": "Một tình xưa quay lại, hoặc người đến mà như quen từ lâu. Bạn gặp ai đó và thấy chuyện mình bắt đầu từ trước. Cùng họ bạn sửa điều mối cũ làm hỏng.",
+   "money": "Thu nhập gắn với gia đình, truyền thông và làm sống lại cái cũ. Nghề nhà, ngôi nhà cũ hay việc gia truyền thành cửa thu nhập. Bạn từng đi qua cửa đó mà không để ý.",
+   "purpose": "Bạn định sẵn đoàn tụ gia đình và nâng họ lên. Người xa nhau nhiều năm sẽ gặp lại nhờ bạn. Bạn là lý do của cuộc gọi đầu tiên.",
+   "family": "Bạn là người được chọn để chấm dứt oán cũ và mở trang sạch. Sức cả dòng họ đứng sau bạn. Ai từng vất vả trước bạn giờ đẩy bạn tiến.",
+   "plus": "Tỉnh thức, vị tha, đánh thức người khác, trung với gia đình.",
+   "minus": "Oán quá khứ, đổ lỗi, ôm gánh của mọi người.",
+   "advice": "Tha thứ để mình tự do, không phải để người khác dễ chịu.",
+   "year": "Những năm thức tỉnh và tin tức. Ai đó từ quá khứ trở lại, chuyện gia đình được giải quyết, và một tiếng gọi không thể làm ngơ."
+  },
+  "21": {
+   "name": "Thế Giới",
+   "self": "Cả thế giới là nhà bạn. Biên giới không giữ được bạn. Bạn thấy chật khi thế giới mình thu hẹp. Bạn nắm văn hóa khác nhanh và có bạn bè chẳng ai giống ai.",
+   "gift": "Bạn hiểu đủ kiểu người và làm xong điều đã bắt đầu. Ngôn ngữ, du lịch, thương mại quốc tế và việc trực tuyến là đất của bạn. Bạn thuộc số ít đưa dự án đến đích.",
+   "karma": "Bài học của bạn là mở rộng chân trời. Đi và cởi mở mở khóa số phận. Nỗi sợ hay gia đình sẽ muốn giữ bạn tại chỗ. Quyết định làm thế giới rộng ra chính là điều bạn cứ hoãn.",
+   "love": "Tình yêu mở thế giới cho bạn, không khép lại. Người của bạn đến từ nơi xa hay văn hóa khác. Hai người gặp trong chuyến đi hay qua màn hình, bên họ bạn thấy trọn vẹn.",
+   "money": "Tiền đến từ buôn bán rộng, ngoại ngữ và việc xuyên quốc gia. Khách không chỉ ở thành phố bạn. Đưa việc ra thế giới, thu nhập nhân lên.",
+   "purpose": "Bạn định sẵn mang thông điệp đi xa hơn mình tưởng. Bạn làm xong điều nhiều người không làm nổi. Việc của bạn vượt những biên giới bạn chưa từng qua.",
+   "family": "Bạn sẽ sống chuyến đi mà gia đình hằng mong. Có người trong dòng họ khao khát đi mà phải ở. Bước đầu ra khỏi quen thuộc của bạn cũng là của họ.",
+   "plus": "Cởi mở, thành công, làm đến cùng, gắn kết mọi người.",
+   "minus": "Khép kín vì sợ, hay thấy lạc lõng khắp nơi.",
+   "advice": "Mở rộng bản đồ của mình. Số phận chờ ngoài thói quen.",
+   "year": "Những năm viên mãn và lớn lên. Bạn hoàn tất điều lớn, chuyến đi hay việc nước ngoài đến, và vòng rộng hơn mở ra."
+  },
+  "22": {
+   "name": "Tâm Hồn Tự Do",
+   "self": "Tâm hồn bạn là đứa trẻ tự do. Bạn làm lại từ số không chẳng sợ. Không ai đóng khuôn được bạn. Người ta khóc bạn cười, nên bạn luôn vượt qua.",
+   "gift": "Bạn ưa phiêu lưu và thấy cơ hội người khác sợ. Bạn thấy cửa mở nơi người ta thấy tường. Bạn thành công ở loại việc mới chưa có luật.",
+   "karma": "Bài học của bạn là nhảy có tỉnh táo. Tin đường thì đất hiện dưới mỗi bước. Hỗn loạn và trốn cam kết là kỳ thi của bạn. Tự do thật đến khi bạn chọn một cam kết và yêu nó.",
+   "love": "Một tình yêu ngẫu hứng, không tính trước, với người để bạn giữ đôi cánh. Ai nhốt bạn sẽ mất bạn sau một đêm. Người của bạn là tâm hồn giống bạn, cùng chơi, cùng đi, không soi từng bước.",
+   "money": "Thu nhập đến từ làm tự do, ý mới và di chuyển, khi bạn thôi đuổi theo. Việc cố định làm bạn ngạt và bạn sẽ rời. Sau một nỗi sợ ngắn, tiền đến từ việc bạn làm cho vui.",
+   "purpose": "Bạn định sẵn cho thấy đời lớn hơn nỗi sợ. Bạn sống như nhiều người muốn mà không dám. Chỉ nhìn bạn cũng đủ đẩy ai đó ra khỏi lồng.",
+   "family": "Bạn thừa hưởng lề thói nặng nề và là người đầu tiên thoát ra. Luật nhà không viết cho bạn. Khi bạn bước ra bằng yêu thương, người sau được thở.",
+   "plus": "Tự do, vui tươi, lạc quan, đón cái mới.",
+   "minus": "Vô trách nhiệm, tản mác, bắt đầu mà không cam kết.",
+   "advice": "Nhảy đi, nhưng nhìn chỗ đặt chân.",
+   "year": "Những năm cất cánh. Bạn rời điều níu mình, bắt đầu cuộc phiêu lưu không ai ngờ, và vận may người mới đi cùng."
+  }
+ }
+}

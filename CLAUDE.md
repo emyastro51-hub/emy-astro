@@ -63,6 +63,10 @@ look similar to astrotheme's, not identical.
   for the sky chart. Aspects are a written list only (no grid); the Arabic orb
   column is called الدرجة (agreed 2026-12-21).
 
+- Wheel switched off (owner, 2026-12-23, "keep a copy"): `SHOW_WHEEL = false` in chart/js/app.js. The page
+  shows the form only until submitted, then tables and readings; tapping a table line opens its reading
+  (rowReading in readings.js). No opening sky chart and no image download while off. Set true to restore.
+
 ## Compatibility calculator (agreed 2026-12-21)
 - Page `compat.html`, in the menu. Two people's birth data only (time optional,
   place optional without a time); no synastry chart is drawn.
@@ -123,9 +127,9 @@ look similar to astrotheme's, not identical.
   (owner, 2026-12-21). Without a choice: Arabic if any phone language is Arabic, else the first phone
   language the site has; a phone in English (or a language the site lacks) in an Arab-world time zone
   gets Arabic; otherwise English.
-- Languages built: ar, en, es, fr, pt (Brazilian, "você"), de ("du"), tr ("sen") (pt/de/tr added
+- Languages built: ar, en, es, fr, pt (Brazilian, "você"), de ("du"), tr ("sen"), ko (해요체, added 2026-12-24) (pt/de/tr added
   2026-12-21); it ("tu"), id ("kamu"), ru ("вы"), zh (Simplified, "你"), ja (です/ます, no pronoun),
-  hi ("आप", Western digits) added 2026-12-22. Next when the owner asks: Persian.
+  hi ("आप", Western digits) added 2026-12-22; pl, vi added 2026-12-24. Next when the owner asks: Persian.
   City search knows English and Arabic names only, so ru/zh/ja/hi texts ask for the city in English
   letters. Russian sign names in running text use RU_IN / RU_GEN from chart/js/i18n.js; Russian
   compatibility texts put names in brackets ("Венера (Lina)") to avoid case endings.
@@ -240,3 +244,14 @@ look similar to astrotheme's, not identical.
   sign). "حفظ كل الصور" shares or downloads them. Open emyastro.com/studio in Safari.
 - Pinterest: next, together with the owner (she has a personal account; suggest a business profile
   named Emy Astro so her real name is not linked to the site).
+
+## Destiny Matrix (owner asked 2026-12-23)
+- `matrix.html` (chart tab group, header menu and footer, link under the visitor's own chart): birth date only.
+  chart/js/matrix.js draws the full classic diagram (33 numbers, father/mother lines, love-money line, ring of
+  years 0-80; every number checked against the owner's sample picture for 8, 11, 9). Tapping any number or age
+  shows a detailed reading: what is written, energy for/against you, advice; "you are now in energy" from today's age.
+- Texts written by Claude, in all 13 languages (chart/data/matrix/<lang>.json). Arabic readings are in Iraqi
+  dialect like her book (owner, 2026-12-23): sources /home/claude/work/matrix/ar_iq*.txt + ar_iq.py, applied
+  after build2.py (rerunning build2.py alone brings back the formal Arabic). Other languages: tr_build.py.
+  Never copy or reword third-party matrix books onto the site (copyright).
+- Tone (owner): fatalistic and decisive ("this will happen"). No death or illness predictions.

@@ -1,0 +1,238 @@
+@@ <span>تنتهي العروض <bdi dir="ltr">12/31</bdi> بتوقيت بغداد</span>
+=> <span>Ưu đãi kết thúc <bdi dir="ltr">31/12</bdi>, giờ Baghdad</span>
+@@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
+=> <p class="send-hint">Gửi tin nhắn tới <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> và chờ Emy trả lời để xác nhận lịch đặt của bạn</p>
+@@ الأسعار والباقات | المحللة ايـمـي
+=> Giá và các gói | Emy Astro
+@@ عروض رأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Ưu đãi Năm mới 2027 cho khóa học và bài luận giải bản đồ sao, đặt lịch với nhà chiêm tinh Emy
+@@ المحللة ايـمـي
+=> Emy Astro
+@@ صفحات الموقع
+=> Các trang
+@@ الأسعار
+=> Giá
+@@ استخرج خريطتك
+=> Bản đồ sao
+@@ دورة تعليم الخرائط الفلكية
+=> Khóa học chiêm tinh
+@@ فوائد الخرائط
+=> Luận giải
+@@ دليل الحجز
+=> Cách đặt lịch
+@@ آراء الزبائن
+=> Đánh giá
+@@ الحجز عبر تلغرام
+=> Đặt lịch qua Telegram
+@@ شرح الخريطة الفلكية على التابلت
+=> Bản đồ sao được giải thích trên máy tính bảng
+@@ تكبير غلاف الكتاب
+=> Phóng to bìa sách
+@@ غلاف الدليل الشامل لتحليل جميع المواقع الفلكية
+=> Bìa cuốn cẩm nang đầy đủ giải nghĩa mọi vị trí trên bản đồ sao
+@@ الخصم
+=> Giảm giá
+@@ عرض رأس السنة لفترة محدودة
+=> Ưu đãi Năm mới trong thời gian có hạn
+@@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
+=> Học đọc bản đồ sao với hệ thống nhà Placidus và Whole Sign (dạy bằng tiếng Ả Rập)
+@@ هديتين مع الدورة
+=> Hai quà tặng kèm khóa học
+@@ كتاب «دليلك لتحليل الخرائط الفلكية»
+=> Cuốn sách “Cẩm nang đọc bản đồ sao của bạn”
+@@ تحليل جانبين من اختيارك
+=> Một bài luận giải hai chủ đề bạn chọn
+@@ المقاعد محدودة
+=> Số chỗ có hạn
+@@ الاشتراك بالدورة
+=> Tham gia khóa học
+@@ تفاصيل الدورة
+=> Chi tiết khóa học
+@@ الأسعار والباقات
+=> Giá và các gói
+@@ شنو التحليل المناسب لي؟
+=> Bài luận giải nào hợp với tôi?
+@@ نوع القائمة
+=> Loại danh mục
+@@ عروض رأس السنة
+=> Ưu đãi Năm mới
+@@ القراءات الاساسية
+=> Luận giải chính
+@@ انتهت عروض رأس السنة 2027. الأسعار في هذا القسم سابقة
+=> Ưu đãi Năm mới 2027 đã kết thúc. Giá trong mục này là giá cũ
+@@ أقسام الأسعار
+=> Các mục giá
+@@ عروض رأس السنة 2027
+=> Ưu đãi Năm mới 2027
+@@ أستقبل عدد محدد سارعوا بالحجز
+=> Mình chỉ nhận số lượng lịch có hạn, bạn hãy đặt sớm nhé
+@@ إغلاق
+=> Đóng
+@@ اختيار موضوع واحد يعرض ٣ خيارات من الفلك والحدس
+=> Chọn một chủ đề để xem 3 lựa chọn từ chiêm tinh và trực giác
+@@ تغيير الموضوع
+=> Đổi chủ đề
+@@ مشاركة السلة عبر تلغرام
+=> Gửi giỏ hàng qua Telegram
+@@ مشاركة السلة
+=> Gửi giỏ hàng
+@@ تفاصيل السلة
+=> Chi tiết giỏ hàng
+@@ المجموع
+=> Tổng cộng
+@@ نسخ تفاصيل السلة
+=> Sao chép chi tiết giỏ hàng
+@@ فتح تطبيق تلغرام
+=> Mở ứng dụng Telegram
+@@ نص السلة للنسخ
+=> Nội dung giỏ hàng để sao chép
+@@ إضافة خدمات أخرى
+=> Thêm dịch vụ khác
+@@ من تجارب الزبائن مع المحللة ايـمـي
+=> Trải nghiệm của khách hàng với nhà chiêm tinh Emy
+@@ صورة من الآراء
+=> ảnh đánh giá
+@@ صور آراء الزبائن، اسحب يميناً أو يساراً
+=> Ảnh đánh giá của khách hàng, vuốt sang phải hoặc trái
+@@ السابق
+=> Trước
+@@ 1 من 150
+=> 1 trên 150
+@@ التالي
+=> Tiếp
+@@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
+=> Vuốt sang phải hoặc trái, chạm vào ảnh để phóng to.
+@@ الصور من رسائل الآراء كما أُرسلت وبموافقة أصحابها.
+=> Đây là ảnh các tin nhắn đánh giá đúng như khi được gửi đến, đăng với sự đồng ý của người gửi. Phần lớn bằng tiếng Ả Rập.
+@@ عرض صورة الرأي
+=> Ảnh đánh giá
+@@ إغلاق الصورة
+=> Đóng ảnh
+@@ غلاف الكتاب
+=> Bìa sách
+@@ إغلاق الغلاف
+=> Đóng bìa
+@@ الدليل الشامل لتحليل جميع المواقع الفلكية — الخريطة الميلادية
+=> Cẩm nang đầy đủ giải nghĩa mọi vị trí trên bản đồ sao
+@@ خريطتك الفلكية
+=> Bản đồ sao của bạn
+@@ فائدة تحليل الخرائط
+=> Vì sao nên xem bản đồ sao
+@@ الحجز والدفع
+=> Đặt lịch và thanh toán
+@@ تليكرام
+=> Telegram
+@@ تيك توك
+=> TikTok
+@@ جميع الحقوق محفوظة للمحللة ايـمـي
+=> Bản quyền © Emy Astro
+@@ <h2 id="menu-heading">الأسعار والباقات</h2>
+=> <h2 id="menu-heading">Giá và các gói</h2><p class="lang-note">Bài luận giải được viết bằng tiếng Anh hoặc tiếng Ả Rập, tùy bạn chọn.</p>
+@@ دورة تعليم الخرائط الفلكية | المحللة ايـمـي
+=> Khóa học bản đồ sao | Emy Astro
+@@ تفاصيل دورة تعليم الخرائط الفلكية لتحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل وطريقة الاشتراك
+=> Chi tiết khóa học chiêm tinh về cách đọc bản đồ sao với hệ thống Placidus và Whole Sign, và cách tham gia
+@@ الرئيسية
+=> Trang chủ
+@@ محتوى الدورة
+=> Nội dung khóa học
+@@ دورة تعليم الخرائط الفلكية 🪐
+=> Khóa học bản đồ sao 🪐
+@@ تتضمن الدورة شرح من الصفر حتى اللي ما عدهم معرفة بالخريطة الفلكية راح يحترفون تحليلها بهذه الدورة
+=> Khóa học giải thích mọi thứ từ đầu, nên ngay cả người chưa biết gì về bản đồ sao cũng sẽ đọc thành thạo
+@@ راح تتعلمون شلون تربطون معلومة بمعلومة وتستنتجون الكلام
+=> Bạn sẽ học cách liên kết các thông tin với nhau và tự rút ra kết luận
+@@ راح تتعلمون شلون تحللون دلالات الماضي والحاضر والمستقبل بالخريطة
+=> Bạn sẽ học cách đọc các dấu hiệu về quá khứ, hiện tại và tương lai trên bản đồ sao
+@@ راح تخرجون من هذه الدورة بخبرة قوية بتحليل الخرائط
+=> Kết thúc khóa học, bạn sẽ có kinh nghiệm vững vàng trong việc đọc bản đồ sao
+@@ لان الدورة تتضمن اسلوب يوصل المعلومة بسرعة وبشكل متسلسل اسلوب متعوب عليه اختاريت الكم افضل اسلوب يعتمدوه الدكاترة في اوربا في توصيل المعلومة للطلاب والطالبات ويتضمن اختبارات كثيرة راح تغنيكم عن كثير مصادر وتگدرون تسألوني بالخاص عن أي سؤال يخص الدورة
+=> Khóa học dùng một phương pháp được chuẩn bị kỹ, truyền đạt thông tin nhanh và có trình tự. Mình đã chọn cho bạn phương pháp tốt nhất mà giảng viên đại học ở châu Âu dùng để dạy sinh viên, kèm nhiều bài kiểm tra giúp bạn không cần thêm nhiều nguồn khác. Bạn cũng có thể nhắn riêng cho mình bất cứ câu hỏi nào về khóa học
+@@ يعني حرفيا ما امدحلكم بالدورة بس متاكدة كلكم حتجون وتمدحولي بيها اني واثقة من هالشي وگد مسؤولية الفلوس الي تدفعوها
+=> Mình không chỉ tự khen khóa học của mình: mình tin các bạn sẽ quay lại và tự khen nó. Mình tự tin về điều đó và chịu hoàn toàn trách nhiệm với số tiền bạn bỏ ra
+@@ الدورة تشمل فقط تحليل الخريطة الميلادية
+=> Khóa học chỉ dạy về bản đồ sao cá nhân và được giảng bằng tiếng Ả Rập
+@@ الدورة تعلمكم تحليل نظام بلاسيدوس (الاسهم) ونظام البرج الكامل (البيوت) وتختارون أي نظام يناسب طبيعتكم لان واحد يختلف عن الثاني واكو محللين يحبون هذا واكو يحبون هذا وثنينهم صحيح لكن يختلفون ببعض الامور تتوضح بالدورة
+=> Khóa học dạy cả hệ thống Placidus (đỉnh nhà) lẫn Whole Sign (nhà theo cung), và bạn chọn hệ thống hợp với mình vì hai hệ khác nhau. Có nhà chiêm tinh thích hệ này, có người thích hệ kia; cả hai đều đúng, nhưng khác nhau ở một số điểm mà khóa học sẽ giải thích
+@@ محتويات دورة تعليم الخرائط الفلكية 🪐
+=> Nội dung khóa học bản đồ sao 🪐
+@@ شرح جميع الأساسيات بأسلوب احترافي
+=> Toàn bộ kiến thức nền tảng, giải thích chuyên nghiệp
+@@ تحليل جميع الكواكب بالأبراج وجميع الكواكب بالبيوت، كل موقع بفيديو واحد قصير
+=> Mỗi hành tinh ở từng cung và từng nhà, mỗi vị trí trong một video ngắn
+@@ محاضرة شرح الكويكبات بمحاضرة وحدة
+=> Một bài giảng về các tiểu hành tinh
+@@ محاضرة شرح الاتصالات بمحاضرة وحدة (جزئين)
+=> Một bài giảng về góc chiếu (hai phần)
+@@ محاضرة شرح حكام جميع البيوت (جزئين أو 3)
+=> Một bài giảng về chủ tinh của tất cả các nhà (hai hoặc ba phần)
+@@ محاضرة شرح كيف نحلل بيت الزواج بالتفصيل وجميع دلالات الزواج
+=> Một bài giảng đọc chi tiết nhà hôn nhân, với mọi dấu hiệu kết hôn
+@@ محاضرة شرح كيف نستخرج ونحلل دلالات الهجرة بالخريطة
+=> Một bài giảng về cách tìm và đọc dấu hiệu định cư nước ngoài trên bản đồ sao
+@@ محاضرة شرح العمل والمهنة ودلالات الثراء
+=> Một bài giảng về công việc, sự nghiệp và dấu hiệu giàu có
+@@ محاضرة شرح كيف نحلل العبور الفلكي
+=> Một bài giảng về cách đọc quá cảnh
+@@ وما ننسى اختبار ورة كل محاضرة واختبار تحليل لكل كوكب
+=> Và tất nhiên có bài kiểm tra sau mỗi bài giảng cùng bài tập luận giải cho từng hành tinh
+@@ والدورة حتضل موجودة عدكم ترجعولها شوكت ما تريدون ❤️
+=> Khóa học là của bạn lâu dài, bạn có thể xem lại bất cứ lúc nào ❤️
+@@ طريقة الدفع
+=> Phương thức thanh toán
+@@ ماستر كارد او رصيد اسيا او بايننس او ويسترن يونيون
+=> Mastercard, thẻ nạp Asiacell, Binance hoặc Western Union
+@@ 🤩 معرف الحجز تلكرام
+=> 🤩 Liên hệ đặt lịch qua Telegram
+@@ دليل الحجز | المحللة ايـمـي
+=> Hướng dẫn đặt lịch | Emy Astro
+@@ متطلبات حجز تحليل الخريطة ومدة التسليم وطرق الدفع والتعريف بالمحللة ايـمـي وآڤي
+=> Những gì cần để đặt lịch xem bản đồ sao, thời gian trả bài, phương thức thanh toán, và giới thiệu nhà chiêm tinh Emy và Avi
+@@ شنو المطلوب لحجز تحليل الخريطة؟
+=> Tôi cần gì để đặt lịch xem bản đồ sao?
+@@ اسمك
+=> Tên của bạn
+@@ تاريخ ميلادك الكامل باليوم والشهر والسنة
+=> Ngày sinh đầy đủ: ngày, tháng, năm
+@@ محافظة الولادة
+=> Nơi sinh (thành phố)
+@@ ساعة الولادة بالضبط
+=> Giờ sinh chính xác
+@@ حالتك الاجتماعية حالياً وسابقاً (العزوبية أو الخطوبة أو الزواج)
+=> Tình trạng tình cảm hiện tại và trước đây (độc thân, đính hôn hoặc đã kết hôn)
+@@ مدة التسليم
+=> Thời gian trả bài
+@@ استلام التحليل خلال
+=> Bạn nhận bài luận giải trong vòng
+@@ 7 إلى 10 أيام
+=> 7 đến 10 ngày
+@@ طرق الدفع
+=> Phương thức thanh toán
+@@ الدفع متاح من جميع دول العالم
+=> Có thể thanh toán từ mọi quốc gia
+@@ ماستر كارد · رصيد آسيا · زين كاش · بايننس · ويسترن يونيون
+=> Mastercard · thẻ nạp Asiacell · Zain Cash · Binance · Western Union
+@@ من نكون؟
+=> Chúng mình là ai?
+@@ ايـمـي
+=> Emy
+@@ محللة وخبيرة فلكية من 10 سنين
+=> Nhà chiêm tinh, đọc bản đồ sao đã 10 năm
+@@ آڤي
+=> Avi
+@@ تتميز بحدس واستبصار قويين جداً
+=> Nổi tiếng với trực giác và khả năng thấu thị rất mạnh
+@@ الحجز والاستفسار
+=> Đặt lịch và giải đáp
+@@ <div class="reading"><p>استلام التحليل خلال <strong>7 إلى 10 أيام</strong></p></div>
+=> <div class="reading"><p>Bạn nhận bài luận giải trong vòng <strong>7 đến 10 ngày</strong></p><p>Bài luận giải được viết bằng tiếng Anh hoặc tiếng Ả Rập, tùy bạn chọn.</p></div>
+@@ المحللة ايمي
+=> Emy Astro
+@@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
+=> Lập bản đồ sao của bạn và đặt bài luận giải với nhà chiêm tinh Emy
+@@ تنتهي العروض خلال
+=> Ưu đãi còn lại
+@@ أيام
+=> ngày
+@@ ساعات
+=> giờ

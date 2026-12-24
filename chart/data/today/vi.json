@@ -1,0 +1,69 @@
+{
+ "moonSign": {
+  "aries": "Mặt Trăng ở Bạch Dương thổi bùng nhiệt huyết và thúc người ta đi đầu. Hôm nay hợp khởi động nhanh và quyết định táo bạo; kiên nhẫn ít đi và dễ nổi nóng.",
+  "taurus": "Mặt Trăng ở Kim Ngưu, vị trí vượng của nó, đem lại sự bình yên và ổn định. Đây là ngày cho tận hưởng, nghỉ ngơi, tiền bạc và cơ thể; thay đổi đột ngột không được hoan nghênh.",
+  "gemini": "Mặt Trăng ở Song Tử khiến ngày đầy di chuyển, trò chuyện và tin tức. Tin nhắn, cuộc gọi và họp ngắn đều thuận; khó tập trung vào một việc.",
+  "cancer": "Mặt Trăng ở Cự Giải, cung chủ quản, làm mọi cảm xúc dâng cao. Hôm nay dành cho gia đình, tổ ấm và kỷ niệm; một lời làm tổn thương sẽ in sâu hơn thường ngày.",
+  "leo": "Mặt Trăng ở Sư Tử khiến lòng người rộng rãi và muốn tỏa sáng. Hôm nay hợp ăn mừng, sáng tạo và yêu đương; lòng kiêu hãnh rất mạnh.",
+  "virgo": "Mặt Trăng ở Xử Nữ hướng năng lượng vào trật tự, công việc và chi tiết. Hôm nay hợp hoàn tất việc còn dở và chăm sóc sức khỏe; phê bình dễ hơn khen ngợi.",
+  "libra": "Mặt Trăng ở Thiên Bình tìm kiếm hài hòa và cái đẹp. Hôm nay hợp chuyện tình cảm, làm hòa và thỏa thuận; do dự làm chậm quyết định dứt khoát.",
+  "scorpio": "Mặt Trăng ở Bọ Cạp, vị trí suy của nó, khiến cảm xúc sâu hơn và phơi bày điều ẩn giấu. Hôm nay hợp phân tích, nghiên cứu và quyết định hệ trọng; ghen tuông, nghi ngờ lên cao.",
+  "sagittarius": "Mặt Trăng ở Nhân Mã mở rộng chân trời và nâng tinh thần lạc quan. Hôm nay hợp đi xa, học hỏi và kế hoạch dài hơi; lời hứa dễ vượt quá khả năng giữ.",
+  "capricorn": "Mặt Trăng ở Ma Kết khiến ngày nghiêm túc và ngăn nắp. Đây là ngày cho công việc, trách nhiệm và mục tiêu dài hạn; cảm xúc được giữ lại hơn là nói ra.",
+  "aquarius": "Mặt Trăng ở Bảo Bình đem đến tinh thần độc lập, khác thường. Ý tưởng mới, bạn bè và làm việc nhóm lên trước; cảm xúc được xử lý bằng lý trí.",
+  "pisces": "Mặt Trăng ở Song Ngư làm lòng người mềm lại và trực giác nhạy hơn. Hôm nay hợp tâm linh, nghệ thuật và lòng trắc ẩn; ranh giới nhòe đi và vẻ ngoài dễ đánh lừa."
+ },
+ "phases": [
+  {
+   "name": "Trăng non",
+   "text": "Một chu kỳ trăng mới bắt đầu. Đây là lúc đặt ý định, khởi đầu và gieo ý tưởng; năng lượng lặng lẽ và hướng vào trong."
+  },
+  {
+   "name": "Trăng lưỡi liềm đầu tháng",
+   "text": "Năng lượng lớn dần và ý tưởng thành hình. Đây là lúc bước những bước nhỏ, đều đặn và gom góp nguồn lực."
+  },
+  {
+   "name": "Trăng thượng huyền",
+   "text": "Thời điểm hành động và vượt trở ngại. Điều bắt đầu từ trăng non giờ được thử thách, và cần sự quyết đoán."
+  },
+  {
+   "name": "Trăng khuyết đầu tháng",
+   "text": "Lúc trau chuốt và điều chỉnh trước khi hoàn tất. Nỗ lực bây giờ tạo nên khác biệt ở kết quả."
+  },
+  {
+   "name": "Trăng tròn",
+   "text": "Đỉnh của chu kỳ trăng. Cảm xúc lên cao nhất, sự thật lộ ra, và điều đã gieo cho thấy mùa gặt."
+  },
+  {
+   "name": "Trăng khuyết cuối tháng",
+   "text": "Lúc chia sẻ, biết ơn và truyền lại kinh nghiệm. Thành quả được đem dùng và bài học được gom lại."
+  },
+  {
+   "name": "Trăng hạ huyền",
+   "text": "Lúc nhìn lại và buông bỏ. Điều không còn giúp ích được giải phóng ngay, không do dự."
+  },
+  {
+   "name": "Trăng lưỡi liềm cuối tháng",
+   "text": "Kết thúc chu kỳ trăng. Lúc nghỉ ngơi, dọn dẹp và chuẩn bị cho khởi đầu mới; thể lực thấp hơn."
+  }
+ ],
+ "retro": {
+  "mercury": "Sao Thủy nghịch hành làm rối liên lạc, lịch hẹn, thiết bị và đi lại. Đây là lúc xem lại và cân nhắc; hợp đồng mới và mua sắm lớn nên hoãn, người cũ quay lại.",
+  "venus": "Sao Kim nghịch hành mở lại chuyện tình yêu và tiền bạc. Mối tình cũ nổi lên, giá trị trong tình yêu được xét lại, còn thẩm mỹ và chi lớn cho ngoại hình nên hoãn.",
+  "mars": "Sao Hỏa nghịch hành làm chậm năng lượng và dồn giận vào trong. Dự án mới và đối đầu bị khựng lại; việc nên làm là hoàn tất cái đã bắt đầu và giải quyết tranh chấp cũ.",
+  "jupiter": "Sao Mộc nghịch hành hướng sự phát triển vào trong. Cơ hội đến từ việc xem lại kế hoạch và niềm tin; mở rộng bên ngoài chậm lại cho đến khi sao đi thuận.",
+  "saturn": "Sao Thổ nghịch hành đem trở lại trách nhiệm và bài học còn gác. Cam kết được xét lại, nền móng yếu lộ ra; điều xây trên nền vững vẫn đứng.",
+  "uranus": "Sao Thiên Vương nghịch hành khiến thay đổi diễn ra bên trong trước khi ra ngoài. Khát khao tự do chín dần trong im lặng, quyết định đột ngột được cân nhắc lại.",
+  "neptune": "Sao Hải Vương nghịch hành xóa ảo tưởng và phơi bày sự thật. Giấc mơ được thử với thực tế, trực giác rõ ràng và đúng hơn.",
+  "pluto": "Sao Diêm Vương nghịch hành làm sự chuyển hóa bên trong sâu thêm. Điều bị chôn giấu trồi lên để được chữa lành, quyền lực và kiểm soát trong quan hệ được xét lại.",
+  "chiron": "Chiron nghịch hành mở lại vết thương cũ để chữa lành. Nỗi đau trở lại mang theo con đường lành lại của chính nó."
+ },
+ "noRetro": "Hôm nay không hành tinh nào nghịch hành. Năng lượng tiến về phía trước rõ ràng, đúng lúc để bắt đầu và tiến tới.",
+ "aspects": {
+  "conjunction": "Hai nguồn năng lượng hòa làm một và cùng tác động mạnh mẽ.",
+  "trine": "Hài hòa và dễ dàng; mọi việc trôi chảy không vướng mắc.",
+  "sextile": "Một cơ hội rộng mở, chỉ cần chủ động một chút là nắm được.",
+  "square": "Căng thẳng và thử thách thúc đẩy hành động, thay đổi.",
+  "opposition": "Giằng co giữa hai phía; cân bằng là lời giải."
+ }
+}

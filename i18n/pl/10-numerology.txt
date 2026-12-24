@@ -1,0 +1,34 @@
+@@ رقم مسار الحياة
+=> Liczba drogi życia
+@@ رقم الحياة
+=> Droga życia
+@@ حاسبة رقم مسار الحياة
+=> Kalkulator liczby drogi życia
+@@ اكتب تاريخ ميلادك لتعرف رقم مسار حياتك في علم الأرقام، وماذا يقول عن شخصيتك وحبك وعملك.
+=> Wpisz datę urodzenia, aby poznać swoją liczbę drogi życia w numerologii i to, co mówi o twojej osobowości, miłości i pracy.
+@@ احسب رقمي
+=> Znajdź moją liczbę
+@@ معاني أرقام مسار الحياة
+=> Znaczenie liczb drogi życia
+@@ عن رقم مسار الحياة
+=> O liczbie drogi życia
+@@ ما هو رقم مسار الحياة؟
+=> Czym jest liczba drogi życia?
+@@ هو أهم رقم في علم الأرقام، ويُحسب من تاريخ ميلادك الكامل. يصف شخصيتك الأساسية، وطريقتك في الحب والعمل، والدروس التي تتعلمها في حياتك. رقمك ثابت طوال حياتك لأنه مأخوذ من يوم ولادتك.
+=> To najważniejsza liczba w numerologii, obliczana z pełnej daty urodzenia. Opisuje rdzeń osobowości, sposób kochania i pracy oraz lekcje, które przerabiasz w życiu. Twoja liczba nigdy się nie zmienia, bo wynika z dnia narodzin.
+@@ كيف يُحسب رقم مسار الحياة؟
+=> Jak oblicza się liczbę drogi życia?
+@@ يُجمع كل جزء من تاريخ الميلاد وحده حتى يصبح رقماً واحداً: اليوم، ثم الشهر، ثم السنة. بعد ذلك تُجمع النتائج الثلاث وتُختصر مرة أخرى حتى تصل إلى رقم من 1 إلى 9، إلا إذا كان الرقم 11 أو 22 أو 33 فيبقى كما هو.
+=> Każdą część daty urodzenia sumuje się osobno aż do jednej cyfry: dzień, potem miesiąc, potem rok. Trzy wyniki dodaje się i znów redukuje, aż powstanie liczba od 1 do 9, chyba że wyjdzie 11, 22 lub 33, które pozostają bez zmian.
+@@ مثال: تاريخ 14/3/1995. اليوم 1 + 4 = 5، والشهر 3، والسنة 1 + 9 + 9 + 5 = 24 ثم 2 + 4 = 6. المجموع 5 + 3 + 6 = 14 ثم 1 + 4 = 5، فرقم مسار الحياة هو 5.
+=> Przykład: 14 marca 1995. Dzień to 1 + 4 = 5, miesiąc to 3, a rok to 1 + 9 + 9 + 5 = 24, potem 2 + 4 = 6. Suma to 5 + 3 + 6 = 14, potem 1 + 4 = 5, więc liczba drogi życia to 5.
+@@ ما هي الأرقام الرئيسية 11 و22 و33؟
+=> Czym są liczby mistrzowskie 11, 22 i 33?
+@@ هي أرقام لا تُختصر لأنها تحمل طاقة مضاعفة. الرقم 11 رقم الإلهام والحدس، و22 رقم البناء الكبير، و33 رقم العطاء والتعليم. أصحابها يحملون صفات الأرقام 2 و4 و6 مع قوة ومسؤولية أكبر.
+=> To liczby, których się nie redukuje, bo niosą podwójną energię. 11 to liczba natchnienia i intuicji, 22 liczba wielkiego budowania, a 33 liczba dawania i nauczania. Osoby z tymi liczbami mają cechy 2, 4 i 6, ale z większą mocą i większą odpowiedzialnością.
+@@ ما الفرق بين رقم مسار الحياة والبرج؟
+=> Czym różni się liczba drogi życia od znaku zodiaku?
+@@ البرج يأتي من موقع الشمس يوم ولادتك في علم الفلك، أما رقم مسار الحياة فيأتي من أرقام تاريخ ميلادك في علم الأرقام. كلاهما يصف شخصيتك من زاوية مختلفة، ولمعرفة برجك وطالعك وقمرك استخرج خريطتك الفلكية.
+=> Znak zodiaku wynika w astrologii z położenia Słońca w dniu narodzin, a liczba drogi życia w numerologii z cyfr daty urodzenia. Oba opisują osobowość z innej strony; aby poznać znak Słońca, ascendent i znak Księżyca, oblicz swój horoskop urodzeniowy.
+@@ استخرج خريطتك الفلكية مجاناً
+=> Oblicz horoskop urodzeniowy za darmo

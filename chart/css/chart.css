@@ -142,3 +142,24 @@
 .pro-box{margin:18px 0 0;max-width:460px;border:1px solid #d6e6f5;border-inline-start:4px solid #229ed9;border-radius:6px;background:#f5fafe;padding:10px 14px;font-size:14.5px;color:#43536e;line-height:1.75}
 .pro-box p{margin:0 0 4px}
 .pro-box a{color:#1b7fb3;font-weight:700}
+
+.mx-link{text-align:center;margin:16px 0 0}
+
+/* a table line that opens its reading (used while the wheel is off) */
+.wheel-box[hidden],.infobar[hidden],.tool[hidden]{display:none}
+.tap-hint{margin:14px 0 -12px;padding:11px 14px;background:#fbf7ee;border:1px solid #e2cf9f;border-radius:6px;text-align:center;font-weight:700;color:#0b1933}
+.tbl tr.can-read{cursor:pointer}
+.tbl tr.can-read td:first-child::after{content:"▾";color:#a87b2c;font-size:15px;margin-inline-start:6px}
+.tbl tr.can-read[aria-expanded=true] td{background:#fbf1da}
+.tbl tr.can-read[aria-expanded=true] td:first-child::after{content:"▴"}
+.tbl tr.row-read td{background:#fffdf8;padding:12px 14px;white-space:normal}
+.row-text p{margin:0 0 8px;line-height:1.95;color:#2f3d58;font-size:16px;text-align:start}
+.row-text p:last-child{margin:0}
+
+/* phones: long sign and planet names (ja, ru, es) must not push the table off the screen */
+@media (max-width:480px){
+  .tbl td,.tbl th{padding:8px 4px}
+  .cell-pt,.cell-sign,.cell-asp{gap:4px;white-space:normal}
+  .cell-pt svg,.cell-sign svg,.cell-asp svg{flex:none}
+}
+html[lang=ja] .tbl .cell-pt,html[lang=ja] .tbl .cell-sign{word-break:keep-all;overflow-wrap:anywhere}

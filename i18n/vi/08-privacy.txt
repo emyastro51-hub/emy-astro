@@ -1,0 +1,62 @@
+@@ حسابي
+=> Tài khoản
+@@ سياسة الخصوصية
+=> Chính sách quyền riêng tư
+@@ آخر تحديث: 21 كانون الأول 2026
+=> Cập nhật lần cuối: 21 tháng 12 năm 2026
+@@ موقع Emy Astro (emyastro.com) تديره المحللة ايمي. توضح هذه الصفحة ما يحفظه الموقع عنك، وأين يحفظه، وكيف تحذفه.
+=> Emy Astro (emyastro.com) do nhà chiêm tinh Emy điều hành. Trang này giải thích trang web lưu gì về bạn, lưu ở đâu và cách xóa.
+@@ ما يُحفظ على جهازك
+=> Những gì được lưu trên thiết bị của bạn
+@@ عندما تكتب معلومات ميلادك (الاسم والتاريخ والوقت والمدينة) في صفحات «برجك اليوم» أو «احسب التوافق بين شخصين» أو «استخرج خريطتك»، يحفظها الموقع في متصفحك فقط حتى لا تكتبها كل مرة، ومعها الأقسام التي تقرأها أكثر حتى يعرضها لك أولاً. هذه المعلومات لا تُرسل إلينا.
+=> Khi bạn nhập thông tin ngày sinh (tên, ngày, giờ và thành phố) ở trang Tử vi hôm nay, Hợp đôi hoặc Bản đồ sao, trang web chỉ lưu trong trình duyệt của bạn để bạn không phải nhập lại, cùng với các mục bạn đọc nhiều nhất để hiển thị trước. Thông tin này không được gửi cho chúng tôi.
+@@ تحذفها من زر «حذف» أسفل صفحة «برجك اليوم»، أو بمسح بيانات الموقع من متصفحك.
+=> Bạn có thể xóa bằng nút “Xóa” ở cuối trang Tử vi hôm nay, hoặc bằng cách xóa dữ liệu của trang này trong trình duyệt.
+@@ الحسابات الفلكية تتم على جهازك
+=> Phép tính chiêm tinh chạy trên thiết bị của bạn
+@@ الخريطة الفلكية والتوافق وتوقعات اليوم تُحسب داخل متصفحك، ولا تُرسل معلومات ميلادك إلى أي خادم لإجراء هذه الحسابات.
+=> Bản đồ sao, độ hợp nhau và dự báo hôm nay được tính ngay trong trình duyệt; thông tin ngày sinh không được gửi đến máy chủ nào cho các phép tính này.
+@@ تسجيل الدخول بحساب Google
+=> Đăng nhập bằng Google
+@@ تسجيل الدخول اختياري. إذا سجلت دخولك بحساب Google:
+=> Đăng nhập là tùy chọn. Nếu bạn đăng nhập bằng tài khoản Google:
+@@ نستلم من Google اسمك وبريدك الإلكتروني وصورة حسابك فقط، ولا نرى كلمة السر أبداً.
+=> Chúng tôi chỉ nhận tên, địa chỉ email và ảnh đại diện từ Google, và không bao giờ thấy mật khẩu của bạn.
+@@ نحفظ معلومات ميلادك في حسابك حتى تظهر لك على أي جهاز تسجل منه.
+=> Chúng tôi lưu thông tin ngày sinh vào tài khoản của bạn để chúng hiện trên mọi thiết bị bạn đăng nhập.
+@@ الحسابات يديرها Firebase Authentication من Google، والمعلومات محفوظة في Cloud Firestore على خوادم في أوروبا.
+=> Tài khoản được quản lý bằng Firebase Authentication của Google, dữ liệu lưu trong Cloud Firestore trên máy chủ ở châu Âu.
+@@ لا يستطيع أحد غيرك قراءة المعلومات المحفوظة في حسابك.
+=> Không ai ngoài bạn đọc được dữ liệu lưu trong tài khoản của bạn.
+@@ تحذف حسابك وكل معلوماتك نهائياً من زر «حسابي» أعلى الصفحة، ثم «حذف حسابي ومعلوماتي».
+=> Bạn có thể xóa vĩnh viễn tài khoản và toàn bộ dữ liệu bằng nút “Tài khoản” ở đầu trang, rồi chọn “Xóa tài khoản và dữ liệu của tôi”.
+@@ الإعلانات وملفات تعريف الارتباط
+=> Quảng cáo và cookie
+@@ يعرض الموقع إعلانات من Google AdSense. تستخدم Google وشركاؤها ملفات تعريف الارتباط (الكوكيز) لعرض إعلانات تناسب زياراتك السابقة لهذا الموقع ولمواقع أخرى.
+=> Trang web hiển thị quảng cáo từ Google AdSense. Google và đối tác dùng cookie để hiển thị quảng cáo dựa trên các lần bạn truy cập trang này và trang khác trước đó.
+@@ تقدر توقف الإعلانات المخصصة من
+=> Bạn có thể tắt quảng cáo cá nhân hóa tại
+@@ مركز الإعلانات في Google
+=> Trung tâm quảng cáo của tôi của Google
+@@ ، وتقرأ كيف تستخدم Google هذه المعلومات في
+=> , và đọc cách Google sử dụng thông tin này tại
+@@ صفحة Google عن مواقع الشركاء
+=> Trang của Google về các trang web đối tác
+@@ التواصل والحجز
+=> Liên hệ và đặt lịch
+@@ عندما تتواصل معنا عبر تلغرام أو البريد الإلكتروني لحجز قراءة، نستخدم المعلومات التي ترسلها فقط لتقديم القراءة التي طلبتها.
+=> Khi bạn liên hệ qua Telegram hoặc email để đặt lịch luận giải, chúng tôi chỉ dùng thông tin bạn gửi để thực hiện bài luận giải bạn yêu cầu.
+@@ ما لا نفعله
+=> Những điều chúng tôi không làm
+@@ لا نبيع معلوماتك ولا نشاركها مع أي جهة لأغراض تسويقية.
+=> Chúng tôi không bán hay chia sẻ thông tin của bạn cho bất kỳ ai để tiếp thị.
+@@ لا نرسل لك رسائل بريد إلكتروني إلا إذا طلبت ذلك.
+=> Chúng tôi không gửi email nếu bạn không yêu cầu.
+@@ الأطفال
+=> Trẻ em
+@@ الموقع غير موجه لمن هم دون 13 عاماً، ولا يُسمح لهم بإنشاء حساب.
+=> Trang web không dành cho trẻ dưới 13 tuổi, và các em không được tạo tài khoản.
+@@ تواصل معنا
+=> Liên hệ với chúng tôi
+@@ لأي سؤال عن خصوصيتك أو لطلب حذف معلوماتك، راسلنا على
+=> Mọi câu hỏi về quyền riêng tư, hoặc yêu cầu xóa dữ liệu, vui lòng gửi đến

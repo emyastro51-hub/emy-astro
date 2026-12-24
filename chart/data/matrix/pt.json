@@ -1,0 +1,556 @@
+{
+ "ui": {
+  "tap": "Toque em qualquer número e a leitura aparece abaixo da matriz.",
+  "your": "Sua matriz do destino",
+  "share": "Compartilhar minha matriz",
+  "again": "Outra data",
+  "copied": "Link copiado",
+  "pick": "Escolha dia, mês e ano.",
+  "badDate": "Essa data não existe.",
+  "book": "Para uma leitura detalhada da sua matriz, escreva para @iplan4 no Telegram.",
+  "shareText": "Esta é minha matriz do destino. Descubra a sua:",
+  "chart": "Calcule seu mapa astral",
+  "main": "Números principais",
+  "self": "Você e seus dons",
+  "lm": "Amor e dinheiro",
+  "dad": "Linha do pai",
+  "mom": "Linha da mãe",
+  "aim": "Seus propósitos de vida",
+  "ages": "Os anos da sua vida",
+  "agesNote": "Cada fase da vida tem sua energia. Toque em uma para ler o que ela guarda.",
+  "plus": "Quando a energia joga a seu favor",
+  "minus": "Quando vira contra você",
+  "advice": "Conselho do destino",
+  "years": "anos",
+  "range": "De {a} a {b} anos",
+  "at": "Aos {a} anos",
+  "now": "Você está agora na energia",
+  "period": "O que esta fase guarda",
+  "reading": "O que está escrito para você",
+  "decade": "De {a} a {b} anos",
+  "dadLine": "linha do pai",
+  "momLine": "linha da mãe"
+ },
+ "pos": {
+  "E": {
+   "name": "Centro: sua essência",
+   "about": "O coração da matriz e sua energia básica. Você volta a ele quando cansa, e dele parte toda a vida.",
+   "field": "self",
+   "group": "main"
+  },
+  "A": {
+   "name": "Personalidade: como o veem",
+   "about": "A energia do dia de nascimento: sua face visível e primeira natureza.",
+   "field": "self",
+   "group": "main"
+  },
+  "B": {
+   "name": "Dons do céu",
+   "about": "A energia do mês de nascimento: o que foi dado sem esforço e você deve mostrar.",
+   "field": "gift",
+   "group": "main"
+  },
+  "C": {
+   "name": "Matéria e realização",
+   "about": "A energia do ano de nascimento: o que você faz e possui no mundo.",
+   "field": "money",
+   "group": "main"
+  },
+  "D": {
+   "name": "Lição cármica",
+   "about": "A maior lição que veio aprender. Repete-se até você entender.",
+   "field": "karma",
+   "group": "main"
+  },
+  "E2": {
+   "name": "Sua energia na família",
+   "about": "O que reúne das linhas do pai e da mãe, e o papel escrito para você.",
+   "field": "family",
+   "group": "main"
+  },
+  "E3": {
+   "name": "Seu poder completo",
+   "about": "Sua essência unida à força da família. É o máximo de que é capaz.",
+   "field": "gift",
+   "group": "main"
+  },
+  "A2": {
+   "name": "Você e seus pais",
+   "about": "O que veio aprender com os pais e consertar entre vocês.",
+   "field": "family",
+   "group": "self"
+  },
+  "A3": {
+   "name": "Sua voz",
+   "about": "Como se expressa e como sua voz chega às pessoas.",
+   "field": "self",
+   "group": "self"
+  },
+  "A4": {
+   "name": "Seu coração com as pessoas",
+   "about": "Como ama, se apega e se doa nos laços próximos.",
+   "field": "love",
+   "group": "self"
+  },
+  "B2": {
+   "name": "Segundo dom: a visão",
+   "about": "Um dom que amadurece com a idade e aparece quando confia na intuição.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B3": {
+   "name": "Dom da palavra e criação",
+   "about": "O que oferece por fala, arte e ideias.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B4": {
+   "name": "O chamado do coração",
+   "about": "O que alegra de verdade o coração e aponta o caminho.",
+   "field": "purpose",
+   "group": "self"
+  },
+  "L": {
+   "name": "Porta do amor",
+   "about": "O que abre uma relação para você, e o que o amor ensina primeiro.",
+   "field": "love",
+   "group": "lm"
+  },
+  "LP": {
+   "name": "Seu par destinado",
+   "about": "O par e a relação escritos para você.",
+   "field": "love",
+   "group": "lm"
+  },
+  "K": {
+   "name": "Equilíbrio amor e dinheiro",
+   "about": "Onde coração e sustento se encontram. Equilibrados, ambos fluem.",
+   "field": "self",
+   "group": "lm"
+  },
+  "MP": {
+   "name": "Seu trabalho destinado",
+   "about": "A área de onde vem sua fartura.",
+   "field": "money",
+   "group": "lm"
+  },
+  "M": {
+   "name": "Porta do dinheiro",
+   "about": "O que abre a renda para você.",
+   "field": "money",
+   "group": "lm"
+  },
+  "C2": {
+   "name": "Sua lição com dinheiro",
+   "about": "O que trava a renda e o que a libera.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "D2": {
+   "name": "Seu nó antigo",
+   "about": "O que ficou pendente do passado e se desfaz quando encara.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "F": {
+   "name": "Linha do pai: dom herdado",
+   "about": "A força que veio do lado paterno.",
+   "field": "family",
+   "group": "dad"
+  },
+  "F2": {
+   "name": "Linha do pai: habilidade natural",
+   "about": "Uma destreza vinda dos ancestrais paternos.",
+   "field": "gift",
+   "group": "dad"
+  },
+  "F3": {
+   "name": "Linha do pai: o que completa",
+   "about": "O que a família paterna começou e você terminará.",
+   "field": "purpose",
+   "group": "dad"
+  },
+  "H": {
+   "name": "Linha do pai: dívida familiar",
+   "about": "O que veio consertar do lado paterno.",
+   "field": "karma",
+   "group": "dad"
+  },
+  "H2": {
+   "name": "Linha do pai: dinheiro na família",
+   "about": "Como a família paterna via o dinheiro e como você muda isso.",
+   "field": "money",
+   "group": "dad"
+  },
+  "H3": {
+   "name": "Linha do pai: o que acaba em você",
+   "about": "Um traço antigo paterno que em você vira força.",
+   "field": "self",
+   "group": "dad"
+  },
+  "G": {
+   "name": "Linha da mãe: dom herdado",
+   "about": "A força que veio do lado materno.",
+   "field": "family",
+   "group": "mom"
+  },
+  "G2": {
+   "name": "Linha da mãe: amor na família",
+   "about": "Como a família materna amava e o que você viverá mais bonito.",
+   "field": "love",
+   "group": "mom"
+  },
+  "G3": {
+   "name": "Linha da mãe: o que completa",
+   "about": "O que as mulheres da família materna desejaram e você alcançará.",
+   "field": "purpose",
+   "group": "mom"
+  },
+  "I": {
+   "name": "Linha da mãe: dívida familiar",
+   "about": "O que veio consertar do lado materno.",
+   "field": "karma",
+   "group": "mom"
+  },
+  "I2": {
+   "name": "Linha da mãe: dinheiro na família",
+   "about": "Como a família materna via o dinheiro e como você muda isso.",
+   "field": "money",
+   "group": "mom"
+  },
+  "I3": {
+   "name": "Linha da mãe: o que acaba em você",
+   "about": "Um traço antigo materno que em você vira força.",
+   "field": "self",
+   "group": "mom"
+  },
+  "P1": {
+   "name": "Propósito pessoal (até os 40)",
+   "about": "O que precisa realizar por si na primeira metade da vida.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P2": {
+   "name": "Propósito social (dos 40 aos 60)",
+   "about": "O que oferece à família e à comunidade.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P3": {
+   "name": "Propósito espiritual",
+   "about": "A soma de toda a jornada.",
+   "field": "purpose",
+   "group": "aim"
+  }
+ },
+ "arcana": {
+  "1": {
+   "name": "O Mago",
+   "self": "Você nasceu para começar. Sua palavra põe as coisas em movimento, e o que você deseja com firmeza toma forma. Não suporta apenas seguir e deixa sua marca por onde passa. Chegará o dia em que você estará só diante de uma grande decisão, e ali começa sua vida de verdade.",
+   "gift": "Você convence e aprende depressa. Será conhecido por uma ideia que nasce de você. Domina em meses o que outros levam anos. Fala, comércio, tecnologia e marketing são suas portas, e vão pedir sua opinião antes de começar.",
+   "karma": "Sua lição é usar a mente com honestidade. Cada adiamento fecha uma porta; cada ação abre duas. Seu destino guarda promessas inacabadas. A mesma chance voltará com outros rostos até você levar uma até o fim.",
+   "love": "O amor chega por uma conversa. Você dará o primeiro passo, e vai dar certo. Atrai quem gosta de inteligência e segurança. Se conquistar um coração com palavras e depois o descuidar, vai perdê-lo: seu par destinado quer atitudes.",
+   "money": "Seu dinheiro vem da voz e da mente. Algo que você mesmo começar pagará mais que qualquer salário. Você não vai enriquecer executando ideias alheias. No dia em que seu nome estiver no trabalho, a renda muda, e o primeiro grande ganho vem de uma conversa.",
+   "purpose": "Você está destinado a tomar a frente e abrir caminhos. Vai abrir uma porta que ninguém da família ou da cidade abriu. Depois dirão: começou com você.",
+   "family": "Você herdou raciocínio rápido. Vai realizar o que sua família desejou e nunca ousou começar. Alguém da família tinha talento e não teve chance; esse dom passou para você, e seu sucesso lhe faz justiça.",
+   "plus": "Ousado, eloquente, rápido nas soluções, você atrai o que quer.",
+   "minus": "Hesitante ou escorregadio nas palavras, começa muito e termina pouco.",
+   "advice": "Comece hoje com o que tem. Não espere condições perfeitas.",
+   "year": "Anos de recomeços. Uma porta se abre no trabalho ou no estudo, sua coragem é testada, e o que você iniciar sustenta muito tempo."
+  },
+  "2": {
+   "name": "A Sacerdotisa",
+   "self": "Algo em você enxerga o que nunca é dito. Sua primeira impressão acerta. Você percebe o mentiroso num olhar e sente a notícia antes de chegar. As pessoas veem calma; poucos veem o mar por dentro.",
+   "gift": "Seu dom é a intuição. Você será guardião de segredos e guia de quem está perto. Seus sonhos são recados e seu faro para pessoas é prova. Vai se destacar em astrologia, tarô, psicologia e em tudo que pede visão.",
+   "karma": "Sua lição é acreditar na voz interior. O destino repetirá a prova até você ouvir. Colocará diante de você segredos e gente de duas caras. Quem esconde a verdade se entrega sozinho, e sua tarefa é guardar a língua.",
+   "love": "Seu amor é fundo e silencioso. Chegará quem leia seu silêncio, e só então você descansará. Você não abre o coração com facilidade, e quem apressa perde você. Vai reconhecer seu par por uma paz estranha no primeiro encontro.",
+   "money": "O dinheiro vem do conhecimento e de uma habilidade rara. Sua renda é calma e constante. Guarde os planos de dinheiro até se realizarem. Uma proposta virá de alguém que confia no seu saber, e começa uma renda estável.",
+   "purpose": "Você está destinado a revelar o oculto e guiar os perdidos. Vão procurar você nos piores dias, e uma palavra sua mudará o rumo deles. Por isso esse sentido lhe foi dado.",
+   "family": "Você herdou a intuição das mulheres antes de você e a transformará em sabedoria. Um antigo segredo de família moldou você sem saber. Ele virá à tona na hora certa, e algo em você vai sossegar.",
+   "plus": "Sábio, discreto, certeiro no sentir, ouve o que não se diz.",
+   "minus": "Desconfia de tudo, se fecha, se ocupa de segredos e fofocas.",
+   "advice": "Quando o coração diz não, a resposta é não. Não peça outra prova.",
+   "year": "Anos de revelação. Uma verdade escondida aparece, a intuição se afia e um estudo muda sua visão da vida."
+  },
+  "3": {
+   "name": "A Imperatriz",
+   "self": "Você é fonte de bondade e beleza. O que toca cresce. Sempre há quem precise do seu calor, e o lar não fica completo sem você. Quando a beleza some ao redor, seu espírito murcha.",
+   "gift": "Seus dons são o bom gosto, o cuidado e criar coisas belas. Você brilhará no que suas mãos amam. Elas são abençoadas: cozinha, design, beleza, jardim, criação dos pequenos. Vão pedir seu trabalho pelo nome.",
+   "karma": "Sua lição é dar sem sufocar e também se amar. Aí a fartura chove. Você será testado pela mãe ou pelas mulheres próximas. Quando curar esse laço, uma longa demora acaba.",
+   "love": "Um amor quente e uma casa cheia estão escritos. Quem entra na sua vida custa a sair. Você ama cuidando e espera o mesmo. Seu par é generoso, e com ele o bem se multiplica.",
+   "money": "A fartura é sua parte. Beleza, comida, moda e imóveis são portas largas. O dinheiro gosta de você quando se valoriza e cobra o preço cheio. Cresce com um lar, um casamento ou trabalho com beleza.",
+   "purpose": "Você está destinado a construir um lar ou obra que abrigue. Vai criar ou construir algo que viva depois de você. Sua marca serão os que cresceram sob sua asa.",
+   "family": "Você herdou a generosidade de mãe e será o coração da família. As mulheres da sua linhagem deram muito e receberam pouco. Você tomará sua parte de descanso e quebrará o costume.",
+   "plus": "Generoso, afetuoso, de bom gosto, deixa a vida mais bonita.",
+   "minus": "Controla em nome do amor, gasta sem conta ou se abandona.",
+   "advice": "Cuide de si primeiro. Copo vazio não mata a sede de ninguém.",
+   "year": "Anos férteis e fartos. Amor, compromisso, casa nova ou projeto que cresce, e a sensação de estar no lugar certo."
+  },
+  "4": {
+   "name": "O Imperador",
+   "self": "Você nasceu para liderar. Sua presença traz ordem. Gosta de clareza e detesta caos e promessas vazias. Alguns o temem de longe; quem chega perto descobre um coração protetor.",
+   "gift": "Você organiza e decide. Vão lhe entregar a responsabilidade porque você dá conta. Enxerga o projeto inteiro antes de começar e sabe quem serve para cada tarefa. Vai comandar equipe, negócio ou patrimônio.",
+   "karma": "Sua lição é liderar com justiça, sem dureza. Quanto mais brando o coração, mais firme o comando. O laço com o pai ou a autoridade será testado. Quando puser limites com respeito e sem guerra, o poder passa a você.",
+   "love": "Você precisa de um par que o respeite. Escolherá com a cabeça e depois ele ganha seu coração. Ama com atos e esquece as palavras. Aprenda a dizer o que sente, e manterá quem está escrito.",
+   "money": "O dinheiro vem da gestão e da posse. Algo duradouro levará seu nome. Sua renda pede plano e chão firme: imóvel, empresa ou cargo. Perde ao apostar na emoção e ganha ao calcular.",
+   "purpose": "Você está destinado a ser o pilar. Muitos vão se apoiar em você, e suas decisões firmam lares inteiros. É o seu lugar, não fuja.",
+   "family": "Você herdou o peso dos homens da família e o carregará melhor. Um homem da linhagem perdeu posição ou dinheiro. Com você o nome volta ao lugar.",
+   "plus": "Firme, justo, confiável, constrói sobre base.",
+   "minus": "Teimoso, mandão ou fugindo da responsabilidade.",
+   "advice": "Governe a si antes de governar os outros.",
+   "year": "Anos de responsabilidade e prestígio. Um cargo, uma compra ou grande decisão de família vai para suas mãos."
+  },
+  "5": {
+   "name": "O Hierofante",
+   "self": "Você vive por princípios. As pessoas buscam seu conselho. Tem suas regras e não vende um valor. Veem você mais velho do que é e lhe confiam assuntos delicados.",
+   "gift": "Você ensina e explica bem. Deixará marca em cada mente que instruir. Torna simples o difícil. Vai ensinar, escrever ou dar cursos, e os alunos guardarão suas palavras.",
+   "karma": "Sua lição é aprender antes de julgar e não impor seu caminho. Haverá quem se oponha a tudo que você crê, e são seus verdadeiros mestres. Ao aceitar a diferença, você se eleva.",
+   "love": "Seu amor é sério e caminha para o compromisso. Quem vem com sinceridade é seu. Casos passageiros cansam e não duram. Para você o laço é um juramento, e achará quem o carregue junto.",
+   "money": "A renda vem de estudo, diplomas e aconselhamento. Tudo que aprender volta em dinheiro. Um diploma, curso ou matéria dominada será a virada. O gasto com estudo retorna multiplicado.",
+   "purpose": "Você está destinado a passar seu saber adiante. Será o elo entre o antigo e o novo. O que ensinar continuará sendo repetido sem você.",
+   "family": "Você herdou valores firmes; vai renová-los e guardar o bom. A família se prendeu a costumes rígidos, e alguns pesaram. Fica com o nobre e solta o que fere.",
+   "plus": "Honesto, respeitado, bom conselheiro que une no que é certo.",
+   "minus": "Prega, julga e acha que só sua visão está certa.",
+   "advice": "Ouça como gosta de ser ouvido.",
+   "year": "Anos de aprendizado e laços formais. Estudo, contrato ou casamento, e uma pessoa sábia orientando o caminho."
+  },
+  "6": {
+   "name": "Os Enamorados",
+   "self": "Sua vida é feita de escolhas e o coração é a bússola. Quem você ama o afeta fundo, e alegria e tristeza aparecem no rosto na hora. Gosta de ser admirado, e há muito a admirar.",
+   "gift": "Você aproxima pessoas. Trabalho em parceria dá certo. Tem gosto para beleza, som e imagem, e deixa todos à vontade. Vai se sair bem em relações públicas, beleza, arte e consultoria.",
+   "karma": "Sua lição é escolher sem vacilar. A decisão evitada volta até ser tomada. Você viverá um triângulo ou ficará entre duas pessoas ou caminhos. O destino ensina a saber o que você quer, não o que os outros querem.",
+   "love": "O amor é a manchete do seu destino. Estará entre duas estradas, e escolher com o coração traz alegria. O primeiro amor deixa marca longa; o segundo dá o sonhado. Quando parar de buscar a perfeição, ela estará à sua frente.",
+   "money": "O dinheiro cresce com o par certo e o trabalho amado. Vai recusar um emprego cômodo por um que ama, e essa decisão abre a renda. Escolha o sócio como escolheria o par.",
+   "purpose": "Você está destinado a mostrar o que é amor sincero. Ao seu redor corações se reconciliam e laços nascem. Sua presença lembra que o amor é possível.",
+   "family": "Você herdou um coração terno e vai consertar o que quebrou na família. Houve casamento sem amor ou amor proibido. Você escolherá com o coração e fechará a velha história.",
+   "plus": "Querido, gentil, atraente, sincero.",
+   "minus": "Depende de opiniões, hesita, vive se comparando.",
+   "advice": "Escolha e não olhe para trás.",
+   "year": "Anos de amor e escolha. Um encontro importante ou encruzilhada, e a decisão do coração acompanha você por muito tempo."
+  },
+  "7": {
+   "name": "O Carro",
+   "self": "Você não para quieto. Nasceu para ultrapassar e vencer. Esperar não combina, e ama a estrada mais que a chegada. Com a meta à vista esquece o cansaço.",
+   "gift": "Seu dom é o impulso. Alcançará o que chamam de impossível. Aprende em movimento e guia os outros enquanto anda. Esporte, liderança, transporte, viagem e projetos são seu campo.",
+   "karma": "Sua lição é segurar as próprias rédeas. Sabendo o que quer, nada o detém. Tropeça quando corre sem rumo ou briga com quem não é inimigo. Escolha uma batalha e vence, inclusive a si.",
+   "love": "O amor acha você em movimento. Vai atrás de quem quer e conquista. Precisa de um par ao lado, não atrás. Vem de outra cidade ou de um caminho não planejado.",
+   "money": "O dinheiro segue viagens, movimento e disputa. Quando você se mexe, ele se mexe. Viagem, mudança ou novo local de trabalho aumentam a renda. Ficar parado fecha a porta.",
+   "purpose": "Você está destinado a abrir caminho e provar que dá para chegar. Chegará primeiro e depois estenderá a mão. Sua história é prova para quem ouviu que não conseguiria.",
+   "family": "Você herdou espírito lutador e vencerá uma batalha que um antepassado perdeu. Migração, guerra ou viagem feriu a linhagem. Seu movimento transforma a fuga antiga em vitória.",
+   "plus": "Corajoso, eficaz, de meta clara, leva à vitória.",
+   "minus": "Impulsivo, agressivo, tão ocupado que esquece quem ama.",
+   "advice": "Defina o destino primeiro, depois vá com toda a força.",
+   "year": "Anos de movimento. Viagem, veículo ou emprego novo, e você avança mais que o esperado."
+  },
+  "8": {
+   "name": "A Justiça",
+   "self": "Sua balança é exata e você não dorme diante de injustiça. Julga a si antes de qualquer um e não esquece uma palavra injusta. Perto de você as pessoas pensam antes de falar.",
+   "gift": "Você analisa com equilíbrio. Será chamado para resolver o que outros não conseguiram. Desmonta um problema e vê a causa na hora. Direito, contabilidade, gestão e análise combinam com sua mente.",
+   "karma": "O que planta, colhe depressa. Seus direitos voltarão inteiros. O que faz retorna mais rápido que para outros, bom e ruim. Enfrentará um documento ou disputa, e a honestidade o salva.",
+   "love": "Você quer amor de igual para igual. Virá quem dê tanto quanto você, e o injusto sai. Nenhum laço com mentira dura, por mais forte que puxe. Seu par é claro e leva metade do peso.",
+   "money": "O dinheiro vem de trabalho limpo, leis e contratos. Leia antes de assinar e ganha. Não aceite dinheiro duvidoso: sai em dobro. Um direito antigo ou quantia dada como perdida chega.",
+   "purpose": "Você está destinado a devolver direitos e falar pela justiça. Vai defender um injustiçado ou expor um erro sério. Sua palavra na hora certa muda um veredito.",
+   "family": "Um assunto de família aberto será resolvido com justiça por você. Herança, briga ou silêncio ficou sem solução. Quando disser a verdade sem tomar lado, todos descansam.",
+   "plus": "Justo, organizado, honesto, de confiança.",
+   "minus": "Duro no julgamento, crítico, cobra perfeição de todos.",
+   "advice": "Seja tão justo consigo quanto com os outros.",
+   "year": "Anos de acerto e justiça. Papéis, contratos e decisões oficiais, e você colhe o que plantou."
+  },
+  "9": {
+   "name": "O Eremita",
+   "self": "Sua alma é mais velha que a idade. Ama profundidade e se cansa de barulho. Poucos amigos sinceros bastam. Volta de cada solidão com um pensamento mais fundo.",
+   "gift": "Você pesquisa com paciência. Será referência na área. Vai às raízes e não se contenta com a superfície. Pesquisa, escrita, terapia e ciências exatas combinam.",
+   "karma": "Sua lição é sair do recolhimento e partilhar sua luz. Cada pessoa ajudada abre uma porta. Passará uma fase solitária em que todos parecem se afastar. É onde você se encontra, e depois chegam os parecidos.",
+   "love": "O amor chega tarde e maduro. A espera valerá. Relações rápidas inquietam você, e com razão. Seu par vem calmo, de uma amizade ou do trabalho, e entende sem explicações.",
+   "money": "A renda cresce devagar e se firma. Sua experiência será paga caro. Precisa de bom nome, não de alarde. A fama passa de boca em boca até não sobrar hora livre.",
+   "purpose": "Você está destinado a levar a lamparina a quem está no escuro. Pessoas mais velhas pedirão conselho. Sua própria experiência dolorosa será remédio para outros.",
+   "family": "Você herdou sabedoria antiga e saberá o que sua geração não sabe. Alguém da família viveu só ou foi afastado. Você carrega o saber dele, e ao se amar encerra essa solidão.",
+   "plus": "Profundo, sábio, paciente, confiável.",
+   "minus": "Isolado, avarento de sentimentos, com medo de proximidade.",
+   "advice": "Abaixe o ruído e volte às pessoas com o que encontrou.",
+   "year": "Anos de reflexão e maturidade. Menos gente, mais sinceros, e uma habilidade que sustenta."
+  },
+  "10": {
+   "name": "A Roda da Fortuna",
+   "self": "A sorte anda com você. As chances surgem do nada. Sua vida não corre em linha reta e cada ciclo o deixa mais rico. As pessoas se espantam como tudo se resolve no último minuto.",
+   "gift": "Você pega o momento certo e está lá quando a sorte é distribuída. Fareja a chance antes dos outros e sabe a hora de entrar e sair. Comércio, investimento e marketing são seus campos de sorte.",
+   "karma": "Sua lição é confiar e soltar. Quando parar de lutar contra a mudança, a roda gira a favor. Perderá o controle de algo a que se agarrou e verá que perder o salvou. Aja, não espere: a sorte vem a quem se move.",
+   "love": "Um encontro marcado pelo destino o espera. Vem por acaso e muda seus dias. Um compromisso adiado ou rota trocada leva à pessoa escrita. Você não planeja esse amor; ele planeja você.",
+   "money": "O dinheiro vem em ondas súbitas. Depois de cada queda você sobe mais. Não gaste tudo nos dias gordos. A chance vem duas vezes: se perder a primeira, pegue a segunda.",
+   "purpose": "Você está destinado a provar que após o aperto vem o alívio. Verão em você que o mundo gira. Quem desesperou recupera a esperança ao ouvir sua história.",
+   "family": "Você herdou boa sorte das preces de quem veio antes. Houve riqueza e depois perda na linhagem. A sua vez é a da subida.",
+   "plus": "Otimista, sortudo, flexível, lucra com a mudança.",
+   "minus": "Preguiçoso esperando a sorte, ou contra toda mudança.",
+   "advice": "Vá com a corrente, com a mão no leme.",
+   "year": "Anos que viram a seu favor. Lugar, trabalho ou situação mudam de repente, e chega uma chance rara."
+  },
+  "11": {
+   "name": "A Força",
+   "self": "Um leão calmo vive em você. Sua paciência vence a força alheia. Aguenta o que outros não aguentam e não reclama. Quando pensam que acabou, volta mais forte.",
+   "gift": "Você resiste e dá coragem. Vai erguer um projeto que outros não conseguiram. Tem energia para si e para os seus. Esporte, liderança, trabalho de campo e cuidado com animais fazem você brilhar.",
+   "karma": "Sua lição é domar a raiva. Quando se domina, o que quer lhe é entregue. A raiva é sua grande prova. Porta arrombada volta a fechar; porta batida com paciência se abre.",
+   "love": "Seu amor é ardente e leal. Você não abandona quem escolheu. Tem ciúme e protege, e o amor enche o ambiente. Seu par é forte em silêncio, não teme seu fogo nem tenta apagá-lo.",
+   "money": "O dinheiro vem do próprio esforço e fôlego. Você constrói sua riqueza. Primeiro rala, depois vem numa grande onda. Não trabalhe até esgotar: descanso faz parte da renda.",
+   "purpose": "Você está destinado a proteger o fraco e ensinar a força gentil. Quem não tem voz se abrigará atrás de você. Sua força é para sustentar, não vencer pessoas.",
+   "family": "Você herdou a dureza da família e a transformará em compaixão. Homens e mulheres da linhagem viveram aspereza e aprenderam a calar. Você é quem diz: chega.",
+   "plus": "Corajoso, paciente, leal, senhor de si.",
+   "minus": "Explosivo, pressiona a si e aos outros.",
+   "advice": "Força é poder e ainda assim escolher a gentileza.",
+   "year": "Anos de esforço e vitória. Carrega mais que o normal, descobre que é mais forte e termina com uma conquista."
+  },
+  "12": {
+   "name": "O Enforcado",
+   "self": "Você vê o mundo de um ângulo que ninguém vê. Decide devagar porque enxerga todos os lados. Seu coração é compassivo e dá antes de pedirem.",
+   "gift": "Sua imaginação está à frente do tempo. As soluções chegam quando você para e aquieta. Arte, design, escrita e trabalho humanitário abrem a alma.",
+   "karma": "Sua lição é não ser vítima. No primeiro não, a vida anda. Sua vida ficará suspensa um tempo e tudo parecerá parado. Nessa pausa verá o erro repetido, e depois tudo corre rápido.",
+   "love": "Você ama por inteiro. Quem valoriza isso chega quando souber seu valor. Costumava salvar quem amava em vez de amar. Seu par escrito não precisa de resgate e lhe estende a mão.",
+   "money": "O dinheiro vem de arte, ideias incomuns e ajudar gente. Pare de trabalhar de graça. Quem pede seu serviço sem pagar tira da sua renda. No dia em que puser preço, respeitam e pagam.",
+   "purpose": "Você está destinado a mudar o olhar das pessoas. Mostrará uma beleza que ninguém notou. O que zombam hoje copiarão amanhã.",
+   "family": "Você herdou sacrifícios sem agradecimento; vai encerrá-los e viver também para si. Alguém largou um sonho pela família. Ao viver o seu, o coração dele se refaz.",
+   "plus": "Compassivo, criativo, de olhar diferente.",
+   "minus": "Faz-se de vítima, adia, espera resgate.",
+   "advice": "Diga não sem pedir desculpa e veja a vida mudar.",
+   "year": "Anos de pausa e depois alívio. Os atrasos têm motivo, sua visão muda e você sai com novo olhar."
+  },
+  "13": {
+   "name": "A Transformação",
+   "self": "Você sai mais forte de cada fim. Uma fase acaba para outra começar, e quem não o vê há dois anos não reconhece. Não teme a verdade, mesmo dolorida.",
+   "gift": "Você reconstrói o que davam por acabado. Sabe quando algo deve terminar, e isso é raro. Vai bem relançando projetos, restaurando, treinando e apoiando.",
+   "karma": "Sua lição é soltar o que terminou. O destino tira para dar melhor. Fechará uma porta que você achava ser sua vida inteira. Não bata de novo: o que espera na próxima é maior.",
+   "love": "O amor vira sua vida e abre uma fase melhor. Uma relação antiga precisa fechar antes de seu par entrar. Limpe o passado do coração e ele chega logo.",
+   "money": "O dinheiro vem de renovação, mudança e negócio próprio. Todo fim traz renda maior. Mudar de profissão abre o dinheiro, não aguentar o que detesta. Recomeçará ao menos uma vez e ganhará mais.",
+   "purpose": "Você está destinado a tirar outros da crise. Quem perdeu tudo virá, e você mostrará como recomeçar. Convence porque viveu.",
+   "family": "Você herdou velho medo de mudança e vai superá-lo. Houve na linhagem uma perda súbita de que não se fala. Sua coragem de falar traz descanso a gerações.",
+   "plus": "Renovado, corajoso, recomeça sem medo.",
+   "minus": "Preso ao passado, ansioso ou cortando laços com dureza.",
+   "advice": "Deixe hoje o que acabou e não leve para amanhã.",
+   "year": "Anos de transformação. Um emprego, laço ou hábito acaba, algo mais digno entra e você sai outra pessoa."
+  },
+  "14": {
+   "name": "A Temperança",
+   "self": "Você é o equilíbrio entre os lados. Sua calma cura. Gritos e excessos cansam, e você busca sentido em tudo. Sua presença acalma o irado sem palavras.",
+   "gift": "Você mistura, concilia e cria o belo com pouco. Une o que ninguém pensa combinar. Música, cozinha, terapias naturais e design saem das suas mãos em harmonia.",
+   "karma": "Sua lição é a paciência. O apressado tropeça; o esperado com fé chega inteiro. Irá de um extremo ao outro até achar o meio. Pare de dar ou segurar demais e a vida se assenta.",
+   "love": "Um amor sereno que cresce todo dia. Seu par traz paz ao coração. Não confie em fogo de um dia. O amor escrito começa comum, depois você não vive sem.",
+   "money": "A renda é equilibrada e contínua. O poupado com paciência vira capital. Duas rendas servem mais que uma. Vai juntar dois trabalhos diferentes, e da mistura vem o maior ganho.",
+   "purpose": "Você está destinado a reconciliar e devolver harmonia. Será ponte entre brigados. Onde você senta as vozes baixam e surgem soluções.",
+   "family": "Você herdou traços opostos e fará deles bênção. A casa do pai e a da mãe são dois mundos. Você é onde se encontram em paz.",
+   "plus": "Calmo, equilibrado, de bom gosto e alma bonita.",
+   "minus": "Reprime sentimentos ou vai aos extremos.",
+   "advice": "Pouco e sempre vale mais que muito e interrompido.",
+   "year": "Anos de calma e reparo. Recupera o equilíbrio, os laços melhoram e o que esperou dá fruto."
+  },
+  "15": {
+   "name": "O Desejo",
+   "self": "Você tem magnetismo difícil de resistir e ambição sem limite. Sentem você antes de falar, amam ou temem, sem meio-termo. Quer o melhor e não pede desculpa.",
+   "gift": "Você lê as pessoas e sabe o que querem antes de dizerem. Sabe o que as abre e vende qualquer ideia. Mídia, finanças, psicologia e marketing dão influência real.",
+   "karma": "Sua lição é dominar os desejos, não ser dominado. Liberte-se e tudo vem. Um atalho brilhante vai tentar você. Quem entra paga em dobro; quem passa recebe muito mais.",
+   "love": "Atração forte e ciúme. O amor dura quando você para de apertar. Mais de uma pessoa se apegará ao mesmo tempo. Fica aquela com quem você é livre; não confunda paixão com dor.",
+   "money": "A porta do dinheiro está escancarada. Ganhará bem com o caminho limpo. Atrai dinheiro fácil e ele sai igual. Ponha limite em gastos e aparências e faz riqueza de verdade.",
+   "purpose": "Você está destinado a se libertar e mostrar o caminho. Vai tirar gente de um apego ou vício que comia os dias. Quem conheceu a corrente conhece a chave.",
+   "family": "Você herdou apego a dinheiro ou pessoas e vai rompê-lo. Alguém da linhagem foi governado por dinheiro, ciúme ou hábito duro. A corrente para em você.",
+   "plus": "Magnético, ambicioso, influente, entende as pessoas a fundo.",
+   "minus": "Apega-se, manipula, tem ciúme e controla.",
+   "advice": "O que não consegue largar possui você: aprenda a largar.",
+   "year": "Anos de tentação, dinheiro e desejo forte. Muitas ofertas chegam, os princípios são testados, e quem se mantém limpo vence."
+  },
+  "16": {
+   "name": "A Grande Mudança",
+   "self": "Você derruba para erguer mais alto. Não suporta falsidade. A verdade sai mesmo quando calar seria mais fácil. Não fica muito onde nada parece com você.",
+   "gift": "Você vê a rachadura antes de o muro cair e ousa consertar. Sabe onde está a falha, nas paredes e nas pessoas. Engenharia, construção, programação e gestão de crise servem em cheio.",
+   "karma": "Sua lição é mudar por escolha. Agarrado a um prédio rachado, o destino o sacode e depois dá chão firme. Vai cair algo que parecia fixo: casa, emprego ou laço. Depois dirá que sem a queda não teria chegado.",
+   "love": "Um encontro súbito desperta e reescreve seus planos. Toda relação de aparências desaba depressa. Seu par entra sem rodeios e diz a verdade, por isso fica.",
+   "money": "O dinheiro vem de construir, consertar e empreender. Um grande salto espera. Vem logo após uma crise. Separe uma parte e entre no projeto que outros temem.",
+   "purpose": "Você está destinado a despertar pessoas e recomeçar com elas. Dirá o que todos temem dizer. Depois da sua palavra nada volta a ser igual, e é isso mesmo.",
+   "family": "Velhas brigas acabam por você e a família se reconecta. A família perdeu casa, posição ou união. Você reconstrói pedra por pedra.",
+   "plus": "Ousado, honesto, reergue depois de toda crise.",
+   "minus": "Imprudente, cortante, derruba antes de pensar.",
+   "advice": "Conserte a rachadura enquanto é pequena.",
+   "year": "Anos de abalo e depois construção. O fraco se separa do forte, você muda casa, trabalho ou crença e ergue em chão firme."
+  },
+  "17": {
+   "name": "A Estrela",
+   "self": "Há em você uma luz que atrai olhares. A esperança não o deixa. Lembram de você de um único encontro. Nos piores dias algo segue aceso, e dali se levanta.",
+   "gift": "Você inspira e seu lugar é diante das pessoas. Seu nome será conhecido. Câmera, palco, escrita, design e conteúdo foram feitos para você. Um talento basta para mudar a vida quando publicar.",
+   "karma": "Sua lição é aparecer. Escondendo o dom, o dinheiro apaga; mostrando, brilha. Terá medo de se expor e do que falam, a única tranca. Ela quebra ao publicar a primeira obra sem esperar perfeição.",
+   "love": "Alguém verá você como sonha ser visto. Não se esconda atrás de papel ou imagem. Quem está escrito ama sua verdade, não a fama.",
+   "money": "O dinheiro vem da criação e visibilidade. Só seu nome renderá. A obra ficará conhecida por uma tela ou indicação de alguém famoso. Aumente então o preço: o valor é seu.",
+   "purpose": "Você está destinado a ser exemplo de esperança. Um desconhecido escreverá: por você não desisti. Aí entenderá a missão.",
+   "family": "Você realizará diante de todos os sonhos que a família adiou. Disseram a um talentoso da família que isso não dá pão. Você é a resposta.",
+   "plus": "Inspirador, talentoso, humilde, espalha esperança.",
+   "minus": "Vaidoso ou com medo de aparecer, sonha sem agir.",
+   "advice": "Mostre hoje seu trabalho, mesmo inacabado.",
+   "year": "Anos de visibilidade. O talento é reconhecido, gente nova conhece seu nome e um desejo antigo se realiza."
+  },
+  "18": {
+   "name": "A Lua",
+   "self": "Seu mundo interior é vasto e os sonhos se realizam. Você capta as emoções da sala toda, por isso precisa de tempo só. À noite a mente clareia e vêm as melhores ideias.",
+   "gift": "Seus dons são imaginação, intuição e tocar com palavras e imagens. O que escreve ou desenha comove porque vem de lugar verdadeiro. Os sonhos avisam antes dos fatos.",
+   "karma": "Sua lição é vencer os medos. O que imagina acontece: imagine o que quer. Vai aumentar temores até parecerem reais. Enfrente um, ria do tamanho, e os outros caem.",
+   "love": "Um amor com mistério e saudade. As nuvens se abrem e o sincero fica. Uma vez será enganado por um retrato que você pintou, não pela pessoa. Na próxima verá como ela é.",
+   "money": "A renda vem de arte, escrita, psicologia e astrologia, e cresce com a autoconfiança. Leia cada acordo e não assine nada vago. O dinheiro cresce com trabalho noturno, criativo ou em casa.",
+   "purpose": "Você está destinado a iluminar o que as pessoas temem. Caminhará pela escuridão delas sem medo. Quem senta com você sai se entendendo.",
+   "family": "Você herdou preocupação de família e a dissolverá com consciência. A ansiedade das mães chegou a você criança. Sua paz de hoje alcança os de antes e os que virão.",
+   "plus": "Sensível, criativo, intuitivo, leitor de almas.",
+   "minus": "Cheio de suspeitas, instável, foge para a fantasia.",
+   "advice": "Pergunte ao medo: isso aconteceu mesmo?",
+   "year": "Anos de mistério e sonhos. A verdade sobre alguém ou algo se esclarece, a criatividade floresce e um velho medo cai."
+  },
+  "19": {
+   "name": "O Sol",
+   "self": "Você é calor e alegria. O sucesso está onde você está. Perto de você relaxam e riem mais. Uma criança que não envelhece vive em você, o segredo da sorte.",
+   "gift": "Você lidera com amor e faz as pessoas felizes. Anima qualquer lugar e reúne pequenos e grandes. Ensino, mídia, gestão e trabalho com crianças combinam.",
+   "karma": "Sua lição é brilhar sem orgulho. Partilhe o sucesso e ele dobra. Aprenderá que a luz não precisa de aplauso. Esperar elogio cansa; dar de coração traz sem pedir.",
+   "love": "Uma felicidade aberta espera, com casa cheia de risos. Você ama às claras sem esconder. Seu par tem orgulho de você, e a união vira ponto de sorte.",
+   "money": "A riqueza está escrita para gente como você. Onde põe o coração, floresce. A generosidade aumenta o dinheiro. Chegará a dar a outros a chance de trabalhar com você.",
+   "purpose": "Você está destinado a encher vidas de luz e conduzir muitos. Onde houver tristeza chamarão você. Sua tarefa é lembrar como ser feliz.",
+   "family": "Você herdou dignidade e elevará o nome da família. Uma alegria incompleta se completa em você: casamento, êxito ou nascimento que reúne todos.",
+   "plus": "Radiante, generoso, bem-sucedido, amado por jovens e velhos.",
+   "minus": "Orgulhoso, controlador, bravo quando ignorado.",
+   "advice": "Partilhe a alegria: cresce ao ser dividida.",
+   "year": "Anos de alegria e êxito. Boa notícia, união, filho ou homenagem, e portas abertas."
+  },
+  "20": {
+   "name": "O Despertar",
+   "self": "Você tem um chamado próprio. Um dia acorda e sabe por que veio. Não aceita vida sem sentido. Um momento dividiu seus anos em antes e depois, ou está a caminho.",
+   "gift": "Você reanima espíritos e entende laços de família. Lê os vínculos entre gerações e sabe onde a ferida começou. Mídia, história, orientação familiar e música são sua força.",
+   "karma": "Sua lição é perdoar a família e a si. No dia em que fizer isso, um destino novo se abre. Uma palavra não dita a um dos pais atrasa muita coisa. Diga ou perdoe no coração, e o alívio vem espantosamente rápido.",
+   "love": "Um amor volta, ou chega alguém que parece conhecido de sempre. Você sente que a história começou antes do encontro. Com essa pessoa conserta o que uma relação antiga estragou.",
+   "money": "A renda se liga à família, mídia e reviver o antigo. Negócio de família, casa velha ou ofício herdado vira fonte. Você já passou por essa porta sem notar.",
+   "purpose": "Você está destinado a reunir a família e levantá-la. Quem se separou há anos se reencontra por você. Você será o motivo da primeira ligação.",
+   "family": "Você é o escolhido para encerrar rancores e abrir página em branco. A força da linhagem está atrás de você. Todos que lutaram antes empurram você.",
+   "plus": "Consciente, perdoa, desperta, fiel aos seus.",
+   "minus": "Ressentido com o passado, culpa, carrega o peso de todos.",
+   "advice": "Perdoe para você se libertar, não para os outros se sentirem bem.",
+   "year": "Anos de despertar e notícias. Alguém do passado volta, um assunto familiar se resolve e vem um chamado impossível de ignorar."
+  },
+  "21": {
+   "name": "O Mundo",
+   "self": "O mundo inteiro é sua casa. Fronteiras não seguram você. Sufoca quando o mundo encolhe. Entende logo outras culturas e tem amigos bem diferentes.",
+   "gift": "Você entende todo tipo de gente e termina o que começa. Idiomas, viagens, comércio internacional e trabalho on-line são seus campos. É dos poucos que levam um projeto à chegada.",
+   "karma": "Sua lição é alargar o horizonte. Viajar e se abrir destrava o destino. Medo ou família tentarão prendê-lo. A decisão que amplia seu mundo é a que você adiava.",
+   "love": "O amor abre o mundo e nunca fecha. Seu par vem de longe ou de outra cultura. Encontram-se numa viagem ou pela tela, e você se sente completo.",
+   "money": "O dinheiro vem de comércio amplo, idiomas e trabalho entre países. Seus clientes não estão só na sua cidade. Ofereça ao mundo e a renda se multiplica.",
+   "purpose": "Você está destinado a levar sua mensagem mais longe do que imagina. Terminará o que muitos não puderam. Sua obra cruzará fronteiras que você não cruzará.",
+   "family": "Você viverá as viagens que a família desejou. Alguém quis partir e ficou. Seu primeiro passo fora do comum é também o dele.",
+   "plus": "Aberto, realizado, termina e une.",
+   "minus": "Fecha-se por medo ou se sente estranho em todo lugar.",
+   "advice": "Amplie o mapa. O destino espera fora dos hábitos.",
+   "year": "Anos de plenitude e expansão. Termina algo grande, chega viagem ou trabalho fora e um círculo maior se abre."
+  },
+  "22": {
+   "name": "O Espírito Livre",
+   "self": "Sua alma é uma criança livre. Começa do zero sem medo. Ninguém põe você numa fôrma. Ri quando outros choram, e por isso sempre atravessa.",
+   "gift": "Você é aventureiro e vê chances que outros temem. Vê porta aberta onde veem parede. Vai bem em todo trabalho novo ainda sem regras.",
+   "karma": "Sua lição é saltar com consciência. Confie na estrada e o chão aparece a cada passo. Caos e fuga do compromisso são sua prova. A liberdade real vem ao escolher um compromisso e amá-lo.",
+   "love": "Amor espontâneo, sem plano, com quem deixa suas asas. Quem o prende perde você numa noite. Seu par é alma parecida, brinca e viaja sem fiscalizar cada passo.",
+   "money": "A renda vem de trabalho livre, ideias novas e movimento, quando para de correr atrás. Emprego fixo sufoca e você sai. Depois de um medo breve, o dinheiro vem do que fazia por prazer.",
+   "purpose": "Você está destinado a mostrar que a vida é maior que o medo. Viverá como muitos querem e não ousam. Só de ver você alguém sai da gaiola.",
+   "family": "Você herdou costumes pesados e é o primeiro a soltá-los. As regras da família não foram escritas para você. Ao sair delas com amor, os próximos respiram.",
+   "plus": "Livre, brincalhão, otimista, aberto ao novo.",
+   "minus": "Irresponsável, disperso, começa sem se comprometer.",
+   "advice": "Salte, mas olhe onde pisa.",
+   "year": "Anos de decolagem. Larga o que prendia, começa uma aventura inesperada, com sorte de principiante."
+  }
+ }
+}

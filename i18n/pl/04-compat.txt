@@ -1,0 +1,98 @@
+@@ حاسبة التوافق
+=> Dopasowanie
+@@ حاسبة التوافق الفلكي
+=> Kalkulator dopasowania astrologicznego
+@@ أدخل بيانات ميلادك وبيانات الطرف الآخر لتعرف نسبة التوافق بينكما، واقرأ تحليلاً مجانياً للعلاقة.
+=> Wpisz dane urodzenia swoje i partnera, aby poznać procent dopasowania i przeczytać darmową analizę waszego związku.
+@@ الطرف الأول (أنت)
+=> Osoba 1 (ty)
+@@ الطرف الثاني
+=> Osoba 2
+@@ تاريخ الميلاد
+=> Data urodzenia
+@@ وقت الميلاد
+=> Godzina urodzenia
+@@ لا أعرف وقت الميلاد
+=> Nie znam godziny urodzenia
+@@ مكان الميلاد
+=> Miejsce urodzenia
+@@ اكتب اسم المدينة، مثل: بغداد
+=> Wpisz nazwę miasta, np. Warsaw
+@@ يُرجى اختيار مدينة الميلاد من القائمة.
+=> Wybierz miasto urodzenia z listy.
+@@ مكان الميلاد اختياري عندما يكون وقت الميلاد غير معروف.
+=> Gdy godzina urodzenia jest nieznana, miejsce urodzenia jest opcjonalne.
+@@ احسب التوافق
+=> Oblicz dopasowanie
+@@ جارٍ تجهيز الحسابات…
+=> Trwa przygotowywanie obliczeń…
+@@ عن حاسبة التوافق الفلكي
+=> O kalkulatorze dopasowania
+@@ ما هي حاسبة التوافق الفلكي؟
+=> Czym jest kalkulator dopasowania astrologicznego?
+@@ تقارن الحاسبة بين خريطتي الميلاد لشخصين: تنظر في الاتصالات بين كواكب أحدهما وكواكب الآخر، وفي العلاقة بين أبراج الشمس والقمر وعطارد والزهرة والمريخ عند كل منهما، ثم تعطي نسبة توافق عامة وأربع نسب فرعية مع تحليل مكتوب.
+=> Kalkulator porównuje horoskopy urodzeniowe dwóch osób: bada aspekty między planetami jednej i drugiej osoby oraz to, jak dogadują się ich znaki Słońca, Księżyca, Merkurego, Wenus i Marsa, a potem podaje ogólny procent dopasowania i cztery oceny częściowe z opisową analizą.
+@@ كيف تُحسب نسبة التوافق؟
+=> Jak oblicza się procent dopasowania?
+@@ لكل اتصال بين كوكبين وزنٌ بحسب نوعه (اقتران أو تثليث أو تسديس أو تربيع أو تقابل) وبحسب قربه من الدرجة الدقيقة، ويُضاف إليه انسجام الأبراج. تُجمع النتائج في أربعة جوانب: العاطفة والانسجام، والحب والانجذاب، والتفاهم والتواصل، والاستقرار والمستقبل، ثم تُحسب النسبة العامة منها.
+=> Każdy aspekt między dwiema planetami ma wagę zależną od rodzaju (koniunkcja, trygon, sekstyl, kwadratura lub opozycja) i od dokładności, a do tego dodaje się harmonię między znakami. Wyniki dzielą się na cztery obszary: więź emocjonalną, miłość i przyciąganie, porozumienie i komunikację oraz stabilność i przyszłość, i z nich liczony jest wynik ogólny.
+@@ هل أحتاج إلى وقت الميلاد؟
+=> Czy potrzebna jest godzina urodzenia?
+@@ لا. يمكنك اختيار «لا أعرف وقت الميلاد» لأي من الطرفين، وعندها يُحسب القمر عند الظهيرة ولا يُحسب الطالع. أما إذا عرفت الوقت ومكان الميلاد، فتدخل اتصالات الطالع في الحساب وتصبح النتيجة أدق.
+=> Nie. Dla każdej z osób można wybrać „Nie znam godziny urodzenia”; wtedy Księżyc jest brany z południa, a Ascendent jest pomijany. Jeśli znasz godzinę i miejsce urodzenia, uwzględniane są aspekty Ascendentu i wynik jest dokładniejszy.
+@@ نعم، الحاسبة والتحليل مجانيان بالكامل. وتجري الحسابات داخل متصفحك، فلا تُرسل بياناتكما إلى أي مكان.
+=> Tak, kalkulator i analiza są całkowicie darmowe. Obliczenia odbywają się w twojej przeglądarce, więc twoje dane nie są nigdzie wysyłane.
+@@ خريطة اليوم
+=> Niebo dziś
+@@ خريطة السماء اليوم
+=> Dzisiejsze niebo
+@@ مواقع الكواكب اليوم، وبرج القمر وطوره، والكواكب المتراجعة وموعد استقامتها، واتصالات اليوم. تتحدث الصفحة تلقائياً كل يوم.
+=> Gdzie są dziś planety, znak i faza Księżyca, planety w retrogradacji i terminy ich powrotu do ruchu prostego oraz dzisiejsze aspekty. Strona aktualizuje się codziennie.
+@@ اليوم السابق
+=> Poprzedni dzień
+@@ اليوم التالي
+=> Następny dzień
+@@ العودة إلى اليوم
+=> Wróć do dzisiaj
+@@ جارٍ حساب مواقع الكواكب…
+=> Obliczanie położeń planet…
+@@ القمر اليوم
+=> Księżyc dziś
+@@ الكواكب المتراجعة
+=> Planety w retrogradacji
+@@ تراجعات قادمة
+=> Nadchodzące retrogradacje
+@@ مواقع الكواكب
+=> Położenia planet
+@@ اتصالات اليوم
+=> Dzisiejsze aspekty
+@@ تغيّر الأبراج اليوم
+=> Dzisiejsze zmiany znaków
+@@ المحاق والبدر القادمان
+=> Najbliższy nów i pełnia
+@@ عن خريطة السماء اليوم
+=> O dzisiejszym niebie
+@@ ما هي خريطة السماء اليوم؟
+=> Czym jest dzisiejsze niebo?
+@@ هي صورة السماء في يومك: في أي برج يقع كل كوكب، وأين القمر وما طوره، وأي الكواكب متراجعة، وما الاتصالات الدقيقة بين الكواكب. تُحسب لحظة فتح الصفحة، فتتغير كل يوم.
+=> To obraz nieba w twoim dniu: znak każdej planety, położenie i faza Księżyca, planety w retrogradacji oraz dokładne aspekty między planetami. Jest obliczany w chwili otwarcia strony, więc zmienia się każdego dnia.
+@@ ما معنى تراجع الكوكب؟
+=> Co oznacza planeta w retrogradacji?
+@@ التراجع حركة ظاهرية يبدو فيها الكوكب سائراً إلى الخلف عند رؤيته من الأرض. في فترة التراجع تتجه طاقة الكوكب إلى المراجعة وإعادة النظر، وتعود موضوعاته من الماضي، ثم يستقيم الكوكب ويعود إلى سيره الطبيعي.
+=> Retrogradacja to pozorny ruch, w którym planeta widziana z Ziemi wydaje się cofać. W tym czasie energia planety skłania do przeglądu i ponownego namysłu, a jej tematy wracają z przeszłości; potem planeta rusza prosto i wraca na zwykły tor.
+@@ لماذا يهم برج القمر اليوم؟
+=> Dlaczego dzisiejszy znak Księżyca jest ważny?
+@@ القمر أسرع الكواكب، يقطع البرج في يومين ونصف تقريباً، وهو الذي يصبغ مزاج اليوم وإيقاعه. ومعرفة برجه وطوره تساعد على اختيار الوقت المناسب للبدء والتواصل والراحة.
+=> Księżyc jest najszybszym ciałem, przechodzi przez znak w około dwa i pół dnia i nadaje dniu nastrój oraz rytm. Znajomość jego znaku i fazy pomaga wybrać dobry moment na rozpoczęcie czegoś, rozmowę i odpoczynek.
+@@ هل تتحدث الصفحة تلقائياً؟
+=> Czy strona aktualizuje się automatycznie?
+@@ نعم. تُحسب المواقع داخل متصفحك بتوقيت جهازك في كل مرة تفتح فيها الصفحة، ويمكنك التنقل إلى الأيام السابقة والقادمة بالأزرار أعلى الصفحة.
+=> Tak. Położenia są obliczane w przeglądarce, według czasu twojego urządzenia, przy każdym otwarciu strony, a przyciskami u góry można przejść do wcześniejszych i późniejszych dni.
+@@ ماذا تعني نسبة التوافق؟
+=> Co oznacza procent dopasowania?
+@@ النسبة تلخّص طبيعة الطاقة بين الخريطتين: كلما ارتفعت كان الانسجام بينكما أعمق وأسهل، وكلما انخفضت كانت العلاقة أحوج إلى جهد واعٍ. والتحليل تحتها يبيّن بالتفصيل أين تلتقيان وأين تختلفان.
+=> Procent podsumowuje energię między dwoma horoskopami: im wyższy, tym głębsza i łatwiejsza harmonia; im niższy, tym więcej świadomego wysiłku wymaga związek. Analiza poniżej pokazuje szczegółowo, w czym się spotykacie, a w czym różnicie.
+@@ بريد الدعم
+=> E-mail wsparcia
+@@ للدعم والاستفسارات عبر البريد الإلكتروني:
+=> Pomoc i pytania przez e-mail:

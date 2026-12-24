@@ -1,0 +1,556 @@
+{
+ "ui": {
+  "tap": "Dotknij dowolnej liczby, a jej odczyt pojawi się pod matrycą.",
+  "your": "Twoja matryca przeznaczenia",
+  "share": "Udostępnij moją matrycę",
+  "again": "Inna data",
+  "copied": "Link skopiowany",
+  "pick": "Wybierz dzień, miesiąc i rok.",
+  "badDate": "Taka data nie istnieje.",
+  "book": "Po szczegółowy odczyt matrycy napisz do @iplan4 na Telegramie.",
+  "shareText": "Oto moja matryca przeznaczenia. Sprawdź swoją:",
+  "chart": "Oblicz swój horoskop urodzeniowy",
+  "main": "Główne liczby",
+  "self": "Ty i twoje talenty",
+  "lm": "Miłość i pieniądze",
+  "dad": "Linia ojca",
+  "mom": "Linia matki",
+  "aim": "Cele twojego życia",
+  "ages": "Lata twojego życia",
+  "agesNote": "Każdy okres życia ma swoją energię. Dotknij wybranego, aby przeczytać, co niesie.",
+  "plus": "Gdy energia działa dla ciebie",
+  "minus": "Gdy obraca się przeciw tobie",
+  "advice": "Rada losu",
+  "years": "lat",
+  "range": "Od {a} do {b} lat",
+  "at": "Wiek: {a}",
+  "now": "Jesteś teraz w energii",
+  "period": "Co niesie ten okres",
+  "reading": "Co jest ci zapisane",
+  "decade": "Od {a} do {b} lat",
+  "dadLine": "linia ojca",
+  "momLine": "linia matki"
+ },
+ "pos": {
+  "E": {
+   "name": "Środek: twój rdzeń",
+   "about": "Serce matrycy i twoja podstawowa energia. Wracasz do niej w zmęczeniu i od niej zaczyna się całe twoje życie.",
+   "field": "ja",
+   "group": "główna"
+  },
+  "A": {
+   "name": "Osobowość: jak widzą cię ludzie",
+   "about": "Energia dnia urodzenia: twoja widoczna twarz i pierwsza natura.",
+   "field": "ja",
+   "group": "główna"
+  },
+  "B": {
+   "name": "Dary z góry",
+   "about": "Energia miesiąca urodzenia: to, co dostajesz za darmo i masz pokazać.",
+   "field": "dar",
+   "group": "główna"
+  },
+  "C": {
+   "name": "Materia i osiągnięcia",
+   "about": "Energia roku urodzenia: to, co tworzysz i posiadasz w świecie.",
+   "field": "pieniądze",
+   "group": "główna"
+  },
+  "D": {
+   "name": "Lekcja karmiczna",
+   "about": "Największa lekcja, po którą tu przychodzisz. Powtarza się, aż ją zrozumiesz.",
+   "field": "karma",
+   "group": "główna"
+  },
+  "E2": {
+   "name": "Twoja energia w rodzinie",
+   "about": "To, co zbierasz z linii ojca i matki, i rola, która jest ci pisana.",
+   "field": "rodzina",
+   "group": "główna"
+  },
+  "E3": {
+   "name": "Twoja pełna moc",
+   "about": "Twój rdzeń połączony z siłą rodu. To najwięcej, na co cię stać.",
+   "field": "dar",
+   "group": "główna"
+  },
+  "A2": {
+   "name": "Ty i rodzice",
+   "about": "Czego masz się nauczyć przy rodzicach i co naprawić między wami.",
+   "field": "rodzina",
+   "group": "ja"
+  },
+  "A3": {
+   "name": "Twój głos",
+   "about": "Jak się wyrażasz i jak twój głos dociera do ludzi.",
+   "field": "ja",
+   "group": "ja"
+  },
+  "A4": {
+   "name": "Twoje serce wobec ludzi",
+   "about": "Jak kochasz, przywiązujesz się i dajesz w bliskich relacjach.",
+   "field": "miłość",
+   "group": "ja"
+  },
+  "B2": {
+   "name": "Drugi dar: wgląd",
+   "about": "Dar, który dojrzewa z wiekiem i ujawnia się, gdy ufasz intuicji.",
+   "field": "dar",
+   "group": "ja"
+  },
+  "B3": {
+   "name": "Dar słowa i tworzenia",
+   "about": "To, co dajesz ludziom przez mowę, sztukę i idee.",
+   "field": "dar",
+   "group": "ja"
+  },
+  "B4": {
+   "name": "Wołanie serca",
+   "about": "To, co naprawdę cieszy twoje serce i wskazuje drogę.",
+   "field": "cel",
+   "group": "ja"
+  },
+  "L": {
+   "name": "Drzwi do miłości",
+   "about": "Co otwiera ci związek i czego miłość uczy cię najpierw.",
+   "field": "miłość",
+   "group": "lm"
+  },
+  "LP": {
+   "name": "Partner z przeznaczenia",
+   "about": "Partner i związek, które są ci zapisane.",
+   "field": "miłość",
+   "group": "lm"
+  },
+  "K": {
+   "name": "Równowaga miłości i pieniędzy",
+   "about": "Miejsce, gdzie spotykają się serce i utrzymanie. W równowadze płyną oba.",
+   "field": "ja",
+   "group": "lm"
+  },
+  "MP": {
+   "name": "Praca z przeznaczenia",
+   "about": "Dziedzina, z której płynie twój dostatek.",
+   "field": "pieniądze",
+   "group": "lm"
+  },
+  "M": {
+   "name": "Drzwi do pieniędzy",
+   "about": "Co otwiera ci dochód.",
+   "field": "pieniądze",
+   "group": "lm"
+  },
+  "C2": {
+   "name": "Twoja lekcja o pieniądzach",
+   "about": "Co wstrzymuje dochód i co go uwalnia.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "D2": {
+   "name": "Stary węzeł",
+   "about": "To, co zostało zawieszone z przeszłości i rozplącze się, gdy staniesz z tym twarzą w twarz.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "F": {
+   "name": "Linia ojca: odziedziczony dar",
+   "about": "Siła po stronie ojca.",
+   "field": "rodzina",
+   "group": "tata"
+  },
+  "F2": {
+   "name": "Linia ojca: wrodzona umiejętność",
+   "about": "Umiejętność przekazana przez przodków ojca.",
+   "field": "dar",
+   "group": "tata"
+  },
+  "F3": {
+   "name": "Linia ojca: co dokończysz",
+   "about": "To, co rodzina ojca zaczęła, a tobie pisane jest skończyć.",
+   "field": "cel",
+   "group": "tata"
+  },
+  "H": {
+   "name": "Linia ojca: dług rodu",
+   "about": "To, co masz tu naprawić po stronie ojca.",
+   "field": "karma",
+   "group": "tata"
+  },
+  "H2": {
+   "name": "Linia ojca: pieniądze rodu",
+   "about": "Jak rodzina ojca widziała pieniądze i jak to zmieniasz.",
+   "field": "pieniądze",
+   "group": "tata"
+  },
+  "H3": {
+   "name": "Linia ojca: co kończy się na tobie",
+   "about": "Stara cecha po stronie ojca, która w tobie staje się siłą.",
+   "field": "ja",
+   "group": "tata"
+  },
+  "G": {
+   "name": "Linia matki: odziedziczony dar",
+   "about": "Siła po stronie matki.",
+   "field": "rodzina",
+   "group": "mama"
+  },
+  "G2": {
+   "name": "Linia matki: miłość w rodzinie",
+   "about": "Jak kochała rodzina matki i co przeżyjesz piękniej.",
+   "field": "miłość",
+   "group": "mama"
+  },
+  "G3": {
+   "name": "Linia matki: co dokończysz",
+   "about": "To, o czym marzyły kobiety z rodu matki, a tobie pisane jest osiągnąć.",
+   "field": "cel",
+   "group": "mama"
+  },
+  "I": {
+   "name": "Linia matki: dług rodu",
+   "about": "To, co masz tu naprawić po stronie matki.",
+   "field": "karma",
+   "group": "mama"
+  },
+  "I2": {
+   "name": "Linia matki: pieniądze rodu",
+   "about": "Jak rodzina matki widziała pieniądze i jak to zmieniasz.",
+   "field": "pieniądze",
+   "group": "mama"
+  },
+  "I3": {
+   "name": "Linia matki: co kończy się na tobie",
+   "about": "Stara cecha po stronie matki, która w tobie staje się siłą.",
+   "field": "ja",
+   "group": "mama"
+  },
+  "P1": {
+   "name": "Cel osobisty (do 40 lat)",
+   "about": "To, co masz osiągnąć dla siebie w pierwszej połowie życia.",
+   "field": "cel",
+   "group": "dążenie"
+  },
+  "P2": {
+   "name": "Cel społeczny (40–60 lat)",
+   "about": "To, co dajesz rodzinie i społeczności.",
+   "field": "cel",
+   "group": "dążenie"
+  },
+  "P3": {
+   "name": "Cel duchowy",
+   "about": "Suma całej twojej drogi.",
+   "field": "cel",
+   "group": "dążenie"
+  }
+ },
+ "arcana": {
+  "1": {
+   "name": "Mag",
+   "self": "Masz naturę kogoś, kto zaczyna. Twoje słowo uruchamia zdarzenia, a to, co mocno postanowisz, nabiera kształtu. Nie znosisz iść za innymi i zostawiasz ślad wszędzie. Przyjdzie dzień, gdy staniesz samotnie przed wielką decyzją, i tam zacznie się twoje prawdziwe życie.",
+   "gift": "Przekonujesz i szybko się uczysz. Zasłyniesz z pomysłu, który zaczyna się od ciebie. W kilka miesięcy opanujesz to, co innym zajmuje lata. Mowa, handel, technologia i marketing to twoje drzwi, a ludzie będą pytać cię o zdanie, zanim zaczną.",
+   "karma": "Twoja lekcja to uczciwe używanie umysłu. Każde zwlekanie zamyka drzwi, każde działanie otwiera dwoje. W twoim losie są niedotrzymane obietnice. Ta sama szansa będzie wracać pod różnymi twarzami, aż doprowadzisz jedną do końca.",
+   "love": "Miłość przychodzi do ciebie przez rozmowę. Pierwszy ruch będzie twój i się uda. Przyciągasz ludzi ceniących dowcip i pewność siebie. Jeśli zdobędziesz serce słowami, a potem je zaniedbasz, stracisz je; twój przeznaczony partner chce czynów.",
+   "money": "Twoje pieniądze płyną z głosu i umysłu. Coś rozpoczętego samodzielnie zapłaci więcej niż jakakolwiek pensja. Na realizowaniu cudzych pomysłów nie zbijesz majątku. W dniu, gdy twoje nazwisko stanie na twojej pracy, dochód się zmieni, a pierwszy duży zysk przyjdzie z rozmowy.",
+   "purpose": "Pisane ci jest przewodzić i otwierać drogi, którymi pójdą inni. Otworzysz drzwi, których nikt w rodzinie ani mieście nie otworzył. Później ludzie powiedzą: zaczęło się od ciebie.",
+   "family": "Dziedziczysz bystrość. Osiągniesz to, o czym twoja rodzina marzyła i nie śmiała zacząć. Ktoś z rodu miał talent i nie dostał szansy. Ta umiejętność przeszła na ciebie, a twój sukces to spłaci.",
+   "plus": "Odwaga, elokwencja i szybkie rozwiązania: przyciągasz to, czego chcesz.",
+   "minus": "Wahanie albo śliskie słowa: dużo zaczynasz, mało kończysz.",
+   "advice": "Zacznij od tego, co masz dziś. Nie czekaj na idealne warunki.",
+   "year": "Lata nowych początków. Otwierają się drzwi w pracy lub nauce, odwaga zostaje wystawiona na próbę, a to, co zaczniesz, kładzie fundament na długo."
+  },
+  "2": {
+   "name": "Kapłanka",
+   "self": "Coś w tobie widzi to, czego się nie mówi. Pierwsze przeczucie jest trafne. Kłamcę wyczuwasz od razu, a wieści czujesz, zanim nadejdą. Ludzie widzą spokój; niewielu widzi morze w środku.",
+   "gift": "Twoim darem jest intuicja. Staniesz się strażnikiem tajemnic i przewodnikiem dla otoczenia. Twoje sny to wiadomości, a wyczucie ludzi to dowód. Wyróżnisz się w astrologii, tarocie, psychologii i wszystkim, co wymaga wglądu.",
+   "karma": "Twoja lekcja to wierzyć wewnętrznemu głosowi. Los będzie powtarzał próbę, aż go posłuchasz. Postawi przed tobą tajemnice i ludzi o dwóch twarzach. Kto ukrywa prawdę, sam się zdradzi, a twoim zadaniem jest pilnować języka.",
+   "love": "Twoja miłość jest głęboka i cicha. Przyjdzie ktoś, kto czyta twoje milczenie, i dopiero wtedy odpoczniesz. Nie otwierasz serca łatwo, a kto cię pogania, ten cię traci. Swoją osobę poznasz po dziwnym spokoju przy pierwszym spotkaniu.",
+   "money": "Pieniądze przychodzą z wiedzy i rzadkiej umiejętności. Dochód jest spokojny i stały. Plany finansowe trzymaj dla siebie, aż się spełnią. Przyjdzie oferta od kogoś, kto ufa twojej wiedzy, i zacznie stały dochód.",
+   "purpose": "Pisane ci jest odkrywać ukryte i prowadzić zagubionych. Ludzie przyjdą w najtrudniejsze dni, a jedno twoje słowo zmieni ich kurs. Po to dostajesz ten zmysł.",
+   "family": "Dziedziczysz intuicję kobiet sprzed ciebie i zamienisz ją w mądrość. Stary rodzinny sekret ukształtował cię bez twojej wiedzy. Wypłynie w swoim czasie i coś w tobie się uspokoi.",
+   "plus": "Mądrość, dyskrecja, prawdziwość uczuć: słyszysz to, co niewypowiedziane.",
+   "minus": "Podejrzliwość wobec wszystkiego, zamknięcie, tajemnice i plotki.",
+   "advice": "Gdy serce mówi nie, odpowiedź brzmi nie. Nie szukaj innego dowodu.",
+   "year": "Lata objawień. Wychodzi ukryta prawda, intuicja się wyostrza, a jakaś nauka zmienia twoje patrzenie na życie."
+  },
+  "3": {
+   "name": "Cesarzowa",
+   "self": "Jesteś źródłem dobra i piękna. Czego dotkniesz, to rośnie. Ktoś zawsze potrzebuje twojego ciepła, a dom bez ciebie jest niepełny. Gdy z otoczenia znika piękno, twój duch więdnie.",
+   "gift": "Twoje dary to smak, troska i tworzenie pięknych rzeczy. Zabłyśniesz w tym, co kochają twoje ręce. Jest w nich błogosławieństwo: gotowanie, projektowanie, uroda, ogród, wychowanie dzieci. Ludzie będą prosić o twoją pracę po nazwisku.",
+   "karma": "Twoja lekcja to dawać bez przytłaczania i kochać także siebie. Wtedy popłynie dostatek. Próba przyjdzie przez matkę lub kobiety w otoczeniu. Gdy naprawisz tę więź, długie opóźnienie ustąpi.",
+   "love": "Pisana ci jest ciepła miłość i pełny dom. Kto wejdzie w twoje życie, z trudem odejdzie. Kochasz troską i czekasz, aż ktoś zatroszczy się o ciebie. Twój partner jest hojny i razem dobro się pomnaża.",
+   "money": "Dostatek to twój udział. Piękno, jedzenie, moda i nieruchomości to dla ciebie szerokie drzwi. Pieniądze lubią cię, gdy cenisz siebie i bierzesz pełną stawkę. Rosną z domem, małżeństwem lub pracą w branży urody.",
+   "purpose": "Pisane ci jest zbudować dom lub dzieło, które daje ludziom schronienie. Wychowasz lub zbudujesz coś, co cię przetrwa. Twoim śladem będą ludzie, którzy wyrośli pod twoim skrzydłem.",
+   "family": "Dziedziczysz hojność matki i będziesz sercem rodziny. Kobiety z twojej linii dawały dużo, a brały mało. To ty weźmiesz swoją część odpoczynku i zakończysz ten zwyczaj.",
+   "plus": "Hojność, ciepło i smak: czynisz życie piękniejszym.",
+   "minus": "Kontrola w imię miłości, wydawanie bez liczenia albo zaniedbywanie siebie.",
+   "advice": "Najpierw zadbaj o siebie. Pusty kubek nikogo nie napoi.",
+   "year": "Płodne, obfite lata. Miłość, zobowiązanie, nowy dom lub rosnący projekt i poczucie, że jesteś na swoim miejscu."
+  },
+  "4": {
+   "name": "Cesarz",
+   "self": "Masz naturę przywódcy. Twoja obecność wprowadza porządek. Lubisz jasność i nie cierpisz chaosu ani pustych obietnic. Z daleka niektórzy się ciebie boją; kto podejdzie bliżej, znajdzie opiekuńcze serce.",
+   "gift": "Organizujesz i decydujesz. Odpowiedzialność trafi do ciebie, bo ją udźwigniesz. Widzisz cały projekt, zanim ruszy, i wiesz, kto pasuje do którego zadania. Poprowadzisz zespół, firmę lub majątek.",
+   "karma": "Twoja lekcja to przewodzić sprawiedliwie, nie surowo. Im łagodniejsze serce, tym mocniejsze rządy. Twoja więź z ojcem lub z władzą zostanie wystawiona na próbę. Gdy stawiasz granice z szacunkiem i bez wojny, autorytet przechodzi na ciebie.",
+   "love": "Potrzebujesz partnera, który cię szanuje. Wybierzesz rozumem, a potem ta osoba zdobędzie twoje serce. Kochasz czynami i zapominasz o słowach. Naucz się mówić, co czujesz, a zatrzymasz tę osobę, która jest ci pisana.",
+   "money": "Pieniądze przychodzą z zarządzania i posiadania. Coś trwałego będzie nosić twoje nazwisko. Dochód potrzebuje planu i solidnego gruntu: nieruchomości, firmy, stanowiska. Tracisz, gdy grasz emocjami, a wygrywasz, gdy liczysz.",
+   "purpose": "Pisane ci jest być filarem, na którym opierają się inni. Wielu się na tobie oprze, a twoje decyzje ustabilizują całe domy. To twoje miejsce, więc od niego nie uciekaj.",
+   "family": "Dziedziczysz ciężar mężczyzn z rodziny i poniesiesz go lepiej. Ktoś w twojej linii stracił pozycję lub majątek. Dzięki tobie nazwisko wraca na swoje miejsce.",
+   "plus": "Stanowczość, sprawiedliwość, niezawodność: budujesz na fundamentach.",
+   "minus": "Upór, dominacja albo ucieczka od odpowiedzialności.",
+   "advice": "Rządź sobą, zanim zaczniesz rządzić innymi.",
+   "year": "Lata odpowiedzialności i pozycji. W twoje ręce trafia stanowisko, zakup lub ważna decyzja rodzinna."
+  },
+  "5": {
+   "name": "Kapłan",
+   "self": "Żyjesz według zasad. Ludzie przychodzą po rozsądną radę. Masz swoje reguły i nigdy nie sprzedajesz zasad. Uchodzisz za kogoś dojrzalszego niż wskazuje wiek i powierza ci się delikatne sprawy.",
+   "gift": "Dobrze uczysz i tłumaczysz. Zostawisz ślad w każdym uczonym umyśle. Trudne rzeczy czynisz prostymi. Będziesz uczyć, pisać lub prowadzić kursy, a uczniowie zapamiętają twoje słowa.",
+   "karma": "Twoja lekcja to uczyć się przed osądzaniem i nigdy nie narzucać innym swojej drogi. Znajdą się przeciwnicy wszystkiego, w co wierzysz, i to oni są prawdziwymi nauczycielami. Gdy zaakceptujesz różnicę, wzniesiesz się.",
+   "love": "Twoja miłość jest poważna i zmierza ku zobowiązaniu. Kto przyjdzie szczerze, ten jest twój. Przelotne historie męczą i nie trwają. Więź to dla ciebie przysięga i znajdziesz kogoś, kto będzie ją nieść z tobą.",
+   "money": "Dochód płynie z nauki, dyplomów i doradzania. Wszystko, czego się nauczysz, wróci jako pieniądze. Dyplom, kurs lub opanowany temat to punkt zwrotny dochodów. Pieniądze wydane na naukę wracają pomnożone.",
+   "purpose": "Pisane ci jest przekazywać wiedzę następnym. Będziesz ogniwem między starym a nowym. To, czego uczysz, będzie powtarzane, nawet gdy cię nie będzie.",
+   "family": "Dziedziczysz mocne wartości, odnowisz je i zachowasz to, co dobre. Twoja rodzina trzymała się surowych zwyczajów, a część z nich ciążyła. Zachowasz to, co szlachetne, a porzucisz to, co rani.",
+   "plus": "Uczciwość, szacunek i dobra rada: gromadzisz ludzi wokół tego, co słuszne.",
+   "minus": "Pouczanie, osądzanie i pewność, że tylko twoje zdanie jest słuszne.",
+   "advice": "Słuchaj tak, jak chcesz być słuchany.",
+   "year": "Lata nauki i formalnych więzi. Studia, umowa lub małżeństwo oraz mądra osoba, która kieruje twoją drogą."
+  },
+  "6": {
+   "name": "Kochankowie",
+   "self": "Twoje życie składa się z wyborów, a serce jest kompasem. Ci, których kochasz, mocno na ciebie wpływają, a radość i smutek od razu widać na twarzy. Lubisz być podziwiany, a jest co podziwiać.",
+   "gift": "Łączysz ludzi. Praca oparta na partnerstwie ci się uda. Masz wyczucie piękna, dźwięku i obrazu i sprawiasz, że ludziom jest swobodnie. Odniesiesz sukces w relacjach publicznych, urodzie, sztuce i doradztwie.",
+   "karma": "Twoja lekcja to wybierać bez wahania. Unikana decyzja wraca, aż ją podejmiesz. Przeżyjesz trójkąt lub rozdarcie między dwiema osobami albo drogami. Los uczy cię wiedzieć, czego chcesz ty, a nie inni.",
+   "love": "Miłość to nagłówek twojego losu. Staniesz między dwiema drogami, a wybór sercem przyniesie radość. Pierwsza miłość zostawia długi ślad; druga daje to, o czym marzysz. Gdy przestaniesz szukać doskonałości, zobaczysz ją przed sobą.",
+   "money": "Twoje pieniądze rosną z właściwym partnerem i z pracą, którą kochasz. Odrzucisz wygodne zajęcie dla ukochanego i ta decyzja otworzy dochód. Wspólnika wybieraj jak partnera życiowego.",
+   "purpose": "Pisane ci jest pokazywać innym, czym jest szczera miłość. Przy tobie serca się godzą i rodzą się więzi. Twoja obecność przypomina ludziom, że miłość jest możliwa.",
+   "family": "Dziedziczysz czułe serce i naprawisz to, co pękło w rodzinie. Było w niej małżeństwo bez miłości albo miłość zakazana. Wybierzesz sercem i zamkniesz starą historię.",
+   "plus": "Kochana, życzliwa, atrakcyjna i szczera natura.",
+   "minus": "Zależność od cudzych opinii, niezdecydowanie, ciągłe porównywanie się.",
+   "advice": "Wybierz, a potem nie oglądaj się za siebie.",
+   "year": "Lata miłości i wyboru. Ważne spotkanie lub rozstaje dróg, a decyzja podjęta sercem zostaje z tobą."
+  },
+  "7": {
+   "name": "Rydwan",
+   "self": "Nie stoisz w miejscu. Twoja natura to wyprzedzać i wygrywać. Czekanie ci nie służy, a drogę kochasz bardziej niż dotarcie. Mając cel przed oczami, zapominasz o zmęczeniu.",
+   "gift": "Twoim darem jest napęd. Dojdziesz tam, co inni nazywają niemożliwym. Uczysz się w ruchu i prowadzisz innych po drodze. Sport, kierowanie, transport, podróże i projekty to twoje pola.",
+   "karma": "Twoja lekcja to trzymać własne lejce. Gdy wiesz, czego chcesz, nic cię nie zatrzyma. Potykasz się, ilekroć biegniesz bez celu lub walczysz z kimś, kto nie jest wrogiem. Wybierz jedną bitwę, a wygrasz ją i siebie.",
+   "love": "Miłość znajduje cię w ruchu. Ruszysz za osobą, której pragniesz, i ją zdobędziesz. Potrzebujesz partnera obok, nie z tyłu. Przyjdzie z innego miasta lub drogi, której nie planujesz.",
+   "money": "Pieniądze idą za podróżą, ruchem i rywalizacją. Gdy ty się ruszasz, one też. Wyjazd, przeprowadzka lub zmiana miejsca pracy podnosi dochód. Stanie w miejscu zamyka drzwi.",
+   "purpose": "Pisane ci jest przecierać szlak i dowieść, że można dojść. Dotrzesz na miejsce w pierwszej kolejności, a potem sięgniesz po tych z tyłu. Twoja historia to dowód dla każdego, komu mówiono, że nie da rady.",
+   "family": "Dziedziczysz ducha wojownika i wygrasz bitwę przegraną przez przodka. Migracja, wojna lub podróż zostawiły w rodzie ranę. Twój własny ruch zamienia dawną ucieczkę w zwycięstwo.",
+   "plus": "Odwaga, skuteczność i jasny cel: prowadzisz do zwycięstwa.",
+   "minus": "Impulsywność, agresja i zabieganie, przez które zapomina się o bliskich.",
+   "advice": "Najpierw wyznacz cel, potem ruszaj z całej siły.",
+   "year": "Lata ruchu. Podróż, pojazd lub nowa praca, a postęp jest szybszy, niż się spodziewasz."
+  },
+  "8": {
+   "name": "Sprawiedliwość",
+   "self": "Twoja waga jest dokładna i nie zaśniesz z niesprawiedliwością. Osądzasz siebie, zanim zrobi to ktoś inny, i nie zapominasz niesprawiedliwego słowa. Przy tobie ludzie myślą, zanim coś powiedzą.",
+   "gift": "Analizujesz uczciwie. Będą cię wzywać do rozwiązania tego, czego inni nie potrafią. Rozkładasz problem i od razu widzisz przyczynę. Prawo, księgowość, zarządzanie i analiza pasują do twojego umysłu.",
+   "karma": "Co siejesz, to szybko zbierasz. Twoje prawa wrócą do ciebie w całości. To, co robisz, wraca do ciebie szybciej niż do innych, dobre i złe. Czeka cię urzędowy dokument lub spór i uratuje cię uczciwość.",
+   "love": "Chcesz miłości na równych prawach. Przyjdzie ktoś, kto daje tyle co ty, a niesprawiedliwa osoba odejdzie. Żadna więź z kłamstwem nie przetrwa przy tobie, choćby przyciągała mocno. Twój przeznaczony partner jest jasny i niesie połowę ciężaru.",
+   "money": "Pieniądze płyną z czystej pracy, prawa i umów. Czytaj przed podpisem, a zyskasz. Nigdy nie bierz wątpliwych pieniędzy; odejdą z nawiązką. Wróci do ciebie stary dług lub suma uznana za straconą.",
+   "purpose": "Pisane ci jest przywracać prawa i mówić w imię uczciwości. Staniesz w obronie skrzywdzonego lub ujawnisz poważny błąd. Twoje słowo w porę zmieni werdykt.",
+   "family": "Otwarta sprawa rodzinna rozstrzygnie się sprawiedliwie dzięki tobie. Spadek, kłótnia lub milczenie zostały nierozwiązane. Gdy mówisz prawdę bez brania stron, wszyscy odpoczywają.",
+   "plus": "Uczciwość, porządek, szczerość i wiarygodność.",
+   "minus": "Surowy osąd, krytykanctwo i żądanie od wszystkich perfekcji.",
+   "advice": "Bądź wobec siebie tak sprawiedliwą osobą, jak wobec innych.",
+   "year": "Lata rozliczeń i sprawiedliwości. Dokumenty, umowy i decyzje urzędowe, i zbierasz to, co zasiane."
+  },
+  "9": {
+   "name": "Pustelnik",
+   "self": "Twoja dusza jest starsza niż lata. Kochasz głębię i męczy cię hałas. Wystarczy kilku szczerych towarzyszy. Z każdej samotności wracasz z głębszą myślą.",
+   "gift": "Badasz cierpliwie. Staniesz się autorytetem w swojej dziedzinie. Sięgasz korzeni i nigdy nie zadowala cię powierzchnia. Pasują ci badania, pisanie, terapia i nauki ścisłe.",
+   "karma": "Twoja lekcja to wyjść z samotności i dzielić się światłem. Każda osoba, której pomożesz, otwiera drzwi. Przejdziesz przez czas osamotnienia, gdy wszyscy jakby się odsuną. Tam odnajdziesz siebie, a potem przyjdą ludzie podobni do ciebie.",
+   "love": "Miłość przychodzi późno i dojrzale. Warto na nią czekać. Szybkie relacje cię niepokoją i masz rację. Twoja osoba przychodzi cicho z przyjaźni lub pracy i rozumie cię bez tłumaczeń.",
+   "money": "Dochód rośnie powoli, a potem się utrzymuje. Twoja wiedza zostanie kupiona za wysoką cenę. Potrzebujesz dobrego imienia, nie rozgłosu. Polecenia idą z ust do ust, aż zabraknie wolnych godzin.",
+   "purpose": "Pisane ci jest nieść lampę tym, którzy są w ciemności. Starsi od ciebie będą prosić o radę. Twoje własne bolesne doświadczenie stanie się dla kogoś lekarstwem.",
+   "family": "Dziedziczysz dawną mądrość i wiesz to, czego twoje pokolenie nie wie. Ktoś z rodziny żył samotnie lub został odesłany. Niesiesz jego mądrość, a kochając siebie, kończysz tę samotność.",
+   "plus": "Głębia, mądrość, cierpliwość i zaufanie ludzi.",
+   "minus": "Zamknięcie w sobie, skąpienie uczuć i lęk przed bliskością.",
+   "advice": "Ścisz hałas, a potem wróć do ludzi z tym, co udało się znaleźć.",
+   "year": "Lata refleksji i dojrzewania. Mniej ludzi, ale prawdziwszych, i umiejętność, z której będziesz żyć."
+  },
+  "10": {
+   "name": "Koło Fortuny",
+   "self": "Szczęście chodzi z tobą. Szanse przychodzą znikąd. Twoje życie nie biegnie prostą linią, a każdy cykl zostawia cię z większym bogactwem. Ludzie dziwią się, jak w ostatniej chwili wszystko ci się układa.",
+   "gift": "Łapiesz właściwy moment i jesteś tam, gdzie los rozdaje. Czujesz okazję przed innymi i wiesz, kiedy wejść i kiedy wyjść. Handel, inwestycje i marketing to twoje szczęśliwe pola.",
+   "karma": "Twoja lekcja to zaufać i puścić. Gdy przestaniesz walczyć ze zmianą, koło obróci się w twoją stronę. Stracisz coś, czego mocno się trzymasz, i odkryjesz, że ta strata cię ratuje. Działaj i nie czekaj, bo szczęście przychodzi do tych, którzy się ruszają.",
+   "love": "Czeka cię spotkanie z przeznaczenia. Przychodzi przypadkiem i zmienia twoje dni. Spóźnione spotkanie lub zmieniona trasa zaprowadzi cię do tej właściwej osoby. Tej miłości nie zaplanujesz; to ona zaplanuje ciebie.",
+   "money": "Pieniądze przychodzą nagłymi falami. Po każdym upadku wznosisz się wyżej. Nie wydawaj wszystkiego w tłustych dniach. Finansowa szansa przychodzi dwa razy, więc jeśli przegapisz pierwszą, chwyć drugą.",
+   "purpose": "Pisane ci jest dowieść, że po trudach przychodzi ulga. Ludzie zobaczą w tobie dowód, że świat się obraca. Ci, którzy stracili nadzieję, odzyskają ją, słysząc twoją historię.",
+   "family": "Dziedziczysz pomyślność z modlitw tych, którzy byli przed tobą. W rodzie było bogactwo, a potem strata. Twoja kolej to droga w górę.",
+   "plus": "Optymizm, szczęście i elastyczność: zyskujesz na zmianach.",
+   "minus": "Lenistwo w oczekiwaniu na szczęście albo walka z każdą zmianą.",
+   "advice": "Płyń z prądem, z ręką na sterze.",
+   "year": "Lata obracające się na twoją korzyść. Nagle zmienia się miejsce, praca lub okoliczności i przychodzi rzadka okazja."
+  },
+  "11": {
+   "name": "Siła",
+   "self": "Żyje w tobie spokojny lew. Twoja cierpliwość pokonuje cudzą przemoc. Znosisz to, czego inni nie potrafią, i nie narzekasz. Gdy myślą, że to twój koniec, wracasz z większą siłą.",
+   "gift": "Wytrzymujesz i dodajesz odwagi. Udźwigniesz projekt, którego inni nie mogli. Masz energię dla siebie i dla wszystkich obok. Sport, przywództwo, praca w terenie i opieka nad zwierzętami pozwalają ci błyszczeć.",
+   "karma": "Twoja lekcja to oswoić gniew. Gdy panujesz nad sobą, to, czego chcesz, trafia do twoich rąk. Gniew to twój wielki egzamin. Każde wyważone drzwi znów się zamykają; każde, do których pukasz cierpliwie, się otwierają.",
+   "love": "Twoja miłość jest ognista i wierna. Nie porzucasz tego, kogo wybierasz. Masz w sobie zazdrość i opiekuńczość, a twoja miłość wypełnia pokój. Twoja osoba jest cicho silna i ani nie boi się twojego ognia, ani nie próbuje go zgasić.",
+   "money": "Pieniądze płyną z własnego wysiłku i wytrzymałości. Majątek zbudujesz samodzielnie. Najpierw trud, potem pieniądze przychodzą jedną wielką falą. Nie pracuj do wyczerpania; odpoczynek jest częścią dochodu.",
+   "purpose": "Pisane ci jest chronić słabszych i uczyć łagodnej siły. Za tobą staną ci, którzy nie mają głosu. Dostajesz siłę, by podtrzymywać ludzi, a nie ich pokonywać.",
+   "family": "Dziedziczysz rodzinną twardość i zamienisz szorstkość w miłosierdzie. Mężczyźni i kobiety z twojej linii żyli w surowości i nauczyli się milczeć. To ty mówisz: dość.",
+   "plus": "Odwaga, cierpliwość, wierność i panowanie nad sobą.",
+   "minus": "Porywczość i surowość wobec siebie i innych.",
+   "advice": "Siła to móc, a potem wybrać życzliwość.",
+   "year": "Lata wysiłku i zwycięstwa. Dźwigasz więcej niż zwykle, odkrywasz, że masz więcej siły, niż myślisz, i kończysz z powodem do dumy."
+  },
+  "12": {
+   "name": "Wisielec",
+   "self": "Widzisz świat pod kątem, pod którym nie widzi go nikt inny. Decydujesz powoli, bo dostrzegasz wszystkie strony. Twoje serce jest miłosierne i daje, zanim ktoś poprosi.",
+   "gift": "Twoja wyobraźnia wyprzedza czas. Rozwiązania przychodzą, gdy się zatrzymasz i uciszysz. Sztuka, projektowanie, pisanie i praca humanitarna otwierają twoją duszę.",
+   "karma": "Twoja lekcja to nie być ofiarą. Gdy pierwszy raz powiesz nie, życie ruszy. Na jakiś czas zawiśnie i wszystko będzie jakby stać. W tej pauzie zobaczysz błąd, który się powtarza, a potem sprawy pójdą szybko.",
+   "love": "Kochasz całym sobą. Ktoś, kto to doceni, przyjdzie, gdy poznasz własną wartość. Dotąd ratujesz ukochane osoby zamiast je kochać. Twój przeznaczony partner nie potrzebuje ratunku i sam wyciąga do ciebie rękę.",
+   "money": "Pieniądze płyną ze sztuki, niezwykłych pomysłów i pomagania ludziom. Przestań pracować za darmo. Kto prosi o bezpłatną usługę, zabiera z twojego dochodu. W dniu, gdy ustalisz cenę, ludzie zaczną cię szanować i płacić.",
+   "purpose": "Pisane ci jest zmieniać sposób, w jaki ludzie patrzą. Pokażesz im piękno, którego nie zauważają. To, z czego dziś drwią, jutro będą naśladować.",
+   "family": "Dziedziczysz niedocenione poświęcenia i je zakończysz, żyjąc także dla siebie. Ktoś porzucił marzenie dla rodziny. Gdy przeżyjesz swoje, jego serce się zagoi.",
+   "plus": "Współczucie, twórczość i inne spojrzenie.",
+   "minus": "Granie ofiary, odkładanie, czekanie na ratunek.",
+   "advice": "Powiedz nie bez przepraszania i patrz, jak zmienia się twoje życie.",
+   "year": "Lata zawieszenia, a potem uwolnienia. Opóźnienia mają powód, punkt widzenia się zmienia i wychodzisz z nową wizją."
+  },
+  "13": {
+   "name": "Przemiana",
+   "self": "Z każdego końca wychodzisz z większą siłą. Jeden etap w tobie się kończy, by zaczął się drugi, i ktoś, kto nie widział cię dwa lata, nie pozna cię. Nie boisz się prawdy, nawet gdy boli.",
+   "gift": "Odbudowujesz to, co inni uznali za skończone. Wiesz, kiedy coś musi się zakończyć, a to rzadkość. Uda ci się wskrzeszanie projektów, renowacja, coaching i wsparcie emocjonalne.",
+   "karma": "Twoja lekcja to puścić to, co się skończyło. Los to zabiera, żeby dać coś lepszego. Zamkną się drzwi, które brzmią jak całe twoje życie. Nie pukaj ponownie, bo za następnymi czeka coś większego.",
+   "love": "Miłość wywraca twoje życie i otwiera lepszą epokę. Stary związek musi się zamknąć, zanim wejdzie twoja osoba. Oczyść serce z przeszłości, a przyjdzie niedługo potem.",
+   "money": "Pieniądze płyną z odnowy, zmiany i własnej działalności. Każdy koniec przynosi szerszy dochód. Pieniądze otwiera zmiana zawodu, a nie znoszenie tego, czego nie cierpisz. Co najmniej raz zaczniesz od nowa i zarobisz więcej.",
+   "purpose": "Pisane ci jest wyprowadzać innych z kryzysów. Przyjdzie ktoś, kto stracił wszystko, i pokażesz mu, jak zacząć. Twoje słowa przekonują, bo stoi za nimi twoje życie.",
+   "family": "Dziedziczysz dawny lęk przed zmianą i to ty go przekroczysz. W rodzie była nagła strata, o której nikt nie mówił. Twoja odwaga, by mówić, daje spokój pokoleniom.",
+   "plus": "Odnowa, odwaga i umiejętność zaczynania od nowa bez lęku.",
+   "minus": "Trzymanie się przeszłości, niepokój albo brutalne odcinanie ludzi.",
+   "advice": "Zostaw dziś to, co skończone, i nie nieś tego w jutro.",
+   "year": "Lata przemiany. Kończy się praca, więź lub nawyk, ich miejsce zajmuje coś godniejszego, a ty wychodzisz jako nowa osoba."
+  },
+  "14": {
+   "name": "Umiarkowanie",
+   "self": "Jesteś równowagą między stronami. Twój spokój leczy. Krzyk i przesada męczą, a sensu szukasz wszędzie. Twoja obecność uspokaja rozgniewanego bez słowa.",
+   "gift": "Mieszasz, godzisz i tworzysz piękne rzeczy z niewielu. Łączysz to, co według innych do siebie nie pasuje. Muzyka, gotowanie, naturalne terapie i projektowanie wychodzą spod twoich rąk harmonijnie.",
+   "karma": "Twoja lekcja to cierpliwość. To, co popędzasz, potyka się; to, na co czekasz z ufnością, przychodzi całe. Będziesz wahać się od skrajności do skrajności, aż znajdziesz środek. Przestań dawać za dużo lub za mało, a życie się ułoży.",
+   "love": "Spokojna miłość rosnąca z dnia na dzień. Twoja osoba daje sercu ukojenie. Nie ufaj ogniowi rozpalonemu w jeden dzień. Przeznaczona miłość zaczyna się zwyczajnie, a potem okazuje się, że nie możesz bez niej żyć.",
+   "money": "Dochód jest zrównoważony i stały. Cierpliwie odkładane pieniądze stają się prawdziwym kapitałem. Dwa źródła dochodu służą ci lepiej niż jedno. Połączysz dwa różne rodzaje pracy, a największy zysk da ta mieszanka.",
+   "purpose": "Pisane ci jest godzić ludzi i przywracać harmonię. Będziesz mostem między skłóconymi. Tam, gdzie siądziesz, głosy cichną i zaczynają się rozwiązania.",
+   "family": "Dziedziczysz sprzeczne cechy i połączysz je w błogosławieństwo. Dom ojca i dom matki to dwa światy. W tobie spotykają się w pokoju.",
+   "plus": "Spokój, równowaga, smak i piękny duch.",
+   "minus": "Tłumienie uczuć albo skrajności we wszystkim.",
+   "advice": "Niewiele, co trwa, jest lepsze niż dużo, co ustaje.",
+   "year": "Lata spokoju i naprawy. Odzyskujesz równowagę, relacje się poprawiają, a to, na co czekasz, wydaje owoc."
+  },
+  "15": {
+   "name": "Diabeł",
+   "self": "Masz magnetyzm, któremu trudno się oprzeć, i ambicję bez granic. Ludzie czują cię, zanim się odezwiesz, i albo cię kochają, albo się boją, bez niczego pośrodku. Chcesz tego, co najlepsze, i nie przepraszasz.",
+   "gift": "Czytasz ludzi i wiesz, czego chcą, zanim to powiedzą. Wiesz, co ich otwiera, i sprzedasz każdy pomysł. Media, finanse, psychologia i marketing dają ci prawdziwy wpływ.",
+   "karma": "Twoja lekcja to panować nad pragnieniami, a nie być przez nie opanowanym. Uwolnij się, a wszystko przyjdzie. Skusi cię szybka, błyszcząca droga. Kto nią idzie, płaci podwójnie; kto ją mija, dostaje o wiele więcej.",
+   "love": "Silne przyciąganie i zazdrość. Twoja miłość przetrwa, gdy przestaniesz ściskać ją zbyt mocno. Naraz przywiąże się do ciebie więcej niż jedna osoba. Zostanie ta, przy której czujesz wolność, więc nie myl namiętności z bólem.",
+   "money": "Drzwi do pieniędzy są szeroko otwarte. Dobrze zarobisz, póki droga pozostaje czysta. Przyciągasz pieniądze łatwo i równie łatwo odchodzą. Postaw granicę wydatkom i pozorom, a zbudujesz prawdziwy majątek.",
+   "purpose": "Pisane ci jest się uwolnić, a potem pokazać drogę innym. Wyprowadzisz ludzi z przywiązania lub nawyku, który zjada ich dni. Kto zna łańcuch, ten zna klucz.",
+   "family": "Dziedziczysz przywiązanie do pieniędzy lub ludzi i je przerwiesz. Kimś z twojej linii rządziły pieniądze, zazdrość lub ciężki nawyk. Łańcuch kończy się na tobie.",
+   "plus": "Magnetyzm, ambicja, wpływ i głębokie rozumienie ludzi.",
+   "minus": "Uczepienie, manipulacja, zazdrość i kontrola.",
+   "advice": "To, czego nie umiesz zostawić, ma cię na własność, więc naucz się odchodzić.",
+   "year": "Lata pokus, pieniędzy i silnych pragnień. Przychodzi wiele ofert, zasady są wystawiane na próbę, a czyste ręce dają zwycięstwo."
+  },
+  "16": {
+   "name": "Wieża",
+   "self": "Burzysz, żeby zbudować wyżej. Nie znosisz udawania. Szczerość wychodzi z ciebie, nawet gdy milczeć byłoby łatwiej. Nie zostajesz długo tam, gdzie nie czujesz się sobą.",
+   "gift": "Widzisz pęknięcie, zanim ściana runie, i masz odwagę to naprawić. Wiesz, gdzie leży błąd, w murach i w ludziach. Inżynieria, budowa, programowanie i praca kryzysowa pasują ci idealnie.",
+   "karma": "Twoja lekcja to zmieniać się z wyboru. Trzymaj się pękniętego budynku, a los nim potrząśnie i da ci pewniejszy grunt. Upadnie coś, co uważasz za stałe: dom, praca lub więź. Później powiesz, że bez tego upadku nie byłoby tego, gdzie jesteś.",
+   "love": "Nagłe spotkanie budzi cię i pisze plany od nowa. Każdy związek oparty na uprzejmości szybko się przy tobie rozsypuje. Twoja osoba wchodzi bez przedstawiania i mówi ci prawdę, i dlatego zostaje.",
+   "money": "Pieniądze płyną z budowania, napraw i nowych przedsięwzięć. Czeka cię wielki skok. Finansowy przełom przychodzi tuż po kryzysie. Odłóż część pieniędzy, a potem wejdź w projekt, którego inni się boją.",
+   "purpose": "Pisane ci jest budzić ludzi i zaczynać z nimi od nowa. Powiesz to, co wszyscy boją się powiedzieć. Po twoim słowie nic nie wraca do dawnego stanu i o to chodzi.",
+   "family": "Dzięki tobie kończą się stare kłótnie i rodzina znów się łączy. Ród stracił dom, pozycję lub jedność. To ty odbudujesz, kamień po kamieniu.",
+   "plus": "Śmiałość, szczerość i umiejętność odbudowy po każdym kryzysie.",
+   "minus": "Lekkomyślność, ostrość i burzenie przed pomyśleniem.",
+   "advice": "Napraw pęknięcie, póki małe.",
+   "year": "Lata wstrząsów, a potem budowania. Słabe oddziela się od mocnego, zmieniasz dom, pracę lub przekonanie i budujesz na pewniejszym gruncie."
+  },
+  "17": {
+   "name": "Gwiazda",
+   "self": "Jest w tobie światło przyciągające oczy. Nadzieja cię nie opuszcza. Ludzie pamiętają cię po jednym spotkaniu. Nawet w najgorsze dni coś w tobie świeci i z tego się podnosisz.",
+   "gift": "Inspirujesz i twoje miejsce jest przed ludźmi. Twoje nazwisko będzie znane. Kamera, scena, pisanie, projektowanie i treści są jakby dla ciebie. Jeden talent wystarczy, by zmienić życie, gdy go opublikujesz.",
+   "karma": "Twoja lekcja to dać się zobaczyć. Ukrywasz dar, a dochód blednie; pokazujesz, a jaśnieje. Będzie lęk przed byciem na widoku i przed tym, co powiedzą, i ten lęk to jedyna kłódka. Pęka, gdy publikujesz pierwszą pracę bez czekania na doskonałość.",
+   "love": "Ktoś zobaczy cię tak, jak marzysz o byciu widzianym. Nie chowaj się za rolą ani wizerunkiem. Twoja osoba zakocha się w tym, kim naprawdę jesteś, nie w sławie.",
+   "money": "Pieniądze płyną z twórczości i widoczności. Samo nazwisko będzie zarabiać. O twojej pracy dowiedzą się przez ekran lub polecenie znanej osoby. Potem podnieś cenę, bo ta wartość jest twoja.",
+   "purpose": "Pisane ci jest być przykładem, który daje nadzieję. Ktoś nieznajomy napisze: to dzięki tobie się nie poddaję. Wtedy zrozumiesz swoją misję.",
+   "family": "Spełnisz na oczach wszystkich marzenia odłożone przez rodzinę. Ktoś uzdolniony w rodzie usłyszał, że talent nikogo nie wykarmi. Ty jesteś odpowiedzią.",
+   "plus": "Inspiracja, talent, pokora i dawanie nadziei.",
+   "minus": "Próżność albo lęk przed widocznością i życie marzeniami bez pracy.",
+   "advice": "Pokaż swoją pracę dziś, nawet niedokończoną.",
+   "year": "Lata widoczności. Talent zostaje uznany, nowi ludzie poznają twoje nazwisko, a dawne życzenie się spełnia."
+  },
+  "18": {
+   "name": "Księżyc",
+   "self": "Twój wewnętrzny świat jest ogromny, a sny się sprawdzają. Chłoniesz uczucia całego pokoju, więc potrzebujesz samotności. Nocą umysł się przejaśnia i przychodzą najlepsze pomysły.",
+   "gift": "Twoje dary to wyobraźnia, intuicja i poruszanie ludzi słowem i obrazem. To, co piszesz lub rysujesz, wzrusza, bo płynie z prawdziwego miejsca. Sny ostrzegają cię przed zdarzeniami.",
+   "karma": "Twoja lekcja to pokonać lęki. To, co sobie wyobrażasz, się dzieje, więc wyobrażaj sobie to, czego chcesz. Będziesz powiększać strachy, aż zaczną wyglądać na prawdziwe. Stań przed jednym, roześmiej się, jaki jest mały, a reszta pójdzie za nim.",
+   "love": "Miłość z tajemnicą i tęsknotą. Chmury się rozwiewają i zostaje ta szczera osoba. Raz zmyli cię obraz malowany przez ciebie, a nie sam człowiek. Następnym razem zobaczysz go takim, jaki jest, i wybierzesz z otwartymi oczami.",
+   "money": "Dochód płynie ze sztuki, pisania, psychologii i astrologii i rośnie wraz z zaufaniem do siebie. Czytaj każdą umowę i nie podpisuj niczego mglistego. Dochód rośnie z pracy nocnej, twórczej lub wykonywanej w domu.",
+   "purpose": "Pisane ci jest oświetlać to, czego ludzie się boją. Przeprowadzisz ich przez ciemność bez lęku. Kto z tobą usiądzie, odejdzie, rozumiejąc siebie.",
+   "family": "Dziedziczysz rodzinny niepokój i rozpuścisz go świadomością. Troska matek dotarła do ciebie w dzieciństwie. Twój spokój dziś sięga tych przed tobą i tych, którzy przyjdą.",
+   "plus": "Wrażliwość, twórczość, intuicja i czytanie dusz.",
+   "minus": "Pełno podejrzeń, zmienność i ucieczka w fantazje.",
+   "advice": "Zapytaj swój lęk: czy to się naprawdę wydarzyło?",
+   "year": "Lata tajemnic i snów. Prawda o osobie lub sprawie się wyjaśnia, twórczość rozkwita i pokonujesz dawny strach."
+  },
+  "19": {
+   "name": "Słońce",
+   "self": "Jesteś ciepłem i radością. Sukces jest tam, gdzie ty. Ludzie przy tobie się rozluźniają i częściej śmieją. Żyje w tobie dziecko, które się nie starzeje, i to sekret twojego szczęścia.",
+   "gift": "Prowadzisz z miłością i uszczęśliwiasz ludzi. Ożywiasz każde miejsce i łączysz starych z młodymi. Pasują ci nauczanie, media, zarządzanie i praca z dziećmi.",
+   "karma": "Twoja lekcja to błyszczeć bez pychy. Podziel się sukcesem, a się podwoi. Nauczysz się, że światło nie potrzebuje oklasków. Czekanie na pochwały męczy; dawanie z serca przynosi je bez proszenia.",
+   "love": "Czeka cię jawne szczęście i dom pełen śmiechu. Kochasz otwarcie i niczego nie ukrywasz. Twój partner jest z ciebie dumny, a wasz związek staje się szczęśliwym punktem w życiu.",
+   "money": "Dla takich ludzi jak ty pisane jest bogactwo. To, w co wkładasz serce, rozkwita. Hojność pomnaża pieniądze. Dojdziesz do etapu, na którym dasz innym szansę pracować z tobą.",
+   "purpose": "Pisane ci jest wypełniać życie innych światłem i przewodzić wielu. Tam, gdzie smutek, będą cię wzywać. Twoje zadanie to przypominać ludziom, jak być szczęśliwymi.",
+   "family": "Dziedziczysz godność i podniesiesz imię rodziny. Radość, która została w rodzie niepełna, dopełni się dzięki tobie: ślub, sukces lub narodziny, które zbiorą wszystkich.",
+   "plus": "Promienność, hojność, sukces i sympatia młodych i starych.",
+   "minus": "Duma, kontrola i gniew, gdy brak uwagi.",
+   "advice": "Dziel się radością; dzielona rośnie.",
+   "year": "Lata radości i sukcesu. Szczęśliwa nowina, związek, dziecko lub zaszczyt i poczucie, że drzwi stoją otworem."
+  },
+  "20": {
+   "name": "Sąd Ostateczny",
+   "self": "Masz własne powołanie. Któregoś dnia budzisz się i wiesz, po co tu jesteś. Nie potrafisz przyjąć życia bez sensu. Jedna chwila dzieli twoje lata na przed i po albo właśnie ku tobie idzie.",
+   "gift": "Ożywiasz dusze i rozumiesz więzi rodzinne. Czytasz nici między pokoleniami i wiesz, gdzie zaczęła się rana. Twoje mocne strony to media, historia, poradnictwo rodzinne i muzyka.",
+   "karma": "Twoja lekcja to wybaczyć rodzinie i sobie. W dniu, w którym to zrobisz, otworzy się nowy los. Niewypowiedziane słowo między tobą a rodzicem opóźnia wiele spraw. Powiedz je albo wybacz w sercu, a ulga przyjdzie zadziwiająco szybko.",
+   "love": "Wraca miłość albo przychodzi ktoś, kto wydaje się znajomy od dawna. Poznajesz tę osobę i czujesz, że wasza historia zaczęła się przed spotkaniem. Przy niej naprawisz to, co popsuł stary związek.",
+   "money": "Dochód wiąże się z rodziną, mediami i wskrzeszaniem starych rzeczy. Rodzinny interes, stary dom lub odziedziczony fach stają się drzwiami do dochodu. Te drzwi już mijasz i ich nie zauważasz.",
+   "purpose": "Pisane ci jest znów połączyć rodzinę i ją podźwignąć. Ludzie rozdzieleni od lat spotkają się dzięki tobie. To ty staniesz się powodem pierwszego telefonu.",
+   "family": "To ty masz zakończyć dawne urazy i otworzyć czystą kartę. Stoi za tobą siła całego rodu. Każdy, kto walczył przed tobą, teraz popycha cię naprzód.",
+   "plus": "Świadomość, wybaczanie, budzenie innych i wierność rodzinie.",
+   "minus": "Żal do przeszłości, obwinianie i dźwiganie cudzych ciężarów.",
+   "advice": "Wybacz po to, by odzyskać wolność, a nie po to, by innym było wygodnie.",
+   "year": "Lata przebudzenia i wieści. Ktoś wraca z przeszłości, rozstrzyga się sprawa rodzinna i przychodzi wezwanie, którego nie da się zignorować."
+  },
+  "21": {
+   "name": "Świat",
+   "self": "Cały świat jest twoim domem. Granice cię nie zatrzymają. Gdy twój świat się kurczy, czujesz ciasnotę. Szybko pojmujesz inne kultury i masz przyjaciół zupełnie do siebie niepodobnych.",
+   "gift": "Rozumiesz ludzi wszelkiego rodzaju i kończysz to, co zaczynasz. Języki, podróże, handel międzynarodowy i praca w sieci to twoje pola. Należysz do nielicznych, którzy doprowadzają projekt do mety.",
+   "karma": "Twoja lekcja to poszerzyć horyzont. Podróż i otwartość odblokowują twój los. Lęk lub rodzina będą próbować zatrzymać cię w miejscu. Decyzja, która poszerza twój świat, to właśnie ta ciągle odkładana.",
+   "love": "Miłość otwiera przed tobą świat i nigdy go nie zamyka. Twoja osoba przychodzi z dalekiego miejsca lub innej kultury. Spotkacie się w podróży albo przez ekran i przy niej poczujesz pełnię.",
+   "money": "Pieniądze płyną z szerokiego handlu, języków i pracy między krajami. Twoi klienci są nie tylko w twoim mieście. Zaoferuj pracę światu, a dochód się pomnoży.",
+   "purpose": "Pisane ci jest ponieść swoje przesłanie dalej, niż sobie wyobrażasz. Dokończysz to, czego wielu nie potrafiło. Twoja praca przekroczy granice, których ty nie przekroczysz.",
+   "family": "Przeżyjesz podróż, za którą tęskniła twoja rodzina. Ktoś z rodu pragnął wyjechać i został. Twój pierwszy krok poza to, co znane, jest także jego krokiem.",
+   "plus": "Otwartość, sukces, kończenie spraw i łączenie ludzi.",
+   "minus": "Zamknięcie z lęku albo poczucie obcości wszędzie.",
+   "advice": "Poszerz swoją mapę. Los czeka poza twoimi nawykami.",
+   "year": "Lata dopełnienia i wzrostu. Kończysz coś wielkiego, przychodzi podróż lub praca z zagranicy i otwiera się szerszy krąg."
+  },
+  "22": {
+   "name": "Głupiec",
+   "self": "Twoja dusza to wolne dziecko. Zaczynasz od zera bez lęku. Nikt nie zamknie cię w formie. Śmiejesz się, gdy inni płaczą, i dlatego zawsze wychodzisz cało.",
+   "gift": "Masz żyłkę przygody i widzisz szanse, których inni się boją. Widzisz otwarte drzwi tam, gdzie ludzie widzą mur. Uda ci się każda nowa praca, która nie ma jeszcze reguł.",
+   "karma": "Twoja lekcja to skakać świadomie. Zaufaj drodze, a grunt pojawia się pod każdym krokiem. Chaos i ucieczka od zobowiązań to twój egzamin. Prawdziwa wolność przychodzi, gdy wybierzesz jedno zobowiązanie i je pokochasz.",
+   "love": "Spontaniczna, nieplanowana miłość z kimś, kto zostawia ci skrzydła. Kto cię zamyka, traci cię z dnia na dzień. Twoja osoba to dusza podobna do twojej, która bawi się i podróżuje z tobą i nie rozlicza każdego kroku.",
+   "money": "Dochód płynie z pracy na własną rękę, nowych pomysłów i ruchu, gdy przestajesz za nim gonić. Stała posada cię dusi i ją porzucisz. Po krótkim strachu dochód przyjdzie z czegoś, co robisz dla zabawy.",
+   "purpose": "Pisane ci jest pokazać, że życie jest większe niż strach. Będziesz żyć tak, jak wielu chce i nie ma odwagi. Sam twój widok wypchnie kogoś z jego klatki.",
+   "family": "Dziedziczysz ciężkie zwyczaje i jako pierwsza osoba w rodzie się od nich uwolnisz. Rodzinne reguły nie są pisane dla ciebie. Gdy wyjdziesz z nich z miłością, następni będą mogli odetchnąć.",
+   "plus": "Wolność, zabawa, optymizm i otwartość na nowe.",
+   "minus": "Nieodpowiedzialność, rozproszenie i zaczynanie bez zobowiązań.",
+   "advice": "Skacz, ale patrz, gdzie stawiasz stopę.",
+   "year": "Lata startu. Zostawiasz to, co cię trzyma, zaczynasz przygodę, której nikt się nie spodziewa, a szczęście nowicjusza idzie z tobą."
+  }
+ }
+}

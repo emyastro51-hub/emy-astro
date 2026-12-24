@@ -1,12 +1,12 @@
 ######## index.html
-@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
-=> <span>Offres valables jusqu'au <bdi dir="ltr">30/12</bdi>, heure de Bagdad</span>
+@@ <span>تنتهي العروض <bdi dir="ltr">12/31</bdi> بتوقيت بغداد</span>
+=> <span>Offres valables jusqu'au <bdi dir="ltr">31/12</bdi>, heure de Bagdad</span>
 @@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
 => <p class="send-hint">Envoyez le message à <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> et attendez la réponse d'Emy pour confirmer votre réservation</p>
 @@ الأسعار والباقات | المحللة ايـمـي
 => Tarifs et formules | Emy Astro
-@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
-=> Offres de Noël et du Nouvel An 2027 sur le cours de thèmes astraux et les lectures, et réservation avec l'astrologue Emy
+@@ عروض رأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Offres du Nouvel An 2027 sur le cours de thèmes astraux et les lectures, et réservation avec l'astrologue Emy
 @@ المحللة ايـمـي
 => Emy Astro
 @@ صفحات الموقع
@@ -33,8 +33,8 @@
 => Couverture du guide complet pour interpréter toutes les positions du thème
 @@ الخصم
 => Réduction
-@@ عرض الكريسماس لفترة محدودة
-=> Offre de Noël pour une durée limitée
+@@ عرض رأس السنة لفترة محدودة
+=> Offre du Nouvel An pour une durée limitée
 @@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
 => Apprenez à lire le thème natal avec les systèmes de maisons Placidus et Whole Sign (cours en arabe)
 @@ هديتين مع الدورة
@@ -97,8 +97,8 @@
 => Images d'avis de clients, faites glisser vers la droite ou la gauche
 @@ السابق
 => Précédent
-@@ 1 من 147
-=> 1 sur 147
+@@ 1 من 150
+=> 1 sur 150
 @@ التالي
 => Suivant
 @@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
@@ -238,3 +238,9 @@
 => Emy Astro
 @@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
 => Calculez votre thème natal et réservez votre lecture avec l'astrologue Emy
+@@ تنتهي العروض خلال
+=> Les offres finissent dans
+@@ أيام
+=> jours
+@@ ساعات
+=> heures

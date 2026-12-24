@@ -1,0 +1,26 @@
+@@ الأقسام
+=> Działy
+@@ التوافق
+=> Związek
+@@ التوقعات
+=> Horoskop
+@@ الخريطة
+=> Kosmogram
+@@ الكتاب
+=> Książka
+@@ اللغة
+=> Język
+@@ تحليل الأبراج
+=> Znaki zodiaku
+@@ الحساب
+=> Konto
+@@ المساعدة
+=> Pomoc
+@@ تواصل عبر تلغرام
+=> Kontakt na Telegramie
+@@ استخراج الخريطة
+=> Horoskop urodzeniowy
+@@ البحث
+=> Szukaj
+@@ الدورة
+=> Kurs

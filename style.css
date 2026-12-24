@@ -663,3 +663,11 @@ html.srch-open{overflow:hidden}
 .srch-item small{display:block;color:#667085;font-size:13px;line-height:1.5}
 .srch-none{margin:16px 4px 4px;font-weight:700;color:var(--navy)}
 .srch-hint{margin:0 4px 8px;color:#667085}
+
+/* offers countdown on the homepage */
+.countdown{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;font-size:13px;font-weight:700;color:#101b36}
+.countdown[hidden]{display:none}
+.cd-boxes{display:flex;gap:5px}
+.cd-boxes div{display:flex;flex-direction:column;align-items:center;min-width:42px;padding:3px 4px;border-radius:8px;background:#101b36;color:#fff;line-height:1.25}
+.cd-boxes b{font-size:15px;color:#e9c77b;font-variant-numeric:tabular-nums}
+.cd-boxes small{font-size:10px;font-weight:400;color:#fff}

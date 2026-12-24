@@ -1,0 +1,32 @@
+@@ التاروت
+=> Tarot
+@@ قراءة التاروت
+=> Bói bài Tarot
+@@ اسحب ورقة التاروت مجاناً: ورقة اليوم، أو جواب نعم أو لا، أو قراءة ثلاث أوراق للماضي والحاضر والقادم.
+=> Rút bài Tarot miễn phí: lá bài trong ngày, câu trả lời có hoặc không, hoặc trải ba lá cho quá khứ, hiện tại và điều sắp đến.
+@@ جارٍ تجهيز الأوراق…
+=> Đang xáo bài…
+@@ معاني أوراق التاروت
+=> Ý nghĩa các lá bài Tarot
+@@ عن قراءة التاروت
+=> Về bói bài Tarot
+@@ ما هو التاروت؟
+=> Tarot là gì?
+@@ التاروت مجموعة من 78 ورقة، لكل ورقة صورة ومعنى. تنقسم إلى 22 ورقة كبرى تتحدث عن المحطات المهمة في الحياة، و56 ورقة صغرى في أربع مجموعات: العصي للطاقة والعمل، والكؤوس للمشاعر والحب، والسيوف للأفكار والتحديات، والعملات للمال والأمور المادية.
+=> Tarot là bộ 78 lá, mỗi lá có hình ảnh và ý nghĩa riêng. Bộ bài gồm 22 lá Ẩn Chính, nói về những bước ngoặt lớn trong đời, và 56 lá Ẩn Phụ thuộc bốn chất: Gậy cho năng lượng và công việc, Cốc cho cảm xúc và tình yêu, Kiếm cho suy nghĩ và thử thách, Tiền cho tiền bạc và vật chất.
+@@ كيف تُسحب الأوراق هنا؟
+=> Bài ở đây được rút thế nào?
+@@ يخلط الموقع الأوراق الـ78 بطريقة عشوائية كاملة في كل سحبة، وتُقرأ الأوراق في وضعها المعتدل. ورقة اليوم تُختار مرة واحدة في اليوم وتبقى نفسها حتى منتصف الليل.
+=> Mỗi lần rút, trang web xáo cả 78 lá hoàn toàn ngẫu nhiên và đọc bài theo chiều xuôi. Lá bài trong ngày được chọn một lần mỗi ngày và giữ nguyên đến nửa đêm.
+@@ كيف أسأل سؤال نعم أو لا؟
+=> Hỏi câu có hoặc không thế nào?
+@@ اختر سؤالاً واحداً واضحاً عن أمر يخصك، مثل: هل أقبل هذا العمل؟ ثم ركّز عليه واسحب ورقة واحدة. كل ورقة تحمل جواباً: نعم، أو لا، أو ليس الآن.
+=> Chọn một câu hỏi rõ ràng về cuộc sống của bạn, ví dụ: tôi có nên nhận công việc này không? Rồi tập trung vào đó và rút một lá. Mỗi lá mang một câu trả lời: có, không hoặc chưa.
+@@ ماذا تعني قراءة الأوراق الثلاث؟
+=> Trải ba lá có ý nghĩa gì?
+@@ الورقة الأولى تصف الماضي وما أوصلك إلى وضعك، والثانية تصف الحاضر وما يحدث الآن، والثالثة تصف ما هو قادم إذا استمرت الأمور في اتجاهها.
+=> Lá đầu mô tả quá khứ và điều đã đưa bạn đến đây, lá thứ hai mô tả hiện tại và điều đang diễn ra, lá thứ ba mô tả điều sẽ đến nếu mọi thứ tiếp tục như vậy.
+@@ ما الأوراق التي يستخدمها الموقع؟
+=> Trang web dùng bộ bài nào?
+@@ يستخدم الموقع أوراق تاروت رايدر وايت الأصلية، وهي الأوراق التي يعتمدها أغلب قرّاء التاروت في العالم. رسمتها الفنانة باميلا كولمان سميث، ونُشرت أول مرة في لندن سنة 1909.
+=> Trang web dùng bộ Tarot Rider-Waite nguyên bản, bộ bài được phần lớn người đọc Tarot trên thế giới sử dụng. Bộ bài do họa sĩ Pamela Colman Smith vẽ và xuất bản lần đầu tại London năm 1909.

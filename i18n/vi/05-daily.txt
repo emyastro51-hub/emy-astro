@@ -1,0 +1,32 @@
+@@ برجك اليوم
+=> Tử vi hôm nay
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Dự báo hằng ngày tính theo bản đồ sao của riêng bạn
+@@ توقعات برجك تنتظرك الان
+=> Tử vi của bạn đang chờ bạn
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> Dự báo ngắn mỗi ngày tính theo bản đồ sao của riêng bạn: bầu trời hôm nay đi qua các nhà trong lá số của bạn.
+@@ معلومات ميلادك
+=> Thông tin ngày sinh của bạn
+@@ مرة واحدة فقط. يحفظها الموقع على جهازك ويعرض لك برجك اليومي كلما فتحته.
+=> Chỉ một lần thôi. Trang web lưu trên thiết bị của bạn và hiển thị tử vi mỗi khi bạn quay lại.
+@@ اعرض توقعاتي
+=> Xem tử vi của tôi
+@@ عن برجك اليوم
+=> Về tử vi hằng ngày
+@@ كيف تُحسب توقعات برجك اليوم؟
+=> Tử vi hằng ngày được tính thế nào?
+@@ يحسب الموقع مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري في هذا اليوم، ويرى في أي بيت من بيوت خريطتك الميلادية يمر كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد العمل والمال، والشمس موضوع الشهر، والمشتري أين حظك.
+=> Trang web tính vị trí của Mặt Trăng, Mặt Trời, sao Thủy, sao Kim, sao Hỏa và sao Mộc trong ngày, và mỗi thiên thể đang đi qua nhà nào trong bản đồ sao của bạn. Mặt Trăng quyết định tâm trạng trong ngày, sao Kim là tình yêu, sao Hỏa và sao Thủy là công việc và tiền bạc, Mặt Trời là chủ đề của tháng, còn sao Mộc cho biết may mắn của bạn ở đâu.
+@@ لماذا أحتاج إلى وقت ميلادي؟
+=> Vì sao cần giờ sinh?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. مع الوقت تُحسب التوقعات على طالعك وتكون أدق، ودونه تُحسب على برج الشمس.
+=> Giờ sinh cho biết cung Mọc, và cung Mọc quyết định các nhà trên lá số. Có giờ sinh, dự báo dựa theo cung Mọc và chính xác hơn; không có giờ sinh, dự báo dựa theo cung Mặt Trời.
+@@ أين تُحفظ معلوماتي؟
+=> Thông tin của tôi được lưu ở đâu?
+@@ تُحفظ معلوماتك على جهازك، داخل المتصفح. وإذا سجّلت دخولك بحساب Google تُحفظ في حسابك أيضاً، لتراها على أي جهاز، ولا يستطيع أحد غيرك قراءتها. يمكنك تعديلها أو حذفها في أي وقت من الأزرار تحت التوقعات.
+=> Thông tin được lưu trên thiết bị, trong trình duyệt của bạn. Nếu đăng nhập bằng Google, chúng cũng được lưu trong tài khoản để bạn xem trên mọi thiết bị, và không ai khác đọc được. Bạn có thể sửa hoặc xóa bất cứ lúc nào bằng các nút dưới phần dự báo.
+@@ احسب التوافق بين شخصين
+=> Hợp đôi hai người
+@@ الأبراج
+=> Cung hoàng đạo

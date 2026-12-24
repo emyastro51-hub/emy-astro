@@ -1,0 +1,18 @@
+@@ استخرج خريطتك الفلكية واكتشف شخصيتك من خلال تفسير الشمس والقمر والطالع المعروف ايضا بإسم "الثلاثة الكبار"، تكشف خريطتك اسرارك وتوجهك.
+=> Lập bản đồ sao và khám phá cung Mọc, cung Mặt Trời và cung Mặt Trăng của bạn, còn gọi là “Bộ Ba Lớn”. Bản đồ sao hé lộ những bí mật và con đường của bạn.
+@@ اكتب اسم مدينتك فقط. إذا كانت هناك مدن تحمل نفس الاسم، فاختر مدينتك من خلال التمرير عبر القائمة التي تظهر.
+=> Chỉ gõ tên thành phố (không gõ gì khác, và tuyệt đối không gõ tên nước). Nếu có nhiều thành phố trùng tên, hãy chọn đúng nơi của bạn bằng cách cuộn danh sách hiện ra.
+@@ الثلاثة الكبار: الطالع والشمس والقمر
+=> Bộ Ba Lớn: cung Mọc, Mặt Trời và Mặt Trăng
+@@ الطالع هو علامة الأبراج التي ترتفع الى الشرق، في الوقت المحدد لميلادك، وبالتالي يتطلب حسابه أن تعرف الساعة الدقيقة لولادتك.
+=> Cung Mọc là cung hoàng đạo mọc ở phương đông đúng lúc bạn chào đời, nên muốn tính được cần biết chính xác giờ sinh.
+@@ يوفر الطالع معلومات حول مظهرك الخارجي وانطباع الناس عنك في اللقاء الاول، بالإضافة إلى سلوكك وردود أفعالك التلقائية.
+=> Nó cho thấy bạn trông ra sao trong mắt người khác và ấn tượng đầu tiên bạn để lại. Nó cũng lý giải cách cư xử tự nhiên và phản ứng của bạn trước mọi việc.
+@@ إنه الجزء من شخصيتك الذي يراه الناس. بينما يُظهر برجك الشمسي ذاتك الحقيقية الأعمق التي لا تشاركها إلا مع المقربين منك.
+=> Đó là phần tính cách mọi người nhìn thấy, còn cung Mặt Trời thể hiện con người thật, sâu kín hơn mà bạn chỉ chia sẻ với người thân thiết.
+@@ يمثل برجك القمري مشاعرك وعالمك الداخلي. فهو يوضح كيف تتفاعل عاطفياً، وما تحتاجه لتشعر بالأمان، وما يجعلك تشعر بالراحة.
+=> Cung Mặt Trăng đại diện cho cảm xúc và thế giới nội tâm. Nó cho thấy bạn phản ứng cảm xúc ra sao, cần gì để thấy an toàn và điều gì khiến bạn dễ chịu.
+@@ يوفر موقع Emy Astro قراءات شاملة ومفصلة وذات جودة احترافية لتحليل خارطتك الفلكية.
+=> Emy Astro mang đến những bài luận giải bản đồ sao đầy đủ, chi tiết và chuyên nghiệp.
+@@ اضغط هنا للاشتراك
+=> Bấm vào đây để đăng ký

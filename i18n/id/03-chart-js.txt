@@ -41,8 +41,8 @@
 => Bujur
 @@ فرق التوقيت عن غرينتش (ساعات)
 => Selisih dari UTC (jam)
-@@ ارسم الخريطة
-=> Buat peta
+@@ استخرج الخريطة
+=> Tampilkan petaku
 @@ خرائطي المحفوظة
 => Peta yang kusimpan
 @@ جاري تجهيز الحسابات…
@@ -583,12 +583,12 @@
 => Kalkulator ini memakai Swiss Ephemeris, salah satu pustaka astronomi paling presisi, yang berjalan langsung di browser-mu. Zona waktu dan waktu musim panas dihitung otomatis dari tanggal dan kota kelahiranmu, dan kamu juga bisa mengisi koordinat dan selisih waktu secara manual.
 @@ ما نظام البيوت المستخدم؟
 => Sistem rumah apa yang dipakai?
-@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
-=> Placidus adalah bawaannya. Kamu bisa beralih ke Whole Sign, Equal, Koch, Porphyry, Regiomontanus, atau Campanus dari menu “Sistem rumah” di bawah peta.
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Sistem bawaannya Placidus. Kamu bisa beralih ke Whole Sign, Equal, Koch, Porphyry, Regiomontanus, atau Campanus lewat menu “Sistem rumah” di atas tabel.
 @@ هل الحاسبة مجانية؟
 => Apakah kalkulator ini gratis?
-@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
-=> Ya. Kalkulator dan tafsiran singkat posisi-posisimu sepenuhnya gratis. Kamu bisa menyimpan petamu di browser, membagikannya lewat tautan, dan mengunduhnya sebagai gambar.
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Ya. Kalkulator dan tafsiran singkat posisimu sepenuhnya gratis. Kamu bisa menyimpan peta di peramban dan membagikannya lewat tautan.
 @@ قراءة 3 أسئلة
 => Bacaan 3 pertanyaan
 @@ باقة الدراسة والتخصص

@@ -41,8 +41,8 @@
 => Longitud
 @@ فرق التوقيت عن غرينتش (ساعات)
 => Diferencia con UTC (horas)
-@@ ارسم الخريطة
-=> Dibujar la carta
+@@ استخرج الخريطة
+=> Ver mi carta
 @@ خرائطي المحفوظة
 => Mis cartas guardadas
 @@ جاري تجهيز الحسابات…
@@ -583,12 +583,12 @@
 => La calculadora usa Swiss Ephemeris, una de las bibliotecas astronómicas más precisas, y funciona directamente en tu navegador. Las zonas horarias y el horario de verano se calculan automáticamente a partir de tu fecha y ciudad de nacimiento, y también puedes introducir a mano las coordenadas y la diferencia horaria.
 @@ ما نظام البيوت المستخدم؟
 => ¿Qué sistema de casas se usa?
-@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
-=> Placidus es el sistema por defecto. Puedes cambiar a Whole Sign, Equal, Koch, Porphyry, Regiomontanus o Campanus desde el menú «Sistema de casas», debajo de la carta.
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Placidus es el sistema predeterminado. Puedes cambiar a Signos enteros, Casas iguales, Koch, Porfirio, Regiomontano o Campanus en el menú «Sistema de casas», encima de las tablas.
 @@ هل الحاسبة مجانية؟
 => ¿La calculadora es gratuita?
-@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
-=> Sí. La calculadora y la interpretación breve de tus posiciones son completamente gratuitas. Puedes guardar tus cartas en tu navegador, compartirlas con un enlace y descargarlas como imagen.
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Sí. La calculadora y la breve interpretación de tus posiciones son totalmente gratis. Puedes guardar tus cartas en el navegador y compartirlas con un enlace.
 @@ قراءة 3 أسئلة
 => Lectura de 3 preguntas
 @@ باقة الدراسة والتخصص

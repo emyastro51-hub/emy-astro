@@ -171,9 +171,45 @@ const TEXTS = {
     inApp: 'TikTok या Instagram के ब्राउज़र में Google से साइन इन उपलब्ध नहीं है। यह पेज Safari या Chrome में खोलें।',
     copy: 'लिंक कॉपी करें', copied: 'लिंक कॉपी हो गया।', loading: 'लोड हो रहा है…',
   },
+  ko: {
+    account: '계정', title: '로그인', google: 'Google로 계속하기', privacy: '개인정보 처리방침',
+    signOut: '로그아웃', delete: '계정 삭제',
+    confirmDelete: '계정과 모든 데이터를 영구 삭제할까요?',
+    deleted: '계정이 삭제되었습니다.', signedOut: '로그아웃했습니다.', welcome: '로그인했습니다.',
+    error: '로그인에 실패했습니다. 다시 시도해 주세요.',
+    popup: '브라우저가 로그인 창을 차단했습니다. 팝업을 허용하고 다시 시도해 주세요.',
+    again: '“Google로 계속하기”를 다시 눌러 주세요.',
+    offline: '연결에 실패했습니다. 인터넷을 확인하고 다시 시도해 주세요.',
+    inApp: 'TikTok이나 Instagram 브라우저에서는 Google 로그인을 사용할 수 없습니다. Safari나 Chrome에서 이 페이지를 열어 주세요.',
+    copy: '링크 복사', copied: '링크를 복사했습니다.', loading: '불러오는 중…',
+  },
+  pl: {
+    account: 'Konto', title: 'Logowanie', google: 'Kontynuuj przez Google', privacy: 'Polityka prywatności',
+    signOut: 'Wyloguj się', delete: 'Usuń konto',
+    confirmDelete: 'Usunąć na stałe konto i wszystkie dane?',
+    deleted: 'Konto zostało usunięte.', signedOut: 'Wylogowano.', welcome: 'Zalogowano.',
+    error: 'Logowanie nie powiodło się. Spróbuj ponownie.',
+    popup: 'Przeglądarka zablokowała okno logowania. Zezwól na wyskakujące okna i spróbuj ponownie.',
+    again: 'Dotknij ponownie „Kontynuuj przez Google”.',
+    offline: 'Brak połączenia. Sprawdź internet i spróbuj ponownie.',
+    inApp: 'Logowanie Google nie działa w przeglądarce TikToka ani Instagrama. Otwórz tę stronę w Safari lub Chrome.',
+    copy: 'Kopiuj link', copied: 'Link skopiowany.', loading: 'Wczytywanie…',
+  },
+  vi: {
+    account: 'Tài khoản', title: 'Đăng nhập', google: 'Tiếp tục với Google', privacy: 'Chính sách quyền riêng tư',
+    signOut: 'Đăng xuất', delete: 'Xóa tài khoản',
+    confirmDelete: 'Xóa vĩnh viễn tài khoản và toàn bộ dữ liệu?',
+    deleted: 'Đã xóa tài khoản.', signedOut: 'Đã đăng xuất.', welcome: 'Đã đăng nhập.',
+    error: 'Đăng nhập không thành công. Vui lòng thử lại.',
+    popup: 'Trình duyệt đã chặn cửa sổ đăng nhập. Hãy cho phép cửa sổ bật lên rồi thử lại.',
+    again: 'Chạm lại “Tiếp tục với Google”.',
+    offline: 'Không có kết nối. Hãy kiểm tra mạng rồi thử lại.',
+    inApp: 'Đăng nhập Google không hoạt động trong trình duyệt của TikTok hay Instagram. Hãy mở trang bằng Safari hoặc Chrome.',
+    copy: 'Chép liên kết', copied: 'Đã chép liên kết.', loading: 'Đang tải…',
+  },
 };
 const T = TEXTS[LANG] || TEXTS.en;
-const up = /\/(en|es|fr|pt|de|tr|it|id|ru|zh|ja|hi)\//.test(location.pathname) ? '../' : '';
+const up = /\/(en|es|fr|pt|de|tr|it|id|ru|zh|ja|hi|ko|pl|vi)\//.test(location.pathname) ? '../' : '';
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const readFlag = () => { try { return JSON.parse(localStorage.getItem(FLAG)); } catch { return null; } };

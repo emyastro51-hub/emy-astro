@@ -1,0 +1,578 @@
+@@ خريطتك الفلكية المجانية | المحللة ايـمـي
+=> Lập bản đồ sao miễn phí | Emy Astro
+@@ استخرج خريطتك الفلكية الميلادية مجاناً وبدقة عالية: الكواكب والكويكبات والبيوت والاتصالات، بالعربي والإنكليزي. Free birth chart calculator.
+=> Lập bản đồ sao miễn phí với độ chính xác cao: hành tinh, tiểu hành tinh, các nhà và góc chiếu, kèm luận giải miễn phí cho vị trí của bạn.
+@@ استخرج خريطتك الميلادية بدقة عالية: الكواكب والبيوت والاتصالات.
+=> Lập bản đồ sao chính xác: hành tinh, các nhà và góc chiếu.
+@@ استخرج خريطتك الفلكية الميلادية بدقة عالية، واطّلع على تفسير مواقعك الفلكية.
+=> Lập lá số sinh với độ chính xác cao và đọc luận giải các vị trí của bạn.
+@@ الاسم
+=> Tên
+@@ اختياري
+=> Không bắt buộc
+@@ تاريخ الولادة
+=> Ngày sinh
+@@ اليوم
+=> Ngày
+@@ الشهر
+=> Tháng
+@@ السنة
+=> Năm
+@@ ساعة الولادة
+=> Giờ sinh
+@@ الساعة
+=> Giờ
+@@ الدقيقة
+=> Phút
+@@ ما أعرف ساعة الولادة
+=> Tôi không biết giờ sinh
+@@ مكان الولادة
+=> Nơi sinh
+@@ اكتب اسم المدينة، مثلاً: بغداد
+=> Gõ tên thành phố, ví dụ: London
+@@ اختر مدينة الولادة من القائمة
+=> Chọn thành phố sinh từ danh sách
+@@ إدخال يدوي
+=> Nhập thủ công
+@@ خط العرض
+=> Vĩ độ
+@@ خط الطول
+=> Kinh độ
+@@ فرق التوقيت عن غرينتش (ساعات)
+=> Chênh lệch so với UTC (giờ)
+@@ استخرج الخريطة
+=> Xem bản đồ sao
+@@ خرائطي المحفوظة
+=> Bản đồ đã lưu
+@@ جاري تجهيز الحسابات…
+=> Đang chuẩn bị tính toán…
+@@ نظام البيوت
+=> Hệ thống nhà
+@@ حفظ
+=> Lưu
+@@ مشاركة
+=> Chia sẻ
+@@ تنزيل صورة
+=> Tải ảnh
+@@ خريطة جديدة
+=> Bản đồ mới
+@@ الحسابات بواسطة Swiss Ephemeris من Astrodienst (رخصة AGPL)، وبيانات المدن من GeoNames.
+=> Tính toán bằng Swiss Ephemeris của Astrodienst (giấy phép AGPL); dữ liệu thành phố từ GeoNames.
+@@ الكود المصدري للموقع
+=> Mã nguồn của trang web
+@@  د.ع
+=>  IQD
+@@ باقة بداية 2027
+=> Gói Khởi đầu 2027
+@@ تحليل سهم السعادة
+=> Luận giải Điểm May Mắn
+@@ تفعيل المشتري
+=> Kích hoạt sao Mộc
+@@ باقة الحب والعلاقات
+=> Gói Tình yêu và quan hệ
+@@ تحليل الزواج والعلاقات
+=> Luận giải hôn nhân và quan hệ
+@@ تحليل ليليث وجونو
+=> Luận giải Lilith và Juno
+@@ اكتشاف مستقبلك المهني
+=> Khám phá tương lai sự nghiệp
+@@ تحليل العمل والثراء
+=> Luận giải công việc và tài lộc
+@@ كسر نحس زحل
+=> Hóa giải khó khăn từ sao Thổ
+@@ الباقة الذهبية 2027
+=> Gói Vàng 2027
+@@ اكتشاف العلاقة
+=> Khám phá mối quan hệ
+@@ قراءة ثلاثة أشهر
+=> Luận giải ba tháng
+@@ اختياراتك الخاصة
+=> Tự chọn
+@@ تفعيل الزهرة
+=> Kích hoạt sao Kim
+@@ عرض الأصدقاء للخريطة الميلادية
+=> Ưu đãi bản đồ sao cho bạn bè
+@@ الباقة العاطفية مع التوافق
+=> Gói Tình yêu kèm hợp đôi
+@@ البكج العاطفي
+=> Gói luận giải tình yêu
+@@ التوافق والتذبذبات بين شخصين
+=> Độ hợp và năng lượng giữa hai người
+@@ باقة بداية السنة الجديدة
+=> Gói Khởi đầu Năm mới
+@@ قراءة الاستبصار الشاملة
+=> Luận giải thấu thị trọn vẹn
+@@ أربعة أسئلة بالتفصيل
+=> Bốn câu hỏi chi tiết
+@@ رسالة حدسية سريعة
+=> Thông điệp trực giác nhanh
+@@ باقة الأصدقاء للقراءات
+=> Gói luận giải cho bạn bè
+@@ تحليل فردي بقيمة
+=> Một bài luận giải lẻ miễn phí trị giá
+@@  مجاناً
+=> 
+@@ تحليل نقطتين فلكيتين مجاناً
+=> Luận giải miễn phí hai điểm trên bản đồ
+@@ قراءة سؤال واحد مجاناً
+=> Một câu hỏi miễn phí
+@@ كتاب
+=> Đặt lịch
+@@ حدس
+=> Trực giác
+@@ الاستفسار عن الدورة
+=> Hỏi về khóa học
+@@ مرحبا ايـمـي أريد أستفسر عن الاشتراك بدورة تعليم الخرائط الفلكية
+=> Chào Emy, mình muốn hỏi về việc tham gia khóa học bản đồ sao
+@@  بسعر
+=>  với giá
+@@  مع هديتي الكتاب وتحليل جانبين من اختياري
+=>  kèm quà của mình: cuốn sách và luận giải hai chủ đề tự chọn
+@@ الباقات الفلكية
+=> Các gói chiêm tinh
+@@ الخريطة السنوية وتحليل سهم السعادة وتفعيل المشتري
+=> Bản đồ Solar Return, luận giải Điểm May Mắn và kích hoạt sao Mộc
+@@ الخريطة التوافقية وتحليل الزواج والعلاقات وليليث وجونو
+=> Bản đồ Synastry, luận giải hôn nhân và quan hệ, Lilith và Juno
+@@ الخريطة السنوية وتحليل العمل والثراء وتفعيل المشتري وتحليل زحل
+=> Bản đồ Solar Return, luận giải công việc và tài lộc, kích hoạt sao Mộc và luận giải sao Thổ
+@@ الخريطة الميلادية والخريطة السنوية
+=> Bản đồ sao cá nhân và Solar Return
+@@ الخريطة التوافقية والخريطة المركبة
+=> Bản đồ Synastry và Composite
+@@ تحليل الخرائط الشهرية لشهور يناير وفبراير ومارس. يمكن زيادة عدد الأشهر مع خصم قوي
+=> Luận giải Lunar Return cho tháng Một, Hai và Ba. Có thể thêm tháng với giá giảm nhiều
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5 دولارات للتحليل الواحد
+=> Chọn ba bài luận giải bản đồ từ mức $5
+@@ السفر والاغتراب
+=> Du lịch và sống ở nước ngoài
+@@ تحليل بيوت السفر والهجرة والسفر والاغتراب
+=> Luận giải các nhà du lịch và di cư, đi xa và sống ở nước ngoài
+@@ تحليل خريطتين ميلاديتين لشخصين بالسعر الإجمالي
+=> Hai bài luận giải bản đồ sao cho hai người, tổng giá
+@@ التحليلات الفردية
+=> Luận giải lẻ
+@@ ثلاث نقاط فلكية من اختيارك
+=> Ba điểm trên bản đồ do bạn chọn
+@@ تحليل الزواج والعمل معاً
+=> Luận giải hôn nhân và công việc gộp chung
+@@ الحدس والاستبصار
+=> Trực giác và thấu thị
+@@ قراءة حدسية لمشاعر الشريك ونواياه والجانب الحميمي وتحديات العلاقة ودروسها ومسارها المحتمل
+=> Luận giải trực giác về cảm xúc và ý định của người ấy, mặt thân mật, thử thách và bài học của mối quan hệ, và hướng đi có thể có
+@@ الجوانب العاطفية والعملية والنفسية والصحية مع قراءة للطاقة الحالية وإرشاد للفترة المقبلة
+=> Chuyện tình cảm, công việc, cảm xúc và sức khỏe, kèm đọc năng lượng hiện tại và định hướng cho giai đoạn tới
+@@ عن أي موضوع ببالك
+=> Về bất cứ điều gì bạn đang bận tâm
+@@ المواضيع اللي تهمك من اختيارك
+=> Các chủ đề quan trọng với bạn, tùy bạn chọn
+@@ سؤالان مفصلان وسؤال بنعم أو لا
+=> Hai câu hỏi chi tiết và một câu hỏi có hoặc không
+@@ كشف البلوك أو العرقلة الطاقية
+=> Tìm ra điểm tắc nghẽn năng lượng
+@@ قراءة حول العوائق والتأخيرات
+=> Luận giải về trở ngại và trì hoãn
+@@ قراءة للتوافق ومسار العلاقة المحتمل
+=> Luận giải độ hợp và hướng đi có thể của mối quan hệ
+@@ كشف عميق لموضوع أو علاقة واحدة
+=> Luận giải sâu một chủ đề hoặc mối quan hệ
+@@ قراءة مفصلة لحدث أو علاقة أو موضوع يشغل بالك
+=> Luận giải chi tiết một sự kiện, mối quan hệ hoặc điều bạn đang nghĩ
+@@ باقات القراءات
+=> Các gói luận giải
+@@ تهكير مشاعر الشريك وكشف التوافق بين شخصين
+=> Đọc cảm xúc của người ấy và độ hợp giữa hai người
+@@ الاستبصار الشامل وأربعة أسئلة من اختيارك ورسالة حدسية
+=> Thấu thị trọn vẹn, bốn câu hỏi tự chọn và một thông điệp trực giác
+@@ أربعة أسئلة لكل شخص
+=> Bốn câu hỏi cho mỗi người
+@@ إغلاق صفحة 2026
+=> Khép lại chương 2026
+@@ دروس السنة الماضية والأنماط المتكررة بحياتك وعلاقاتك والأمور اللي تحتاج لتجاوزها وأولويات السنة الجديدة
+=> Bài học năm qua, những khuôn mẫu lặp lại trong đời và quan hệ, điều cần vượt qua, và ưu tiên cho năm mới
+@@ مفترق الطرق
+=> Trước ngã rẽ
+@@ مقارنة خيارين بالعمل أو الدراسة أو العلاقات من حيث الإيجابيات والسلبيات والفرص والتحديات
+=> So sánh hai lựa chọn trong công việc, học tập hoặc quan hệ: ưu, nhược, cơ hội và thử thách
+@@ اكتشاف الذات
+=> Khám phá bản thân
+@@ نقاط القوة والاحتياجات العاطفية والمخاوف الداخلية وأنماط العلاقات وإرشادات لتطوير الذات
+=> Thế mạnh, nhu cầu cảm xúc, nỗi sợ sâu kín, khuôn mẫu quan hệ và định hướng phát triển bản thân
+@@ اشتراك القراءات الشهرية
+=> Gói luận giải hằng tháng
+@@ أربع قراءات خلال شهر واحد بواقع قراءة كل أسبوع عن موضوع من اختيارك
+=> Bốn bài trong một tháng, mỗi tuần một bài, về chủ đề bạn chọn
+@@ الدمج بين الفلك والحدس
+=> Kết hợp chiêm tinh và trực giác
+@@ تحليل جانب واحد من الخريطة الفلكية مع قراءة حدسية لنفس الموضوع مثل العلاقات أو العمل أو تطوير الذات
+=> Luận giải một mảng trên bản đồ sao kèm đọc trực giác cùng chủ đề, như quan hệ, công việc hoặc phát triển bản thân
+@@ الهدايا
+=> Quà tặng
+@@ بطاقة هدية رأس السنة
+=> Thẻ quà Năm mới
+@@ إهداء قراءة مع بطاقة إلكترونية بالاسم ورسالة من اختيارك. للاستفسار عن السعر عبر تلغرام
+=> Tặng một bài luận giải kèm thiệp điện tử ghi tên và lời nhắn bạn chọn. Hỏi giá trên Telegram
+@@ الهدية المجهولة
+=> Món quà bí mật
+@@ سؤال إضافي مجاني من اختيارك عند حجز قراءات حدس بقيمة 10 دولارات أو أكثر
+=> Thêm một câu hỏi miễn phí tự chọn khi đặt luận giải trực giác từ $10 trở lên
+@@ هدايا الحجز
+=> Quà khi đặt lịch
+@@ من <bdi dir=\"ltr\">$15</bdi> قراءة سؤال واحد مجاناً<br>من <bdi dir=\"ltr\">$30</bdi> تحليل نقطتين فلكيتين مجاناً<br>من <bdi dir=\"ltr\">$50</bdi> تحليل فردي بقيمة 10$ مجاناً<br>هدية واحدة لكل حجز حسب قيمته
+=> Từ <bdi dir=\"ltr\">$15</bdi>: một câu hỏi miễn phí<br>Từ <bdi dir=\"ltr\">$30</bdi>: luận giải miễn phí hai điểm trên bản đồ<br>Từ <bdi dir=\"ltr\">$50</bdi>: một bài luận giải lẻ miễn phí trị giá $10<br>Mỗi lần đặt một quà, tùy theo giá trị
+@@ تحليل الخرائط الفلكية
+=> Luận giải bản đồ sao
+@@ خريطة حدث
+=> Luận giải bản đồ sự kiện
+@@ الباقات المتخصصة
+=> Gói đặc biệt
+@@ باقة اكتشاف الذات الفلكية
+=> Gói Khám phá bản thân bằng chiêm tinh
+@@ تحليل سهم السعادة وتفعيل الزهرة وتحليل العقدتين الشمالية والجنوبية
+=> Luận giải Điểm May Mắn, kích hoạt sao Kim, La Hầu và Kế Đô
+@@ باقة الطموح والمسار المهني
+=> Gói Tham vọng và sự nghiệp
+@@ تحليل العمل والثراء وتفعيل المشتري وكسر نحس زحل
+=> Luận giải công việc và tài lộc, kích hoạt sao Mộc và hóa giải khó khăn sao Thổ
+@@ باقة الحب والجاذبية
+=> Gói Tình yêu và sức hút
+@@ تحليل الزواج والعلاقات وتحليل ليليث وجونو
+=> Luận giải hôn nhân và quan hệ, Lilith và Juno
+@@ الحزمة الشاملة
+=> Gói Trọn bộ
+@@ قراءة المشتري وزحل والزهرة وسهم السعادة وكايرون والعقدتين الشمالية والجنوبية
+=> Luận giải sao Mộc, sao Thổ, sao Kim, Điểm May Mắn, Chiron, La Hầu và Kế Đô
+@@ تفعيل وتحليل نقاط مهمة
+=> Kích hoạt và đọc các điểm quan trọng
+@@ طرق تحقيق السعادة الحقيقية
+=> Con đường đến hạnh phúc thật sự
+@@ دلالات الحظ والفرص
+=> Dấu hiệu may mắn và cơ hội
+@@ دلالات الجاذبية
+=> Dấu hiệu sức hút
+@@ دروس زحل والتحديات
+=> Bài học và thử thách của sao Thổ
+@@ تحليل العقدتين الشمالية والجنوبية
+=> Luận giải La Hầu và Kế Đô
+@@ العوائق والراحة الداخلية
+=> Trở ngại và bình yên nội tâm
+@@ الأسئلة والاتصالات
+=> Hỏi đáp và gọi điện
+@@ قراءة سؤال واحد
+=> Một câu hỏi
+@@ اتصال الأسئلة لمدة ساعة
+=> Gọi hỏi đáp một giờ
+@@ للنساء فقط · أي سؤال من اختيارك
+=> Chỉ dành cho nữ · hỏi bất cứ điều gì
+@@ اتصال الأسئلة لمدة ساعتين
+=> Gọi hỏi đáp hai giờ
+@@ الكتب الفلكية
+=> Sách chiêm tinh
+@@ دليلك لتحليل الخرائط الفلكية
+=> Cẩm nang đọc bản đồ sao
+@@ دليلك الشامل لتحليل الخرائط الفلكية بنفسك من الصفر بأسلوب مبسط ومفصل يجمع لك أهم المعلومات الفلكية في كتاب واحد مكون من 145 صفحة
+=> Hướng dẫn đầy đủ để tự đọc bản đồ sao từ con số không, trình bày đơn giản mà chi tiết, gom những kiến thức chiêm tinh quan trọng nhất trong một cuốn 145 trang, có bản tiếng Ả Rập và tiếng Anh
+@@ فلك وحدس
+=> Chiêm tinh và trực giác
+@@ فلك
+=> Chiêm tinh
+@@ حجز
+=> Sách
+@@ استفسار
+=> Hỏi
+@@ 📚 145 صفحة
+=> 📚 145 trang, có bản tiếng Ả Rập và tiếng Anh
+@@ 📩 نسخة إلكترونية PDF تبقى عندكم مدى الحياة
+=> 📩 Bản PDF điện tử, của bạn trọn đời
+@@ 🎁 مجاناً لمشتركي دورة تعليم الخرائط الفلكية
+=> 🎁 Miễn phí cho học viên khóa bản đồ sao
+@@ تفاصيل الكتاب ومحتوياته
+=> Chi tiết và mục lục sách
+@@ كتاب يحتوي على تحليل جميع المواقع الفلكية (الكواكب والبيوت والأوتاد والطوالع وحكام البيوت والكويكبات والاتصالات ودلالات الزواج والهجرة والطلاق وغيرها)
+=> Cuốn sách luận giải mọi vị trí trên bản đồ (hành tinh, nhà, góc, cung Mọc, chủ nhà, tiểu hành tinh, góc chiếu, dấu hiệu hôn nhân, di cư, ly hôn và hơn thế)
+@@ شنو راح تتعلمون من خلال الكتاب؟
+=> Bạn học được gì từ sách?
+@@ أساسيات قراءة الخريطة الفلكية وفهم رموزها
+=> Nền tảng đọc bản đồ sao và hiểu các ký hiệu
+@@ تحليل الأبراج الـ12 في جميع البيوت الفلكية بالتفصيل
+=> 12 cung trong từng nhà, chi tiết
+@@ تحليل حكام البيوت وتأثير مواقعهم بالتفصيل
+=> Chủ nhà và ảnh hưởng theo vị trí, chi tiết
+@@ تحليل جميع الكواكب في الأبراج والبيوت
+=> Từng hành tinh trong các cung và nhà
+@@ فهم تراجعات الكواكب وتأثيراتها ومعالجتها بالتفصيل
+=> Hiểu hành tinh nghịch hành, ảnh hưởng và cách ứng phó, chi tiết
+@@ تحليل جميع الكويكبات والعقد القمرية وسهم السعادة وليليث بالتفصيل
+=> Tất cả tiểu hành tinh, La Hầu, Kế Đô, Điểm May Mắn và Lilith, chi tiết
+@@ شرح الاتصالات الفلكية الإيجابية والسلبية بالتفصيل
+=> Giải thích chi tiết góc chiếu thuận và góc chiếu thử thách
+@@ دلالات الزواج عن حب والطلاق وطريقة اللقاء بالشريك
+=> Dấu hiệu hôn nhân vì tình, ly hôn, và cách bạn gặp bạn đời
+@@ دلالات الذكاء والعبقرية
+=> Dấu hiệu thông minh và thiên tài
+@@ دلالات الثراء والحصول على المال
+=> Dấu hiệu giàu có và kiếm được tiền
+@@ دلالات الشهرة بأنواعها
+=> Dấu hiệu của mọi kiểu danh tiếng
+@@ والكثير من التفاصيل والدلالات الفلكية الأخرى اللي تساعدكم على فهم خرائطكم وتحليل خرائط الأشخاص المحيطين بيكم أو عملائكم
+=> Và nhiều chi tiết, dấu hiệu khác giúp bạn hiểu lá số của mình và đọc cho người thân hoặc khách hàng
+@@ الكتاب مناسب لجميع الفئات سواء للمبتدئين أو المحترفين وللي عندهم معرفة سابقة ويرغبون بتطوير مهاراتهم بالتحليل
+=> Sách hợp với mọi người: người mới, người chuyên, và người đã biết đôi chút muốn nâng tay nghề đọc
+@@ تأليف المحللة الفلكية ايـمـي 🪐
+=> Tác giả: nhà chiêm tinh Emy 🪐
+@@ الكل
+=> Tất cả
+@@ العروض السابقة
+=> Ưu đãi cũ
+@@ الزواج وشريك الحياة
+=> Hôn nhân và bạn đời
+@@ لفهم صفات شريك الحياة وطبيعة الارتباط بخريطتك
+=> Để hiểu phẩm chất bạn đời và bản chất sự gắn kết trên bản đồ của bạn
+@@ إذا ببالك أسئلة محددة عن الارتباط من اختيارك
+=> Nếu bạn có câu hỏi cụ thể về chuyện cam kết
+@@ إذا ببالك شخص معين والجمع بين توافقكم وتحليل الزواج يهمك
+=> Nếu bạn đang nghĩ đến một người và muốn xem độ hợp cùng luận giải hôn nhân
+@@ الحب والعلاقات
+=> Tình yêu và quan hệ
+@@ لقراءة دلالات الحب والارتباط بخريطتك
+=> Để đọc dấu hiệu tình yêu và cam kết trên bản đồ
+@@ للتأمل بالتجارب المتكررة والاحتياجات العاطفية
+=> Để nhìn lại những trải nghiệm lặp lại và nhu cầu cảm xúc
+@@ لقراءة نفس الجانب العاطفي من زاويتين
+=> Để đọc cùng một mảng tình cảm từ hai góc nhìn
+@@ مشاعر شخص تجاهي
+=> Cảm xúc của ai đó dành cho tôi
+@@ للتأمل بالإشارات المحيّرة وتحديات التواصل بينكم
+=> Để suy ngẫm về những tín hiệu khó hiểu và trở ngại giao tiếp giữa hai người
+@@ إذا ببالك موقف واحد أو سؤال قصير عن علاقتكم
+=> Nếu bạn có một tình huống hoặc câu hỏi ngắn về mối quan hệ
+@@ لقراءة دلالات الانجذاب والتوافق بين خريطتين
+=> Để đọc sức hút và độ hợp giữa hai lá số
+@@ الرجوع بعد الانفصال
+=> Quay lại với nhau
+@@ لمراجعة شنو صار بعلاقة محددة بعد الانفصال
+=> Để xem điều đã xảy ra trong một mối quan hệ sau khi chia tay
+@@ لمراجعة نمط علاقاتك واحتياجاتك من أي ارتباط
+=> Để xem khuôn mẫu yêu của bạn và điều bạn cần ở một sự cam kết
+@@ لفهم نقاط الاتفاق والاختلاف بينكم عند توفر بيانات الخريطتين
+=> Để hiểu chỗ hợp và khác, khi có đủ thông tin lá số của cả hai
+@@ العمل والثراء
+=> Công việc và tài lộc
+@@ إذا اهتمامك بجانب الشغل والمال بخريطتك بشكل خاص
+=> Nếu bạn đặc biệt quan tâm công việc và tiền bạc trên bản đồ
+@@ إذا عندك حيرة بين وظيفتين أو بين مشروع ووظيفة
+=> Nếu bạn phân vân giữa hai công việc, hoặc giữa dự án và việc làm
+@@ لقراءة سنوية تجمع العمل والمال مع المشتري وزحل
+=> Cho bài luận giải cả năm kết hợp công việc, tiền bạc với sao Mộc và sao Thổ
+@@ السفر والهجرة
+=> Du lịch và di cư
+@@ إذا اهتمامك ببيوت السفر ودلالات الهجرة والاستقرار خارج البلد
+=> Nếu bạn quan tâm các nhà du lịch và dấu hiệu di cư, định cư nước ngoài
+@@ إذا عندك أسئلة محددة عن تجربة الغربة أو التغيير
+=> Nếu bạn có câu hỏi cụ thể về sống ở nước ngoài hoặc một thay đổi
+@@ لمقارنة دلالات البلدان والمدن اللي ببالك السفر إلها
+=> Để so sánh ý nghĩa của các nước, thành phố bạn định chuyển đến
+@@ الدراسة والجامعة
+=> Học tập và đại học
+@@ إذا عندك حيرة بين تخصصين أو جامعتين لمقارنة الخيارين
+=> Nếu bạn phân vân giữa hai ngành hoặc hai trường và muốn so sánh
+@@ لقراءة دلالات الدراسة بالميلادية والسنوية سوا
+=> Để đọc dấu hiệu học tập trên bản đồ sao và Solar Return cùng lúc
+@@ للتركيز على أسئلتك عن الدراسة والحياة الجامعية
+=> Để tập trung vào câu hỏi về học tập và đời sinh viên
+@@ لفهم نقاط القوة والمخاوف والاحتياجات العاطفية
+=> Để hiểu thế mạnh, nỗi sợ và nhu cầu cảm xúc của bạn
+@@ للتعمق بثلاث نقاط محددة بخريطتك
+=> Để xem sâu ba điểm cụ thể trên bản đồ
+@@ لقراءة ملامح شخصيتك بالميلادية ومقارنتها بمواضيع سنتك
+=> Để đọc tính cách trên bản đồ sao và đối chiếu với chủ đề trong năm
+@@ أحداث السنة القادمة
+=> Năm tới
+@@ لخريطة سنوية ويا تحليل سهم السعادة وتفعيل المشتري
+=> Cho bản đồ Solar Return kèm luận giải Điểm May Mắn và kích hoạt sao Mộc
+@@ لتفصيل شهري ليناير وفبراير ومارس
+=> Cho luận giải từng tháng: tháng Một, Hai và Ba
+@@ لقراءة حدسية شاملة ويا أربعة أسئلة ورسالة
+=> Cho luận giải trực giác trọn vẹn với bốn câu hỏi và một thông điệp
+@@ التوافق بين شخصين
+=> Độ hợp giữa hai người
+@@ لمقارنة الخريطتين وقراءة العلاقة ككل بالخريطة المركبة
+=> Để so hai lá số và đọc toàn bộ mối quan hệ qua bản đồ Composite
+@@ لقراءة حدسية تركز على التوافق وفترات القرب والبعد
+=> Cho luận giải trực giác tập trung vào độ hợp và lúc gần, lúc xa
+@@ إذا اهتمامك بالتوافق مع دلالات الزواج وليليث وجونو
+=> Nếu muốn xem độ hợp cùng dấu hiệu hôn nhân, Lilith và Juno
+@@ الحظ والفرص
+=> May mắn và cơ hội
+@@ لقراءة دلالات المشتري وسهم السعادة ويا السنوية
+=> Để đọc sao Mộc và Điểm May Mắn cùng Solar Return
+@@ للتأمل بإيجابيات وتحديات كل فرصة من فرصتين
+=> Để cân nhắc ưu điểm và thử thách của hai cơ hội
+@@ إذا اهتمامك بثلاث نقاط محددة مثل المشتري وسهم السعادة وزحل
+=> Nếu bạn quan tâm ba điểm cụ thể, như sao Mộc, Điểm May Mắn và sao Thổ
+@@ تحليل حدث معين
+=> Luận giải một sự kiện
+@@ لقراءة مفصلة لموقف واحد يشغل بالك
+=> Cho bài đọc chi tiết về một tình huống bạn đang nghĩ
+@@ إذا عندك سؤال قصير عن الحدث
+=> Nếu bạn có câu hỏi ngắn về sự việc
+@@ لقراءة دلالات الموقف الفلكية عند توفر تاريخه ووقته ومكانه
+=> Để đọc chiêm tinh của thời khắc khi biết ngày, giờ và nơi diễn ra
+@@ تحليل شامل لحياتي
+=> Đọc toàn bộ cuộc đời tôi
+@@ لفهم شخصيتك ونقاط قوتك ودلالات العلاقات والعمل بحياتك
+=> Để hiểu tính cách, thế mạnh và dấu hiệu tình cảm, công việc trong đời bạn
+@@ لقراءة حدسية عن أكثر من جانب بحياتك بنفس الوقت
+=> Cho bài đọc trực giác nhiều mảng đời cùng lúc
+@@ إذا أكثر شي يهمك بحياتك هو الارتباط والمسار المهني
+=> Nếu điều quan trọng nhất với bạn là hôn nhân và sự nghiệp
+@@ شنو الموضوع اللي يهمك؟
+=> Bạn quan tâm chủ đề nào?
+@@ استفسار عن
+=> Hỏi về
+@@ حجز
+=> Đặt
+@@re ^صورة من آراء الزبائن (\d+)$
+=> Ảnh đánh giá của khách \1
+@@ تكبير صورة الرأي
+=> Phóng to ảnh đánh giá
+@@ جاري تحميل الصورة...
+=> Đang tải ảnh...
+@@ اضغط لإعادة تحميل الصورة
+=> Chạm để tải lại ảnh
+@@  من
+=>  trên
+@@ دليلك لتحليل الخرائط الفلكية جميعها
+=> Cẩm nang đọc mọi bản đồ sao
+@@ أول ثلاثة أشهر من 2027
+=> Ba tháng đầu năm 2027
+@@ عرض الصديقات للخريطة الميلادية
+=> Ưu đãi bản đồ sao cho bạn gái thân
+@@ باقة الصديقات للقراءات
+=> Gói luận giải cho bạn gái thân
+@@ ثلاث نقاط فلكية من اختيارج
+=> Ba điểm trên bản đồ do bạn chọn
+@@ مضاف
+=> Đã thêm
+@@ إضافة
+=> Thêm
+@@ حذف من الطلب
+=> Bỏ khỏi đơn:
+@@ إضافة للطلب
+=> Thêm vào đơn:
+@@ تم الحذف من السلة
+=> Đã bỏ khỏi giỏ
+@@ تمت الإضافة إلى السلة ✓
+=> Đã thêm vào giỏ ✓
+@@ تم نسخ السلة. يمكن لصق النص بمحادثة @iplan4
+=> Đã chép giỏ hàng. Bạn có thể dán vào cuộc trò chuyện với @iplan4
+@@ يمكن تحديد النص ونسخه إلى محادثة @iplan4
+=> Chọn đoạn chữ và chép vào cuộc trò chuyện với @iplan4
+@@ <span>السلة (
+=> <span>Giỏ hàng (
+@@ </bdi><button type="button" class="remove" aria-label="حذف
+=> </bdi><button type="button" class="remove" aria-label="Xóa
+@@ هدية الطلب ·
+=> Quà của đơn ·
+@@ مرحبا ايـمـي أريد أطلب الكتاب
+=> Chào Emy, mình muốn đặt mua sách
+@@ مرحبا ايـمـي أريد أثبّت حجزي
+=> Chào Emy, mình muốn xác nhận lịch đặt
+@@ الخصم
+=> Giảm giá
+@@ المجموع
+=> Tổng cộng
+@@ ممكن تأكيد توفّر الحجز وطريقة الدفع؟
+=> Bạn xác nhận giúp còn lịch và cách thanh toán nhé? (Gửi từ trang tiếng Việt.)
+@@ شراء
+=> Mua
+@@ شراء
+=> Mua
+@@  عبر تلغرام
+=>  trên Telegram
+@@ تكبير صورة الكتاب
+=> Phóng to ảnh sách
+@@ غلاف دليلك لتحليل الخرائط الفلكية
+=> Bìa sách Cẩm nang đọc bản đồ sao
+@@ عملة الأسعار
+=> Đơn vị tiền
+@@ دولار $
+=> Đô la Mỹ $
+@@ دينار عراقي
+=> Dinar Iraq
+@@  class="component-price" title="مجموع أسعار الخدمات منفردة"
+=> class="component-price" title="Tổng giá lẻ của các dịch vụ"
+@@ منفردة
+=> mua lẻ
+@@ اختيار ثلاثة تحليلات فلكية من فئة 5,000 د.ع للتحليل الواحد
+=> Chọn ba bài luận giải bản đồ từ mức 5,000 IQD
+@@ مرحبا ايـمـي أريد
+=> Chào Emy, mình muốn
+@@ أشتري
+=> mua
+@@ أحجز
+=> sách
+@@ \nهدية الطلب ·
+=> \nQuà của đơn ·
+@@ تُحسب الهدايا حسب أسعار الخدمات بالدولار
+=> Quà được tính theo giá dịch vụ bằng đô la Mỹ
+@@ فتح تليكرام
+=> Mở Telegram
+@@ جاري محاولة فتح تطبيق تليكرام
+=> Đang mở ứng dụng Telegram
+@@ الحجز مع
+=> Đặt với
+@@ فتح تطبيق تليكرام
+=> Mở ứng dụng Telegram
+@@ فتح الرابط بالمتصفح
+=> Mở liên kết trong trình duyệt
+@@ استخدام Telegram Web
+=> Dùng Telegram Web
+@@ نسخ معرف الحجز
+=> Chép tên đặt lịch
+@@ تفاصيل الحجز للنسخ
+=> Thông tin đặt lịch để chép
+@@ إذا ما فتح التطبيق، استخدم أحد الخيارات أدناه
+=> Nếu ứng dụng không mở, hãy dùng một trong các cách dưới đây
+@@ نسخ تفاصيل الطلب والمعرف
+=> Chép chi tiết đơn và tên người dùng
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح أو انسخ تفاصيل الطلب
+=> Nếu ứng dụng không mở, dùng liên kết trong trình duyệt hoặc chép chi tiết đơn
+@@ تعذر فتح التطبيق. يمكنك فتح الرابط بالمتصفح أو استخدام Telegram Web
+=> Không mở được ứng dụng. Bạn có thể mở liên kết trong trình duyệt hoặc dùng Telegram Web
+@@ إذا ما فتح التطبيق، استخدم الرابط بالمتصفح
+=> Nếu ứng dụng không mở, dùng liên kết trong trình duyệt
+@@ تم النسخ. ابحث عن @iplan4 وألصق تفاصيل الطلب
+=> Đã chép. Tìm @iplan4 và dán chi tiết đơn
+@@ تم نسخ معرف الحجز @iplan4
+=> Đã chép tên đặt lịch @iplan4
+@@ حدد النص وانسخه يدوياً
+=> Chọn đoạn chữ và chép thủ công
+@@ عن حاسبة الخريطة الفلكية
+=> Về công cụ lập bản đồ sao
+@@ ما هي الخريطة الفلكية الميلادية؟
+=> Bản đồ sao là gì?
+@@ الخريطة الفلكية الميلادية صورة للسماء لحظة ولادتك كما تُرى من مكان الولادة: مواقع الشمس والقمر والكواكب والكويكبات في الأبراج الاثني عشر، والطالع ووسط السماء، وتوزيع البيوت الفلكية، والاتصالات بين الكواكب.
+=> Bản đồ sao là bức tranh bầu trời lúc bạn chào đời, nhìn từ nơi sinh: vị trí Mặt Trời, Mặt Trăng, hành tinh và tiểu hành tinh trong mười hai cung, cung Mọc và Thiên Đỉnh, các nhà và góc chiếu giữa các hành tinh.
+@@ لماذا أحتاج إلى وقت الولادة الدقيق؟
+=> Vì sao cần giờ sinh chính xác?
+@@ يتغير الطالع درجةً واحدة كل أربع دقائق تقريباً، ومعه تتغير البيوت الفلكية. لذلك يعطي الوقت الدقيق نتيجة أصح. وإذا لم تعرف وقت الولادة فاختر «لا أعرف وقت الميلاد»، وستُحسب مواقع الكواكب في الأبراج من دون الطالع والبيوت.
+=> Cung Mọc dịch khoảng một độ mỗi bốn phút và các nhà dịch theo, nên giờ càng chính xác thì kết quả càng đúng. Nếu không biết giờ sinh, chọn “Tôi không biết giờ sinh” và hành tinh sẽ được tính theo cung, không có cung Mọc và các nhà.
+@@ ما مدى دقة الحسابات؟
+=> Tính toán chính xác đến đâu?
+@@ تعتمد الحاسبة على Swiss Ephemeris، وهي من أدق مكتبات الحساب الفلكي، وتعمل داخل متصفحك مباشرة. ويُحسب فرق التوقيت والتوقيت الصيفي تلقائياً حسب تاريخ الولادة ومدينتها، مع إمكانية إدخال الإحداثيات وفرق التوقيت يدوياً.
+=> Công cụ dùng Swiss Ephemeris, một trong những thư viện thiên văn chính xác nhất, chạy ngay trên trình duyệt. Múi giờ và giờ mùa hè được tính tự động theo ngày và thành phố sinh, bạn cũng có thể tự nhập tọa độ và độ lệch giờ.
+@@ ما نظام البيوت المستخدم؟
+=> Dùng hệ thống nhà nào?
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Mặc định là Placidus. Bạn có thể đổi sang Whole Sign, Equal, Koch, Porphyry, Regiomontanus hoặc Campanus ở menu “Hệ thống nhà” phía trên các bảng.
+@@ هل الحاسبة مجانية؟
+=> Công cụ có miễn phí không?
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Có. Công cụ và phần luận giải ngắn về các vị trí hoàn toàn miễn phí. Bạn có thể lưu bản đồ trong trình duyệt và chia sẻ bằng liên kết.
+@@ قراءة 3 أسئلة
+=> Luận giải 3 câu hỏi
+@@ باقة الدراسة والتخصص
+=> Gói Học tập và chuyên ngành
+@@ دلالات التفوق والتخصص المناسب + سؤال واحد
+=> Dấu hiệu học giỏi và chuyên ngành phù hợp + một câu hỏi

@@ -103,6 +103,30 @@
    "home": "होम",
    "locale": "hi_IN",
    "imageAlt": "Emy Astro: ज्योतिषीय कुंडली रीडिंग"
+  },
+  "ko": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "점성가",
+   "home": "홈",
+   "locale": "ko_KR",
+   "imageAlt": "Emy Astro: 점성 차트 리딩"
+  },
+  "pl": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "astrolożka",
+   "home": "Strona główna",
+   "locale": "pl_PL",
+   "imageAlt": "Emy Astro: odczyty horoskopów"
+  },
+  "vi": {
+   "name": "Emy Astro",
+   "person": "Emy",
+   "job": "nhà chiêm tinh",
+   "home": "Trang chủ",
+   "locale": "vi_VN",
+   "imageAlt": "Emy Astro: luận giải bản đồ sao"
   }
  },
  "pages": {
@@ -158,6 +182,18 @@
    "hi": {
     "title": "Emy Astro | कुंडली रीडिंग, अंतर्ज्ञान रीडिंग और ज्योतिष कोर्स",
     "description": "ज्योतिषी Emy से अपनी निजी ज्योतिषीय रीडिंग बुक करें: जन्म कुंडली, सोलर रिटर्न, सिनेस्ट्री और कंपोज़िट कुंडली, अंतर्ज्ञान रीडिंग, ज्योतिष कोर्स और कुंडली व्याख्या की उनकी किताब।"
+   },
+   "ko": {
+    "title": "점성 차트 리딩, 직관 리딩, 점성학 강좌 | Emy Astro",
+    "description": "점성가 Emy의 개인 리딩 예약: 출생 차트, 솔라 리턴, 시너스트리, 컴포지트 차트, 직관 리딩, 점성학 강좌와 차트 해석 책."
+   },
+   "pl": {
+    "title": "Odczyty horoskopów, intuicja i kurs astrologii | Emy Astro",
+    "description": "Prywatne odczyty u astrolożki Emy: horoskop urodzeniowy, solariusz, synastria, horoskop kompozytowy, odczyty intuicyjne, kurs astrologii i książka."
+   },
+   "vi": {
+    "title": "Luận giải bản đồ sao, trực giác và khóa chiêm tinh | Emy Astro",
+    "description": "Luận giải riêng với nhà chiêm tinh Emy: bản đồ sao cá nhân, Solar Return, Synastry, Composite, đọc trực giác, khóa học chiêm tinh và sách."
    }
   },
   "chart.html": {
@@ -212,6 +248,18 @@
    "hi": {
     "title": "मुफ़्त जन्म कुंडली, फलादेश के साथ | Emy Astro",
     "description": "Swiss Ephemeris की सटीकता से अपनी जन्म कुंडली मुफ़्त बनाएँ: लग्न, ग्रह, क्षुद्रग्रह, भाव और दृष्टियाँ, आपकी स्थितियों के मुफ़्त फलादेश के साथ। दुनिया के सभी शहर।"
+   },
+   "ko": {
+    "title": "무료 출생 차트 계산기와 해석 | Emy Astro",
+    "description": "Swiss Ephemeris 정밀도로 출생 차트를 무료 계산: 어센던트, 행성, 소행성, 하우스, 애스펙트와 무료 배치 해석. 전 세계 모든 도시 지원."
+   },
+   "pl": {
+    "title": "Darmowy kalkulator horoskopu urodzeniowego | Emy Astro",
+    "description": "Oblicz za darmo horoskop urodzeniowy z precyzją Swiss Ephemeris: ascendent, planety, asteroidy, domy i aspekty z darmową interpretacją. Wszystkie miasta świata."
+   },
+   "vi": {
+    "title": "Lập bản đồ sao miễn phí | Emy Astro",
+    "description": "Lập bản đồ sao miễn phí với độ chính xác của Swiss Ephemeris: cung Mọc, hành tinh, tiểu hành tinh, nhà và góc chiếu, kèm luận giải. Mọi thành phố trên thế giới."
    }
   },
   "course.html": {
@@ -266,6 +314,18 @@
    "hi": {
     "title": "ज्योतिष कोर्स: जन्म कुंडली पढ़ना सीखें | Emy Astro",
     "description": "प्लेसिडस और होल साइन पद्धतियों से शुरू से जन्म कुंडली पढ़ना सीखें: ग्रह, भाव, क्षुद्रग्रह, दृष्टियाँ, और शादी, विदेश बसने और धन के संकेत। अरबी में पढ़ाया जाता है।"
+   },
+   "ko": {
+    "title": "점성학 강좌: 출생 차트 읽기 배우기 | Emy Astro",
+    "description": "플라시더스와 홀 사인 시스템으로 출생 차트를 처음부터 배우세요: 행성, 하우스, 소행성, 애스펙트, 결혼·이주·부의 징후. 아랍어 강의."
+   },
+   "pl": {
+    "title": "Kurs astrologii: czytanie horoskopu urodzeniowego | Emy Astro",
+    "description": "Naucz się od zera czytać horoskop w systemach Placidusa i całych znaków: planety, domy, asteroidy, aspekty, znaki małżeństwa i bogactwa. Kurs po arabsku."
+   },
+   "vi": {
+    "title": "Khóa học chiêm tinh: đọc bản đồ sao | Emy Astro",
+    "description": "Học đọc bản đồ sao từ đầu với hệ Placidus và Whole Sign: hành tinh, nhà, tiểu hành tinh, góc chiếu, dấu hiệu hôn nhân và giàu có. Khóa học bằng tiếng Ả Rập."
    }
   },
   "charts.html": {
@@ -320,6 +380,18 @@
    "hi": {
     "title": "कुंडली रीडिंग: जन्म कुंडली, सोलर रिटर्न, सिनेस्ट्री और बहुत कुछ | Emy Astro",
     "description": "जन्म कुंडली, सोलर रिटर्न, लूनर रिटर्न, एस्ट्रोकार्टोग्राफ़ी, सिनेस्ट्री, कंपोज़िट या घटना कुंडली की रीडिंग आपको क्या दिखा सकती है, और ज्योतिषी Emy की हर रीडिंग में क्या शामिल है।"
+   },
+   "ko": {
+    "title": "차트 리딩: 출생 차트, 솔라 리턴, 시너스트리 등 | Emy Astro",
+    "description": "출생 차트, 솔라 리턴, 루나 리턴, 아스트로카토그래피, 시너스트리, 컴포지트, 이벤트 차트 리딩이 무엇을 보여 주고 무엇이 포함되는지 알아보세요."
+   },
+   "pl": {
+    "title": "Odczyty horoskopów: urodzeniowy, solarny, synastria | Emy Astro",
+    "description": "Co pokazują i co obejmują odczyty horoskopu urodzeniowego, solariusza, lunariusza, astrokartografii, synastrii, horoskopu kompozytowego i wydarzenia."
+   },
+   "vi": {
+    "title": "Các loại luận giải bản đồ sao | Emy Astro",
+    "description": "Bản đồ sao cá nhân, Solar Return, Lunar Return, bản đồ sao địa lý, Synastry, Composite và sự kiện: cho biết điều gì và gồm những gì."
    }
   },
   "booking.html": {
@@ -374,6 +446,18 @@
    "hi": {
     "title": "ज्योतिषीय रीडिंग कैसे बुक करें | Emy Astro",
     "description": "कुंडली की रीडिंग बुक करने के लिए क्या चाहिए: आपका नाम और जन्म की तारीख़, समय और स्थान। 7 से 10 दिन में मिलती है; हर देश से भुगतान हो सकता है।"
+   },
+   "ko": {
+    "title": "점성 리딩 예약 방법 | Emy Astro",
+    "description": "차트 리딩 예약에 필요한 것: 이름과 출생 날짜, 시각, 장소. 7~10일 안에 전달되며 모든 나라에서 결제할 수 있습니다."
+   },
+   "pl": {
+    "title": "Jak zarezerwować odczyt astrologiczny | Emy Astro",
+    "description": "Co jest potrzebne do rezerwacji odczytu: imię oraz data, godzina i miejsce urodzenia. Realizacja w 7 do 10 dni, płatność z każdego kraju."
+   },
+   "vi": {
+    "title": "Cách đặt lịch luận giải chiêm tinh | Emy Astro",
+    "description": "Cần gì để đặt lịch: tên và ngày, giờ, nơi sinh. Giao trong 7 đến 10 ngày, thanh toán từ mọi quốc gia."
    }
   },
   "compat.html": {
@@ -428,6 +512,18 @@
    "hi": {
     "title": "जन्म तिथि से मुफ़्त प्रेम अनुकूलता कैलकुलेटर | Emy Astro",
     "description": "अपनी जन्म तिथियों से साथी के साथ अपनी ज्योतिषीय अनुकूलता का प्रतिशत मुफ़्त जानें, भावनाओं, प्यार, बातचीत और स्थिरता के विश्लेषण के साथ। जन्म समय के बिना भी काम करता है।"
+   },
+   "ko": {
+    "title": "생년월일 무료 연애 궁합 계산기 | Emy Astro",
+    "description": "생년월일로 상대와의 점성 궁합 점수를 무료로 확인하고 감정, 사랑, 소통, 안정 분석을 읽어 보세요. 출생 시각 없이도 가능합니다."
+   },
+   "pl": {
+    "title": "Darmowy kalkulator dopasowania partnerów | Emy Astro",
+    "description": "Sprawdź za darmo procent dopasowania astrologicznego z daty urodzenia i przeczytaj analizę uczuć, miłości, porozumienia i stabilności."
+   },
+   "vi": {
+    "title": "Xem độ hợp đôi miễn phí theo ngày sinh | Emy Astro",
+    "description": "Xem miễn phí tỷ lệ hợp nhau theo chiêm tinh từ ngày sinh và đọc phân tích tình cảm, tình yêu, thấu hiểu và ổn định."
    }
   },
   "today.html": {
@@ -482,6 +578,18 @@
    "hi": {
     "title": "आज का आकाश: ग्रहों की स्थिति, चंद्र राशि और वक्री ग्रह | Emy Astro",
     "description": "आज ग्रह कहाँ हैं, चंद्रमा की राशि और कला, कौन-से ग्रह वक्री हैं और कब मार्गी होंगे, आज की दृष्टियाँ, और अगली अमावस्या और पूर्णिमा। हर दिन अपने-आप अपडेट।"
+   },
+   "ko": {
+    "title": "오늘의 하늘: 행성 위치, 달 별자리, 역행 | Emy Astro",
+    "description": "오늘 행성의 위치, 달의 별자리와 위상, 역행 행성과 순행 전환일, 오늘의 애스펙트, 다음 신월과 보름달. 매일 자동 갱신."
+   },
+   "pl": {
+    "title": "Niebo dziś: planety, znak Księżyca i retrogradacje | Emy Astro",
+    "description": "Położenia planet dziś, znak i faza Księżyca, planety w retrogradacji, dzisiejsze aspekty oraz najbliższy nów i pełnia. Aktualizacja codziennie."
+   },
+   "vi": {
+    "title": "Bầu trời hôm nay: hành tinh, cung Trăng, nghịch hành | Emy Astro",
+    "description": "Vị trí các hành tinh hôm nay, cung và pha Mặt Trăng, hành tinh nghịch hành, góc chiếu, trăng non và trăng tròn tiếp theo. Cập nhật mỗi ngày."
    }
   },
   "daily.html": {
@@ -536,6 +644,18 @@
    "hi": {
     "title": "आपकी जन्म कुंडली पर आधारित आज का राशिफल | Emy Astro",
     "description": "आपकी अपनी जन्म कुंडली पर बना मुफ़्त दैनिक राशिफल: प्यार, काम और पैसा, आज आपका मूड, महीने का विषय और आपकी किस्मत कहाँ है। हर दिन अपडेट।"
+   },
+   "ko": {
+    "title": "출생 차트 기반 오늘의 운세 | Emy Astro",
+    "description": "내 출생 차트로 계산하는 무료 오늘의 운세: 사랑, 일과 돈, 오늘의 기분, 이달의 주제, 행운의 위치. 매일 갱신."
+   },
+   "pl": {
+    "title": "Horoskop na dziś z twojego kosmogramu | Emy Astro",
+    "description": "Darmowy horoskop dzienny obliczony z twojego horoskopu urodzeniowego: miłość, praca i pieniądze, nastrój dnia i temat miesiąca. Codziennie nowy."
+   },
+   "vi": {
+    "title": "Tử vi hôm nay theo bản đồ sao của bạn | Emy Astro",
+    "description": "Tử vi hằng ngày miễn phí tính từ bản đồ sao của bạn: tình yêu, công việc và tiền bạc, tâm trạng và chủ đề tháng. Mới mỗi ngày."
    }
   },
   "privacy.html": {
@@ -590,6 +710,18 @@
    "hi": {
     "title": "गोपनीयता नीति | Emy Astro",
     "description": "Emy Astro आपके बारे में क्या रखती है, कहाँ रखती है और उसे कैसे हटाएँ: आपके डिवाइस पर जन्म जानकारी, Google से साइन इन और विज्ञापन।"
+   },
+   "ko": {
+    "title": "개인정보 처리방침 | Emy Astro",
+    "description": "Emy Astro가 무엇을 어디에 보관하고 어떻게 삭제하는지: 기기의 출생 정보, Google 로그인, 광고."
+   },
+   "pl": {
+    "title": "Polityka prywatności | Emy Astro",
+    "description": "Co Emy Astro przechowuje, gdzie i jak to usunąć: dane urodzenia na urządzeniu, logowanie przez Google i reklamy."
+   },
+   "vi": {
+    "title": "Chính sách quyền riêng tư | Emy Astro",
+    "description": "Emy Astro lưu gì, lưu ở đâu và cách xóa: thông tin ngày sinh trên thiết bị, đăng nhập Google và quảng cáo."
    }
   },
   "account.html": {
@@ -644,6 +776,18 @@
    "hi": {
     "title": "मेरा खाता | Emy Astro",
     "description": "Google से साइन इन करें, साइट की भाषा चुनें और Emy Astro से संपर्क करें।"
+   },
+   "ko": {
+    "title": "내 계정 | Emy Astro",
+    "description": "Google로 로그인하고, 사이트 언어를 선택하고, Emy Astro에 문의하세요."
+   },
+   "pl": {
+    "title": "Moje konto | Emy Astro",
+    "description": "Zaloguj się przez Google, wybierz język strony i skontaktuj się z Emy Astro."
+   },
+   "vi": {
+    "title": "Tài khoản của tôi | Emy Astro",
+    "description": "Đăng nhập bằng Google, chọn ngôn ngữ trang web và liên hệ Emy Astro."
    }
   },
   "numerology.html": {
@@ -698,6 +842,18 @@
    "hi": {
     "title": "लाइफ पाथ नंबर कैलकुलेटर: मुफ़्त अंक ज्योतिष | Emy Astro",
     "description": "अपनी जन्म तिथि से मुफ़्त में अपना लाइफ पाथ नंबर निकालें और जानें कि यह आपके व्यक्तित्व, प्रेम, काम और पैसे के बारे में क्या कहता है, साथ में पूरा हिसाब चरण-दर-चरण।"
+   },
+   "ko": {
+    "title": "생명수 계산기: 무료 수비학 의미 | Emy Astro",
+    "description": "생년월일로 생명수를 무료로 찾고 성격, 연애, 일, 돈에 대한 의미를 계산 과정과 함께 읽어 보세요."
+   },
+   "pl": {
+    "title": "Liczba drogi życia: darmowy kalkulator | Emy Astro",
+    "description": "Oblicz za darmo liczbę drogi życia z daty urodzenia i przeczytaj, co oznacza dla osobowości, miłości, pracy i pieniędzy."
+   },
+   "vi": {
+    "title": "Con số chủ đạo: công cụ tính miễn phí | Emy Astro",
+    "description": "Tính con số chủ đạo từ ngày sinh và đọc ý nghĩa về tính cách, tình yêu, công việc và tiền bạc."
    }
   },
   "tarot.html": {
@@ -752,6 +908,84 @@
    "hi": {
     "title": "मुफ़्त टैरो रीडिंग: आज का कार्ड, हाँ या ना और 3 कार्ड | Emy Astro",
     "description": "मुफ़्त में टैरो कार्ड निकालें और प्रेम, काम और पैसे के लिए उसका अर्थ पढ़ें: आज का कार्ड, हाँ या ना टैरो और अतीत, वर्तमान और भविष्य के तीन कार्ड, साथ में सभी 78 कार्डों के अर्थ।"
+   },
+   "ko": {
+    "title": "무료 타로: 오늘의 카드, 예/아니오, 3장 | Emy Astro",
+    "description": "무료 타로 카드를 뽑아 사랑, 일, 돈의 의미를 읽어 보세요: 오늘의 카드, 예/아니오 타로, 과거·현재·미래 스프레드와 78장 전체 의미."
+   },
+   "pl": {
+    "title": "Darmowy tarot: karta dnia, tak lub nie, 3 karty | Emy Astro",
+    "description": "Wyciągnij darmową kartę tarota i przeczytaj znaczenie dla miłości, pracy i pieniędzy: karta dnia, tarot tak lub nie, rozkład trzech kart i wszystkie 78 znaczeń."
+   },
+   "vi": {
+    "title": "Bói Tarot miễn phí: lá bài hôm nay, có hoặc không | Emy Astro",
+    "description": "Rút lá Tarot miễn phí và đọc ý nghĩa về tình yêu, công việc, tiền bạc: lá bài trong ngày, Tarot có hoặc không, trải ba lá và 78 lá bài."
+   }
+  },
+  "matrix.html": {
+   "ar": {
+    "title": "حاسبة مصفوفة القدر مجاناً مع التحليل | المحللة ايمي",
+    "description": "استخرج مصفوفة قدرك من تاريخ ميلادك مجاناً: الحب والمال والدرس الكرمي وهدف الحياة، مع تحليل لكل موقع."
+   },
+   "en": {
+    "title": "Free Destiny Matrix Calculator with Readings | Emy Astro",
+    "description": "Calculate your Destiny Matrix from your birth date for free: love, money, karmic lesson and life purpose, with a reading for every point."
+   },
+   "es": {
+    "title": "Matriz del destino gratis con interpretación | Emy Astro",
+    "description": "Calcula gratis tu matriz del destino con tu fecha de nacimiento: amor, dinero, lección kármica y propósito de vida."
+   },
+   "fr": {
+    "title": "Matrice du destin gratuite avec interprétation | Emy Astro",
+    "description": "Calculez gratuitement votre matrice du destin avec votre date de naissance : amour, argent, leçon karmique et mission de vie."
+   },
+   "pt": {
+    "title": "Matriz do destino grátis com interpretação | Emy Astro",
+    "description": "Calcule grátis sua matriz do destino pela data de nascimento: amor, dinheiro, lição cármica e propósito de vida."
+   },
+   "de": {
+    "title": "Schicksalsmatrix kostenlos mit Deutung | Emy Astro",
+    "description": "Berechne kostenlos deine Schicksalsmatrix aus dem Geburtsdatum: Liebe, Geld, karmische Aufgabe und Lebenssinn."
+   },
+   "tr": {
+    "title": "Ücretsiz kader matrisi hesaplama ve yorumu | Emy Astro",
+    "description": "Doğum tarihinden kader matrisini ücretsiz hesapla: aşk, para, karmik ders ve yaşam amacı."
+   },
+   "it": {
+    "title": "Matrice del destino gratis con interpretazione | Emy Astro",
+    "description": "Calcola gratis la tua matrice del destino dalla data di nascita: amore, denaro, lezione karmica e scopo di vita."
+   },
+   "id": {
+    "title": "Kalkulator matriks takdir gratis dan artinya | Emy Astro",
+    "description": "Hitung matriks takdirmu gratis dari tanggal lahir: cinta, uang, pelajaran karma, dan tujuan hidup."
+   },
+   "ru": {
+    "title": "Матрица судьбы бесплатно с расшифровкой | Emy Astro",
+    "description": "Бесплатный расчёт матрицы судьбы по дате рождения: любовь, деньги, кармический урок и предназначение."
+   },
+   "zh": {
+    "title": "免费命运矩阵计算与解读 | Emy Astro",
+    "description": "按出生日期免费计算命运矩阵：爱情、财富、业力课题与人生使命。"
+   },
+   "ja": {
+    "title": "無料の運命のマトリクス計算と解説 | Emy Astro",
+    "description": "生年月日から運命のマトリクスを無料で計算。恋愛、お金、カルマの課題、人生の使命。"
+   },
+   "hi": {
+    "title": "मुफ्त डेस्टिनी मैट्रिक्स कैलकुलेटर और फल | Emy Astro",
+    "description": "जन्म तारीख से मुफ्त डेस्टिनी मैट्रिक्स निकालें: प्रेम, धन, कर्म का सबक और जीवन का उद्देश्य।"
+   },
+   "ko": {
+    "title": "무료 운명 매트릭스 계산기와 리딩 | Emy Astro",
+    "description": "생년월일로 운명 매트릭스를 무료 계산: 사랑, 돈, 카르마의 교훈, 삶의 목적과 모든 지점의 리딩."
+   },
+   "pl": {
+    "title": "Matryca przeznaczenia: darmowy kalkulator | Emy Astro",
+    "description": "Oblicz za darmo matrycę przeznaczenia z daty urodzenia: miłość, pieniądze, lekcja karmiczna, cel życia i opis każdego punktu."
+   },
+   "vi": {
+    "title": "Ma trận định mệnh: công cụ tính miễn phí | Emy Astro",
+    "description": "Tính Ma trận định mệnh từ ngày sinh: tình yêu, tiền bạc, bài học nghiệp, sứ mệnh và ý nghĩa từng điểm."
    }
   }
  },
@@ -885,6 +1119,36 @@
    "कंपोज़िट कुंडली रीडिंग",
    "घटना कुंडली रीडिंग",
    "अंतर्ज्ञान और दिव्य दृष्टि रीडिंग"
+  ],
+  "ko": [
+   "출생 차트 리딩",
+   "솔라 리턴 리딩",
+   "루나 리턴 리딩",
+   "아스트로카토그래피 리딩",
+   "시너스트리 리딩",
+   "컴포지트 차트 리딩",
+   "이벤트 차트 리딩",
+   "직관·투시 리딩"
+  ],
+  "pl": [
+   "Odczyt horoskopu urodzeniowego",
+   "Odczyt solariusza",
+   "Odczyt lunariusza",
+   "Odczyt astrokartografii",
+   "Odczyt synastrii",
+   "Odczyt horoskopu kompozytowego",
+   "Odczyt horoskopu wydarzenia",
+   "Odczyt intuicyjny i jasnowidzenie"
+  ],
+  "vi": [
+   "Luận giải bản đồ sao cá nhân",
+   "Luận giải Solar Return",
+   "Luận giải Lunar Return",
+   "Luận giải bản đồ sao địa lý",
+   "Luận giải Synastry",
+   "Luận giải Composite",
+   "Luận giải bản đồ sự kiện",
+   "Đọc trực giác và thấu thị"
   ]
  },
  "course": {
@@ -939,6 +1203,18 @@
   "hi": {
    "name": "ज्योतिष कोर्स",
    "teaches": "प्लेसिडस और होल साइन भाव पद्धतियों से जन्म कुंडली पढ़ना"
+  },
+  "ko": {
+   "name": "점성 차트 강좌",
+   "teaches": "플라시더스와 홀 사인 하우스 시스템으로 출생 차트 읽기"
+  },
+  "pl": {
+   "name": "Kurs czytania horoskopu",
+   "teaches": "Czytanie horoskopu urodzeniowego w systemach domów Placidusa i całych znaków"
+  },
+  "vi": {
+   "name": "Khóa học đọc bản đồ sao",
+   "teaches": "Đọc bản đồ sao theo hệ thống nhà Placidus và Whole Sign"
   }
  },
  "book": {
@@ -993,6 +1269,18 @@
   "hi": {
    "name": "ज्योतिषीय कुंडलियाँ पढ़ने की आपकी गाइड",
    "description": "एक किताब जो कुंडली की हर स्थिति की व्याख्या करती है: ग्रह, भाव, लग्न, भावों के स्वामी, क्षुद्रग्रह, दृष्टियाँ, और शादी और विदेश बसने के संकेत।"
+  },
+  "ko": {
+   "name": "점성 차트 해석 가이드",
+   "description": "행성, 하우스, 어센던트, 하우스 지배성, 소행성, 애스펙트, 결혼과 이주의 징후까지 모든 차트 배치를 해석하는 책."
+  },
+  "pl": {
+   "name": "Twój przewodnik po czytaniu horoskopów",
+   "description": "Książka interpretująca wszystkie położenia w horoskopie: planety, domy, ascendenty, władców domów, asteroidy, aspekty oraz wskazania małżeństwa i emigracji."
+  },
+  "vi": {
+   "name": "Cẩm nang đọc bản đồ sao",
+   "description": "Cuốn sách luận giải mọi vị trí trên bản đồ sao: hành tinh, nhà, cung Mọc, chủ nhà, tiểu hành tinh, góc chiếu và dấu hiệu hôn nhân, di cư."
   }
  },
  "app": {
@@ -1034,6 +1322,15 @@
   },
   "hi": {
    "name": "मुफ़्त जन्म कुंडली कैलकुलेटर"
+  },
+  "ko": {
+   "name": "무료 출생 차트 계산기"
+  },
+  "pl": {
+   "name": "Darmowy kalkulator horoskopu urodzeniowego"
+  },
+  "vi": {
+   "name": "Công cụ lập bản đồ sao miễn phí"
   }
  },
  "compatApp": {
@@ -1075,6 +1372,15 @@
   },
   "hi": {
    "name": "मुफ़्त ज्योतिषीय अनुकूलता कैलकुलेटर"
+  },
+  "ko": {
+   "name": "무료 점성 궁합 계산기"
+  },
+  "pl": {
+   "name": "Darmowy kalkulator dopasowania astrologicznego"
+  },
+  "vi": {
+   "name": "Công cụ xem độ hợp chiêm tinh miễn phí"
   }
  },
  "todayApp": {
@@ -1116,6 +1422,15 @@
   },
   "hi": {
    "name": "आज का आकाश"
+  },
+  "ko": {
+   "name": "오늘의 하늘"
+  },
+  "pl": {
+   "name": "Dzisiejsze niebo"
+  },
+  "vi": {
+   "name": "Bầu trời hôm nay"
   }
  },
  "dailyApp": {
@@ -1157,6 +1472,15 @@
   },
   "hi": {
    "name": "आज का राशिफल"
+  },
+  "ko": {
+   "name": "오늘의 운세"
+  },
+  "pl": {
+   "name": "Horoskop dzienny"
+  },
+  "vi": {
+   "name": "Tử vi hằng ngày"
   }
  },
  "numerologyApp": {
@@ -1198,6 +1522,15 @@
   },
   "hi": {
    "name": "लाइफ पाथ नंबर कैलकुलेटर"
+  },
+  "ko": {
+   "name": "생명수 계산기"
+  },
+  "pl": {
+   "name": "Kalkulator drogi życia"
+  },
+  "vi": {
+   "name": "Công cụ tính con số chủ đạo"
   }
  },
  "tarotApp": {
@@ -1239,6 +1572,65 @@
   },
   "hi": {
    "name": "टैरो रीडिंग"
+  },
+  "ko": {
+   "name": "타로 점"
+  },
+  "pl": {
+   "name": "Wróżba z tarota"
+  },
+  "vi": {
+   "name": "Bói bài Tarot"
+  }
+ },
+ "matrixApp": {
+  "ar": {
+   "name": "حاسبة مصفوفة القدر"
+  },
+  "en": {
+   "name": "Destiny Matrix"
+  },
+  "es": {
+   "name": "Matriz del destino"
+  },
+  "fr": {
+   "name": "Matrice du destin"
+  },
+  "pt": {
+   "name": "Matriz do destino"
+  },
+  "de": {
+   "name": "Schicksalsmatrix"
+  },
+  "tr": {
+   "name": "Kader matrisi"
+  },
+  "it": {
+   "name": "Matrice del destino"
+  },
+  "id": {
+   "name": "Matriks takdir"
+  },
+  "ru": {
+   "name": "Матрица судьбы"
+  },
+  "zh": {
+   "name": "命运矩阵"
+  },
+  "ja": {
+   "name": "運命のマトリクス"
+  },
+  "hi": {
+   "name": "डेस्टिनी मैट्रिक्स"
+  },
+  "ko": {
+   "name": "운명 매트릭스"
+  },
+  "pl": {
+   "name": "Matryca przeznaczenia"
+  },
+  "vi": {
+   "name": "Ma trận định mệnh"
   }
  }
 }

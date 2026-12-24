@@ -41,8 +41,8 @@
 => Boylam
 @@ فرق التوقيت عن غرينتش (ساعات)
 => UTC farkı (saat)
-@@ ارسم الخريطة
-=> Haritayı çiz
+@@ استخرج الخريطة
+=> Haritamı göster
 @@ خرائطي المحفوظة
 => Kayıtlı haritalarım
 @@ جاري تجهيز الحسابات…
@@ -583,12 +583,12 @@
 => Hesaplayıcı, en hassas astronomi kütüphanelerinden biri olan Swiss Ephemeris’i doğrudan tarayıcında çalıştırır. Saat dilimleri ve yaz saati, doğum tarihinden ve şehrinden otomatik olarak bulunur; koordinatları ve saat farkını elle de girebilirsin.
 @@ ما نظام البيوت المستخدم؟
 => Hangi ev sistemi kullanılıyor?
-@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
-=> Varsayılan Placidus’tur. Haritanın altındaki “Ev sistemi” menüsünden Whole Sign, Equal, Koch, Porphyry, Regiomontanus veya Campanus sistemine geçebilirsin.
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Varsayılan sistem Placidus’tur. Tabloların üstündeki “Ev sistemi” menüsünden Tam burç, Eşit ev, Koch, Porphyry, Regiomontanus veya Campanus’a geçebilirsin.
 @@ هل الحاسبة مجانية؟
 => Hesaplayıcı ücretsiz mi?
-@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
-=> Evet. Hesaplayıcı ve yerleşimlerinin kısa yorumu tamamen ücretsiz. Haritalarını tarayıcında kaydedebilir, bir bağlantıyla paylaşabilir ve resim olarak indirebilirsin.
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Evet. Hesaplayıcı ve konumlarının kısa yorumu tamamen ücretsizdir. Haritalarını tarayıcında kaydedebilir ve bağlantıyla paylaşabilirsin.
 @@ قراءة 3 أسئلة
 => 3 soruluk okuma
 @@ باقة الدراسة والتخصص

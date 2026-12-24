@@ -1,0 +1,556 @@
+{
+ "ui": {
+  "tap": "Ketuk angka mana pun dan bacaannya muncul di bawah matriks.",
+  "your": "Matriks takdirmu",
+  "share": "Bagikan matriksku",
+  "again": "Tanggal lain",
+  "copied": "Tautan disalin",
+  "pick": "Pilih tanggal, bulan, dan tahun.",
+  "badDate": "Tanggal itu tidak ada.",
+  "book": "Untuk bacaan rinci matriksmu, kirim pesan ke @iplan4 di Telegram.",
+  "shareText": "Ini matriks takdirku. Temukan milikmu:",
+  "chart": "Buat bagan kelahiranmu",
+  "main": "Angka utama",
+  "self": "Kamu dan bakatmu",
+  "lm": "Cinta dan uang",
+  "dad": "Garis ayah",
+  "mom": "Garis ibu",
+  "aim": "Tujuan hidupmu",
+  "ages": "Tahun-tahun hidupmu",
+  "agesNote": "Tiap masa hidupmu punya energinya. Ketuk salah satu untuk membaca isinya.",
+  "plus": "Saat energi berpihak padamu",
+  "minus": "Saat ia berbalik melawanmu",
+  "advice": "Nasihat takdir",
+  "years": "tahun",
+  "range": "Usia {a} sampai {b}",
+  "at": "Usia {a}",
+  "now": "Sekarang kamu di energi",
+  "period": "Yang disimpan masa ini",
+  "reading": "Yang tertulis untukmu",
+  "decade": "Usia {a} sampai {b}",
+  "dadLine": "garis ayah",
+  "momLine": "garis ibu"
+ },
+ "pos": {
+  "E": {
+   "name": "Pusat: intimu",
+   "about": "Jantung matriks dan energi dasarmu. Kamu kembali ke sana saat lelah, dan seluruh hidup berawal darinya.",
+   "field": "self",
+   "group": "main"
+  },
+  "A": {
+   "name": "Kepribadian: cara orang melihatmu",
+   "about": "Energi hari lahirmu: wajah yang tampak dan tabiat pertama.",
+   "field": "self",
+   "group": "main"
+  },
+  "B": {
+   "name": "Bakat dari langit",
+   "about": "Energi bulan lahirmu: yang diberikan cuma-cuma dan harus kamu tunjukkan.",
+   "field": "gift",
+   "group": "main"
+  },
+  "C": {
+   "name": "Materi dan capaian",
+   "about": "Energi tahun lahirmu: yang kamu buat dan miliki di dunia.",
+   "field": "money",
+   "group": "main"
+  },
+  "D": {
+   "name": "Pelajaran karma",
+   "about": "Pelajaran terbesar yang harus kamu pelajari. Berulang sampai kamu paham.",
+   "field": "karma",
+   "group": "main"
+  },
+  "E2": {
+   "name": "Energimu dalam keluarga",
+   "about": "Yang kamu himpun dari garis ayah dan ibu, serta peran yang tertulis.",
+   "field": "family",
+   "group": "main"
+  },
+  "E3": {
+   "name": "Daya penuhmu",
+   "about": "Intimu berpadu dengan kekuatan keluarga. Puncak kemampuanmu.",
+   "field": "gift",
+   "group": "main"
+  },
+  "A2": {
+   "name": "Kamu dan orang tua",
+   "about": "Yang perlu kamu pelajari bersama orang tua dan perbaiki di antara kalian.",
+   "field": "family",
+   "group": "self"
+  },
+  "A3": {
+   "name": "Suaramu",
+   "about": "Cara kamu mengungkapkan diri dan sampai ke orang.",
+   "field": "self",
+   "group": "self"
+  },
+  "A4": {
+   "name": "Hatimu pada sesama",
+   "about": "Cara kamu mencintai, terikat, dan memberi.",
+   "field": "love",
+   "group": "self"
+  },
+  "B2": {
+   "name": "Bakat kedua: wawasan",
+   "about": "Bakat yang matang seiring usia dan muncul saat percaya intuisi.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B3": {
+   "name": "Bakat kata dan cipta",
+   "about": "Yang kamu beri lewat bicara, seni, dan ide.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B4": {
+   "name": "Panggilan hati",
+   "about": "Yang sungguh menggembirakan hati dan menunjuk jalanmu.",
+   "field": "purpose",
+   "group": "self"
+  },
+  "L": {
+   "name": "Pintu cinta",
+   "about": "Yang membuka hubungan bagimu, dan pelajaran pertama cinta.",
+   "field": "love",
+   "group": "lm"
+  },
+  "LP": {
+   "name": "Jodoh takdirmu",
+   "about": "Pasangan dan hubungan yang tertulis untukmu.",
+   "field": "love",
+   "group": "lm"
+  },
+  "K": {
+   "name": "Keseimbangan cinta dan uang",
+   "about": "Tempat hati dan nafkah bertemu. Bila seimbang, keduanya mengalir.",
+   "field": "self",
+   "group": "lm"
+  },
+  "MP": {
+   "name": "Kerja takdirmu",
+   "about": "Bidang sumber kelimpahanmu.",
+   "field": "money",
+   "group": "lm"
+  },
+  "M": {
+   "name": "Pintu uang",
+   "about": "Yang membuka penghasilanmu.",
+   "field": "money",
+   "group": "lm"
+  },
+  "C2": {
+   "name": "Pelajaran uangmu",
+   "about": "Yang menahan rezeki dan yang melepaskannya.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "D2": {
+   "name": "Simpul lamamu",
+   "about": "Yang menggantung dari masa lalu dan terurai saat dihadapi.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "F": {
+   "name": "Garis ayah: bakat warisan",
+   "about": "Kekuatan dari pihak ayah.",
+   "field": "family",
+   "group": "dad"
+  },
+  "F2": {
+   "name": "Garis ayah: keahlian alami",
+   "about": "Kecakapan dari leluhur ayah.",
+   "field": "gift",
+   "group": "dad"
+  },
+  "F3": {
+   "name": "Garis ayah: yang kamu tuntaskan",
+   "about": "Yang dimulai keluarga ayah dan kamu selesaikan.",
+   "field": "purpose",
+   "group": "dad"
+  },
+  "H": {
+   "name": "Garis ayah: utang keluarga",
+   "about": "Yang perlu kamu perbaiki di pihak ayah.",
+   "field": "karma",
+   "group": "dad"
+  },
+  "H2": {
+   "name": "Garis ayah: uang dalam keluarga",
+   "about": "Cara keluarga ayah memandang uang dan cara kamu mengubahnya.",
+   "field": "money",
+   "group": "dad"
+  },
+  "H3": {
+   "name": "Garis ayah: yang berakhir di kamu",
+   "about": "Sifat lama pihak ayah yang menjadi kekuatan.",
+   "field": "self",
+   "group": "dad"
+  },
+  "G": {
+   "name": "Garis ibu: bakat warisan",
+   "about": "Kekuatan dari pihak ibu.",
+   "field": "family",
+   "group": "mom"
+  },
+  "G2": {
+   "name": "Garis ibu: cinta dalam keluarga",
+   "about": "Cara keluarga ibu mencintai dan yang kamu jalani lebih indah.",
+   "field": "love",
+   "group": "mom"
+  },
+  "G3": {
+   "name": "Garis ibu: yang kamu tuntaskan",
+   "about": "Yang didamba para perempuan pihak ibu dan kamu capai.",
+   "field": "purpose",
+   "group": "mom"
+  },
+  "I": {
+   "name": "Garis ibu: utang keluarga",
+   "about": "Yang perlu kamu perbaiki di pihak ibu.",
+   "field": "karma",
+   "group": "mom"
+  },
+  "I2": {
+   "name": "Garis ibu: uang dalam keluarga",
+   "about": "Cara keluarga ibu memandang uang dan cara kamu mengubahnya.",
+   "field": "money",
+   "group": "mom"
+  },
+  "I3": {
+   "name": "Garis ibu: yang berakhir di kamu",
+   "about": "Sifat lama pihak ibu yang menjadi kekuatan.",
+   "field": "self",
+   "group": "mom"
+  },
+  "P1": {
+   "name": "Tujuan pribadi (sampai 40)",
+   "about": "Yang harus kamu raih untuk dirimu di paruh awal hidup.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P2": {
+   "name": "Tujuan sosial (40 sampai 60)",
+   "about": "Yang kamu beri pada keluarga dan masyarakat.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P3": {
+   "name": "Tujuan rohani",
+   "about": "Rangkuman seluruh perjalananmu.",
+   "field": "purpose",
+   "group": "aim"
+  }
+ },
+ "arcana": {
+  "1": {
+   "name": "Sang Pesulap",
+   "self": "Kamu diciptakan untuk memulai. Kata-katamu menggerakkan keadaan, dan niat kuatmu menjadi nyata. Kamu tak tahan hanya mengikuti dan selalu meninggalkan jejak. Akan datang hari saat kamu sendiri menghadapi keputusan besar, dan di situlah hidupmu yang sesungguhnya dimulai.",
+   "gift": "Kamu pandai meyakinkan dan cepat belajar. Kamu akan dikenal karena gagasan yang lahir darimu. Yang butuh bertahun-tahun bagi orang lain kamu kuasai dalam hitungan bulan. Bicara, dagang, teknologi, dan pemasaran adalah pintumu, dan orang akan minta pendapatmu sebelum memulai.",
+   "karma": "Pelajaranmu adalah memakai pikiran dengan jujur. Tiap menunda, satu pintu tertutup; tiap bertindak, dua terbuka. Takdirmu menyimpan janji yang belum selesai. Peluang yang sama akan kembali dengan wajah lain sampai kamu menuntaskan satu.",
+   "love": "Cinta datang lewat obrolan. Kamu yang melangkah lebih dulu, dan berhasil. Kamu memikat orang yang menyukai kecerdasan dan percaya diri. Bila memenangkan hati dengan kata lalu mengabaikannya, kamu kehilangannya; jodohmu ingin bukti.",
+   "money": "Uangmu datang dari suara dan akalmu. Yang kamu rintis sendiri membayar lebih dari gaji mana pun. Kamu takkan kaya dengan menjalankan ide orang lain. Saat namamu tertera pada karyamu, penghasilanmu berubah, dan untung besar pertama lahir dari percakapan.",
+   "purpose": "Takdirmu memimpin dan membuka jalan. Kamu akan membuka pintu yang belum pernah dibuka siapa pun di keluarga atau kotamu. Kelak orang berkata: ini dimulai darimu.",
+   "family": "Kamu mewarisi akal yang cekatan. Kamu akan mewujudkan yang diinginkan keluargamu tapi tak berani dimulai. Ada kerabat berbakat yang tak pernah mendapat kesempatan; bakat itu turun padamu, dan suksesmu membayarnya.",
+   "plus": "Berani, fasih, cepat menemukan jalan keluar, kamu menarik yang kamu mau.",
+   "minus": "Ragu atau licin berkata, banyak memulai dan sedikit menuntaskan.",
+   "advice": "Mulailah hari ini dengan yang ada. Jangan menunggu keadaan sempurna.",
+   "year": "Tahun-tahun awal baru. Pintu kerja atau ilmu terbuka, keberanianmu diuji, dan yang kamu mulai menjadi fondasi panjang."
+  },
+  "2": {
+   "name": "Pendeta Wanita",
+   "self": "Sesuatu dalam dirimu melihat yang tak pernah diucapkan. Firasat pertamamu tepat. Kamu mengenali pembohong sekali pandang dan merasakan kabar sebelum tiba. Orang melihat ketenangan; sedikit yang melihat lautan di dalamnya.",
+   "gift": "Bakatmu intuisi. Kamu akan jadi penjaga rahasia dan penuntun orang sekitar. Mimpimu pesan, dan perasaanmu soal orang adalah bukti. Kamu akan unggul di astrologi, tarot, psikologi, dan semua yang butuh wawasan.",
+   "karma": "Pelajaranmu mempercayai suara batin. Takdir mengulang ujian sampai kamu mendengar. Ia menaruh rahasia dan orang bermuka dua di depanmu. Yang menyembunyikan kebenaran akan terbongkar sendiri; tugasmu menjaga lisan.",
+   "love": "Cintamu dalam dan hening. Akan datang orang yang membaca diammu, barulah kamu tenang. Kamu tak mudah membuka hati, dan yang mendesak akan kehilanganmu. Kamu mengenali jodoh dari damai yang aneh sejak pertemuan pertama.",
+   "money": "Uang datang dari ilmu dan keahlian langka. Penghasilanmu tenang dan ajek. Rahasiakan rencana keuangan sampai terwujud. Tawaran akan datang dari orang yang percaya pada ilmumu, awal pemasukan tetap.",
+   "purpose": "Takdirmu menyingkap yang tersembunyi dan menuntun yang tersesat. Orang akan datang di hari terberatnya, dan satu katamu mengubah arahnya. Untuk itulah kepekaan ini diberikan.",
+   "family": "Kamu mewarisi intuisi para perempuan sebelummu dan akan mengubahnya jadi kebijaksanaan. Rahasia lama keluarga membentukmu tanpa kamu sadari. Ia muncul pada waktunya, dan sesuatu dalam dirimu akan tenteram.",
+   "plus": "Bijak, pandai menyimpan, peka, mendengar yang tak terucap.",
+   "minus": "Curiga pada segalanya, menutup diri, sibuk dengan rahasia dan gosip.",
+   "advice": "Jika hatimu bilang tidak, jawabannya tidak. Tak perlu bukti lain.",
+   "year": "Tahun-tahun penyingkapan. Kebenaran tersembunyi muncul, intuisimu tajam, dan sebuah studi mengubah pandanganmu."
+  },
+  "3": {
+   "name": "Sang Ratu",
+   "self": "Kamu sumber kebaikan dan keindahan. Yang kamu sentuh tumbuh. Selalu ada yang butuh kehangatanmu, dan rumah tak lengkap tanpamu. Saat keindahan hilang dari sekitarmu, jiwamu layu.",
+   "gift": "Bakatmu selera, kepedulian, dan mencipta yang indah. Kamu bersinar pada yang disukai tanganmu. Tanganmu berkah: masak, desain, kecantikan, kebun, mengasuh. Orang akan mencari karyamu dengan namamu.",
+   "karma": "Pelajaranmu memberi tanpa mencekik dan mencintai diri juga. Lalu kelimpahan mengalir. Kamu diuji lewat ibu atau perempuan di sekitarmu. Saat ikatan itu pulih, penundaan panjang terangkat.",
+   "love": "Cinta hangat dan rumah ramai tertulis untukmu. Yang masuk hidupmu sulit pergi. Kamu mencintai dengan merawat dan menanti balasan serupa. Jodohmu murah hati, dan bersamanya kebaikan berlipat.",
+   "money": "Kelimpahan bagianmu. Kecantikan, makanan, busana, dan properti pintu lebar. Uang menyukaimu saat kamu menghargai diri dan meminta harga penuh. Ia tumbuh bersama rumah, pernikahan, atau kerja di bidang keindahan.",
+   "purpose": "Takdirmu membangun rumah atau karya yang menaungi. Kamu akan membesarkan atau membangun sesuatu yang hidup sesudahmu. Jejakmu adalah mereka yang tumbuh di bawah sayapmu.",
+   "family": "Kamu mewarisi kemurahan seorang ibu dan akan jadi jantung keluarga. Perempuan di garismu banyak memberi, sedikit menerima. Kamulah yang mengambil jatah istirahat dan mengakhiri kebiasaan itu.",
+   "plus": "Murah hati, hangat, berselera, membuat hidup lebih indah.",
+   "minus": "Mengatur atas nama cinta, boros tanpa hitungan, atau mengabaikan diri.",
+   "advice": "Rawat dirimu dulu. Gelas kosong tak bisa memberi minum.",
+   "year": "Tahun-tahun subur dan berlimpah. Cinta, komitmen, rumah baru atau proyek yang tumbuh, dan rasa berada di tempat yang tepat."
+  },
+  "4": {
+   "name": "Sang Kaisar",
+   "self": "Kamu dilahirkan untuk memimpin. Kehadiranmu membawa keteraturan. Kamu suka kejelasan dan benci kekacauan serta janji kosong. Sebagian segan dari jauh; yang mendekat menemukan hati pelindung.",
+   "gift": "Kamu mengatur dan memutuskan. Tanggung jawab diserahkan padamu karena kamu sanggup. Kamu melihat proyek utuh sebelum mulai dan tahu siapa cocok untuk tiap tugas. Kamu akan memimpin tim, usaha, atau aset.",
+   "karma": "Pelajaranmu memimpin dengan adil, bukan keras. Makin lembut hatimu, makin kokoh kuasamu. Hubungan dengan ayah atau otoritas akan diuji. Saat kamu memberi batas dengan hormat tanpa perang, kuasa beralih padamu.",
+   "love": "Kamu butuh pasangan yang menghormatimu. Kamu memilih dengan akal, lalu ia merebut hatimu. Kamu mencintai lewat tindakan dan lupa berkata. Belajarlah mengungkapkan rasa, dan jodohmu tetap bersamamu.",
+   "money": "Uang datang dari mengelola dan memiliki. Sesuatu yang awet akan memakai namamu. Penghasilanmu butuh rencana dan tanah kokoh: properti, perusahaan, jabatan. Kamu rugi bila bertaruh pakai emosi dan untung bila berhitung.",
+   "purpose": "Takdirmu menjadi tiang tempat orang bersandar. Banyak yang bergantung padamu, dan keputusanmu menegakkan rumah tangga. Ini tempatmu, jangan lari.",
+   "family": "Kamu mewarisi beban para lelaki keluarga dan memikulnya lebih baik. Seorang lelaki di garismu kehilangan kedudukan atau harta. Lewatmu nama itu kembali.",
+   "plus": "Tegas, adil, andal, membangun di atas fondasi.",
+   "minus": "Keras kepala, menguasai, atau lari dari tanggung jawab.",
+   "advice": "Kuasai dirimu sebelum menguasai orang.",
+   "year": "Tahun-tahun tanggung jawab dan kedudukan. Jabatan, pembelian, atau keputusan besar keluarga ada di tanganmu."
+  },
+  "5": {
+   "name": "Sang Guru",
+   "self": "Kamu hidup dengan prinsip. Orang datang meminta nasihat. Kamu punya aturan dan tak menjual prinsip. Kamu tampak lebih dewasa dan dipercaya untuk urusan peka.",
+   "gift": "Kamu pandai mengajar dan menjelaskan. Kamu meninggalkan bekas pada tiap murid. Yang sulit kamu buat mudah. Kamu akan mengajar, menulis, atau membuka kursus, dan katamu diingat.",
+   "karma": "Pelajaranmu belajar sebelum menghakimi dan tak memaksakan jalanmu. Ada yang menentang semua keyakinanmu, merekalah guru sejatimu. Saat menerima perbedaan, derajatmu naik.",
+   "love": "Cintamu serius menuju ikatan resmi. Yang datang dengan tulus adalah milikmu. Hubungan sesaat melelahkan dan tak awet. Bagimu ikatan adalah ikrar, dan kamu menemukan yang memikulnya bersamamu.",
+   "money": "Penghasilan datang dari studi, ijazah, dan konsultasi. Semua ilmumu kembali sebagai uang. Ijazah, kursus, atau bidang yang kamu kuasai jadi titik balik. Biaya belajar kembali berlipat.",
+   "purpose": "Takdirmu meneruskan ilmu. Kamu jadi mata rantai lama dan baru. Ajaranmu terus diulang saat kamu tiada di tempat.",
+   "family": "Kamu mewarisi nilai kokoh, memperbaruinya, dan menjaga yang baik. Keluargamu memegang adat ketat yang sebagian membebani. Kamu simpan yang luhur dan lepaskan yang melukai.",
+   "plus": "Jujur, disegani, penasihat yang menyatukan dalam kebaikan.",
+   "minus": "Menggurui, menghakimi, merasa hanya pandanganmu benar.",
+   "advice": "Dengarkan seperti kamu ingin didengar.",
+   "year": "Tahun-tahun belajar dan ikatan resmi. Studi, kontrak, atau pernikahan, dan orang bijak yang mengarahkan jalanmu."
+  },
+  "6": {
+   "name": "Sepasang Kekasih",
+   "self": "Hidupmu rangkaian pilihan, hatimu kompasnya. Orang yang kamu cintai sangat memengaruhimu; suka dan duka langsung tampak di wajah. Kamu suka dikagumi, dan memang banyak yang layak dikagumi.",
+   "gift": "Kamu menyatukan orang. Kerja kemitraan akan berhasil. Kamu punya selera akan rupa, suara, dan gambar, serta membuat orang nyaman. Kamu sukses di humas, kecantikan, seni, dan konseling.",
+   "karma": "Pelajaranmu memilih tanpa ragu. Keputusan yang dihindari kembali sampai kamu ambil. Kamu akan mengalami cinta segitiga atau bimbang di antara dua orang atau jalan. Takdir mengajarimu tahu maumu sendiri, bukan mau orang lain.",
+   "love": "Cinta adalah judul takdirmu. Kamu di antara dua jalan, dan memilih dengan hati membawa bahagia. Cinta pertama berbekas lama; yang kedua memberi impianmu. Saat berhenti mencari kesempurnaan, ia sudah di depanmu.",
+   "money": "Uangmu bertambah dengan pasangan yang tepat dan kerja yang kamu cintai. Kamu menolak kerja nyaman demi kerja yang disukai, dan itu membuka rezeki. Pilih mitra seperti memilih pasangan hidup.",
+   "purpose": "Takdirmu menunjukkan arti cinta tulus. Di sekitarmu hati berdamai dan ikatan lahir. Kehadiranmu mengingatkan bahwa cinta itu mungkin.",
+   "family": "Kamu mewarisi hati lembut dan akan memperbaiki yang retak di keluarga. Ada pernikahan tanpa cinta atau cinta yang dilarang. Kamu memilih dengan hati dan menutup cerita lama.",
+   "plus": "Disayang, lembut, menawan, tulus.",
+   "minus": "Bergantung pendapat orang, bimbang, selalu membandingkan diri.",
+   "advice": "Pilih, lalu jangan menoleh ke belakang.",
+   "year": "Tahun-tahun cinta dan pilihan. Pertemuan penting atau persimpangan, dan keputusan dari hati menemanimu lama."
+  },
+  "7": {
+   "name": "Kereta Perang",
+   "self": "Kamu tak bisa diam. Kamu lahir untuk menyalip dan menang. Menunggu bukan gayamu, dan perjalanan lebih kamu cintai daripada tiba. Dengan target di depan mata, lelah terlupa.",
+   "gift": "Bakatmu daya dorong. Kamu akan meraih yang disebut mustahil. Kamu belajar sambil bergerak dan memimpin sambil berjalan. Olahraga, kepemimpinan, transportasi, perjalanan, dan proyek adalah medanmu.",
+   "karma": "Pelajaranmu memegang kendali diri. Saat tahu maumu, tak ada yang menahanmu. Kamu tersandung bila lari tanpa tujuan atau melawan yang bukan musuh. Pilih satu pertempuran, kamu menangkan itu dan dirimu.",
+   "love": "Cinta menemukanmu saat bergerak. Kamu mengejar yang kamu mau dan memenangkannya. Kamu butuh pasangan di samping, bukan di belakang. Ia datang dari kota lain atau jalan tak terduga.",
+   "money": "Uang mengikuti perjalanan, gerak, dan persaingan. Saat kamu bergerak, ia bergerak. Bepergian, pindah, atau ganti tempat kerja menaikkan penghasilan. Diam di satu tempat menutup pintu.",
+   "purpose": "Takdirmu membuka jalan dan membuktikan sampai itu bisa. Kamu tiba lebih dulu lalu mengulurkan tangan. Kisahmu bukti bagi yang dikatai tak mampu.",
+   "family": "Kamu mewarisi jiwa petarung dan memenangkan pertarungan yang kalah oleh leluhur. Perantauan, perang, atau perjalanan meninggalkan luka. Gerakmu mengubah pelarian lama jadi kemenangan.",
+   "plus": "Berani, tuntas, tujuan jelas, membawa pada kemenangan.",
+   "minus": "Gegabah, agresif, sibuk sampai lupa orang tercinta.",
+   "advice": "Tentukan tujuan dulu, baru melaju sekuat tenaga.",
+   "year": "Tahun-tahun pergerakan. Perjalanan, kendaraan, atau kerja baru, dan kamu maju lebih cepat dari dugaan."
+  },
+  "8": {
+   "name": "Keadilan",
+   "self": "Timbanganmu akurat, dan kamu tak bisa tidur melihat ketidakadilan. Kamu menilai diri sebelum orang lain dan tak lupa ucapan yang tak adil. Di dekatmu orang berpikir dulu sebelum bicara.",
+   "gift": "Kamu menganalisis dengan adil. Kamu dipanggil untuk menyelesaikan yang tak bisa orang lain. Kamu mengurai masalah dan melihat sebabnya seketika. Hukum, akuntansi, manajemen, dan analisis cocok dengan otakmu.",
+   "karma": "Yang kamu tanam cepat kamu panen. Hakmu akan kembali utuh. Perbuatanmu berbalik lebih cepat daripada orang lain, baik maupun buruk. Kamu akan menghadapi dokumen resmi atau sengketa, dan kejujuran menyelamatkanmu.",
+   "love": "Kamu ingin cinta setara. Akan datang yang memberi sebanyak kamu, yang curang pergi. Ikatan berisi dusta tak bertahan bersamamu, sekuat apa pun tariknya. Jodohmu terbuka dan memikul separuh beban.",
+   "money": "Uang datang dari kerja bersih, hukum, dan kontrak. Baca sebelum tanda tangan dan kamu untung. Jangan ambil uang meragukan; ia keluar dua kali lipat. Hak lama atau dana yang kamu kira hilang akan sampai.",
+   "purpose": "Takdirmu memulihkan hak dan bersuara demi keadilan. Kamu membela yang dizalimi atau membongkar kesalahan besar. Katamu di saat tepat mengubah putusan.",
+   "family": "Urusan keluarga yang menggantung selesai adil lewatmu. Warisan, pertengkaran, atau saling diam belum tuntas. Saat kamu berkata benar tanpa memihak, semua lega.",
+   "plus": "Adil, teratur, jujur, amanah.",
+   "minus": "Keras menghakimi, suka mengkritik, menuntut semua sempurna.",
+   "advice": "Adillah pada dirimu seperti pada orang lain.",
+   "year": "Tahun-tahun perhitungan dan keadilan. Berkas, kontrak, dan keputusan resmi; kamu memanen yang kamu tanam."
+  },
+  "9": {
+   "name": "Sang Pertapa",
+   "self": "Jiwamu lebih tua dari usiamu. Kamu cinta kedalaman dan jenuh pada keramaian. Sedikit teman tulus sudah cukup. Tiap menyendiri kamu kembali dengan pikiran lebih dalam.",
+   "gift": "Kamu meneliti dengan sabar. Kamu akan jadi rujukan di bidangmu. Kamu menggali sampai akar dan tak puas di permukaan. Riset, menulis, terapi, dan ilmu pasti cocok untukmu.",
+   "karma": "Pelajaranmu keluar dari pengasingan dan berbagi cahaya. Tiap orang yang kamu bantu membuka pintu. Kamu melewati masa sepi saat semua terasa menjauh. Di sanalah kamu menemukan diri, lalu datang yang sefrekuensi.",
+   "love": "Cinta datang lambat dan matang. Penantiannya sepadan. Hubungan kilat membuatmu cemas, dan kamu benar. Jodohmu datang tenang dari pertemanan atau kerja dan memahamimu tanpa penjelasan.",
+   "money": "Penghasilan tumbuh pelan lalu menetap. Keahlianmu dibayar mahal. Kamu butuh nama baik, bukan kegaduhan. Namamu menyebar dari mulut ke mulut sampai tak ada jam kosong.",
+   "purpose": "Takdirmu membawa pelita bagi yang di kegelapan. Yang lebih tua akan minta nasihatmu. Pengalaman pahitmu jadi obat bagi orang lain.",
+   "family": "Kamu mewarisi kearifan lama dan akan tahu yang tak diketahui generasimu. Ada kerabat yang hidup sendiri atau dijauhkan. Kamu membawa kearifannya, dan dengan mencintai diri kamu mengakhiri sepinya.",
+   "plus": "Dalam, bijak, sabar, dipercaya.",
+   "minus": "Menyendiri, pelit perasaan, takut dekat.",
+   "advice": "Kecilkan bising, lalu kembali pada orang dengan temuanmu.",
+   "year": "Tahun-tahun perenungan dan kematangan. Orang berkurang, yang tulus bertambah, dan kamu menguasai keahlian penghidupan."
+  },
+  "10": {
+   "name": "Roda Keberuntungan",
+   "self": "Keberuntungan berjalan bersamamu. Peluang muncul dari mana saja. Hidupmu tak lurus, dan tiap putaran membuatmu lebih kaya. Orang heran urusanmu selalu beres di menit akhir.",
+   "gift": "Kamu menangkap momen tepat dan hadir saat rezeki dibagikan. Kamu mencium peluang lebih dulu dan tahu kapan masuk dan keluar. Dagang, investasi, dan pemasaran medan hokimu.",
+   "karma": "Pelajaranmu percaya dan melepaskan. Saat berhenti melawan perubahan, roda berpihak padamu. Kamu kehilangan kendali atas sesuatu dan sadar kehilangan itu menyelamatkanmu. Bertindaklah; hoki datang pada yang bergerak.",
+   "love": "Pertemuan takdir menantimu. Datang kebetulan dan mengubah harimu. Janji tertunda atau rute berubah membawamu pada yang tertulis. Kamu tak merencanakan cinta ini; ia yang merencanakanmu.",
+   "money": "Uang datang bergelombang tiba-tiba. Tiap jatuh kamu naik lebih tinggi. Jangan habiskan semua di masa gemuk. Peluang uang datang dua kali; bila luput yang pertama, raih yang kedua.",
+   "purpose": "Takdirmu membuktikan setelah sempit ada lapang. Orang melihat padamu bahwa dunia berputar. Yang putus asa berharap lagi mendengar kisahmu.",
+   "family": "Kamu mewarisi nasib baik dari doa pendahulu. Di garismu pernah ada kaya lalu rugi. Giliranmu giliran naik.",
+   "plus": "Optimis, mujur, luwes, untung dari perubahan.",
+   "minus": "Malas menunggu hoki, atau menolak tiap perubahan.",
+   "advice": "Ikuti arus, tangan tetap di kemudi.",
+   "year": "Tahun-tahun yang berpihak. Tempat, kerja, atau keadaan berubah mendadak, dan peluang langka tiba."
+  },
+  "11": {
+   "name": "Kekuatan",
+   "self": "Singa tenang hidup dalam dirimu. Sabarmu mengalahkan kekerasan orang. Kamu memikul yang tak sanggup dipikul orang tanpa mengeluh. Saat dikira habis, kamu kembali lebih kuat.",
+   "gift": "Kamu tahan banting dan menularkan keberanian. Kamu akan mengangkat proyek yang gagal di tangan orang. Tenagamu cukup untukmu dan sekitarmu. Olahraga, memimpin, kerja lapangan, dan merawat hewan membuatmu bersinar.",
+   "karma": "Pelajaranmu menjinakkan amarah. Saat menguasai diri, yang kamu mau diserahkan. Amarah ujian terbesarmu. Pintu yang didobrak tertutup lagi; yang diketuk sabar terbuka.",
+   "love": "Cintamu membara dan setia. Kamu tak meninggalkan pilihanmu. Kamu cemburu dan melindungi, cintamu memenuhi ruangan. Jodohmu kuat dalam tenang, tak takut apimu dan tak mencoba memadamkannya.",
+   "money": "Uang datang dari jerih payah dan napas panjangmu. Kamu membangun kekayaan sendiri. Lelah dulu, lalu datang sekaligus dan banyak. Jangan kerja sampai ambruk; istirahat bagian dari rezeki.",
+   "purpose": "Takdirmu melindungi yang lemah dan mengajarkan kuat yang lembut. Yang tak bersuara akan berdiri di belakangmu. Kuatmu untuk menopang, bukan mengalahkan.",
+   "family": "Kamu mewarisi kekerasan keluarga dan mengubahnya jadi welas asih. Lelaki dan perempuan di garismu hidup keras dan belajar diam. Kamu yang berkata: cukup.",
+   "plus": "Berani, sabar, setia, menguasai diri.",
+   "minus": "Cepat marah, menekan diri dan orang.",
+   "advice": "Kuat itu mampu, lalu memilih lembut.",
+   "year": "Tahun-tahun perjuangan dan kemenangan. Bebanmu lebih dari biasa, ternyata kamu lebih kuat, dan berakhir dengan capaian membanggakan."
+  },
+  "12": {
+   "name": "Orang Tergantung",
+   "self": "Kamu melihat dunia dari sudut yang tak dilihat siapa pun. Kamu lambat memutuskan karena melihat semua sisi. Hatimu welas asih dan memberi sebelum diminta.",
+   "gift": "Imajinasimu mendahului zaman. Jalan keluar datang saat kamu berhenti dan hening. Seni, desain, menulis, dan kerja kemanusiaan membuka jiwamu.",
+   "karma": "Pelajaranmu tidak menjadi korban. Sekali berkata tidak, hidupmu bergerak. Hidupmu akan menggantung sebentar dan semua terasa diam. Dalam jeda itu kamu melihat kesalahan berulang, lalu semuanya cepat.",
+   "love": "Kamu mencintai sepenuhnya. Yang menghargainya datang saat kamu tahu nilaimu. Dulu kamu menyelamatkan orang tercinta, bukan mencintainya. Jodoh tertulismu tak perlu diselamatkan dan mengulurkan tangan.",
+   "money": "Uang datang dari seni, ide tak lazim, dan menolong. Berhenti bekerja gratis. Yang minta jasamu cuma-cuma mengambil rezekimu. Saat kamu pasang harga, orang menghormati dan membayar.",
+   "purpose": "Takdirmu mengubah cara orang memandang. Kamu menunjukkan indah yang tak disadari. Yang dicemooh hari ini ditiru besok.",
+   "family": "Kamu mewarisi pengorbanan tanpa terima kasih; kamu mengakhirinya dan hidup juga untukmu. Ada yang mengorbankan mimpi demi keluarga. Saat kamu menjalani mimpimu, hatinya terobati.",
+   "plus": "Penuh kasih, kreatif, berpandangan lain.",
+   "minus": "Berlagak korban, menunda, menunggu diselamatkan.",
+   "advice": "Katakan tidak tanpa minta maaf, lihat hidupmu berubah.",
+   "year": "Tahun-tahun jeda lalu kelegaan. Penundaan ada sebabnya, pandanganmu berubah, dan kamu keluar dengan visi baru."
+  },
+  "13": {
+   "name": "Transformasi",
+   "self": "Kamu keluar lebih kuat dari tiap akhir. Satu babak selesai agar babak lain dimulai; yang dua tahun tak jumpa takkan mengenalimu. Kamu tak takut kebenaran meski pedih.",
+   "gift": "Kamu membangun lagi yang dikira tamat. Kamu tahu kapan sesuatu harus berakhir, dan itu langka. Menghidupkan proyek, restorasi, pelatihan, dan dukungan batin cocok bagimu.",
+   "karma": "Pelajaranmu melepas yang selesai. Takdir mengambilnya untuk memberi yang lebih baik. Pintu yang kamu kira seluruh hidupmu akan tertutup. Jangan ketuk lagi; di balik pintu berikut lebih besar.",
+   "love": "Cinta membalik hidupmu dan membuka era lebih indah. Hubungan lama harus ditutup sebelum jodoh masuk. Bersihkan masa lalu dari hati, ia segera tiba.",
+   "money": "Uang datang dari pembaruan, perubahan, dan usaha sendiri. Tiap akhir membawa rezeki lebih lapang. Ganti profesi yang membuka uang, bukan bertahan pada yang dibenci. Kamu mulai lagi setidaknya sekali dan untung lebih besar.",
+   "purpose": "Takdirmu menarik orang keluar dari krisis. Yang kehilangan segalanya akan datang, dan kamu tunjukkan cara mulai. Katamu meyakinkan karena kamu mengalaminya.",
+   "family": "Kamu mewarisi takut lama pada perubahan dan akan melampauinya. Ada kehilangan mendadak di garismu yang tak pernah dibicarakan. Keberanianmu bicara menenteramkan generasi.",
+   "plus": "Terbarui, berani, mulai lagi tanpa takut.",
+   "minus": "Melekat pada masa lalu, cemas, atau memutus dengan kasar.",
+   "advice": "Tinggalkan hari ini yang sudah usai, jangan bawa ke esok.",
+   "year": "Tahun-tahun perubahan. Kerja, ikatan, atau kebiasaan berakhir, yang lebih layak menggantikan, dan kamu jadi orang baru."
+  },
+  "14": {
+   "name": "Kesederhanaan",
+   "self": "Kamu penyeimbang antarpihak. Tenangmu menyembuhkan. Teriakan dan berlebihan melelahkanmu, dan kamu mencari makna. Hadirmu meredakan marah tanpa kata.",
+   "gift": "Kamu memadukan, mendamaikan, dan mencipta indah dari sedikit. Kamu menyatukan yang dikira tak bisa bersatu. Musik, masak, terapi alami, dan desain keluar serasi dari tanganmu.",
+   "karma": "Pelajaranmu sabar. Yang diburu tersandung; yang ditunggu dengan yakin datang utuh. Kamu akan ke satu ujung lalu ujung lain sampai menemukan tengah. Berhenti terlalu memberi atau menahan, hidupmu mapan.",
+   "love": "Cinta tenang yang tumbuh tiap hari. Jodohmu membawa damai. Jangan percaya api yang menyala sehari. Cinta tertulismu mulai biasa, lalu kamu tak bisa tanpanya.",
+   "money": "Penghasilan seimbang dan berkelanjutan. Tabungan sabar menjadi modal. Dua pemasukan lebih cocok daripada satu. Kamu memadukan dua pekerjaan, dan dari paduan itu untung terbesar.",
+   "purpose": "Takdirmu mendamaikan dan memulihkan harmoni. Kamu jembatan bagi yang berseteru. Di tempatmu duduk, suara merendah dan solusi mulai.",
+   "family": "Kamu mewarisi sifat bertolak belakang dan menjadikannya berkah. Rumah ayah dan rumah ibu dua dunia. Kamu tempat keduanya bertemu dengan damai.",
+   "plus": "Tenang, seimbang, berselera, berjiwa indah.",
+   "minus": "Memendam rasa, atau ekstrem dalam segala.",
+   "advice": "Sedikit tapi ajek lebih baik daripada banyak tapi putus.",
+   "year": "Tahun-tahun tenang dan pemulihan. Keseimbangan kembali, hubungan membaik, dan kesabaran berbuah."
+  },
+  "15": {
+   "name": "Hasrat",
+   "self": "Daya tarikmu sulit ditolak dan ambisimu tanpa batas. Kamu terasa sebelum bicara; orang cinta atau segan, tak ada tengah. Kamu ingin yang terbaik tanpa minta maaf.",
+   "gift": "Kamu membaca orang dan tahu maunya sebelum diucap. Kamu tahu kuncinya dan bisa menjual gagasan apa pun. Media, keuangan, psikologi, dan pemasaran memberimu pengaruh nyata.",
+   "karma": "Pelajaranmu menguasai hasrat, bukan dikuasai. Bebaskan diri, semua datang. Jalan pintas berkilau akan menggoda. Yang masuk membayar ganda; yang melewatinya diberi berlipat.",
+   "love": "Ketertarikan kuat dan cemburu. Cintamu awet saat berhenti mencengkeram. Lebih dari satu orang akan terpaut sekaligus. Yang tinggal adalah yang membuatmu bebas; jangan campur gairah dengan sakit.",
+   "money": "Pintu uang terbuka lebar. Kamu untung besar selama jalanmu bersih. Uang datang mudah dan pergi mudah. Batasi belanja dan gengsi, kamu membangun kekayaan nyata.",
+   "purpose": "Takdirmu membebaskan diri lalu menunjukkan jalan. Kamu mengeluarkan orang dari kecanduan yang memakan hari mereka. Yang kenal rantai tahu kuncinya.",
+   "family": "Kamu mewarisi kelekatan pada uang atau orang dan akan memutusnya. Ada di garismu yang dikendalikan uang, cemburu, atau kebiasaan berat. Rantai itu berhenti di kamu.",
+   "plus": "Memikat, ambisius, berpengaruh, paham manusia.",
+   "minus": "Lengket, manipulatif, cemburu, mengatur.",
+   "advice": "Yang tak bisa kamu tinggalkan memilikimu; belajarlah melepas.",
+   "year": "Tahun-tahun godaan, uang, dan hasrat kuat. Banyak tawaran, prinsipmu diuji, dan yang tetap bersih menang."
+  },
+  "16": {
+   "name": "Perubahan Besar",
+   "self": "Kamu merobohkan untuk membangun lebih tinggi. Kepalsuan tak kamu tahan. Jujur keluar meski diam lebih mudah. Kamu tak lama di tempat yang bukan dirimu.",
+   "gift": "Kamu melihat retakan sebelum tembok runtuh dan berani memperbaiki. Kamu tahu letak rusaknya, di dinding maupun manusia. Teknik, bangunan, pemrograman, dan penanganan krisis sangat cocok.",
+   "karma": "Pelajaranmu berubah atas kemauan sendiri. Bila bertahan di bangunan retak, takdir mengguncangnya lalu memberi pijakan lebih kokoh. Sesuatu yang kamu kira tetap akan jatuh: rumah, kerja, atau ikatan. Kelak kamu bilang tanpa itu kamu takkan sampai.",
+   "love": "Pertemuan mendadak membangunkanmu dan menulis ulang rencana. Hubungan basa-basi cepat runtuh. Jodohmu masuk tanpa pembuka dan berkata jujur, karena itu ia bertahan.",
+   "money": "Uang datang dari membangun, memperbaiki, dan usaha baru. Lompatan besar menantimu. Ia datang tepat setelah krisis. Sisihkan sebagian, lalu masuk proyek yang ditakuti orang.",
+   "purpose": "Takdirmu membangunkan orang dan memulai lagi bersama. Kamu mengucap yang ditakuti semua. Setelah katamu keadaan takkan sama, dan memang itu tujuannya.",
+   "family": "Perselisihan lama usai lewatmu dan keluarga tersambung. Keluarga kehilangan rumah, kedudukan, atau kesatuan. Kamu membangunnya batu demi batu.",
+   "plus": "Nekat, jujur, membangun lagi sehabis krisis.",
+   "minus": "Sembrono, tajam, merobohkan sebelum berpikir.",
+   "advice": "Tambal retakan selagi kecil.",
+   "year": "Tahun-tahun guncangan lalu pembangunan. Yang rapuh terpisah dari yang kuat, kamu ganti rumah, kerja, atau keyakinan, dan membangun di tanah keras."
+  },
+  "17": {
+   "name": "Bintang",
+   "self": "Ada cahaya padamu yang menarik mata. Harapan tak meninggalkanmu. Orang mengingatmu dari sekali jumpa. Di hari terberat pun ada yang menyala, dari situ kamu bangkit.",
+   "gift": "Kamu menginspirasi dan tempatmu di depan orang. Namamu akan dikenal. Kamera, panggung, tulisan, desain, dan konten dibuat untukmu. Satu bakat cukup mengubah hidup begitu kamu publikasikan.",
+   "karma": "Pelajaranmu terlihat. Sembunyikan bakat, rezeki redup; tunjukkan, ia bersinar. Kamu takut tampil dan omongan orang, satu-satunya kunci. Ia patah saat kamu rilis karya pertama tanpa menunggu sempurna.",
+   "love": "Seseorang akan melihatmu seperti yang kamu impikan. Jangan sembunyi di balik peran atau citra. Yang tertulis mencintai aslimu, bukan ketenaranmu.",
+   "money": "Uang datang dari kreativitas dan tampil. Namamu saja menghasilkan. Karyamu dikenal lewat layar atau rekomendasi tokoh. Naikkan harga sesudahnya; nilainya milikmu.",
+   "purpose": "Takdirmu jadi teladan pemberi harapan. Orang asing akan menulis: karena kamu aku tak menyerah. Saat itu kamu paham misimu.",
+   "family": "Kamu mewujudkan di depan semua mimpi yang ditunda keluarga. Ada yang berbakat dikatai bakat tak memberi makan. Kamulah jawabannya.",
+   "plus": "Menginspirasi, berbakat, rendah hati, penebar harapan.",
+   "minus": "Sombong atau takut tampil, bermimpi tanpa kerja.",
+   "advice": "Tunjukkan karyamu hari ini, meski belum selesai.",
+   "year": "Tahun-tahun bersinar. Bakatmu diakui, orang baru mengenalmu, dan keinginan lama terwujud."
+  },
+  "18": {
+   "name": "Bulan",
+   "self": "Dunia batinmu luas dan mimpimu jadi nyata. Kamu menyerap emosi seisi ruangan, maka butuh waktu sendiri. Malam hari pikiranmu jernih dan ide terbaik datang.",
+   "gift": "Bakatmu imajinasi, intuisi, dan menyentuh lewat kata dan gambar. Tulisan atau gambarmu menggugah karena tulus. Mimpimu mengingatkan sebelum kejadian.",
+   "karma": "Pelajaranmu mengalahkan takut. Yang kamu bayangkan terjadi, jadi bayangkan yang kamu mau. Kamu membesarkan cemas sampai tampak nyata. Hadapi satu, tertawakan kecilnya, sisanya runtuh.",
+   "love": "Cinta penuh misteri dan rindu. Awan tersibak dan yang tulus tinggal. Sekali kamu tertipu lukisanmu sendiri, bukan orangnya. Berikutnya kamu melihat dia apa adanya.",
+   "money": "Penghasilan dari seni, tulisan, psikologi, dan astrologi, tumbuh dengan percaya diri. Baca tiap perjanjian dan jangan teken yang kabur. Uang tumbuh dari kerja malam, kreatif, atau dari rumah.",
+   "purpose": "Takdirmu menerangi yang ditakuti orang. Kamu menemani gelap mereka tanpa gentar. Yang duduk bersamamu pulang memahami diri.",
+   "family": "Kamu mewarisi cemas keluarga dan akan mengurainya dengan kesadaran. Gelisah para ibu sampai padamu sejak kecil. Damaimu kini sampai pada leluhur dan keturunan.",
+   "plus": "Peka, kreatif, intuitif, pembaca jiwa.",
+   "minus": "Penuh prasangka, berubah-ubah, lari ke khayal.",
+   "advice": "Tanya takutmu: apakah ini sungguh terjadi?",
+   "year": "Tahun-tahun misteri dan mimpi. Kebenaran soal seseorang terang, kreativitas mekar, dan takut lama kalah."
+  },
+  "19": {
+   "name": "Matahari",
+   "self": "Kamu hangat dan ceria. Sukses ada di tempatmu. Di dekatmu orang santai dan lebih banyak tertawa. Anak kecil yang tak menua hidup dalam dirimu, rahasia hokimu.",
+   "gift": "Kamu memimpin dengan cinta dan membahagiakan orang. Kamu menghidupkan suasana dan menyatukan tua muda. Mengajar, media, manajemen, dan kerja dengan anak cocok.",
+   "karma": "Pelajaranmu bersinar tanpa congkak. Bagikan sukses, ia berlipat dua. Kamu belajar cahaya tak butuh tepuk tangan. Menanti pujian melelahkan; memberi tulus mendatangkannya tanpa diminta.",
+   "love": "Bahagia terbuka menantimu, rumah penuh tawa. Kamu mencintai terang-terangan. Pasanganmu bangga, dan ikatan itu jadi titik mujur hidupmu.",
+   "money": "Kekayaan tertulis bagi orang sepertimu. Yang kamu isi dengan hati mekar. Murah hati menambah uangmu. Kamu akan memberi orang kesempatan bekerja bersamamu.",
+   "purpose": "Takdirmu mengisi hidup orang dengan cahaya dan memimpin banyak orang. Di mana ada sedih, kamu dipanggil. Tugasmu mengingatkan cara bergembira.",
+   "family": "Kamu mewarisi martabat dan mengangkat nama keluarga. Sukacita yang tertunda lengkap olehmu: pernikahan, sukses, atau kelahiran yang mengumpulkan semua.",
+   "plus": "Cemerlang, dermawan, sukses, disayang semua usia.",
+   "minus": "Angkuh, suka mengatur, marah bila diabaikan.",
+   "advice": "Bagikan gembiramu; makin dibagi makin besar.",
+   "year": "Tahun-tahun gembira dan sukses. Kabar baik, ikatan, anak, atau penghargaan, dan pintu terbuka."
+  },
+  "20": {
+   "name": "Kebangkitan",
+   "self": "Kamu punya panggilan sendiri. Suatu hari kamu terbangun dan tahu mengapa kamu datang. Kamu menolak hidup tanpa makna. Satu momen membelah usiamu jadi sebelum dan sesudah, atau sedang menuju.",
+   "gift": "Kamu membangkitkan semangat dan paham ikatan keluarga. Kamu membaca hubungan antargenerasi dan tahu asal luka. Media, sejarah, bimbingan keluarga, dan musik kekuatanmu.",
+   "karma": "Pelajaranmu memaafkan keluarga dan dirimu. Di hari itu takdir baru terbuka. Satu kata tak terucap pada orang tua menunda banyak hal. Ucapkan atau maafkan dalam hati, dan kelegaan datang cepat sekali.",
+   "love": "Cinta lama kembali, atau hadir yang terasa sudah lama kamu kenal. Kisah kalian seolah mulai sebelum bertemu. Bersamanya kamu memperbaiki yang dirusak hubungan lama.",
+   "money": "Penghasilan terkait keluarga, media, dan menghidupkan yang lama. Usaha keluarga, rumah tua, atau keahlian warisan jadi pintu rezeki. Kamu pernah melewatinya tanpa sadar.",
+   "purpose": "Takdirmu menyatukan keluarga dan mengangkatnya. Yang lama terpisah berkumpul karenamu. Kamulah sebab telepon pertama.",
+   "family": "Kamu terpilih mengakhiri dendam lama dan membuka lembar bersih. Kekuatan seluruh garis ada di belakangmu. Semua yang berjuang dulu kini mendorongmu.",
+   "plus": "Sadar, pemaaf, membangunkan, setia pada keluarga.",
+   "minus": "Dendam pada masa lalu, menyalahkan, memikul beban semua.",
+   "advice": "Maafkan agar kamu bebas, bukan agar orang lain nyaman.",
+   "year": "Tahun-tahun kebangkitan dan kabar. Orang dari masa lalu kembali, urusan keluarga selesai, dan panggilan yang tak bisa diabaikan tiba."
+  },
+  "21": {
+   "name": "Dunia",
+   "self": "Seluruh dunia rumahmu. Batas tak menahanmu. Kamu sesak saat duniamu mengecil. Kamu cepat paham budaya lain dan punya teman yang sangat beragam.",
+   "gift": "Kamu paham segala jenis orang dan menuntaskan yang kamu mulai. Bahasa, perjalanan, dagang antarnegara, dan kerja daring medanmu. Kamu satu dari sedikit yang membawa proyek sampai garis akhir.",
+   "karma": "Pelajaranmu memperluas cakrawala. Bepergian dan terbuka melepas kunci takdirmu. Takut atau keluarga akan menahanmu. Keputusan yang meluaskan duniamu adalah yang kamu tunda.",
+   "love": "Cinta membuka dunia bagimu, tak pernah menutupnya. Jodohmu dari tempat jauh atau budaya lain. Kalian bertemu di perjalanan atau lewat layar, dan kamu merasa utuh.",
+   "money": "Uang datang dari dagang luas, bahasa, dan kerja lintas negara. Pelangganmu bukan hanya di kotamu. Tawarkan ke dunia, penghasilan berlipat.",
+   "purpose": "Takdirmu membawa pesanmu lebih jauh dari bayanganmu. Kamu menuntaskan yang banyak orang tak sanggup. Karyamu melintasi batas yang tak kamu lintasi.",
+   "family": "Kamu menjalani perjalanan yang dirindukan keluarga. Ada yang ingin pergi tapi tinggal. Langkah pertamamu keluar kebiasaan juga langkahnya.",
+   "plus": "Terbuka, berhasil, tuntas, menyatukan.",
+   "minus": "Menutup diri karena takut, atau merasa asing di mana saja.",
+   "advice": "Perluas petamu; takdir menunggu di luar kebiasaan.",
+   "year": "Tahun-tahun kepenuhan dan perluasan. Kamu menuntaskan hal besar, perjalanan atau kerja luar negeri tiba, dan lingkaran lebih luas terbuka."
+  },
+  "22": {
+   "name": "Jiwa Bebas",
+   "self": "Jiwamu anak yang merdeka. Kamu mulai dari nol tanpa takut. Tak ada yang bisa mencetakmu. Kamu tertawa saat orang menangis, maka selalu selamat.",
+   "gift": "Kamu petualang dan melihat peluang yang ditakuti orang. Kamu melihat pintu terbuka di tempat orang melihat tembok. Kamu sukses di pekerjaan baru yang belum punya aturan.",
+   "karma": "Pelajaranmu melompat dengan sadar. Percayai jalan, pijakan muncul tiap langkah. Kacau dan lari dari komitmen ujianmu. Kebebasan sejati datang saat memilih satu komitmen dan mencintainya.",
+   "love": "Cinta spontan tanpa rencana dengan yang membiarkan sayapmu. Yang mengekang kehilanganmu dalam semalam. Jodohmu jiwa serupa, bermain dan bepergian tanpa mengusut tiap langkah.",
+   "money": "Penghasilan dari kerja lepas, ide baru, dan gerak, saat berhenti mengejarnya. Kerja tetap mencekikmu dan kamu tinggalkan. Setelah takut sebentar, rezeki datang dari hobi.",
+   "purpose": "Takdirmu menunjukkan hidup lebih besar dari takut. Kamu hidup seperti yang diinginkan banyak orang tapi tak berani. Melihatmu saja mendorong orang keluar kandang.",
+   "family": "Kamu mewarisi adat berat dan yang pertama melepaskannya. Aturan keluarga tak ditulis untukmu. Saat keluar dengan kasih, penerusmu bernapas.",
+   "plus": "Merdeka, jenaka, optimis, terbuka pada hal baru.",
+   "minus": "Tak bertanggung jawab, tercerai, mulai tanpa komitmen.",
+   "advice": "Melompatlah, tapi lihat tempat berpijak.",
+   "year": "Tahun-tahun lepas landas. Kamu tinggalkan yang mengikat, mulai petualangan tak terduga, ditemani hoki pemula."
+  }
+ }
+}

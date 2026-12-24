@@ -1,0 +1,32 @@
+@@ برجك اليوم
+=> Horoskop dzienny
+@@ توقعات يومية محسوبة على خريطتك أنت
+=> Codzienne prognozy obliczane z twojego horoskopu
+@@ توقعات برجك تنتظرك الان
+=> Twój horoskop już na ciebie czeka
+@@ توقعات يومية قصيرة محسوبة على خريطتك أنت: سماء اليوم وهي تعبر بيوت خريطتك الميلادية.
+=> Krótka codzienna prognoza obliczona z twojego horoskopu: dzisiejsze niebo przechodzące przez domy twojego horoskopu urodzeniowego.
+@@ معلومات ميلادك
+=> Twoje dane urodzenia
+@@ مرة واحدة فقط. يحفظها الموقع على جهازك ويعرض لك برجك اليومي كلما فتحته.
+=> Tylko raz. Strona zapisze je na twoim urządzeniu i pokaże horoskop dzienny przy każdym powrocie.
+@@ اعرض توقعاتي
+=> Pokaż mój horoskop
+@@ عن برجك اليوم
+=> O horoskopie dziennym
+@@ كيف تُحسب توقعات برجك اليوم؟
+=> Jak oblicza się horoskop dzienny?
+@@ يحسب الموقع مواقع القمر والشمس وعطارد والزهرة والمريخ والمشتري في هذا اليوم، ويرى في أي بيت من بيوت خريطتك الميلادية يمر كل كوكب. القمر يحدد مزاج اليوم، والزهرة الحب، والمريخ وعطارد العمل والمال، والشمس موضوع الشهر، والمشتري أين حظك.
+=> Strona oblicza, gdzie danego dnia są Księżyc, Słońce, Merkury, Wenus, Mars i Jowisz oraz przez który dom twojego horoskopu urodzeniowego przechodzi każde z nich. Księżyc wyznacza nastrój dnia, Wenus miłość, Mars i Merkury pracę i pieniądze, Słońce temat miesiąca, a Jowisz miejsce twojego szczęścia.
+@@ لماذا أحتاج إلى وقت ميلادي؟
+=> Po co potrzebna jest godzina urodzenia?
+@@ وقت الميلاد يحدد طالعك، والطالع يحدد بيوت خريطتك. مع الوقت تُحسب التوقعات على طالعك وتكون أدق، ودونه تُحسب على برج الشمس.
+=> Godzina urodzenia wyznacza Ascendent, a Ascendent wyznacza domy horoskopu. Z godziną prognoza opiera się na Ascendencie i jest dokładniejsza; bez niej opiera się na znaku Słońca.
+@@ أين تُحفظ معلوماتي؟
+=> Gdzie są zapisywane moje dane?
+@@ تُحفظ معلوماتك على جهازك، داخل المتصفح. وإذا سجّلت دخولك بحساب Google تُحفظ في حسابك أيضاً، لتراها على أي جهاز، ولا يستطيع أحد غيرك قراءتها. يمكنك تعديلها أو حذفها في أي وقت من الأزرار تحت التوقعات.
+=> Dane są zapisywane na twoim urządzeniu, w przeglądarce. Po zalogowaniu przez Google są zapisywane także na koncie, więc widzisz je na każdym urządzeniu, i nikt inny nie może ich odczytać. W każdej chwili możesz je edytować lub usunąć przyciskami pod prognozą.
+@@ احسب التوافق بين شخصين
+=> Dopasowanie dwóch osób
+@@ الأبراج
+=> Znaki zodiaku

@@ -1,0 +1,227 @@
+{
+ "cats": {
+  "emotion": {
+   "title": "Gắn kết tình cảm",
+   "high": "Cảm xúc của hai người dễ hiểu nhau, ai cũng thấy an toàn và thoải mái bên người kia. Sự hòa hợp này là nền vững cho mối quan hệ.",
+   "mid": "Hai người khá hòa hợp về tình cảm, dù khác ở cách bày tỏ và điều mỗi người cần. Lắng nghe và kiên nhẫn sẽ kéo lại gần.",
+   "low": "Hai người cảm nhận và thể hiện theo cách khác nhau, có người thấy không được thấu hiểu. Mặt này cần trò chuyện cởi mở và quan tâm lẫn nhau."
+  },
+  "love": {
+   "title": "Tình yêu và sức hút",
+   "high": "Sức hút giữa hai người rõ và mạnh, tình cảm ấm và mong được gần nhau chân thành. Tình yêu dễ lớn khi được chăm chút.",
+   "mid": "Sức hút là có thật, nhưng mỗi người yêu và thể hiện một kiểu. Càng hiểu ngôn ngữ tình yêu của nhau, mọi thứ càng ấm.",
+   "low": "Sức hút lặng hơn hoặc hay đổi, và hai người muốn điều khác nhau từ mối quan hệ. Quan tâm nhỏ và nói rõ cảm xúc tạo khác biệt lớn."
+  },
+  "mind": {
+   "title": "Thấu hiểu và giao tiếp",
+   "high": "Hai người hiểu nhau nhanh, nói chuyện dễ và vui. Nhờ vậy bạn giải quyết bất đồng bằng trò chuyện và cùng lên kế hoạch.",
+   "mid": "Giao tiếp phần lớn tốt, dù khác ở cách nghĩ hay tốc độ quyết định. Giải thích rõ và đừng đoán ý sẽ tránh hiểu lầm.",
+   "low": "Cách nghĩ và nói khác nhau nên hiểu lầm lặp lại. Chọn đúng lúc để nói và bình tĩnh khi bàn bạc cải thiện rất nhiều."
+  },
+  "future": {
+   "title": "Ổn định và tương lai",
+   "high": "Hai người có mục tiêu giống nhau và muốn xây điều lâu dài. Mối quan hệ bền và vượt khó khi cả hai cùng gắn bó.",
+   "mid": "Có nền tảng khá để ổn định, dù khác ở ưu tiên hay cách nhìn tương lai. Thống nhất mục tiêu chung làm tình cảm vững hơn.",
+   "low": "Hai người nhìn cam kết và tương lai khác nhau, người này thấy bị gò bó hơn người kia. Cần rõ ràng, kiên nhẫn và thống nhất điều mỗi người muốn."
+  }
+ },
+ "overall": [
+  "Bản chất hai người khác ở những điểm quan trọng nên mối quan hệ cần kiên nhẫn và thấu hiểu hơn bình thường. Khác biệt không có nghĩa là thất bại, nhưng đòi hỏi tỉnh táo và thỏa thuận rõ ràng.",
+  "Độ hợp ở mức vừa: có điều gắn chặt hai người, có điều cần cố gắng có ý thức. Thành công phụ thuộc nhiều vào mong muốn hiểu nhau.",
+  "Độ hợp tốt: có hòa hợp thật sự bên cạnh vài khác biệt tự nhiên. Trò chuyện và thấu hiểu biến khác biệt thành nguồn cân bằng.",
+  "Độ hợp mạnh, điểm hòa nhiều hơn điểm khác. Chăm chút chút ít cho mặt yếu là cả hai sẽ thoải mái, trọn vẹn.",
+  "Một năng lượng hòa hợp đáng kể gắn hai người, thể hiện ở hầu hết các mặt. Sự hài hòa tự nhiên khiến yêu và hiểu trở nên dễ dàng."
+ ],
+ "verdicts": [
+  "Cặp đôi cần vun đắp",
+  "Hợp vừa phải",
+  "Hợp tốt",
+  "Hợp mạnh",
+  "Hợp đặc biệt"
+ ],
+ "signs": {
+  "moon": [
+   "Nhu cầu cảm xúc rất giống nhau nên không cần giải thích dài cũng biết điều gì an ủi người kia.",
+   "Hai cung kề nhau nên nhu cầu cảm xúc khác, nhưng theo thời gian bạn hiểu và thích nghi.",
+   "Hai cung hài hòa nên dễ nâng đỡ tinh thần và đem lại dễ chịu cho nhau.",
+   "Hai cung xung tính khí nên người này cần điều người kia không ngờ, đòi hỏi kiên nhẫn và thấu hiểu.",
+   "Hai cung cùng nguyên tố, một trong những dấu hiệu đẹp nhất của hòa hợp cảm xúc: cảm và thể hiện giống nhau.",
+   "Hai cung ít điểm chung nên tìm cảm giác an toàn theo cách khác, cần thấu hiểu thường xuyên.",
+   "Hai cung đối nhau nên bù đắp cảm xúc cho nhau: người này thiếu gì người kia có, kèm chút giằng co."
+  ],
+  "sun": [
+   "Bản chất và mục tiêu sống giống nhau nên cùng đi một hướng; chỉ cần chừa chỗ để mỗi người tỏa sáng.",
+   "Hai cung kề nhau nên bản tính khác, nhưng mỗi người học được từ người kia điều mình thiếu.",
+   "Hai cung hài hòa nên ai cũng khích lệ mục tiêu của người kia, làm việc chung dễ dàng.",
+   "Hai cung xung tính khí nên theo đuổi mục tiêu theo cách khác, cần cả hai linh hoạt.",
+   "Hai cung cùng nguyên tố nên nhìn đời giống nhau, xây tương lai chung thật dễ.",
+   "Hai cung khác tính khí và nhịp độ nên cần hiểu ưu tiên của nhau để cùng tiến.",
+   "Hai cung đối nhau nên bị hút bởi điểm khác ở người kia, và đạt cân bằng đẹp khi chấp nhận khác biệt đó."
+  ],
+  "mercury": [
+   "Hai người nghĩ giống nhau, nói cùng một ngôn ngữ và hiểu ý khi mới nói nửa câu.",
+   "Hai cung kề nhau nên nghĩ khác, nhưng trò chuyện mở ra góc nhìn mới cho mỗi người.",
+   "Hai cung hài hòa nên trò chuyện trôi chảy, bổ ích, trao đổi ý tưởng dễ dàng.",
+   "Cách nghĩ xung nhau nên nhìn sự việc từ góc hoàn toàn khác; bàn bạc bình tĩnh là điều cốt yếu.",
+   "Hai cung cùng nguyên tố nên thường đồng ý trong quan điểm và cách xử lý.",
+   "Phong cách suy nghĩ khác nên lời dễ bị hiểu sai; giải thích rõ giúp tránh cãi vặt.",
+   "Hai cung đối nhau nên hay khác ý, và chính khác biệt làm cuộc trò chuyện phong phú, thú vị."
+  ],
+  "venusmars": [
+   "Một người yêu theo cách khớp với cách người kia bộc lộ ham muốn, sức hút mạnh và thẳng.",
+   "Hai cung kề nhau nên sức hút có đó nhưng cần thời gian mới lộ.",
+   "Hai cung hài hòa nên sức hút nhẹ nhàng, dễ chịu, ai cũng thấy được trân trọng.",
+   "Hai cung xung tính khí nên sức hút mạnh nhưng kèm căng thẳng, đôi khi cãi nhau.",
+   "Hai cung cùng nguyên tố nên sức hút tự nhiên, hài hòa, ham muốn dễ đồng điệu.",
+   "Hai cung khác nhau nên người này chưa hiểu điều gì hấp dẫn người kia, cần tìm hiểu sâu hơn.",
+   "Hai cung đối nhau, một trong những kiểu hút mạnh nhất: người này bù người kia và kéo nhau lại gần."
+  ]
+ },
+ "pairs": {
+  "sun-sun": {
+   "c": "Tính cách và mục tiêu rất giống nhau nên dễ hiểu động cơ của nhau. Chỉ cần coi chừng ganh đua và cho nhau khoảng trống.",
+   "h": "Hai người tôn trọng cá tính nhau, khích lệ nhau sống đúng mình. Sự hài hòa này đem lại tin cậy và thoải mái.",
+   "t": "Ai cũng có ý chí mạnh và lối sống riêng nên hay va nhau khi quyết định và xem ai dẫn dắt. Biết nhường nhau sẽ biến căng thẳng thành sức mạnh."
+  },
+  "sun-moon": {
+   "c": "Một trong những dấu hiệu hợp mạnh nhất: tính cách của {p1} đồng điệu với cảm xúc của {p2}, mỗi người cho người kia sự ấm áp và tự tin cần có.",
+   "h": "Tính cách của {p1} và cảm xúc của {p2} ăn khớp dễ dàng nên đời sống hằng ngày êm ả, ai cũng thấy được hiểu.",
+   "t": "Tính cách của {p1} chưa đáp đúng nhu cầu cảm xúc của {p2} nên có người thấy không được trân trọng. Nói rõ điều mình cần sẽ bớt căng."
+  },
+  "sun-mercury": {
+   "c": "Đầu óc của {p2} hiểu rõ mục tiêu của {p1} nên trò chuyện đầy khích lệ, người này có ý hỗ trợ kế hoạch của người kia.",
+   "h": "Trò chuyện dễ và bổ ích: ý của {p2} nâng đỡ tham vọng của {p1}, hai người giỏi cùng lên kế hoạch và quyết định.",
+   "t": "Ý kiến của {p2} hay phê lối sống của {p1}, có người thấy không được lắng nghe. Bình tĩnh khi bàn bạc tránh cãi không đáng."
+  },
+  "sun-venus": {
+   "c": "Sức hút ấm và tình cảm rõ: sao Kim của {p2} ngưỡng mộ tính cách {p1}, cả hai thấy được yêu và trân trọng, một trong những dấu hiệu tình yêu đẹp nhất.",
+   "h": "Có tình cảm và ngưỡng mộ lẫn nhau: {p2} mang sự dịu dàng, cái đẹp vào đời {p1}, lời khen và lời yêu đến tự nhiên.",
+   "t": "Có ngưỡng mộ, nhưng gu và cách thể hiện khác nhau nên người này thấy ít được trân trọng hơn mong muốn. Để ý điều nhỏ sẽ gỡ được."
+  },
+  "sun-mars": {
+   "c": "Sao Hỏa của {p2} thổi nhiệt huyết và động lực vào {p1}, có sức hút và năng lượng, kèm sự gắt dễ sinh cãi nhanh.",
+   "h": "Hai người làm việc hăng hái: năng lượng của {p2} nâng mục tiêu của {p1}, cùng thành công trong hoạt động và dự án chung, sức hút lành mạnh.",
+   "t": "Nhiệt tình hóa thành bướng bỉnh và đấu ý chí khi sự bốc đồng của {p2} gặp lòng kiêu hãnh của {p1}. Đừng thách nhau, hãy chọn hợp tác."
+  },
+  "sun-jupiter": {
+   "c": "Sao Mộc của {p2} cho {p1} chỗ dựa và lạc quan, mối quan hệ mở cửa phát triển và cơ hội, đầy rộng lượng và thiện chí.",
+   "h": "Hai người nâng đỡ nhau hào phóng: {p2} mở rộng chân trời và củng cố tự tin cho {p1}, tình cảm đem lại lạc quan, cơ hội.",
+   "t": "Có lạc quan và yêu mến, nhưng người này hứa quá hoặc mong quá, và giá trị khác ở vài điểm. Kế hoạch thực tế giữ lấy mặt đẹp này."
+  },
+  "sun-saturn": {
+   "c": "Mối quan hệ nghiêm túc, cam kết và trách nhiệm: sao Thổ của {p2} cho sự vững, nhưng khiến {p1} thấy gò bó hay bị phê. Khích lệ thay vì trách móc giữ cân bằng.",
+   "h": "Sao Thổ của {p2} đem ổn định, kiên nhẫn và giúp {p1} đạt mục tiêu dài hạn. Đây là dấu của mối quan hệ bền.",
+   "t": "Cảm giác gò bó và phê phán nhiều đè nặng khi sự nghiêm của {p2} thấy nặng nề với sự hồn nhiên của {p1}. Trân trọng và linh hoạt làm nhẹ gánh."
+  },
+  "moon-moon": {
+   "c": "Cảm xúc rất gần nên cùng lúc thấy như nhau, tìm được tổ ấm và bình yên. Chỉ coi chừng tâm trạng xấu lây nhanh.",
+   "h": "Hòa hợp cảm xúc đẹp: dễ hiểu nhu cầu của nhau, đời sống hằng ngày êm và dễ chịu.",
+   "t": "Nhu cầu cảm xúc và cách xử lý khác nhau nên lúc khó dễ hiểu lầm. Tôn trọng tâm trạng nhau sẽ gần hơn."
+  },
+  "moon-mercury": {
+   "c": "Đầu óc của {p2} hiểu rõ cảm xúc của {p1} nên nói về điều sâu kín thật dễ, ai cũng thấy được lắng nghe.",
+   "h": "Trò chuyện xoa dịu lòng: lời của {p2} trấn an {p1}, hai người giỏi đặt cảm xúc thành lời.",
+   "t": "Lời của {p2} nghe khô hay quá lý trí với cảm xúc của {p1}, vô tình làm đau. Chọn lời dịu dàng sẽ khác."
+  },
+  "moon-venus": {
+   "c": "Dịu dàng và yêu thương chân thành: sao Kim của {p2} cho cảm xúc của {p1} sự ấm áp, một trong những dấu đẹp nhất của tình yêu và dễ chịu.",
+   "h": "Có tử tế và dịu dàng nên ở bên nhau thoải mái, đầy quan tâm.",
+   "t": "Có tình cảm, nhưng điều an ủi người này không khớp gu và cách yêu của người kia. Nói rõ nhu cầu sẽ xóa khác biệt."
+  },
+  "moon-mars": {
+   "c": "Sức hút mạnh, cảm xúc dữ dội: sao Hỏa của {p2} khuấy động lòng {p1}, mối quan hệ sống động, nồng ấm, và nóng tính dễ làm đau.",
+   "h": "Sao Hỏa của {p2} che chở cảm xúc của {p1} và cho thêm can đảm, ấm áp nhiệt tình vừa phải, cùng tiến tự tin.",
+   "t": "Sự bốc đồng của {p2} làm đau sự nhạy cảm của {p1} nên cãi nhau cảm xúc lặp lại. Dừng một nhịp trước khi đáp và tránh lời nặng sẽ giữ được tình."
+  },
+  "moon-jupiter": {
+   "c": "Sao Mộc của {p2} cho cảm xúc của {p1} sự an tâm và lạc quan, ở bên nhau vui và hào phóng, mối quan hệ là chỗ dựa bền.",
+   "h": "Mối quan hệ dễ chịu, lạc quan: lòng {p1} tìm thấy nâng đỡ và yên tâm nơi {p2}, rộng lượng và bao dung ngự trị.",
+   "t": "Có tử tế và hào phóng, nhưng kỳ vọng khác nhau, người này cho hay đòi quá nhiều. Cân bằng cho và nhận giữ hòa hợp."
+  },
+  "moon-saturn": {
+   "c": "Gắn kết nghiêm túc, lâu dài: sao Thổ của {p2} cho cảm xúc của {p1} sự vững, nhưng có vẻ lạnh hay dè dặt. Ấm áp khi bày tỏ sẽ cân bằng.",
+   "h": "Sao Thổ của {p2} đem ổn định và chung thủy, lòng {p1} biết mối này đáng tin. Đây là dấu của cam kết dài lâu.",
+   "t": "Sự nghiêm của {p2} thấy khắc hay lạnh với cảm xúc của {p1} nên có người thấy cô đơn trong tình. Dịu dàng và trân trọng mỗi ngày làm dịu."
+  },
+  "mercury-mercury": {
+   "c": "Suy nghĩ rất gần nên nói nốt câu của nhau, hiểu ý giữa chừng và không bao giờ hết chuyện.",
+   "h": "Giao tiếp trơn tru, thú vị: trao đổi ý dễ và cùng tìm lời giải cho vấn đề.",
+   "t": "Cách nghĩ và nói khác nhau nên bàn bạc thành tranh cãi. Nghe hết rồi mới đáp cải thiện nhiều."
+  },
+  "mercury-venus": {
+   "c": "Lời tử tế và thấu hiểu: đầu óc {p1} thấy cái hay, cái đẹp ở sao Kim của {p2} nên thích trò chuyện, lời khen đến dễ.",
+   "h": "Hai người nói năng tử tế, dễ hiểu nhau, gu chung làm cuộc trò chuyện đặc biệt vui.",
+   "t": "Điều người này nói khác điều người kia muốn nghe nên lời thấy khô hay thiếu trân trọng. Một lời ngọt tạo khác biệt lớn."
+  },
+  "mercury-mars": {
+   "c": "Bàn luận sôi nổi và ý thành hành động: sao Hỏa của {p2} đẩy ý của {p1} vào thực tế, chuyện dễ gắt nhanh.",
+   "h": "Làm việc chung tích cực: ý của {p1} tìm thấy nơi {p2} nhiệt huyết để thực hiện, cùng thành công trong công việc, dự án.",
+   "t": "Trò chuyện thành cãi gay gắt khi câu đáp của {p2} thấy hung hăng với {p1}. Hoãn bàn lúc giận tránh lời hối tiếc."
+  },
+  "mercury-jupiter": {
+   "c": "Trò chuyện cởi mở: sao Mộc của {p2} mở rộng ý tưởng của {p1}, học từ nhau và thích nói về kế hoạch, ước mơ.",
+   "h": "Chia sẻ kiến thức và ý tưởng đầy lạc quan, mỗi người tìm thấy khích lệ và tầm nhìn rộng hơn ở người kia.",
+   "t": "Quan điểm khác về nguyên tắc, chi tiết của {p1} trông nhỏ trước cái nhìn rộng của {p2}. Tôn trọng góc nhìn kia làm chuyện bổ ích."
+  },
+  "mercury-saturn": {
+   "c": "Trò chuyện nghiêm túc, có trách nhiệm: sao Thổ của {p2} cho ý của {p1} chiều sâu và trật tự, nhưng nghe như phê bình.",
+   "h": "Hai người hiểu nhau trong việc nghiêm túc và kế hoạch, sao Thổ của {p2} giúp ý của {p1} thực tế, vững chắc.",
+   "t": "Nhận xét của {p2} nghe như chê hay bác ý của {p1} nên ít nói hơn. Khích lệ trước khi góp ý mở cửa trò chuyện."
+  },
+  "venus-venus": {
+   "c": "Gu về tình yêu và cái đẹp rất giống nên thích cùng thứ và biết làm nhau vui.",
+   "h": "Đồng điệu về gu và cách bày tỏ tình yêu nên đầy khoảnh khắc đẹp bên nhau.",
+   "t": "Gu và cách yêu khác nên người này thể hiện theo cách người kia không nhận ra. Học ngôn ngữ tình yêu của nhau sẽ lấp khoảng cách."
+  },
+  "venus-mars": {
+   "c": "Sức hút mạnh, rõ: sự dịu dàng sao Kim của {p1} gặp đam mê sao Hỏa của {p2}, một trong những dấu hiệu hút và yêu mạnh nhất.",
+   "h": "Sức hút hài hòa, ấm: đam mê của {p2} bù sự dịu dàng của {p1}, mong gần nhau và cân bằng đẹp giữa êm và nồng.",
+   "t": "Sức hút mạnh nhưng kèm căng thẳng, kéo đẩy, tình cảm dao động giữa đam mê và cãi vã. Kiên nhẫn biến tia lửa thành tình bền."
+  },
+  "venus-jupiter": {
+   "c": "Mối quan hệ hào phóng, yêu thương: sao Mộc của {p2} nhân lên tình yêu và niềm vui của {p1}, ở bên nhau hạnh phúc, biết ơn.",
+   "h": "Yêu mến, rộng lượng và lạc quan gắn hai người, cùng tận hưởng cuộc sống, mối tình là nguồn vui cho cả hai.",
+   "t": "Có yêu thương và hào phóng, nhưng người này mong quá hay tiêu xài, nuông chiều quá đà. Chừng mực giữ lấy mặt đẹp này."
+  },
+  "venus-saturn": {
+   "c": "Tình yêu nghiêm túc, chung thủy: sao Thổ của {p2} cho cảm xúc của {p1} sự bền và cam kết, nhưng dè dặt khi bày tỏ.",
+   "h": "Dấu hiệu tình bền: sao Thổ của {p2} bảo vệ mối quan hệ, đem chung thủy, ổn định, tình cảm chín theo thời gian.",
+   "t": "Mối tình thấy lạnh hay gò bó khi cách yêu của {p2} khác điều sao Kim của {p1} đang chờ. Ấm áp và lời khen phá tan lạnh lẽo."
+  },
+  "mars-mars": {
+   "c": "Năng lượng và ý chí giống nhau nên cùng lao tới mục tiêu, và va nhau khi cả hai muốn dẫn đầu.",
+   "h": "Cùng nhịp nên làm việc hăng, thích hoạt động chung và có sức hút lành mạnh.",
+   "t": "Năng lượng dễ va nên cãi bùng nhanh, khó nhường. Dồn năng lượng vào việc chung hay thể thao sẽ bớt căng."
+  },
+  "mars-jupiter": {
+   "c": "Tham vọng chung và nhiệt huyết lớn: sao Mộc của {p2} khuếch đại động lực của {p1}, cùng thành công trong phiêu lưu và dự án.",
+   "h": "Hai người nâng tham vọng của nhau bằng lạc quan, tự tin, làm chung vừa thành vừa vui.",
+   "t": "Hai người đẩy nhau đến quá đà và vội vàng, niềm tin khác nhau. Lên kế hoạch bình tĩnh làm nhiệt tình sinh quả."
+  },
+  "mars-saturn": {
+   "c": "Mối quan hệ có ma sát và nghiêm: sao Thổ của {p2} ghìm động lực của {p1} nên có người thấy bực hay bị kiểm soát. Phân vai rõ sẽ bớt áp lực.",
+   "h": "Sao Thổ của {p2} cho nhiệt huyết của {p1} kiên nhẫn và khuôn khổ, cùng nhau đạt điều lớn, lâu dài.",
+   "t": "Một trong những góc khó nhất giữa hai lá số: động lực của {p1} đụng giới hạn của {p2} nên cãi về tự do, kiểm soát lặp lại. Kiên nhẫn và tôn trọng là cốt yếu."
+  },
+  "sun-asc": {
+   "c": "Ấn tượng đầu mạnh và gần gũi rõ: tính cách {p1} đồng điệu cung Mọc của {p2}, cả hai thấy thân ngay từ đầu.",
+   "h": "Tính cách {p1} hòa với cung Mọc của {p2} nên ở bên thoải mái, ai cũng nâng hình ảnh người kia trước mọi người.",
+   "t": "Tính cách {p1} va với phong thái bên ngoài của {p2} nên lúc đầu khó hòa hơn. Hiểu nhau sâu hơn sẽ gỡ."
+  },
+  "moon-asc": {
+   "c": "Quen nhanh và dễ chịu rõ: cảm xúc {p1} đồng điệu cung Mọc của {p2}, cả hai thấy an toàn, gần gũi ngay lần đầu gặp.",
+   "h": "Cả hai thấy thoải mái, yên tâm khi Mặt Trăng của {p1} hòa với cung Mọc của {p2}, đời sống chung dễ dàng.",
+   "t": "Cảm xúc {p1} không hợp phong thái của {p2} nên phản ứng dễ bị hiểu sai. Kiên nhẫn và tìm hiểu sẽ kéo gần."
+  },
+  "venus-asc": {
+   "c": "Ngưỡng mộ rõ từ đầu: sao Kim của {p1} rơi vào cung Mọc của {p2}, duyên dáng, mến nhau và thân thiết dễ dàng.",
+   "h": "Có ngưỡng mộ và sức hút nhẹ khi sao Kim của {p1} hòa với cung Mọc của {p2}, lời khen và gần gũi đến tự nhiên.",
+   "t": "Có ngưỡng mộ, nhưng gu của {p1} chưa khớp hẳn phong thái {p2} nên cần hiểu khí chất khác nhau."
+  },
+  "mars-asc": {
+   "c": "Sức hút mạnh, nhiệt tình thẳng: sao Hỏa của {p1} khuấy động cung Mọc của {p2}, đầy sinh lực, cách cư xử hơi gắt.",
+   "h": "Sao Hỏa của {p1} cho cung Mọc của {p2} nhiệt huyết và can đảm, cùng năng động, thấy đầy sức sống.",
+   "t": "Động lực của {p1} khiến {p2} thấy khó chịu hay hung hăng nên va chạm nhỏ lặp lại. Nhẹ nhàng hơn sẽ bớt ma sát."
+  }
+ }
+}

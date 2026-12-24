@@ -1,0 +1,98 @@
+@@ حاسبة التوافق
+=> Hợp đôi
+@@ حاسبة التوافق الفلكي
+=> Công cụ tính độ hợp nhau theo chiêm tinh
+@@ أدخل بيانات ميلادك وبيانات الطرف الآخر لتعرف نسبة التوافق بينكما، واقرأ تحليلاً مجانياً للعلاقة.
+=> Nhập thông tin ngày sinh của bạn và người ấy để biết tỷ lệ hợp nhau và đọc phân tích miễn phí về mối quan hệ.
+@@ الطرف الأول (أنت)
+=> Người thứ nhất (bạn)
+@@ الطرف الثاني
+=> Người thứ hai
+@@ تاريخ الميلاد
+=> Ngày sinh
+@@ وقت الميلاد
+=> Giờ sinh
+@@ لا أعرف وقت الميلاد
+=> Tôi không biết giờ sinh
+@@ مكان الميلاد
+=> Nơi sinh
+@@ اكتب اسم المدينة، مثل: بغداد
+=> Gõ tên thành phố, ví dụ: London
+@@ يُرجى اختيار مدينة الميلاد من القائمة.
+=> Vui lòng chọn thành phố sinh từ danh sách.
+@@ مكان الميلاد اختياري عندما يكون وقت الميلاد غير معروف.
+=> Nơi sinh không bắt buộc khi không biết giờ sinh.
+@@ احسب التوافق
+=> Tính độ hợp nhau
+@@ جارٍ تجهيز الحسابات…
+=> Đang chuẩn bị tính toán…
+@@ عن حاسبة التوافق الفلكي
+=> Về công cụ tính độ hợp nhau
+@@ ما هي حاسبة التوافق الفلكي؟
+=> Công cụ tính độ hợp nhau theo chiêm tinh là gì?
+@@ تقارن الحاسبة بين خريطتي الميلاد لشخصين: تنظر في الاتصالات بين كواكب أحدهما وكواكب الآخر، وفي العلاقة بين أبراج الشمس والقمر وعطارد والزهرة والمريخ عند كل منهما، ثم تعطي نسبة توافق عامة وأربع نسب فرعية مع تحليل مكتوب.
+=> Công cụ so sánh bản đồ sao của hai người: xét các góc chiếu giữa hành tinh của người này với hành tinh của người kia, và sự hòa hợp giữa các cung Mặt Trời, Mặt Trăng, sao Thủy, sao Kim, sao Hỏa, rồi đưa ra tỷ lệ hợp nhau tổng thể cùng bốn điểm thành phần kèm phân tích.
+@@ كيف تُحسب نسبة التوافق؟
+=> Tỷ lệ hợp nhau được tính thế nào?
+@@ لكل اتصال بين كوكبين وزنٌ بحسب نوعه (اقتران أو تثليث أو تسديس أو تربيع أو تقابل) وبحسب قربه من الدرجة الدقيقة، ويُضاف إليه انسجام الأبراج. تُجمع النتائج في أربعة جوانب: العاطفة والانسجام، والحب والانجذاب، والتفاهم والتواصل، والاستقرار والمستقبل، ثم تُحسب النسبة العامة منها.
+=> Mỗi góc chiếu giữa hai hành tinh được tính trọng số theo loại (trùng tụ, tam hợp, lục hợp, vuông góc hoặc đối đỉnh) và độ chính xác, cộng thêm sự hòa hợp giữa các cung. Kết quả chia thành bốn mảng: gắn kết tình cảm, tình yêu và sức hút, thấu hiểu và giao tiếp, ổn định và tương lai, rồi từ đó tính ra tỷ lệ tổng.
+@@ هل أحتاج إلى وقت الميلاد؟
+=> Tôi có cần giờ sinh không?
+@@ لا. يمكنك اختيار «لا أعرف وقت الميلاد» لأي من الطرفين، وعندها يُحسب القمر عند الظهيرة ولا يُحسب الطالع. أما إذا عرفت الوقت ومكان الميلاد، فتدخل اتصالات الطالع في الحساب وتصبح النتيجة أدق.
+=> Không. Bạn có thể chọn “Tôi không biết giờ sinh” cho một trong hai người; khi đó Mặt Trăng được tính lúc 12 giờ trưa và bỏ qua cung Mọc. Nếu biết giờ và nơi sinh, các góc chiếu của cung Mọc được tính vào và kết quả chính xác hơn.
+@@ نعم، الحاسبة والتحليل مجانيان بالكامل. وتجري الحسابات داخل متصفحك، فلا تُرسل بياناتكما إلى أي مكان.
+=> Có, công cụ và phần phân tích hoàn toàn miễn phí. Phép tính chạy ngay trên trình duyệt của bạn nên thông tin không bị gửi đi đâu.
+@@ خريطة اليوم
+=> Trời hôm nay
+@@ خريطة السماء اليوم
+=> Bầu trời hôm nay
+@@ مواقع الكواكب اليوم، وبرج القمر وطوره، والكواكب المتراجعة وموعد استقامتها، واتصالات اليوم. تتحدث الصفحة تلقائياً كل يوم.
+=> Các hành tinh đang ở đâu, cung và pha của Mặt Trăng, hành tinh đang nghịch hành và khi nào đi thuận, cùng các góc chiếu hôm nay. Trang tự cập nhật mỗi ngày.
+@@ اليوم السابق
+=> Ngày trước
+@@ اليوم التالي
+=> Ngày sau
+@@ العودة إلى اليوم
+=> Về hôm nay
+@@ جارٍ حساب مواقع الكواكب…
+=> Đang tính vị trí các hành tinh…
+@@ القمر اليوم
+=> Mặt Trăng hôm nay
+@@ الكواكب المتراجعة
+=> Hành tinh nghịch hành
+@@ تراجعات قادمة
+=> Các đợt nghịch hành sắp tới
+@@ مواقع الكواكب
+=> Vị trí các hành tinh
+@@ اتصالات اليوم
+=> Góc chiếu hôm nay
+@@ تغيّر الأبراج اليوم
+=> Đổi cung trong hôm nay
+@@ المحاق والبدر القادمان
+=> Trăng non và trăng tròn tiếp theo
+@@ عن خريطة السماء اليوم
+=> Về bầu trời hôm nay
+@@ ما هي خريطة السماء اليوم؟
+=> Bầu trời hôm nay là gì?
+@@ هي صورة السماء في يومك: في أي برج يقع كل كوكب، وأين القمر وما طوره، وأي الكواكب متراجعة، وما الاتصالات الدقيقة بين الكواكب. تُحسب لحظة فتح الصفحة، فتتغير كل يوم.
+=> Đó là bức tranh bầu trời trong ngày của bạn: cung của từng hành tinh, vị trí và pha Mặt Trăng, hành tinh nào đang nghịch hành và các góc chiếu chính xác giữa chúng. Nó được tính ngay khi bạn mở trang nên thay đổi mỗi ngày.
+@@ ما معنى تراجع الكوكب؟
+=> Hành tinh nghịch hành nghĩa là gì?
+@@ التراجع حركة ظاهرية يبدو فيها الكوكب سائراً إلى الخلف عند رؤيته من الأرض. في فترة التراجع تتجه طاقة الكوكب إلى المراجعة وإعادة النظر، وتعود موضوعاته من الماضي، ثم يستقيم الكوكب ويعود إلى سيره الطبيعي.
+=> Nghịch hành là chuyển động biểu kiến khiến hành tinh trông như đi lùi khi nhìn từ Trái Đất. Trong thời gian này, năng lượng của hành tinh hướng về việc xem lại, cân nhắc, và các chủ đề của nó trở về từ quá khứ; sau đó hành tinh đi thuận và trở lại bình thường.
+@@ لماذا يهم برج القمر اليوم؟
+=> Vì sao cung Mặt Trăng hôm nay quan trọng?
+@@ القمر أسرع الكواكب، يقطع البرج في يومين ونصف تقريباً، وهو الذي يصبغ مزاج اليوم وإيقاعه. ومعرفة برجه وطوره تساعد على اختيار الوقت المناسب للبدء والتواصل والراحة.
+=> Mặt Trăng di chuyển nhanh nhất, đi hết một cung trong khoảng hai ngày rưỡi, và tô màu cho tâm trạng, nhịp điệu trong ngày. Biết cung và pha của nó giúp bạn chọn đúng lúc để bắt đầu, trò chuyện và nghỉ ngơi.
+@@ هل تتحدث الصفحة تلقائياً؟
+=> Trang có tự cập nhật không?
+@@ نعم. تُحسب المواقع داخل متصفحك بتوقيت جهازك في كل مرة تفتح فيها الصفحة، ويمكنك التنقل إلى الأيام السابقة والقادمة بالأزرار أعلى الصفحة.
+=> Có. Vị trí được tính trên trình duyệt theo giờ thiết bị mỗi lần bạn mở trang, và bạn có thể xem ngày trước hoặc ngày sau bằng các nút ở đầu trang.
+@@ ماذا تعني نسبة التوافق؟
+=> Tỷ lệ hợp nhau có nghĩa gì?
+@@ النسبة تلخّص طبيعة الطاقة بين الخريطتين: كلما ارتفعت كان الانسجام بينكما أعمق وأسهل، وكلما انخفضت كانت العلاقة أحوج إلى جهد واعٍ. والتحليل تحتها يبيّن بالتفصيل أين تلتقيان وأين تختلفان.
+=> Tỷ lệ này tóm lại năng lượng giữa hai lá số: càng cao thì sự hòa hợp càng sâu và dễ dàng; càng thấp thì mối quan hệ càng cần nỗ lực có ý thức. Phần phân tích bên dưới chỉ rõ hai người hợp và khác nhau ở đâu.
+@@ بريد الدعم
+=> Email hỗ trợ
+@@ للدعم والاستفسارات عبر البريد الإلكتروني:
+=> Để được hỗ trợ và hỏi đáp qua email:

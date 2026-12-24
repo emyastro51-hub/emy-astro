@@ -1,0 +1,1432 @@
+{
+ "ui": {
+  "daily": "Karta dnia",
+  "yesno": "Tak lub nie",
+  "three": "Trzy karty",
+  "dailyIntro": "Twoja karta na dziś. Na tym urządzeniu nie zmienia się przez cały dzień.",
+  "yesnoIntro": "Pomyśl o jasnym pytaniu, a potem wyciągnij jedną kartę.",
+  "threeIntro": "Trzy karty: przeszłość, teraźniejszość i to, co nadchodzi.",
+  "question": "Twoje pytanie (nieobowiązkowe)",
+  "draw": "Wyciągnij kartę",
+  "drawThree": "Wyciągnij trzy karty",
+  "tapCard": "Dotknij karty, aby ją odwrócić",
+  "again": "Losuj ponownie",
+  "yes": "Tak",
+  "no": "Nie",
+  "maybe": "Jeszcze nie",
+  "yesText": "Karta mówi tak. Działaj.",
+  "noText": "Karta mówi nie. To nie jest właściwa droga.",
+  "maybeText": "Odpowiedź brzmi: jeszcze nie. Poczekaj i sprawdź niedługo.",
+  "past": "Przeszłość",
+  "present": "Teraźniejszość",
+  "future": "To, co nadchodzi",
+  "meaning": "Znaczenie",
+  "love": "Miłość",
+  "work": "Praca i pieniądze",
+  "advice": "Rada",
+  "yesnoLabel": "Tak lub nie",
+  "major": "Wielkie Arkana",
+  "allCards": "Znaczenia wszystkich 78 kart tarota",
+  "tapAny": "Dotknij karty, aby przeczytać jej znaczenie.",
+  "share": "Udostępnij",
+  "copied": "Link skopiowany",
+  "shareText": "Moja karta tarota: {name} ✨ Wyciągnij swoją za darmo na Emy Astro",
+  "close": "Zamknij"
+ },
+ "major": [
+  "Głupiec",
+  "Mag",
+  "Kapłanka",
+  "Cesarzowa",
+  "Cesarz",
+  "Kapłan",
+  "Kochankowie",
+  "Rydwan",
+  "Siła",
+  "Pustelnik",
+  "Koło Fortuny",
+  "Sprawiedliwość",
+  "Wisielec",
+  "Śmierć",
+  "Umiarkowanie",
+  "Diabeł",
+  "Wieża",
+  "Gwiazda",
+  "Księżyc",
+  "Słońce",
+  "Sąd Ostateczny",
+  "Świat"
+ ],
+ "ranks": [
+  "As",
+  "Dwójka",
+  "Trójka",
+  "Czwórka",
+  "Piątka",
+  "Szóstka",
+  "Siódemka",
+  "Ósemka",
+  "Dziewiątka",
+  "Dziesiątka",
+  "Paź",
+  "Rycerz",
+  "Królowa",
+  "Król"
+ ],
+ "suits": [
+  "Buławy",
+  "Kielichy",
+  "Miecze",
+  "Denary"
+ ],
+ "suitsOf": [
+  "Buław",
+  "Kielichów",
+  "Mieczy",
+  "Denarów"
+ ],
+ "pattern": "{rank} {suit}",
+ "cards": {
+  "fool": [
+   [
+    "Nowy początek",
+    "Wolność",
+    "Skok wiary"
+   ],
+   "Zaczyna się nowy rozdział, a ty wchodzisz w niego z otwartym sercem. Ta karta prosi, by zaufać życiu, spróbować czegoś zupełnie nowego i zostawić stare lęki. Droga jest nieznana i właśnie tam czeka szczęście.",
+   "Świeża, lekka miłość lub nowy początek w związku. Pozwól sprawom płynąć bez ciężkich planów.",
+   "Nowa praca, projekt lub inna ścieżka. Zrób pierwszy krok, nawet zanim wszystko będzie gotowe.",
+   "Skocz: szansa nie poczeka, aż poczujesz gotowość."
+  ],
+  "magician": [
+   [
+    "Siła woli",
+    "Umiejętność",
+    "Działanie"
+   ],
+   "Masz wszystko, czego trzeba do sukcesu: narzędzia, talent i właściwy moment. To mocny znak, że twoje słowa i czyny kształtują teraz bieg zdarzeń. To, co zaczniesz dziś, szybko nabierze kształtu.",
+   "Przyciągasz osobę, której pragniesz, pewnością siebie i jasnymi słowami. Powiedz, co czujesz.",
+   "Twoje umiejętności otwierają drzwi. Mocny moment, by przedstawić pomysł, negocjować lub założyć firmę.",
+   "Użyj tego, co już masz, i działaj teraz."
+  ],
+  "high-priestess": [
+   [
+    "Intuicja",
+    "Tajemnice",
+    "Wewnętrzna mądrość"
+   ],
+   "Odpowiedź jest już w tobie. Ta karta mówi o intuicji, rzeczach ukrytych i wiedzy przychodzącej po cichu. Nie wszystko zostało jeszcze wypowiedziane, więc więcej słuchaj, niż mów, i ufaj temu, co czujesz.",
+   "Ukryte uczucia lub tajemnicza osoba. To, co przemilczane, znaczy więcej niż to, co powiedziane.",
+   "Na razie zachowaj plany dla siebie i zbadaj sytuację, zanim zrobisz ruch.",
+   "Zaufaj wewnętrznemu głosowi i pomilcz jeszcze trochę."
+  ],
+  "empress": [
+   [
+    "Obfitość",
+    "Troska",
+    "Rozwój"
+   ],
+   "Życie jest dla ciebie hojne. Cesarzowa przynosi obfitość, piękno, wygodę i rozwój we wszystkim, o co dbasz. To, co teraz zasiejesz, urośnie: związek, dom, projekt czy rodzina.",
+   "Ciepła, czuła i płodna miłość. Czas bliskości, troski i rozmów o przyszłości.",
+   "Stały rozwój i dobre dochody. Praca twórcza i opiekuńcza rozkwita.",
+   "Dbaj o siebie i o to, co kochasz, a będzie rosło."
+  ],
+  "emperor": [
+   [
+    "Autorytet",
+    "Struktura",
+    "Stabilność"
+   ],
+   "Prowadzą cię teraz porządek, dyscyplina i stanowcze decyzje. Cesarz to siła budowania czegoś solidnego i brania steru. Jasne zasady i mocny plan przyniosą pożądany wynik.",
+   "Poważny, opiekuńczy partner i związek oparty na zobowiązaniu. Stabilność jest ważniejsza niż romantyzm.",
+   "Kierownictwo, awans lub wsparcie od silnej osoby. Organizuj i prowadź.",
+   "Przejmij kontrolę i ustal jasne zasady."
+  ],
+  "hierophant": [
+   [
+    "Tradycja",
+    "Przewodnictwo",
+    "Zobowiązanie"
+   ],
+   "Ta karta mówi o tradycji, nauce i sprawdzonej drodze. Prowadzi cię teraz nauczyciel, ktoś starszy lub instytucja. Oficjalne kroki i szanowane zwyczaje dają najlepszy wynik.",
+   "Poważna, oficjalna więź: zaręczyny, małżeństwo lub aprobata rodziny.",
+   "Studia, certyfikaty i praca w uznanej instytucji idą dobrze.",
+   "Posłuchaj dobrej rady i idź sprawdzoną drogą."
+  ],
+  "lovers": [
+   [
+    "Miłość",
+    "Wybór",
+    "Harmonia"
+   ],
+   "Głęboka więź i ważny wybór. Kochankowie mówią o prawdziwym przyciąganiu, harmonii dwojga ludzi i decyzji płynącej z serca i wartości. Wybierz to, co naprawdę pasuje do tego, kim jesteś.",
+   "Silna miłość i wzajemne przyciąganie. Związek wchodzi na głębszy poziom.",
+   "Spółka lub ważny wybór między dwiema drogami. Wybieraj zgodnie z wartościami.",
+   "Wybierz sercem i trwaj przy swoim wyborze."
+  ],
+  "chariot": [
+   [
+    "Zwycięstwo",
+    "Determinacja",
+    "Ruch"
+   ],
+   "Idziesz naprzód i wygrywasz. Rydwan to determinacja, kontrola i sukces po wysiłku. Trzymaj kierunek, mocno trzymaj lejce, a przeszkody ustąpią.",
+   "Robisz pierwszy krok i związek rusza. Odległość lub podróż kończą się dobrze.",
+   "Sukces, szybka wygrana lub przejście na lepsze stanowisko. Wyjazd służbowy jest sprzyjający.",
+   "Miej cel przed oczami i nie zwalniaj."
+  ],
+  "strength": [
+   [
+    "Wewnętrzna siła",
+    "Cierpliwość",
+    "Odwaga"
+   ],
+   "Twoja prawdziwa siła to spokój, nie przemoc. Ta karta mówi o cierpliwości, odwadze i umiejętności łagodnego radzenia sobie z trudną sytuacją lub osobą. Masz więcej siły niż wyzwanie przed tobą.",
+   "Cierpliwość i czułość zdobywają serce. Łagodna, stała miłość zwycięża.",
+   "Dobrze znosisz presję i zyskujesz szacunek spokojną pewnością siebie.",
+   "Zachowaj łagodność i stałość: życzliwość to twoja moc."
+  ],
+  "hermit": [
+   [
+    "Refleksja",
+    "Samotność",
+    "Mądrość"
+   ],
+   "Czas się wycofać i zajrzeć w siebie. Pustelnik prosi o ciszę, refleksję i szukanie własnej prawdy z dala od hałasu. Odpowiedź przychodzi w ciszy, nie w tłumie.",
+   "Czas w samotności, by zrozumieć, czego naprawdę chcesz od miłości.",
+   "Nauka, badanie i staranne planowanie są teraz lepsze niż szybkie ruchy.",
+   "Pobądź w samotności, zanim zdecydujesz."
+  ],
+  "wheel": [
+   [
+    "Szczęście",
+    "Punkt zwrotny",
+    "Przeznaczenie"
+   ],
+   "Koło obraca się na twoją korzyść. Ta karta przynosi zmianę, szczęście i punkt zwrotny we właściwej chwili. To, co stało w miejscu, rusza i pojawiają się nowe szanse.",
+   "Los wprowadza kogoś do twojego życia lub związek przybiera szczęśliwy obrót.",
+   "Szczęśliwy traf, nowa okazja lub nagła poprawa w finansach.",
+   "Łap chwilę: szczęście jest teraz w ruchu."
+  ],
+  "justice": [
+   [
+    "Uczciwość",
+    "Prawda",
+    "Decyzja"
+   ],
+   "Wszystko jest teraz sprawiedliwie ważone. Sprawiedliwość wydobywa prawdę na światło i daje każdemu to, na co zasłużył. Umowy, sprawy prawne i ważne decyzje rozstrzygają się jasno.",
+   "O związku decydują równowaga i szczerość. To, co uczciwe, zostaje.",
+   "Umowy, dokumenty i sprawy urzędowe rozstrzygają się na twoją korzyść, gdy działasz uczciwie.",
+   "Działaj uczciwie i sprawiedliwie, a wynik też taki będzie."
+  ],
+  "hanged-man": [
+   [
+    "Pauza",
+    "Nowe spojrzenie",
+    "Poddanie się"
+   ],
+   "Wszystko staje, żeby dało się zobaczyć to pod nowym kątem. Wisielec prosi, by poczekać, puścić kontrolę i spojrzeć na sytuację inaczej. Opóźnienie jest pożyteczne: pokazuje to, co umknęło.",
+   "Związek czeka. Poświęcenie lub nowe spojrzenie na partnera zmienia sytuację.",
+   "Projekt na chwilę staje. Wykorzystaj przerwę na przemyślenie planu.",
+   "Przestań naciskać i spójrz z innej strony."
+  ],
+  "death": [
+   [
+    "Zakończenie",
+    "Zmiana",
+    "Przemiana"
+   ],
+   "Zamyka się rozdział, by mógł otworzyć się kolejny. Ta karta rzadko mówi o śmierci fizycznej; chodzi o głęboką zmianę, koniec starego etapu i prawdziwą odnowę. Puszczenie teraz robi miejsce na coś lepszego.",
+   "Kończy się stary schemat lub związek i zaczyna coś nowego.",
+   "Koniec pracy lub sposobu działania, a po nim świeży start.",
+   "Pozwól odejść staremu, żeby mogło przyjść nowe."
+  ],
+  "temperance": [
+   [
+    "Równowaga",
+    "Cierpliwość",
+    "Uzdrowienie"
+   ],
+   "Równowaga i umiar dają najlepszy wynik. Umiarkowanie miesza rzeczy w dobrych proporcjach, leczy to, co napięte, i prosi o cierpliwość. Sprawy układają się powoli i harmonijnie.",
+   "Spokojna, zrównoważona miłość. Pojednanie i uzdrowienie między dwojgiem ludzi.",
+   "Stały postęp i dobra współpraca. Unikaj skrajności.",
+   "Znajdź złoty środek i zachowaj cierpliwość."
+  ],
+  "devil": [
+   [
+    "Przywiązanie",
+    "Pokusa",
+    "Zniewolenie"
+   ],
+   "Coś trzyma cię mocniej, niż powinno: nawyk, pragnienie, lęk lub osoba. Diabeł pokazuje łańcuch, żeby można było go zerwać. Masz więcej wolności, niż myślisz.",
+   "Silne przyciąganie, ale też zazdrość lub zależność. Uważaj na to, co niezdrowe.",
+   "Presja finansowa lub praca, która wiąże. Szukaj wyjścia.",
+   "Nazwij to, co cię krępuje, a potem się uwolnij."
+  ],
+  "tower": [
+   [
+    "Nagła zmiana",
+    "Wstrząs",
+    "Objawienie"
+   ],
+   "Nagłe zdarzenie wstrząsa tym, co nie stało na solidnym gruncie. Wieża przynosi zaskoczenie, prawdę, która się przebija, i nieplanowaną zmianę. To, co teraz upada, nie miało zostać.",
+   "Niespodzianka lub ujawniona prawda wstrząsa związkiem.",
+   "Nagła zmiana w pracy lub finansach. Odbuduj na mocniejszych fundamentach.",
+   "Nie trzymaj się tego, co się wali."
+  ],
+  "star": [
+   [
+    "Nadzieja",
+    "Uzdrowienie",
+    "Natchnienie"
+   ],
+   "Po trudnym czasie wraca nadzieja. Gwiazda przynosi uzdrowienie, spokój, wiarę w przyszłość i marzenie, które zaczyna się spełniać. Twoje światło znów widać.",
+   "Czysta, pełna nadziei miłość i gojenie ran. Miłosne życzenie się przybliża.",
+   "Natchnienie i dobre perspektywy. Twój talent zostaje dostrzeżony.",
+   "Nie przestawaj wierzyć: twoje marzenie jest w drodze."
+  ],
+  "moon": [
+   [
+    "Złudzenie",
+    "Niepewność",
+    "Intuicja"
+   ],
+   "Nie wszystko jest takie, jak wygląda. Księżyc mówi o zamęcie, ukrytych lękach i sprawach jeszcze niejasnych. Zaufaj intuicji i poczekaj, aż obraz się wyklaruje.",
+   "Wątpliwości, sprzeczne sygnały lub ukryte uczucia. Nie spiesz się z wnioskami.",
+   "Niejasne sytuacje i niepewne informacje. Sprawdź, zanim podpiszesz.",
+   "Poczekaj na jasność, zanim zdecydujesz."
+  ],
+  "sun": [
+   [
+    "Sukces",
+    "Radość",
+    "Jasność"
+   ],
+   "Jedna z najszczęśliwszych kart tarota. Słońce przynosi sukces, radość, ciepło i jasność. Sprawy idą dobrze, prawda wychodzi na jaw, a ty błyszczysz.",
+   "Szczęśliwa, ciepła i otwarta miłość. Radosny wspólny czas.",
+   "Sukces, uznanie i dobre pieniądze. Twoja praca lśni.",
+   "Ciesz się tym i dziel się swoim światłem."
+  ],
+  "judgement": [
+   [
+    "Przebudzenie",
+    "Druga szansa",
+    "Decyzja"
+   ],
+   "Wezwanie, którego nie da się zignorować. Sąd Ostateczny to odnowa, ważna decyzja i druga szansa. Przeszłość zostaje rozliczona, a ty wchodzisz na nowy poziom.",
+   "Wraca związek z przeszłości lub nadchodzi rozstrzygająca chwila w miłości.",
+   "Duża decyzja lub powołanie do nowej roli. Odpowiedz na nie.",
+   "Wsłuchaj się w wezwanie i podejmij decyzję."
+  ],
+  "world": [
+   [
+    "Dopełnienie",
+    "Spełnienie",
+    "Sukces"
+   ],
+   "Cykl się domyka i osiągasz cel. Świat przynosi spełnienie, sukces, podróże i poczucie, że wszystko jest na swoim miejscu. To chwila prawdziwego osiągnięcia.",
+   "Pełny, szczęśliwy związek i spełnienie obietnicy.",
+   "Osiągnięty cel, ukończony projekt lub sukces za granicą.",
+   "Świętuj to, co udało się osiągnąć, a potem zacznij nowy cykl."
+  ],
+  "wands-1": [
+   [
+    "Iskra",
+    "Natchnienie",
+    "Nowy projekt"
+   ],
+   "Nowa iskra energii i silna chęć, by zacząć. Rodzi się pomysł, projekt lub pasja i stoi za tym prawdziwa moc.",
+   "Nowe przyciąganie i silna namiętność. Śmiały pierwszy ruch działa.",
+   "Nowy projekt lub oferta pracy. Zacznij teraz, póki ogień płonie.",
+   "Wprowadź pomysł w czyn jeszcze dziś."
+  ],
+  "wands-2": [
+   [
+    "Planowanie",
+    "Decyzja",
+    "Horyzonty"
+   ],
+   "Masz świat w dłoniach i patrzysz na to, co możliwe. Czas zaplanować następny krok i wybrać kierunek, być może daleko od domu.",
+   "Myśli o tym, dokąd zmierza związek. Wybór dotyczący odległości lub przyszłości.",
+   "Plany rozwoju lub pracy za granicą. Wybierz kierunek.",
+   "Ułóż plan, a potem się go trzymaj."
+  ],
+  "wands-3": [
+   [
+    "Ekspansja",
+    "Postęp",
+    "Czekanie na wyniki"
+   ],
+   "To, co się zaczęło, zaczyna rosnąć. Wysiłki posuwają się naprzód, a z daleka przychodzą wieści lub wyniki.",
+   "Związek się rozwija lub miłość przychodzi przez podróż czy odległość.",
+   "Rozwój, handel z zagranicą i dobre wieści o projekcie.",
+   "Patrz przed siebie: wysiłki się opłacają."
+  ],
+  "wands-4": [
+   [
+    "Świętowanie",
+    "Dom",
+    "Stabilność"
+   ],
+   "Szczęśliwy, stabilny moment wart świętowania. Dom, rodzina i ważny etap.",
+   "Zaręczyny, ślub lub wspólne zamieszkanie. Radosny krok.",
+   "Projekt ukończony i uczczony. Stabilne środowisko pracy.",
+   "Świętuj to, co masz za sprawą własnej pracy."
+  ],
+  "wands-5": [
+   [
+    "Rywalizacja",
+    "Konflikt",
+    "Napięcie"
+   ],
+   "Wiele głosów i małe bitwy. Rywalizacja i spory wystawiają cię na próbę, ale też popychają, by się wykazać.",
+   "Kłótnie i nieporozumienia. Rozmawiajcie spokojnie, zamiast walczyć.",
+   "Silna konkurencja w pracy. Pokaż, co potrafisz.",
+   "Nie marnuj energii na drobne utarczki."
+  ],
+  "wands-6": [
+   [
+    "Zwycięstwo",
+    "Uznanie",
+    "Duma"
+   ],
+   "Sukces i publiczne uznanie. Wygrywasz, a inni to widzą.",
+   "Twoja miłość jest z ciebie dumna. Szczęśliwy, podziwiany związek.",
+   "Awans, pochwała lub publiczna wygrana.",
+   "Przyjmij sukces, na który masz pełne prawo."
+  ],
+  "wands-7": [
+   [
+    "Niezłomność",
+    "Obrona",
+    "Odwaga"
+   ],
+   "Bronisz swojej pozycji pod presją. Masz przewagę, więc ją utrzymaj.",
+   "Chroń związek przed wtrącaniem się z zewnątrz.",
+   "Konkurenci naciskają, ale utrzymasz miejsce, jeśli nie ustąpisz.",
+   "Stój przy swoim z pewnością siebie."
+  ],
+  "wands-8": [
+   [
+    "Szybkość",
+    "Wiadomości",
+    "Ruch"
+   ],
+   "Sprawy toczą się teraz szybko. Wiadomości, nowiny i błyskawiczne zwroty przychodzą jeden po drugim.",
+   "Wiadomości, szybkie postępy lub miłość od pierwszego wejrzenia.",
+   "Szybkie odpowiedzi, podróże i prędkie efekty.",
+   "Działaj szybko, póki wszystko płynie."
+  ],
+  "wands-9": [
+   [
+    "Odporność",
+    "Ostrożność",
+    "Ostatni wysiłek"
+   ],
+   "Zmęczenie jest duże, ale meta blisko. Zachowaj czujność i wytrzymaj jeszcze trochę.",
+   "Dawne rany uczą ostrożności. Otwieraj się powoli.",
+   "Ostatni zryw przed sukcesem. Nie poddawaj się teraz.",
+   "Wytrzymaj: koniec jest blisko."
+  ],
+  "wands-10": [
+   [
+    "Ciężar",
+    "Odpowiedzialność",
+    "Przeciążenie"
+   ],
+   "Dźwigasz za dużo w pojedynkę. Cel jest blisko, ale ciężar duży.",
+   "Jedna osoba ciągnie cały związek. Podzielcie się ciężarem.",
+   "Za dużo pracy i stresu. Deleguj.",
+   "Odłóż to, czego nie musisz dźwigać."
+  ],
+  "wands-page": [
+   [
+    "Entuzjazm",
+    "Wiadomości",
+    "Odkrywanie"
+   ],
+   "Świeży zapał i ekscytujące wieści. Ciekawy początek pełen pomysłów.",
+   "Zalotny flirt lub nowa, ekscytująca wiadomość.",
+   "Nowy pomysł, kurs lub mały obiecujący początek.",
+   "Idź za ciekawością."
+  ],
+  "wands-knight": [
+   [
+    "Przygoda",
+    "Namiętność",
+    "Działanie"
+   ],
+   "Śmiałe działanie, energia i przygoda. Ruszasz szybko i z pasją.",
+   "Namiętna, ekscytująca miłość, czasem impulsywna.",
+   "Szybka zmiana, podróż lub odważny krok zawodowy.",
+   "Działaj śmiało, ale kończ to, co zaczynasz."
+  ],
+  "wands-queen": [
+   [
+    "Pewność siebie",
+    "Ciepło",
+    "Charyzma"
+   ],
+   "Pewność, ciepło i magnetyzm. Przyciągasz ludzi i prowadzisz urokiem.",
+   "Atrakcyjność, pewność siebie i ciepły, żywy związek.",
+   "Przywództwo dzięki charyzmie. Twoja obecność zdobywa klientów.",
+   "Pokaż się z pewnością siebie."
+  ],
+  "wands-king": [
+   [
+    "Przywództwo",
+    "Wizja",
+    "Przedsiębiorczość"
+   ],
+   "Wrodzony talent przywódczy i wizja. Widzisz całość i inspirujesz innych, by szli za tobą.",
+   "Silny, namiętny partner, który przejmuje inicjatywę.",
+   "Wizja biznesowa, kierowanie i wielkie projekty.",
+   "Prowadź z wizją i odwagą."
+  ],
+  "cups-1": [
+   [
+    "Nowa miłość",
+    "Uczucie",
+    "Przepełnione serce"
+   ],
+   "Nowy emocjonalny początek i przepełnione serce. Miłość, życzliwość i radość wlewają się w twoje życie.",
+   "Nowa miłość lub głębokie odnowienie uczuć.",
+   "Praca, którą kochasz, lub twórczy start poruszający ludzi.",
+   "Otwórz serce na to, co nadchodzi."
+  ],
+  "cups-2": [
+   [
+    "Partnerstwo",
+    "Przyciąganie",
+    "Zjednoczenie"
+   ],
+   "Silna, wzajemna więź dwojga ludzi. Przyciąganie, zrozumienie i spotkanie serc.",
+   "Wzajemna miłość, nowy związek lub pojednanie.",
+   "Dobra spółka lub umowa korzystna dla obu stron.",
+   "Wyjdź drugiej osobie naprzeciw."
+  ],
+  "cups-3": [
+   [
+    "Przyjaźń",
+    "Świętowanie",
+    "Radość"
+   ],
+   "Przyjaciele, świętowanie i dzielone szczęście. Czas spotkań i dobrych wieści.",
+   "Zabawa i towarzyska miłość. Zbliżają was przyjaciele.",
+   "Praca zespołowa i udany wspólny projekt.",
+   "Świętuj z tymi, których kochasz."
+  ],
+  "cups-4": [
+   [
+    "Znudzenie",
+    "Wycofanie",
+    "Przegapiona szansa"
+   ],
+   "Czujesz nudę lub niedosyt i nie widzisz tego, co jest na wyciągnięcie ręki. Nowa szansa jest tuż przed tobą.",
+   "Emocjonalny dystans lub znudzenie. Spójrz na to, co już masz.",
+   "Pomijasz ofertę. Spójrz jeszcze raz, zanim odmówisz.",
+   "Dostrzeż szansę przed sobą."
+  ],
+  "cups-5": [
+   [
+    "Żal",
+    "Strata",
+    "Smutek"
+   ],
+   "Skupiasz się na tym, co stracone, i zapominasz o tym, co zostało. Smutek jest prawdziwy, ale nie wszystko przepadło.",
+   "Żal po dawnej miłości. Przeżyj żałobę, a potem zwróć się ku temu, co zostało.",
+   "Rozczarowanie w pracy, ale coś nadal stoi.",
+   "Odwróć się: coś dobrego wciąż tam jest."
+  ],
+  "cups-6": [
+   [
+    "Wspomnienia",
+    "Dzieciństwo",
+    "Powrót"
+   ],
+   "Słodkie wspomnienia, przeszłość i niewinność. Wraca ktoś lub coś z dawnych lat.",
+   "Wraca dawna miłość lub czułe, niewinne uczucia.",
+   "Powrót do dawnej dziedziny lub starego kontaktu pomaga.",
+   "Zabierz ze sobą to, co w przeszłości najlepsze."
+  ],
+  "cups-7": [
+   [
+    "Wybory",
+    "Złudzenie",
+    "Marzenia na jawie"
+   ],
+   "Wiele opcji, ale nie wszystkie są prawdziwe. Marzenia są piękne, lecz trzeba wybrać jedno i myśleć realnie.",
+   "Wahanie między opcjami lub złudzenia w miłości.",
+   "Za dużo pomysłów. Wybierz jedną realną ścieżkę.",
+   "Oddziel marzenia od rzeczywistości."
+  ],
+  "cups-8": [
+   [
+    "Odejście",
+    "Poszukiwanie",
+    "Pójście dalej"
+   ],
+   "Zostawiasz coś, co już cię nie wypełnia, by szukać czegoś głębszego.",
+   "Odejście ze związku, który nie daje spełnienia.",
+   "Odejście z pracy w poszukiwaniu większego sensu.",
+   "Zostaw to, co już nie karmi twojej duszy."
+  ],
+  "cups-9": [
+   [
+    "Spełnione życzenie",
+    "Zadowolenie",
+    "Przyjemność"
+   ],
+   "Karta życzeń. To, czego pragniesz, się spełnia i przynosi zadowolenie oraz szczęście.",
+   "Szczęście i spełnienie w miłości. Życzenie się spełnia.",
+   "Wygoda, sukces i cieszenie się owocami pracy.",
+   "Wypowiedz życzenie i ciesz się nim."
+  ],
+  "cups-10": [
+   [
+    "Rodzina",
+    "Harmonia",
+    "Trwałe szczęście"
+   ],
+   "Trwałe szczęście, kochająca rodzina i pełne serce. Wszystko jest w harmonii.",
+   "Szczęśliwy dom, małżeństwo i kochająca rodzina.",
+   "Równowaga między pracą a domem i stabilna radość.",
+   "Ciesz się bliskimi."
+  ],
+  "cups-page": [
+   [
+    "Słodka wiadomość",
+    "Wrażliwość",
+    "Kreatywność"
+   ],
+   "Miła wiadomość, romantyczna niespodzianka lub twórczy pomysł. Pojawiają się delikatne uczucia.",
+   "Miłosna wiadomość lub nieśmiały, czuły początek.",
+   "Praca twórcza i intuicyjny pomysł.",
+   "Wsłuchaj się w swoje delikatne uczucia."
+  ],
+  "cups-knight": [
+   [
+    "Romans",
+    "Propozycja",
+    "Urok"
+   ],
+   "Nadchodzą romans i uczuciowa propozycja. Czarująca osoba lub płynące z serca wyznanie.",
+   "Romantyczna propozycja, kwiaty lub wyznanie miłości.",
+   "Atrakcyjna oferta zgodna z twoimi pasjami.",
+   "Idź za sercem, z otwartymi oczami."
+  ],
+  "cups-queen": [
+   [
+    "Współczucie",
+    "Intuicja",
+    "Troska"
+   ],
+   "Głębokie współczucie, inteligencja emocjonalna i intuicja. Rozumiesz innych i o nich dbasz.",
+   "Kochający, troskliwy i lojalny partner.",
+   "Praca opiekuńcza, doradztwo i sztuka rozkwitają.",
+   "Dbaj o innych, ale i o siebie."
+  ],
+  "cups-king": [
+   [
+    "Równowaga emocjonalna",
+    "Mądrość",
+    "Spokój"
+   ],
+   "Spokój, mądrość i panowanie nad emocjami. Zachowujesz równowagę nawet na wysokich falach.",
+   "Dojrzały, wierny i stabilny uczuciowo partner.",
+   "Spokojne przywództwo i mądre decyzje.",
+   "Zachowaj spokój i decyduj mądrze."
+  ],
+  "swords-1": [
+   [
+    "Jasność",
+    "Prawda",
+    "Przełom"
+   ],
+   "Jasna myśl przecina zamęt. Prawda wychodzi na jaw i widzisz, co robić.",
+   "Szczera rozmowa oczyszcza atmosferę między wami.",
+   "Przełom, jasna decyzja lub zwycięski pomysł.",
+   "Powiedz prawdę jasno."
+  ],
+  "swords-2": [
+   [
+    "Niezdecydowanie",
+    "Impas",
+    "Unikanie"
+   ],
+   "Unikasz wyboru i tkwisz między dwiema opcjami. Spokój przyjdzie dopiero po decyzji.",
+   "Unikasz rozmowy lub decyzji w sprawie związku.",
+   "Impas. Zbierz fakty i wybierz.",
+   "Otwórz oczy i zdecyduj."
+  ],
+  "swords-3": [
+   [
+    "Złamane serce",
+    "Ból",
+    "Bolesna prawda"
+   ],
+   "Bolesna prawda lub zranione uczucia. Teraz boli, ale otwiera drogę do uzdrowienia.",
+   "Zranienie, rozstanie lub przykre odkrycie. Daj sobie czas na zagojenie.",
+   "Rozczarowanie lub ostre słowa. Nie bierz tego do siebie.",
+   "Pozwól sobie na ból, a potem go puść."
+  ],
+  "swords-4": [
+   [
+    "Odpoczynek",
+    "Regeneracja",
+    "Pauza"
+   ],
+   "Czas odpocząć i odzyskać siły. Krok w tył teraz przywraca moc.",
+   "Spokojna przerwa w związku, by dojść do siebie.",
+   "Odpocznij przed następnym krokiem. Nie przepracowuj się.",
+   "Odpocznij: siły wrócą."
+  ],
+  "swords-5": [
+   [
+    "Konflikt",
+    "Gorzkie zwycięstwo",
+    "Ego"
+   ],
+   "Walka, w której nawet zwycięzca coś traci. Zastanów się, czy ta bitwa jest tego warta.",
+   "Kłótnie, w których przegrywają obie strony. Wybierz pokój.",
+   "Napięcie i rywalizacja w pracy. Unikaj brudnych gier.",
+   "Nie każdą bitwę warto wygrać."
+  ],
+  "swords-6": [
+   [
+    "Pójście dalej",
+    "Przejście",
+    "Spokojniejsze wody"
+   ],
+   "Zostawiasz trudną sytuację i płyniesz ku spokojniejszym dniom.",
+   "Ból zostaje za wami. Związek się uspokaja.",
+   "Przejście do lepszego miejsca lub pracy albo podróż.",
+   "Idź naprzód: przed tobą spokojniejsze dni."
+  ],
+  "swords-7": [
+   [
+    "Oszustwo",
+    "Strategia",
+    "Skrytość"
+   ],
+   "Ktoś nie mówi całej prawdy albo potrzebna jest sprytna strategia. Pilnuj pleców.",
+   "Tajemnice lub nieszczerość. Uważaj, komu ufasz.",
+   "Chroń swoje pomysły i wszystko sprawdzaj.",
+   "Działaj sprytnie i ostrożnie."
+  ],
+  "swords-8": [
+   [
+    "Poczucie uwięzienia",
+    "Lęk",
+    "Ograniczenia"
+   ],
+   "Czujesz się jak w pułapce, ale to więzienie jest głównie w głowie. Wyjście jest bliżej, niż myślisz.",
+   "Lęk powstrzymuje cię w miłości. Masz więcej wolności, niż czujesz.",
+   "W pracy czujesz, że stoisz w miejscu. Szukaj wyjścia, którego jeszcze nie próbujesz.",
+   "Zdejmij opaskę z oczu: możesz wyjść."
+  ],
+  "swords-9": [
+   [
+    "Niepokój",
+    "Zmartwienie",
+    "Bezsenne noce"
+   ],
+   "Zamartwianie się i natłok myśli nie dają spać. Większość tego, czego się boisz, się nie wydarzy.",
+   "Niepokój o związek. Rozmawiaj zamiast wyobrażać sobie.",
+   "Stres o pracę lub pieniądze. Zrób plan zamiast się martwić.",
+   "Uspokój myśli: nie jest tak źle, jak się wydaje."
+  ],
+  "swords-10": [
+   [
+    "Zakończenie",
+    "Dno",
+    "Uwolnienie"
+   ],
+   "Trudny koniec, ale najgorsze już za tobą. Odtąd może być tylko lepiej.",
+   "Koniec bolesnej historii. Po nim nowy świt.",
+   "Bolesny koniec w pracy, a potem nowy początek.",
+   "Zaakceptuj koniec: po nim wschodzi słońce."
+  ],
+  "swords-page": [
+   [
+    "Ciekawość",
+    "Wiadomości",
+    "Czujność"
+   ],
+   "Ciekawość, nowe pomysły i bystre oczy. Nadchodzą wieści lub informacje.",
+   "Uważaj na słowa i wiadomości. Zadawaj pytania.",
+   "Nauka, badanie i nowe informacje ci pomagają.",
+   "Pytaj, ucz się i zachowaj czujność."
+  ],
+  "swords-knight": [
+   [
+    "Szybkość",
+    "Bezpośredniość",
+    "Ambicja"
+   ],
+   "Szybkość, bezpośredniość i determinacja. Pędzisz naprzód, czasem za szybko.",
+   "Bezpośrednie słowa i szybkie ruchy. Unikaj szorstkości.",
+   "Śmiałe, szybkie działanie przynosi efekty.",
+   "Działaj szybko, ale najpierw pomyśl."
+  ],
+  "swords-queen": [
+   [
+    "Niezależność",
+    "Jasność",
+    "Szczerość"
+   ],
+   "Jasny umysł, niezależność i szczerość. Widzisz przez kłamstwa.",
+   "Szczera miłość i jasne granice.",
+   "Trzeźwy osąd i mocna komunikacja.",
+   "Mów jasno i stawiaj granice."
+  ],
+  "swords-king": [
+   [
+    "Intelekt",
+    "Autorytet",
+    "Uczciwość"
+   ],
+   "Logika, autorytet i sprawiedliwe decyzje. Teraz prowadzi rozum.",
+   "Mądry, rozsądny partner lub decyzja podjęta rozumem.",
+   "Wiedza fachowa, autorytet prawny lub zawodowy.",
+   "Decyduj logicznie i sprawiedliwie."
+  ],
+  "pentacles-1": [
+   [
+    "Nowe pieniądze",
+    "Okazja",
+    "Solidny start"
+   ],
+   "Prawdziwa materialna szansa: nowy dochód, praca lub solidny start.",
+   "Stabilny, poważny początek w miłości.",
+   "Oferta pracy, nowy dochód lub dobra inwestycja.",
+   "Weź tę solidną okazję."
+  ],
+  "pentacles-2": [
+   [
+    "Równowaga",
+    "Żonglowanie",
+    "Elastyczność"
+   ],
+   "Żonglujesz kilkoma sprawami naraz. Zachowaj elastyczność i równowagę.",
+   "Godzenie miłości z zabieganym życiem.",
+   "Zarządzanie pieniędzmi i zadaniami. Trzymaj porządek.",
+   "Zachowaj elastyczność i równowagę."
+  ],
+  "pentacles-3": [
+   [
+    "Praca zespołowa",
+    "Umiejętność",
+    "Uznanie"
+   ],
+   "Twoje umiejętności zostają docenione, a praca w zespole buduje coś trwałego.",
+   "Budowanie związku razem, krok po kroku.",
+   "Współpraca, solidna robota i uznanie.",
+   "Pracuj z innymi i rób to dobrze."
+  ],
+  "pentacles-4": [
+   [
+    "Bezpieczeństwo",
+    "Kontrola",
+    "Trzymanie się"
+   ],
+   "Mocno trzymasz to, co masz. Bezpieczeństwo jest dobre, ale zbytnia kontrola blokuje przepływ.",
+   "Zaborczość lub lęk przed stratą. Poluzuj uścisk.",
+   "Oszczędność i stabilność, ale bez skąpstwa.",
+   "Trzymaj to, co ważne, resztę puść."
+  ],
+  "pentacles-5": [
+   [
+    "Trudności",
+    "Zmartwienie",
+    "Poczucie wykluczenia"
+   ],
+   "Trudny czas z pieniędzmi lub wsparciem. Pomoc jest bliżej, niż myślisz, więc o nią poproś.",
+   "Poczucie odsunięcia lub samotności. Wyciągnij rękę.",
+   "Zmartwienia o pieniądze. Szukaj pomocy i rady.",
+   "Poproś o pomoc: drzwi są otwarte."
+  ],
+  "pentacles-6": [
+   [
+    "Hojność",
+    "Dawanie",
+    "Wsparcie"
+   ],
+   "Dawanie i branie w równowadze. Przychodzi pomoc albo to ty komuś pomagasz.",
+   "Hojna miłość i równowaga między dawaniem a braniem.",
+   "Wsparcie, podwyżka lub spłacona pożyczka.",
+   "Dawaj hojnie i przyjmuj też pomoc."
+  ],
+  "pentacles-7": [
+   [
+    "Cierpliwość",
+    "Inwestycja",
+    "Czekanie na plon"
+   ],
+   "Ziarno jest zasiane i teraz czekasz. Efekty przyjdą, choć nie z dnia na dzień.",
+   "Związek, który potrzebuje czasu, by urosnąć.",
+   "Inwestycja długoterminowa. Miej cierpliwość do wyników.",
+   "Cierpliwości: żniwa nadchodzą."
+  ],
+  "pentacles-8": [
+   [
+    "Ciężka praca",
+    "Mistrzostwo",
+    "Nauka"
+   ],
+   "Skupienie, ćwiczenie i doskonalenie rzemiosła. Twój wysiłek buduje prawdziwe umiejętności.",
+   "Praca nad związkiem z zaangażowaniem.",
+   "Ciężka praca, szkolenie i doskonalenie się opłacają.",
+   "Dalej szlifuj swój fach."
+  ],
+  "pentacles-9": [
+   [
+    "Niezależność",
+    "Komfort",
+    "Nagroda dla siebie"
+   ],
+   "Wygoda, niezależność i cieszenie się owocami pracy.",
+   "Pewność siebie i związek szanujący twoją niezależność.",
+   "Niezależność finansowa i wygodne życie.",
+   "Ciesz się tym, co udało się zarobić."
+  ],
+  "pentacles-10": [
+   [
+    "Bogactwo",
+    "Rodzina",
+    "Dziedzictwo"
+   ],
+   "Trwałe bogactwo, bezpieczeństwo rodziny i stabilne dziedzictwo.",
+   "Trwały, rodzinny związek.",
+   "Długoterminowe bezpieczeństwo finansowe i rodzinny biznes.",
+   "Buduj na długie lata."
+  ],
+  "pentacles-page": [
+   [
+    "Studia",
+    "Okazja",
+    "Nowa umiejętność"
+   ],
+   "Chętny uczeń i nowa okazja, by zbudować coś prawdziwego.",
+   "Szczery, powolny i stały początek.",
+   "Kurs, nowa praca lub praktyczna szansa.",
+   "Naucz się czegoś pożytecznego."
+  ],
+  "pentacles-knight": [
+   [
+    "Solidność",
+    "Rutyna",
+    "Stały postęp"
+   ],
+   "Powoli, stabilnie i solidnie. Ciężka praca posuwa cię krok po kroku.",
+   "Lojalny partner, na którym można polegać.",
+   "Konsekwentna praca i powolne, ale pewne efekty.",
+   "Idź dalej równym krokiem."
+  ],
+  "pentacles-queen": [
+   [
+    "Opiekuńczość",
+    "Praktyczność",
+    "Komfort"
+   ],
+   "Praktyczność, hojność i troska. Tworzysz wygodę i bezpieczeństwo dla innych.",
+   "Ciepły, troskliwy partner kochający dom.",
+   "Dobre zarządzanie pieniędzmi i wygodne życie.",
+   "Dbaj o dom i swoje zasoby."
+  ],
+  "pentacles-king": [
+   [
+    "Bogactwo",
+    "Sukces",
+    "Bezpieczeństwo"
+   ],
+   "Bogactwo, sukces i stabilność. Budujesz i chronisz to, co zbudowane.",
+   "Stabilny, hojny i opiekuńczy partner.",
+   "Sukces w biznesie, majątek i bezpieczne inwestycje.",
+   "Buduj majątek z mądrością."
+  ]
+ },
+ "topicsUi": {
+  "ask": "Wybierz, czego dotyczy wróżba",
+  "general": "Ogólna",
+  "love": "Miłość",
+  "feelings": "Uczucia tej osoby",
+  "work": "Praca",
+  "money": "Pieniądze",
+  "health": "Zdrowie",
+  "study": "Nauka",
+  "feelingsTitle": "Co czuje do ciebie osoba, o której myślisz",
+  "feelingsHint": "Przed losowaniem pomyśl o osobie, która chodzi ci po głowie.",
+  "meaning": "Znaczenie ogólne"
+ },
+ "more": {
+  "fool": [
+   "Ta osoba czuje do ciebie lekkie, zalotne przyciąganie i uwielbia być z tobą bez presji. Uczucia są prawdziwe, ale o zobowiązaniu jeszcze nie myśli.",
+   "Znikąd pojawia się nowa szansa na pieniądze. Ryzykuj tylko małą kwotą i nie wydawaj wszystkiego w przypływie emocji.",
+   "Świeża energia i chęć ruchu. Zacznij nowy zdrowy nawyk i uważaj na drobne upadki i urazy.",
+   "Zaczyna się nowy kurs lub kierunek. Zanurz się w nauce i od pierwszego dnia planuj czas."
+  ],
+  "magician": [
+   "Ta osoba widzi w tobie kogoś wyjątkowego i chce zwrócić twoją uwagę. Czeka na wyraźny znak od ciebie, zanim zrobi ruch.",
+   "Twoje umiejętności przynoszą pieniądze. Dobry czas, by sprzedać usługę, założyć małą firmę lub poprosić o wyższą stawkę.",
+   "Energia jest mocna, a ciało idzie za twoimi decyzjami. Trzymaj się jasnego planu snu i jedzenia, a szybko zobaczysz efekty.",
+   "Bystry umysł i szybkie pojmowanie. Świetny czas na egzaminy, prezentacje i projekty."
+  ],
+  "high-priestess": [
+   "Ta osoba ma do ciebie głębokie uczucia, ale je skrywa. Obserwuje cię po cichu i myśli o tobie więcej, niż mówi.",
+   "Na razie zachowaj plany finansowe dla siebie. Niedługo wyjdzie na jaw ukryta informacja, więc poczekaj na nią przed dużą decyzją.",
+   "Słuchaj sygnałów ciała. Odpoczynek, dość snu i spokój są teraz najważniejsze.",
+   "Prawdziwe zrozumienie wygrywa z wkuwaniem. Ucz się spokojnie, we własnym rytmie, i ufaj instynktowi na egzaminie."
+  ],
+  "empress": [
+   "Ta osoba czuje do ciebie czułość i chce o ciebie dbać. Widzi w tobie kogoś wartego troski i wyobraża sobie wspólną przyszłość.",
+   "Obfitość i dobre dochody. Pieniądze płyną z pracy, którą lubisz, a to, co teraz zainwestujesz, urośnie.",
+   "Dobre zdrowie i ciepła energia. Zadbaj o jedzenie i odpoczynek i daj ciału czas na łonie natury.",
+   "Nauka sprawia przyjemność, a wyniki rosną krok po kroku. Przedmioty twórcze i artystyczne idą ci szczególnie dobrze."
+  ],
+  "emperor": [
+   "Ta osoba traktuje cię poważnie i chce cię chronić. Mało mówi o uczuciach, ale pragnie czegoś stabilnego.",
+   "Stabilność finansowa dzięki porządkowi. Ustal jasny budżet, trzymaj się go, a wynik jest pewny.",
+   "Dyscyplina utrzymuje zdrowie. Stały rytm snu i ruchu wzmacnia, więc łagodź stres płynący z obowiązków.",
+   "Sukces przychodzi dzięki planowaniu i dyscyplinie. Ścisły plan nauki da najlepsze wyniki."
+  ],
+  "hierophant": [
+   "Ta osoba myśli o tobie poważnie i chce porządnego związku pełnego szacunku. Liczy się dla niej zdanie rodziny i działa tradycyjnymi krokami.",
+   "Pieniądze przychodzą bezpiecznymi, znanymi drogami. Przed inwestycją porozmawiaj z ekspertem.",
+   "Trzymaj się zaleceń lekarza i sprawdzonych metod. Regularne badania i stałe zdrowe nawyki cię chronią.",
+   "Świetny czas na naukę formalną i certyfikaty. Nauczyciel lub mentor bardzo pomaga."
+  ],
+  "lovers": [
+   "Ta osoba czuje do ciebie silne przyciąganie i prawdziwą miłość. Masz w jej życiu wyjątkowe miejsce, a uczucie jest wzajemne.",
+   "Ważny wybór finansowy między dwiema opcjami. Wybierz to, co zgodne z twoimi wartościami; spółki teraz się udają.",
+   "Liczy się równowaga serca i ciała. Szczęście w uczuciach widać po zdrowiu, więc trzymaj się z dala od źródeł stresu.",
+   "Ważny wybór między dwoma przedmiotami lub drogami. Wybierz to, co naprawdę kochasz; pomaga nauka z kimś z grupy."
+  ],
+  "chariot": [
+   "Ta osoba mocno cię pragnie i zbliża się z pewnością siebie. Jej uczucia są śmiałe i chce zdobyć twoje serce.",
+   "Szybki postęp finansowy dzięki determinacji. Ciężka praca przynosi zysk, więc unikaj lekkomyślnych wydatków.",
+   "Mocna energia i wytrzymałość. Ruch bardzo ci służy, ale uważaj na przemęczenie.",
+   "Sukces dzięki determinacji. Trzymaj się celu bez rozpraszania, a wynikiem będzie wyraźna wygrana."
+  ],
+  "strength": [
+   "Ta osoba ma do ciebie spokojne, cierpliwe i głębokie uczucia. Wiele dla ciebie znosi i kocha stale.",
+   "Cierpliwość i spokój poprawiają finanse. Nigdy nie decyduj o pieniądzach w nerwach.",
+   "Wewnętrzna siła pomaga wracać do zdrowia. Opanowanie stresu i gniewu to teraz najważniejszy krok.",
+   "Z cierpliwością poradzisz sobie z trudnymi przedmiotami. Nie ulegaj presji; masz więcej siły niż egzamin."
+  ],
+  "hermit": [
+   "Ta osoba myśli o tobie, ale się wycofała i jest teraz zamknięta w sobie. Potrzebuje czasu, by zrozumieć uczucia, zanim się zbliży.",
+   "Czas na ostrożność i planowanie finansów. Spokojnie przejrzyj wydatki i unikaj ryzyka.",
+   "Potrzebujesz odpoczynku, ciszy i dystansu od presji. Sen i samotne spacery przywrócą energię.",
+   "Głębokie skupienie i nauka w samotności. Badanie i ciche czytanie dają najlepsze wyniki."
+  ],
+  "wheel": [
+   "Uczucia tej osoby obracają się na twoją korzyść. Los was zbliża, a to, co stało w miejscu, znów rusza.",
+   "Nagła poprawa finansów i łut szczęścia. Szybko chwyć szansę; szczęście jest teraz po twojej stronie.",
+   "Po trudnym okresie wraca energia. Zmiana rutyny daje dobry efekt.",
+   "Zmiana na korzyść i wynik lepszy od oczekiwanego. Szczęście pomaga, a wysiłek robi resztę."
+  ],
+  "justice": [
+   "Ta osoba myśli o tobie trzeźwo i uczciwie. Chce zrównoważonej, szczerej relacji i ceni twoją otwartość.",
+   "Umowa, zaległa płatność lub sprawa finansowa rozstrzyga się sprawiedliwie. Dokładnie sprawdź dokumenty.",
+   "Równowaga to klucz do zdrowia. Zachowaj umiar w jedzeniu, pracy i śnie, a ciało odzyska balans.",
+   "Wyniki odpowiadają wysiłkowi. Ciężka praca zostaje uczciwie nagrodzona, a egzaminy są sprawiedliwe."
+  ],
+  "hanged-man": [
+   "Uczucia tej osoby są zawieszone i niepewne. Kocha, ale nie wie, jak postąpić, i potrzebuje czasu.",
+   "Chwilowy zastój w finansach. Nie podejmuj teraz dużych decyzji i spójrz na sytuację inaczej.",
+   "Ciało prosi, by się zatrzymać i odpocząć. Zwolnij i daj sobie czas na regenerację.",
+   "Chwilowe opóźnienie lub trudny przedmiot. Zmień sposób nauki, a trudne stanie się jasne."
+  ],
+  "death": [
+   "Uczucia tej osoby przechodzą wielką zmianę. Jej zachowanie wobec ciebie się zmienia i relacja wchodzi w nowy etap.",
+   "Kończy się stare źródło dochodu i zaczyna nowe. Utnij wydatki, które nic ci nie dają.",
+   "Czas porzucić wyczerpujący nawyk i otworzyć nowy rozdział dla zdrowia. Zmiana rozpoczęta teraz odnawia energię.",
+   "Jeden etap nauki się kończy, a drugi zaczyna. Porzuć stary sposób uczenia się i spróbuj nowego."
+  ],
+  "temperance": [
+   "Ta osoba czuje się przy tobie swobodnie i spokojnie. Zrównoważona relacja, która rośnie powoli i stale.",
+   "Równowaga finansowa dzięki umiarowi. Ani rozrzutności, ani skąpstwa, a dochody rosną krok po kroku.",
+   "Spokojne zdrowienie i równowaga. Umiar we wszystkim to twoje lekarstwo, i pij dużo wody.",
+   "Stały postęp. Ucz się po trochu codziennie zamiast wkuwać na ostatnią chwilę."
+  ],
+  "devil": [
+   "Tę osobę mocno do ciebie ciągnie, ale w uczuciach jest przywiązanie i chęć posiadania. Uważaj na zazdrość i kontrolę.",
+   "Uważaj na długi, rozrzutność i pokusy. Wytnij nawyk, który drenuje portfel.",
+   "Zły nawyk odbija się na zdrowiu. Nazwij go i jeszcze dziś zacznij się go pozbywać.",
+   "Rozproszenie, telefon lub odkładanie. Usuń to, co cię odciąga, a osiągniesz sukces."
+  ],
+  "tower": [
+   "Uczucia tej osoby dotyka nagły wstrząs. Wychodzi prawda i zmienia to, jak cię widzi.",
+   "Nagły wydatek lub niespodziewana zmiana dochodów. Odłóż trochę na czarną godzinę.",
+   "Nagłe obciążenie ciała i nerwów. Odpocznij i nie odkładaj badań, jeśli coś jest nie tak.",
+   "Niespodzianka na egzaminie lub zmiana planu. Nie polegaj tylko na pamięci; bądź gotowym na wszystko."
+  ],
+  "star": [
+   "Ta osoba widzi w tobie nadzieję i piękno i czuje szczerze. Twoja obecność daje jej spokój.",
+   "Po trudnym czasie finanse się poprawiają. Wraca nadzieja, a dochody rosną krok po kroku.",
+   "Zdrowienie i odnowiona energia. Zdrowie się poprawia, a spokój ducha pomaga ciału.",
+   "Zachęcające wyniki i prawdziwa nadzieja na sukces. Idź dalej; to dobra droga."
+  ],
+  "moon": [
+   "Uczucia tej osoby są niejasne i zmienne. Nie pokazuje całej prawdy, więc nie buduj na samych słowach.",
+   "Informacje finansowe są niejasne. Unikaj mętnych interesów i sprawdź dwa razy, zanim podpiszesz lub zapłacisz.",
+   "Zmartwienia i słaby sen zabierają energię. Uporządkuj sen i wycisz myśli przed snem.",
+   "Zamęt i brak jasności. Pytaj o to, czego nie rozumiesz, zamiast zgadywać."
+  ],
+  "sun": [
+   "Ta osoba czuje przy tobie prawdziwe szczęście i uwielbia twoją obecność. Uczucia są jasne, ciepłe i jawne.",
+   "Sukces finansowy i dobre dochody. Idealny czas na projekty i prośby o pieniądze.",
+   "Znakomite zdrowie i wysoka energia. Słońce, ruch i śmiech dodają sił.",
+   "Sukces i najwyższe oceny. Wyniki są świetne, a wysiłek widzą wszyscy."
+  ],
+  "judgement": [
+   "Ta osoba na nowo myśli o waszej relacji i chce nowej szansy. Dawne uczucia wracają z mocą.",
+   "Druga szansa finansowa. Wraca to, co wcześniej umknęło, więc decyduj mądrze.",
+   "Odnowa i zdrowienie. Czas podjąć ważną decyzję zdrowotną i wprowadzić ją w życie.",
+   "Druga szansa lub ważny wynik. Poprawka lub nowe podejście się udaje."
+  ],
+  "world": [
+   "Ta osoba czuje się przy tobie spełniona i widzi w tobie tę właściwą osobę. Chce pełnego, trwałego związku.",
+   "Cel finansowy osiągnięty i przychodzi pełna stabilność. Czas zebrać to, na co trwała praca.",
+   "Równowaga, dobre zdrowie i pełne wyzdrowienie. Trzymaj się tego, co udało się osiągnąć.",
+   "Ukończenie studiów lub etapu z sukcesem. Cel w nauce osiągnięty."
+  ],
+  "wands-1": [
+   "Nowe przyciąganie i silna iskra. Ta osoba czuje prawdziwe podekscytowanie i chce się zbliżyć.",
+   "Nowa szansa na dochód lub start projektu. Działaj szybko.",
+   "Wysoka energia i chęć ruchu. Zacznij nowy sport.",
+   "Zapał do świeżego startu. Zabierz się za trudny przedmiot teraz, póki jest motywacja."
+  ],
+  "wands-2": [
+   "Ta osoba myśli o przyszłości z tobą, ale się waha. Waży sprawy, zanim zrobi krok.",
+   "Zaplanuj następne źródło dochodu. Praca w innym mieście lub za granicą idzie dobrze.",
+   "Ułóż jasny plan zdrowotny i się go trzymaj.",
+   "Wybór uczelni lub kierunku. Myśl do przodu i planuj na lata."
+  ],
+  "wands-3": [
+   "Uczucia tej osoby rosną i widzi z tobą przyszłość, nawet mimo odległości.",
+   "Zyski przychodzą z daleka lub z handlu. To, co się zaczęło, rośnie.",
+   "Stopniowa poprawa. Wytrwaj, a zobaczysz efekt.",
+   "Dobre wyniki są w drodze, a studia za granicą to trafiony pomysł."
+  ],
+  "wands-4": [
+   "Ta osoba czuje się z tobą bezpiecznie i szczęśliwie i myśli o oficjalnym kroku lub uroczystości.",
+   "Stabilność finansowa i radosna okazja. Wydatek na dom lub świętowanie.",
+   "Spokój ducha i stabilne zdrowie. Miły czas z rodziną dodaje sił.",
+   "Sukces wart świętowania. Etap nauki zaliczony."
+  ],
+  "wands-5": [
+   "Uczucia tej osoby są mieszane i dochodzi do drobnych sprzeczek. Pragnie cię, ale działa uparcie.",
+   "Rywalizacja o pieniądze lub spór finansowy. Spokojnie trzymaj się swojego.",
+   "Napięcie i zmęczenie od nadmiernej presji. Ogranicz kłótnie i znajdź czas na odpoczynek.",
+   "Ostra konkurencja na roku. Skup się na sobie, nie na innych."
+  ],
+  "wands-6": [
+   "Ta osoba jest z ciebie dumna i otwarcie cię podziwia. Widzi w tobie człowieka sukcesu.",
+   "Premia, podwyżka lub zysk, który wszyscy widzą.",
+   "Powrót do sił i wygrana po długim, męczącym okresie.",
+   "Sukces, najwyższe oceny i pochwały od wykładowców."
+  ],
+  "wands-7": [
+   "Ta osoba broni waszej relacji mimo sprzeciwów i mocno się ciebie trzyma.",
+   "Chronisz pieniądze pod presją. Nie oddawaj tego, co twoje.",
+   "Ciało walczy i potrzebuje wsparcia. Nie rezygnuj z odpoczynku.",
+   "Duża presja, ale możesz utrzymać pozycję. Nie cofaj się."
+  ],
+  "wands-8": [
+   "Szybkie uczucia i wiadomości w drodze. Ta osoba myśli o tobie i chce się teraz odezwać.",
+   "Pieniądze przychodzą szybko, a wieści finansowe są tuż-tuż.",
+   "Szybka poprawa, a podróż i ruch dobrze ci robią.",
+   "Szybkie efekty i wyraźny postęp. Wykorzystaj ten czas na intensywną naukę."
+  ],
+  "wands-9": [
+   "Ta osoba cię kocha, ale pilnuje się z powodu dawnej rany. Potrzebuje zapewnienia, zanim otworzy serce.",
+   "Ostrożność finansowa po trudnym czasie. Chroń oszczędności i wytrzymaj jeszcze trochę.",
+   "Wyczerpanie po długim wysiłku. Odpocznij, zanim ruszysz dalej.",
+   "Zmęczenie tuż przed metą. Wytrzymaj jeszcze chwilę; ostatni egzamin blisko."
+  ],
+  "wands-10": [
+   "Uczucia tej osoby są szczere, ale przytłaczają ją obowiązki i brakuje jej czasu nawet dla siebie.",
+   "Za dużo ciężarów finansowych. Rozłóż zobowiązania i nie dźwigaj wszystkiego w pojedynkę.",
+   "Zmęczenie nadmiarem obowiązków. Zmniejsz obciążenie i dbaj o plecy i ramiona.",
+   "Dużo przedmiotów i silna presja. Podziel materiał i zacznij od najważniejszego."
+  ],
+  "wands-page": [
+   "Ta osoba cię lubi i wysyła zalotne sygnały. Ciekawość i chęć poznania cię.",
+   "Mały pomysł przynosi dochód. Zacznij od niego.",
+   "Energia i żywość. Spróbuj nowego sportu.",
+   "Chęć nauczenia się czegoś nowego; krótki kurs się opłaca."
+  ],
+  "wands-knight": [
+   "Ta osoba pędzi ku tobie z wielką namiętnością, ale pochopnie. Ciesz się tym i uważaj na huśtawki nastroju.",
+   "Szybka decyzja finansowa. Pomyśl, zanim wydasz.",
+   "Wysoka energia; uważaj na urazy z brawury.",
+   "Dużo zapału, mało cierpliwości. Kończ to, co zaczynasz."
+  ],
+  "wands-queen": [
+   "Ta osoba widzi w tobie kogoś atrakcyjnego i pewnego siebie i podziwia twoją silną osobowość.",
+   "Pewność siebie przynosi pieniądze i klientów.",
+   "Dobre zdrowie i witalność. Dbaj o siebie tak, jak dbasz o innych.",
+   "Pewność i blask na prezentacjach i w dyskusjach."
+  ],
+  "wands-king": [
+   "Ta osoba pragnie cię poważnie i namiętnie i przejmuje inicjatywę w związku.",
+   "Mocna wizja finansowa i duży udany projekt.",
+   "Silna energia, więc nie przeciążaj ciała ponad siły.",
+   "Przywództwo i ambicja oraz długofalowe plany naukowe."
+  ],
+  "cups-1": [
+   "Rodzą się dla ciebie nowe, szczere uczucia. Serce tej osoby jest dla ciebie otwarte.",
+   "Początek dochodu z lubianej pracy albo pieniężny prezent.",
+   "Spokój ducha widać po ciele. Pij wodę i dbaj o swoje uczucia.",
+   "Nowa miłość do przedmiotu lub dziedziny. Nauka z pasją się udaje."
+  ],
+  "cups-2": [
+   "Wzajemne uczucia i prawdziwe przyciąganie. Ta osoba widzi w tobie właściwego partnera.",
+   "Udana spółka finansowa i układ korzystny dla obu stron.",
+   "Równowaga i lekkość dzięki wspierającej osobie u boku.",
+   "Nauka z kimś z grupy bardzo pomaga."
+  ],
+  "cups-3": [
+   "Ta osoba lubi spędzać z tobą czas i widzi w tobie i przyjaciela, i miłość. Zbliżają was znajomi.",
+   "Zysk z pracy w grupie lub okazji i większe wydatki na świętowanie.",
+   "Świetny nastrój, więc nie przesadzaj z zarywaniem nocy i jedzeniem.",
+   "Udana nauka w grupie i świętowanie wyników."
+  ],
+  "cups-4": [
+   "Ta osoba jest teraz chłodna i zamknięta w sobie i nie widzi, co jej dajesz.",
+   "Przed tobą leży szansa finansowa, którą pomijasz. Spójrz jeszcze raz.",
+   "Nuda i ospałość. Zmień rutynę i więcej się ruszaj.",
+   "Znudzenie nauką. Znajdź nową metodę, która obudzi zainteresowanie."
+  ],
+  "cups-5": [
+   "Ta osoba jest smutna i czegoś między wami żałuje. Myśli o przeszłości bardziej niż o teraźniejszości.",
+   "Strata lub rozczarowanie finansowe, ale to, co zostało, wystarczy, by zacząć od nowa.",
+   "Smutek zabiera energię. Porozmawiaj z kimś zaufanym.",
+   "Rozczarowujący wynik, ale wciąż można to nadrobić."
+  ],
+  "cups-6": [
+   "Ta osoba za tobą tęskni i wspomina dobre dni. Dawna miłość wraca.",
+   "Pieniądze z przeszłości lub pomoc od rodziny.",
+   "Czas w rodzinnym domu i dobre wspomnienia przynoszą ukojenie.",
+   "Powrót do wcześniejszego przedmiotu lub powtórka materiału się opłaca."
+  ],
+  "cups-7": [
+   "Uczucia tej osoby są niejasne i więcej sobie wyobraża, niż robi. Nie buduj na marzeniach.",
+   "Mnóstwo ofert, a część z nich to złudzenia. Wybieraj tylko realne.",
+   "Rozbiegane myśli i niepokój. Nie wierz we wszystko, co czytasz o zdrowiu; zapytaj specjalistę.",
+   "Rozdarcie między zbyt wieloma opcjami. Wybierz jeden cel i nad nim pracuj."
+  ],
+  "cups-8": [
+   "Ta osoba się oddala, bo nie znajduje tego, czego szuka. Uczucia stygną i pragnie czegoś głębszego.",
+   "Porzucenie dochodu, który nie daje satysfakcji, by szukać lepszego.",
+   "Odsuń się od tego, co wyczerpuje emocjonalnie; zmiana przynosi ulgę.",
+   "Porzucenie przedmiotu lub metody, która ci nie pasuje, by znaleźć właściwą."
+  ],
+  "cups-9": [
+   "Ta osoba jest z tobą szczęśliwa i zadowolona ze swoich uczuć. Ten związek spełnia jej marzenie.",
+   "Finansowe życzenie się spełnia, z wygodą i zadowoleniem.",
+   "Dobre zdrowie i zadowolenie, więc ostrożnie z jedzeniem i słodyczami.",
+   "Otrzymujesz wynik, o jakim marzysz."
+  ],
+  "cups-10": [
+   "Ta osoba marzy o domu i rodzinie z tobą. Pełne, stabilne uczucia.",
+   "Stabilność finansowa rodziny i szczęśliwy dom.",
+   "Znakomite zdrowie emocjonalne, a rodzinne szczęście daje siłę.",
+   "Sukces, który cieszy całą rodzinę."
+  ],
+  "cups-page": [
+   "Miłosna wiadomość lub nieśmiały zachwyt. Rodzą się czułe uczucia.",
+   "Mała, przyjemna wiadomość o pieniądzach.",
+   "Dbaj o uczucia; spokój ducha to podstawa zdrowia.",
+   "W nauce ujawnia się twórczy pomysł lub talent."
+  ],
+  "cups-knight": [
+   "Ta osoba zbliża się romantycznie ze szczerą propozycją. Uczucia są jasne i chce je wyrazić.",
+   "Atrakcyjna oferta finansowa. Sprawdź szczegóły przed przyjęciem.",
+   "Poprawa emocjonalna i fizyczna. Spokój i sztuka dobrze ci służą.",
+   "Zapał do ulubionych przedmiotów i kusząca propozycja studiów."
+  ],
+  "cups-queen": [
+   "Ta osoba kocha cię głęboko i czule i dba o twoje uczucia.",
+   "Zarządzanie pieniędzmi intuicyjnie. Zaufaj przeczuciu przy decyzjach.",
+   "Dbaj o zdrowie emocjonalne, sen i odpoczynek.",
+   "Głębokie rozumienie przez wyczucie i refleksję; humanistyka idzie ci dobrze."
+  ],
+  "cups-king": [
+   "Ta osoba kocha dojrzale i spokojnie i panuje nad emocjami. Stały, bezpieczny związek.",
+   "Mądre, spokojne decyzje finansowe.",
+   "Spokojne nerwy chronią zdrowie, więc unikaj wzburzenia.",
+   "Spokojne skupienie i dojrzałość w obliczu presji."
+  ],
+  "swords-1": [
+   "Ta osoba widzi sprawy jasno i wie, czego od ciebie chce. Nadchodzą szczere słowa.",
+   "Jasna, stanowcza decyzja finansowa. Prawda jest w liczbach.",
+   "Wyraźnie odkrywasz przyczynę zmęczenia. Zastosuj rozwiązanie do końca.",
+   "Nagły przełom w rozumieniu. Świetny czas na egzaminy i pisanie."
+  ],
+  "swords-2": [
+   "Ta osoba waha się między tobą a czymś innym i unika konfrontacji z tym.",
+   "Wahanie przy decyzji finansowej. Zbierz fakty, a potem zdecyduj.",
+   "Napięcie od nadmiaru myślenia. Daj ulgę głowie i oczom.",
+   "Utknięcie między dwiema opcjami. Zdecyduj i przestań odkładać."
+  ],
+  "swords-3": [
+   "Uczucia tej osoby są zranione albo jej słowa ranią ciebie. To ból, który wymaga szczerej rozmowy i uzdrowienia.",
+   "Bolesna strata lub rozczarowanie finansowe. Wyciągnij wnioski i zacznij od nowa.",
+   "Smutek ciąży na sercu. Zadbaj o siebie, a przy bólu lub ucisku w klatce piersiowej idź do lekarza.",
+   "Rozczarowujący wynik lub ostra krytyka. Nie poddawaj się."
+  ],
+  "swords-4": [
+   "Ta osoba potrzebuje czasu i ciszy. Cofnij się trochę i daj jej odpocząć.",
+   "Czas dać pieniądzom odpocząć; teraz bez dużych decyzji.",
+   "Ciało potrzebuje prawdziwego snu i odpoczynku. Nie odkładaj tego.",
+   "Zrób krótką przerwę przed egzaminem i wróć z nową siłą."
+  ],
+  "swords-5": [
+   "Między wami duma i upór. Tej osobie bardziej zależy na wygraniu kłótni niż na zdobyciu ciebie.",
+   "Spór o pieniądze. Nie trać relacji dla małej sumy.",
+   "Stres i gniew wyczerpują. Trzymaj się z dala od kłótni.",
+   "Nieuczciwa konkurencja. Skup się tylko na własnym wysiłku."
+  ],
+  "swords-6": [
+   "Ta osoba zostawia za sobą bolesną przeszłość i zmierza ku spokojniejszemu początkowi z tobą.",
+   "Po trudnym czasie przejście do lepszej sytuacji finansowej.",
+   "Stopniowa poprawa i zdrowienie. Podróż lub zmiana miejsca dobrze ci robi.",
+   "Przejście do łatwiejszego etapu lub lepszego miejsca do nauki."
+  ],
+  "swords-7": [
+   "Ta osoba nie odsłania wszystkich uczuć i coś ukrywa. Uważaj na tajemnice.",
+   "Uważaj na oszustwa i kradzież i sprawdzaj każdą transakcję.",
+   "Nie lekceważ i nie ukrywaj sygnału ostrzegawczego od zdrowia. Zbadaj się.",
+   "Nie licz na ściąganie ani skróty. Sukces daje prawdziwy wysiłek."
+  ],
+  "swords-8": [
+   "Ta osoba czuje się skrępowana i nie umie wyrazić uczuć. Powstrzymuje ją lęk.",
+   "Czujesz się w finansowej pułapce, ale wyjście jest bliżej, niż myślisz.",
+   "Zmartwienia krępują i męczą. Oddychaj głęboko i mów o tym, co cię trapi.",
+   "Lęk przed egzaminem, choć wiesz więcej, niż myślisz."
+  ],
+  "swords-9": [
+   "Ta osoba niepokoi się o waszą relację i dużo o niej myśli po nocach.",
+   "Troska o pieniądze kradnie sen. Prosty plan przynosi ulgę.",
+   "Bezsenność i niepokój. Ureguluj sen, a jeśli zmartwienie nie mija, poproś o pomoc.",
+   "Stres egzaminacyjny. Ucz się spokojnie i dobrze śpij."
+  ],
+  "swords-10": [
+   "Bolesny koniec pewnego etapu między wami, a po nim jaśniejszy początek.",
+   "Najgorsza sytuacja finansowa za tobą i odtąd będzie lepiej.",
+   "Głębokie wyczerpanie każe całkiem się zatrzymać i odpocząć, a w razie potrzeby iść do lekarza.",
+   "Koniec trudnego etapu; najgorsze już za tobą."
+  ],
+  "swords-page": [
+   "Ta osoba jest ciebie ciekawa; obserwuje cię i pyta o ciebie.",
+   "Zwracaj uwagę na szczegóły i wieści o pieniądzach.",
+   "Obserwuj zdrowie i pytaj o to, co cię martwi.",
+   "Ciekawość wiedzy i pożyteczne badania. Zadawaj więcej pytań."
+  ],
+  "swords-knight": [
+   "Ta osoba mówi wprost i szybko. Jej uczucia są bezpośrednie, choć czasem ostre.",
+   "Szybka, śmiała decyzja finansowa. Pomyśl, zanim popędzisz.",
+   "Pośpiech i napięcie. Zwolnij i uważaj na bóle głowy.",
+   "Szybki postęp. Sprawdź odpowiedzi przed oddaniem."
+  ],
+  "swords-queen": [
+   "Ta osoba cię szanuje, ale chroni serce i stawia jasne granice.",
+   "Sprytne, przejrzyste zarządzanie pieniędzmi. Nie pożyczaj lekką ręką.",
+   "Jasny umysł i stanowcze decyzje zdrowotne.",
+   "Logiczne myślenie i świetne wyniki w przedmiotach wymagających bystrości."
+  ],
+  "swords-king": [
+   "Ta osoba kieruje się wobec ciebie bardziej głową niż sercem, ale jest poważna i szczera.",
+   "Decyzje finansowe oparte na rozumie i analizie. Skonsultuj się z ekspertem.",
+   "Słuchaj zaleceń lekarza specjalisty i trzymaj się leczenia.",
+   "Myślenie analityczne i mocna strona w naukach ścisłych."
+  ],
+  "pentacles-1": [
+   "Ta osoba chce z tobą czegoś prawdziwego i stałego. Rodzą się poważne uczucia.",
+   "Prawdziwa szansa finansowa i nowy dochód.",
+   "Dobry zdrowotny start i nowy nawyk pomagający ciału.",
+   "Szansa na studia lub stypendium. Skorzystaj."
+  ],
+  "pentacles-2": [
+   "Ta osoba próbuje pogodzić cię ze wszystkim innym. Uczucia są, ale jej uwaga się rozprasza.",
+   "Równoważenie wydatków i dochodów. Uporządkuj budżet.",
+   "Teraz liczy się równowaga pracy i odpoczynku.",
+   "Żonglowanie kilkoma przedmiotami. Dobrze zorganizuj czas."
+  ],
+  "pentacles-3": [
+   "Ta osoba chce zbudować z tobą coś prawdziwego, krok po kroku.",
+   "Zysk z fachowej pracy i współdziałania.",
+   "Trzymaj się planu zdrowotnego ułożonego ze specjalistą.",
+   "Udana praca w grupie i uznanie za wysiłek."
+  ],
+  "pentacles-4": [
+   "Ta osoba trzyma się ciebie i boi się cię stracić, ale trudno jej to okazać.",
+   "Oszczędność i stabilność, ale nie odmawiaj sobie wszystkiego.",
+   "Spięte mięśnie od dźwigania zmartwień. Rozluźnij się.",
+   "Zapamiętywanie i utrwalanie wiedzy; nie bój się eksperymentować."
+  ],
+  "pentacles-5": [
+   "Ta osoba czuje samotność lub niedowartościowanie. Potrzebuje twojego wsparcia.",
+   "Chwilowy brak pieniędzy. Poproś o pomoc bez wstydu.",
+   "Zmęczenie i mało energii. Zadbaj o dietę, a jeśli zmęczenie nie mija, zbadaj się.",
+   "Kłopot z przedmiotem. Poproś o pomoc nauczyciela lub kogoś z grupy."
+  ],
+  "pentacles-6": [
+   "Ta osoba hojnie dzieli się uczuciem i uwagą. Relacja wzajemnego dawania.",
+   "Pomoc finansowa lub zwrócony dług. Dawanie i branie są w równowadze.",
+   "Wsparcie innych daje siłę, więc nie odrzucaj pomocy.",
+   "Pomoc nauczyciela lub stypendium. Dziel się tym, co wiesz."
+  ],
+  "pentacles-7": [
+   "Ta osoba czeka, dokąd pójdzie ta relacja. Jej uczucia rosną powoli.",
+   "Inwestycja, która potrzebuje czasu. Cierpliwie czekaj na wyniki.",
+   "Efekty zdrowych nawyków widać powoli. Nie przerywaj.",
+   "Ciężka praca niedługo się opłaci. Cierpliwie czekaj na wynik."
+  ],
+  "pentacles-8": [
+   "Ta osoba poważnie pracuje nad związkiem i chce na ciebie zasłużyć.",
+   "Dochód ze starannej, fachowej pracy.",
+   "Codzienna wierność zdrowym nawykom daje efekty.",
+   "Ciężka praca i ćwiczenia; umiejętności rosną z każdym dniem."
+  ],
+  "pentacles-9": [
+   "Ta osoba szanuje twoją niezależność i podziwia twój sukces.",
+   "Zasłużona niezależność finansowa i wygoda.",
+   "Dobre zdrowie i lekkość. Spraw sobie małą przyjemność.",
+   "Osiągnięcie, które daje pewność siebie i samodzielność."
+  ],
+  "pentacles-10": [
+   "Ta osoba myśli o długiej przyszłości i rodzinie z tobą.",
+   "Majątek i trwała stabilność rodziny.",
+   "Stabilne zdrowie, więc pilnuj regularnych badań.",
+   "Sukces budujący solidną przyszłość."
+  ],
+  "pentacles-page": [
+   "Ta osoba zaczyna z tobą powolnymi, szczerymi krokami.",
+   "Mała szansa, by się uczyć i zarabiać.",
+   "Nauka nowych zdrowych nawyków.",
+   "Pilny student i początek praktycznej nauki."
+  ],
+  "pentacles-knight": [
+   "Ta osoba jest stała i wierna; nie spieszy się, ale też się nie cofa.",
+   "Powolny, ale pewny postęp finansowy.",
+   "Stała rutyna chroni zdrowie.",
+   "Regularny wysiłek prowadzi do sukcesu."
+  ],
+  "pentacles-queen": [
+   "Ta osoba dba o ciebie w praktyczny sposób i chce, żeby było ci dobrze.",
+   "Mądre gospodarowanie domem i pieniędzmi.",
+   "Dbaj o ciało, jedzenie i odpoczynek.",
+   "Porządek i pożyteczna, praktyczna nauka."
+  ],
+  "pentacles-king": [
+   "Ta osoba chce bezpiecznego, stabilnego związku i cię chroni.",
+   "Duży sukces finansowy i stabilność.",
+   "Stabilne zdrowie dzięki stałej rutynie.",
+   "Sukces prowadzący po studiach do dobrej pracy."
+  ]
+ }
+}

@@ -1,12 +1,12 @@
 ######## index.html
-@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
-=> <span>Offers end <bdi dir="ltr">12/30</bdi>, Baghdad time</span>
+@@ <span>تنتهي العروض <bdi dir="ltr">12/31</bdi> بتوقيت بغداد</span>
+=> <span>Offers end <bdi dir="ltr">12/31</bdi>, Baghdad time</span>
 @@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
 => <p class="send-hint">Send the message to <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> and wait for Emy's reply to confirm your booking</p>
 @@ الأسعار والباقات | المحللة ايـمـي
 => Prices and Packages | Emy Astro
-@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
-=> Christmas and New Year 2027 offers on the astrology chart course and readings, and booking with astrologer Emy
+@@ عروض رأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> New Year 2027 offers on the astrology chart course and readings, and booking with astrologer Emy
 @@ المحللة ايـمـي
 => Emy Astro
 @@ صفحات الموقع
@@ -33,8 +33,8 @@
 => Cover of the complete guide to interpreting every chart placement
 @@ الخصم
 => Discount
-@@ عرض الكريسماس لفترة محدودة
-=> Christmas offer for a limited time
+@@ عرض رأس السنة لفترة محدودة
+=> New Year offer for a limited time
 @@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
 => Learn to read the birth chart with the Placidus and Whole Sign house systems (taught in Arabic)
 @@ هديتين مع الدورة
@@ -97,8 +97,8 @@
 => Customer review images, swipe right or left
 @@ السابق
 => Previous
-@@ 1 من 147
-=> 1 of 147
+@@ 1 من 150
+=> 1 of 150
 @@ التالي
 => Next
 @@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
@@ -238,3 +238,9 @@
 => Emy Astro
 @@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
 => Calculate your birth chart and book your reading with astrologer Emy
+@@ تنتهي العروض خلال
+=> Offers end in
+@@ أيام
+=> days
+@@ ساعات
+=> hrs

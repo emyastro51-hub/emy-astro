@@ -1,12 +1,12 @@
 ######## index.html
-@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
-=> <span>Las ofertas terminan el <bdi dir="ltr">30/12</bdi>, hora de Bagdad</span>
+@@ <span>تنتهي العروض <bdi dir="ltr">12/31</bdi> بتوقيت بغداد</span>
+=> <span>Las ofertas terminan el <bdi dir="ltr">31/12</bdi>, hora de Bagdad</span>
 @@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
 => <p class="send-hint">Envía el mensaje a <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> y espera la respuesta de Emy para confirmar tu reserva</p>
 @@ الأسعار والباقات | المحللة ايـمـي
 => Precios y paquetes | Emy Astro
-@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
-=> Ofertas de Navidad y Año Nuevo 2027 en el curso de cartas astrales y en las lecturas, y reservas con la astróloga Emy
+@@ عروض رأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Ofertas de Año Nuevo 2027 en el curso de cartas astrales y en las lecturas, y reservas con la astróloga Emy
 @@ المحللة ايـمـي
 => Emy Astro
 @@ صفحات الموقع
@@ -33,8 +33,8 @@
 => Portada de la guía completa para interpretar todas las posiciones de la carta
 @@ الخصم
 => Descuento
-@@ عرض الكريسماس لفترة محدودة
-=> Oferta de Navidad por tiempo limitado
+@@ عرض رأس السنة لفترة محدودة
+=> Oferta de Año Nuevo por tiempo limitado
 @@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
 => Aprende a leer la carta natal con los sistemas de casas Placidus y Whole Sign (impartido en árabe)
 @@ هديتين مع الدورة
@@ -97,8 +97,8 @@
 => Imágenes de opiniones de clientes, desliza a la derecha o a la izquierda
 @@ السابق
 => Anterior
-@@ 1 من 147
-=> 1 de 147
+@@ 1 من 150
+=> 1 de 150
 @@ التالي
 => Siguiente
 @@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
@@ -238,3 +238,9 @@
 => Emy Astro
 @@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
 => Calcula tu carta natal y reserva tu lectura con la astróloga Emy
+@@ تنتهي العروض خلال
+=> Las ofertas terminan en
+@@ أيام
+=> días
+@@ ساعات
+=> horas

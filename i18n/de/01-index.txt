@@ -1,12 +1,12 @@
 ######## index.html
-@@ <span>تنتهي العروض <bdi dir="ltr">12/30</bdi> بتوقيت بغداد</span>
-=> <span>Die Angebote enden am <bdi dir="ltr">30.12.</bdi>, Bagdader Zeit</span>
+@@ <span>تنتهي العروض <bdi dir="ltr">12/31</bdi> بتوقيت بغداد</span>
+=> <span>Die Angebote enden am <bdi dir="ltr">31.12.</bdi>, Bagdader Zeit</span>
 @@ <p class="send-hint">إرسال الرسالة إلى <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> وانتظار ردّ ايـمـي لتثبيت الحجز</p>
 => <p class="send-hint">Sende die Nachricht an <a dir="ltr" href="https://t.me/iplan4" rel="noopener noreferrer" target="_blank">@iplan4</a> und warte auf Emys Antwort, die deine Buchung bestätigt</p>
 @@ الأسعار والباقات | المحللة ايـمـي
 => Preise und Pakete | Emy Astro
-@@ عروض الكريسماس ورأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
-=> Weihnachts- und Neujahrsangebote 2027 für den Astrologie-Kurs und die Deutungen, und Buchung bei der Astrologin Emy
+@@ عروض رأس السنة 2027 على دورة تعليم الخرائط الفلكية والقراءات والحجز مع المحللة ايـمـي
+=> Neujahrsangebote 2027 für den Astrologie-Kurs und die Deutungen, und Buchung bei der Astrologin Emy
 @@ المحللة ايـمـي
 => Emy Astro
 @@ صفحات الموقع
@@ -33,8 +33,8 @@
 => Cover des vollständigen Leitfadens zur Deutung aller Horoskop-Stellungen
 @@ الخصم
 => Rabatt
-@@ عرض الكريسماس لفترة محدودة
-=> Weihnachtsangebot für kurze Zeit
+@@ عرض رأس السنة لفترة محدودة
+=> Neujahrsangebot für kurze Zeit
 @@ تعليم تحليل الخريطة الميلادية بنظامَي بلاسيدوس والبرج الكامل
 => Lerne das Geburtshoroskop mit den Häusersystemen Placidus und Whole Sign zu deuten (Unterricht auf Arabisch)
 @@ هديتين مع الدورة
@@ -97,8 +97,8 @@
 => Bilder von Kundenbewertungen, nach rechts oder links wischen
 @@ السابق
 => Zurück
-@@ 1 من 147
-=> 1 von 147
+@@ 1 من 150
+=> 1 von 150
 @@ التالي
 => Weiter
 @@ يمكن السحب يمين أو يسار والضغط على الصورة لتكبيرها.
@@ -238,3 +238,9 @@
 => Emy Astro
 @@ استخرج خريطتك الفلكية واحجز تحليلك مع المحللة ايمي
 => Berechne dein Geburtshoroskop und buche deine Deutung bei der Astrologin Emy
+@@ تنتهي العروض خلال
+=> Angebote enden in
+@@ أيام
+=> Tage
+@@ ساعات
+=> Std.

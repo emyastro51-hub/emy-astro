@@ -1,0 +1,556 @@
+{
+ "ui": {
+  "tap": "Tap any number and its reading appears under the matrix.",
+  "your": "Your Destiny Matrix",
+  "share": "Share my matrix",
+  "again": "Another date",
+  "copied": "Link copied",
+  "pick": "Choose the day, month and year.",
+  "badDate": "That date does not exist.",
+  "book": "For a detailed reading of your matrix, message @iplan4 on Telegram.",
+  "shareText": "This is my Destiny Matrix. Find yours:",
+  "chart": "Get your birth chart",
+  "main": "Core numbers",
+  "self": "You and your gifts",
+  "lm": "Love and money",
+  "dad": "Father’s line",
+  "mom": "Mother’s line",
+  "aim": "Your life purposes",
+  "ages": "The years of your life",
+  "agesNote": "Every period of your life has its energy. Tap one to read what it holds.",
+  "plus": "When the energy works for you",
+  "minus": "When it turns against you",
+  "advice": "Fate’s advice",
+  "years": "yrs",
+  "range": "Age {a} to {b}",
+  "at": "Age {a}",
+  "now": "You are now in energy",
+  "period": "What this period holds",
+  "reading": "What is written for you",
+  "decade": "Age {a} to {b}",
+  "dadLine": "father’s line",
+  "momLine": "mother’s line"
+ },
+ "pos": {
+  "E": {
+   "name": "Centre: your core",
+   "about": "The heart of the matrix and your basic energy. You return to it when tired, and your whole life starts from it.",
+   "field": "self",
+   "group": "main"
+  },
+  "A": {
+   "name": "Personality: how people see you",
+   "about": "The energy of your birth day: your visible face and first nature.",
+   "field": "self",
+   "group": "main"
+  },
+  "B": {
+   "name": "Gifts from above",
+   "about": "The energy of your birth month: what was given to you freely, and you must show it.",
+   "field": "gift",
+   "group": "main"
+  },
+  "C": {
+   "name": "Matter and achievement",
+   "about": "The energy of your birth year: what you make and own in the world.",
+   "field": "money",
+   "group": "main"
+  },
+  "D": {
+   "name": "Karmic lesson",
+   "about": "The biggest lesson you came to learn. It repeats until you understand it.",
+   "field": "karma",
+   "group": "main"
+  },
+  "E2": {
+   "name": "Your energy in the family",
+   "about": "What you gather from your father’s and mother’s lines, and the role written for you.",
+   "field": "family",
+   "group": "main"
+  },
+  "E3": {
+   "name": "Your full power",
+   "about": "Your core joined with your family’s strength. This is the most you are capable of.",
+   "field": "gift",
+   "group": "main"
+  },
+  "A2": {
+   "name": "You and your parents",
+   "about": "What you came to learn with your parents and repair between you.",
+   "field": "family",
+   "group": "self"
+  },
+  "A3": {
+   "name": "Your voice",
+   "about": "How you express yourself and how your voice reaches people.",
+   "field": "self",
+   "group": "self"
+  },
+  "A4": {
+   "name": "Your heart with people",
+   "about": "How you love, attach and give in close relationships.",
+   "field": "love",
+   "group": "self"
+  },
+  "B2": {
+   "name": "Second gift: insight",
+   "about": "A gift that ripens with age and appears when you trust your intuition.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B3": {
+   "name": "Gift of word and creation",
+   "about": "What you give people through speech, art and ideas.",
+   "field": "gift",
+   "group": "self"
+  },
+  "B4": {
+   "name": "The call of your heart",
+   "about": "What truly gladdens your heart and points to your road.",
+   "field": "purpose",
+   "group": "self"
+  },
+  "L": {
+   "name": "Door to love",
+   "about": "What opens a relationship for you, and the first thing love teaches you.",
+   "field": "love",
+   "group": "lm"
+  },
+  "LP": {
+   "name": "Your destined partner",
+   "about": "The partner and relationship written for you.",
+   "field": "love",
+   "group": "lm"
+  },
+  "K": {
+   "name": "Balance of love and money",
+   "about": "Where heart and livelihood meet. When balanced, both flow.",
+   "field": "self",
+   "group": "lm"
+  },
+  "MP": {
+   "name": "Your destined work",
+   "about": "The field your abundance comes from.",
+   "field": "money",
+   "group": "lm"
+  },
+  "M": {
+   "name": "Door to money",
+   "about": "What opens income for you.",
+   "field": "money",
+   "group": "lm"
+  },
+  "C2": {
+   "name": "Your money lesson",
+   "about": "What holds your income back, and what releases it.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "D2": {
+   "name": "Your old knot",
+   "about": "What was left hanging from the past and unties when you face it.",
+   "field": "karma",
+   "group": "lm"
+  },
+  "F": {
+   "name": "Father’s line: inherited gift",
+   "about": "Strength you took from your father’s side.",
+   "field": "family",
+   "group": "dad"
+  },
+  "F2": {
+   "name": "Father’s line: natural skill",
+   "about": "A skill that reached you from your father’s ancestors.",
+   "field": "gift",
+   "group": "dad"
+  },
+  "F3": {
+   "name": "Father’s line: what you complete",
+   "about": "What your father’s family began and you are destined to finish.",
+   "field": "purpose",
+   "group": "dad"
+  },
+  "H": {
+   "name": "Father’s line: family debt",
+   "about": "What you are here to repair on your father’s side.",
+   "field": "karma",
+   "group": "dad"
+  },
+  "H2": {
+   "name": "Father’s line: family money",
+   "about": "How your father’s family saw money, and how you change it.",
+   "field": "money",
+   "group": "dad"
+  },
+  "H3": {
+   "name": "Father’s line: what ends with you",
+   "about": "An old trait from your father’s side that becomes strength in you.",
+   "field": "self",
+   "group": "dad"
+  },
+  "G": {
+   "name": "Mother’s line: inherited gift",
+   "about": "Strength you took from your mother’s side.",
+   "field": "family",
+   "group": "mom"
+  },
+  "G2": {
+   "name": "Mother’s line: love in the family",
+   "about": "How your mother’s family loved, and what you will live more beautifully.",
+   "field": "love",
+   "group": "mom"
+  },
+  "G3": {
+   "name": "Mother’s line: what you complete",
+   "about": "What the women of your mother’s family wished for and you are destined to achieve.",
+   "field": "purpose",
+   "group": "mom"
+  },
+  "I": {
+   "name": "Mother’s line: family debt",
+   "about": "What you are here to repair on your mother’s side.",
+   "field": "karma",
+   "group": "mom"
+  },
+  "I2": {
+   "name": "Mother’s line: family money",
+   "about": "How your mother’s family saw money, and how you change it.",
+   "field": "money",
+   "group": "mom"
+  },
+  "I3": {
+   "name": "Mother’s line: what ends with you",
+   "about": "An old trait from your mother’s side that becomes strength in you.",
+   "field": "self",
+   "group": "mom"
+  },
+  "P1": {
+   "name": "Personal purpose (up to 40)",
+   "about": "What you must achieve for yourself in the first half of life.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P2": {
+   "name": "Social purpose (40 to 60)",
+   "about": "What you give your family and community.",
+   "field": "purpose",
+   "group": "aim"
+  },
+  "P3": {
+   "name": "Spiritual purpose",
+   "about": "The sum of your whole journey.",
+   "field": "purpose",
+   "group": "aim"
+  }
+ },
+ "arcana": {
+  "1": {
+   "name": "The Magician",
+   "self": "You were made to begin. Your word sets events moving, and what you firmly intend takes shape. You cannot bear to follow, and you leave your mark wherever you go. A day comes when you stand alone before a big decision, and your real life starts there.",
+   "gift": "You persuade and learn fast. You will be known for an idea that starts with you. You master in months what takes others years. Speech, trade, technology and marketing are your doors, and people will ask your view before they start.",
+   "karma": "Your lesson is to use your mind honestly. Each time you delay, a door closes; each time you act, two open. Your fate holds unfinished promises. The same chance will return wearing different faces until you carry one through to the end.",
+   "love": "Love reaches you through a conversation. You will make the first move, and it will work. People who love wit and confidence are drawn to you. Win a heart with words and then neglect it, and you lose it; your destined partner wants deeds.",
+   "money": "Your money comes from your voice and mind. Something you start yourself will pay more than any salary. You will not grow rich carrying out other people's ideas. The day your name is on your work your income changes, and the first big gain comes from a conversation.",
+   "purpose": "You are destined to take the lead and open roads others will walk. You will open a door nobody in your family or town has opened. Later people will say: it started with you.",
+   "family": "You inherited quick wit. You will achieve what your family wished for and never dared to start. Someone in your family was gifted and never got a chance. That skill passed to you, and your success repays them.",
+   "plus": "Bold, eloquent, quick with solutions, you attract what you want.",
+   "minus": "Hesitant or slippery with words, you start much and finish little.",
+   "advice": "Begin with what you have today. Do not wait for perfect conditions.",
+   "year": "Years of new beginnings. A door opens in work or learning, your courage is tested, and what you start lays the ground for a long time."
+  },
+  "2": {
+   "name": "The High Priestess",
+   "self": "Something in you sees what is never said. Your first feeling is right. You spot a liar at a glance and feel news before it arrives. People see calm; few see the sea inside.",
+   "gift": "Your gift is intuition. You will become the keeper of secrets and a guide to those around you. Your dreams are messages and your sense of people is evidence. You will excel at astrology, tarot, psychology and anything that needs insight.",
+   "karma": "Your lesson is to believe your inner voice. Fate will repeat the test until you listen. Fate will place secrets and two-faced people before you. Whoever hides the truth will expose themselves, and your task is to guard your tongue.",
+   "love": "Your love is deep and quiet. Someone who reads your silence will come, and only then will you rest. You do not open your heart easily, and whoever rushes you loses you. You will know your match by a strange peace at the first meeting.",
+   "money": "Money comes through knowledge and rare skill. Your income is calm and steady. Keep money plans private until they are done. An offer will come from someone who trusts your knowledge, and it starts a steady income.",
+   "purpose": "You are destined to reveal what is hidden and guide the lost. People will come to you on their hardest days, and one word from you will change their course. That is why you were given this sense.",
+   "family": "You inherited the intuition of the women before you, and you will turn it into wisdom. An old family secret shaped you without your knowing. It will surface in its time, and something in you will settle.",
+   "plus": "Wise, discreet, true in feeling, you hear what is unsaid.",
+   "minus": "Suspicious of everything, closed off, busy with secrets and gossip.",
+   "advice": "When your heart says no, the answer is no. Ask for no other proof.",
+   "year": "Years of revelation. A hidden truth appears, your intuition sharpens, and a study changes how you see life."
+  },
+  "3": {
+   "name": "The Empress",
+   "self": "You are a source of goodness and beauty. What you touch grows. Someone always needs your warmth, and home is not complete without you. When beauty leaves your surroundings, your spirit wilts.",
+   "gift": "Your gifts are taste, care and making beautiful things. You will shine at what your hands love. There is a blessing in your hands: cooking, design, beauty, gardening, raising the young. People will ask for your work by name.",
+   "karma": "Your lesson is to give without smothering and to love yourself too. Then abundance pours in. You will be tested through your mother or the women around you. When you mend that bond, a long delay lifts.",
+   "love": "A warm love and a full home are written for you. Those who enter your life find it hard to leave. You love through care and wait to be cared for in return. Your match is generous, and with them good things multiply.",
+   "money": "Abundance is your share. Beauty, food, fashion and property are wide doors for you. Money loves you when you value yourself and ask the full price. It grows with a home, a marriage or work in beauty.",
+   "purpose": "You are destined to build a home or work that shelters people. You will raise or build something that outlives you. Your mark will be the people who grew under your wing.",
+   "family": "You inherited a mother's generosity, and you will be the heart of the family. The women of your line gave much and took little. You will be the one who takes a share of rest and ends the habit.",
+   "plus": "Generous, warm, tasteful, you make life more beautiful.",
+   "minus": "Controlling in the name of love, spending without counting, or neglecting yourself.",
+   "advice": "Care for yourself first. An empty cup waters nobody.",
+   "year": "Fertile, abundant years. Love, commitment, a new home or a growing project, and the feeling that you are in your place."
+  },
+  "4": {
+   "name": "The Emperor",
+   "self": "You were made to lead. Your presence brings order. You like things clear and hate chaos and empty promises. Some fear you from afar; those who come close find a protective heart.",
+   "gift": "You organise and decide. Responsibility will be handed to you because you can carry it. You see the whole project before it begins and know who fits each job. You will run a team, a business or property.",
+   "karma": "Your lesson is to lead fairly, not harshly. The softer your heart, the firmer your rule. Your bond with your father or with authority will be tested. When you set limits with respect and without war, authority passes to you.",
+   "love": "You need a partner who respects you. You will choose with your mind, then they take your heart. You love through actions and forget words. Learn to say what you feel, and you keep the one written for you.",
+   "money": "Money comes through management and ownership. Something lasting will carry your name. Your income needs a plan and solid ground: property, a company, a post. You lose when you gamble on emotion and win when you calculate.",
+   "purpose": "You are destined to be the pillar others lean on. Many will lean on you, and your decisions will steady whole homes. This is your place, so do not run from it.",
+   "family": "You inherited the weight carried by the men of your family, and you will carry it better. A man in your line lost his standing or money. Through you the name returns to its place.",
+   "plus": "Firm, fair, reliable, you build on foundations.",
+   "minus": "Stubborn, domineering, or running from responsibility.",
+   "advice": "Rule yourself before you rule others.",
+   "year": "Years of responsibility and standing. A position, a purchase or a major family decision is placed in your hands."
+  },
+  "5": {
+   "name": "The Hierophant",
+   "self": "You live by principles. People come to you for sound advice. You have your rules and never sell a principle. People see you as older than you are and trust you with delicate matters.",
+   "gift": "You teach and explain well. You will leave a mark on every mind you teach. You make hard things simple. You will teach, write or give courses, and your students will remember your words.",
+   "karma": "Your lesson is to learn before judging and never force your way on others. People will oppose everything you believe, and they are your true teachers. When you accept the difference, you rise.",
+   "love": "Your love is serious and headed for commitment. The one who comes honestly is yours. Passing affairs tire you and never last. For you a bond is a vow, and you will find someone who carries it with you.",
+   "money": "Income comes from study, degrees and advice. All you learn will return as money. A degree, a course or a mastered subject is the turning point of your income. Money spent on learning comes back multiplied.",
+   "purpose": "You are destined to pass your knowledge to those after you. You will be the link between old and new. What you teach will still be repeated when you are not there.",
+   "family": "You inherited firm values, and you will renew them and keep what is good. Your family held to strict customs, and some weighed on you. You will keep what is noble and drop what hurts.",
+   "plus": "Honest, respected, a good adviser who gathers people around what is right.",
+   "minus": "Preaching, judging, sure that only your view is right.",
+   "advice": "Listen the way you like to be listened to.",
+   "year": "Years of learning and formal bonds. Study, a contract or marriage, and a wise person who steers your road."
+  },
+  "6": {
+   "name": "The Lovers",
+   "self": "Your life is made of choices, and your heart is the compass. Those you love affect you deeply, and joy and sorrow show on your face at once. You like to be admired, and there is much to admire.",
+   "gift": "You bring people together. Work built on partnership will succeed for you. You have taste in beauty, sound and image, and you put people at ease. You will succeed in public relations, beauty, art and counselling.",
+   "karma": "Your lesson is to choose without hesitating. A decision you avoid returns until you make it. You will live a triangle, or stand torn between two people or two roads. Fate is teaching you to know what you want, not what others want.",
+   "love": "Love is the headline of your fate. You will stand between two paths, and choosing from the heart brings joy. First love leaves a long mark; the second gives what you dreamed of. When you stop looking for perfection, you see it standing before you.",
+   "money": "Your money grows with the right partner and with work you love. You will turn down comfortable work for work you love, and that decision opens your income. Choose a business partner as you would a life partner.",
+   "purpose": "You are destined to show others what sincere love means. Around you hearts will reconcile and bonds begin. Your presence reminds people that love is possible.",
+   "family": "You inherited a tender heart, and you will mend what broke in the family. There was a marriage without love in your family, or a love forbidden. You will choose with your heart and close the old story.",
+   "plus": "Loved, kind, attractive, sincere.",
+   "minus": "Dependent on opinions, indecisive, always comparing yourself.",
+   "advice": "Choose, then do not look back.",
+   "year": "Years of love and choice. An important meeting or a fork in the road, and the decision made from the heart stays with you."
+  },
+  "7": {
+   "name": "The Chariot",
+   "self": "You do not stand still. You were made to overtake and win. Waiting does not suit you, and you love the road more than arriving. With a goal in sight you forget tiredness.",
+   "gift": "Your gift is drive. You will reach what others call impossible. You learn by moving and lead others as you go. Sport, leadership, transport, travel and projects are your fields.",
+   "karma": "Your lesson is to hold your own reins. Once you know what you want, nothing stops you. You stumble whenever you run without a goal or fight someone who is not your enemy. Choose one battle and you win it, and yourself.",
+   "love": "Love finds you on the move. You will pursue the one you want and win them. You need a partner beside you, not behind you. They come from another city or a road you never planned.",
+   "money": "Money follows travel, movement and competition. When you move, it moves. A trip, a move or a change of workplace raises your income. Staying in one spot closes the door.",
+   "purpose": "You are destined to clear the way and prove arrival is possible. You will arrive first, then reach back for those behind you. Your story is proof for anyone who was told they could not.",
+   "family": "You inherited a fighter's spirit and will win a battle an ancestor lost. Migration, war or a journey left a wound in your line. Your own movement turns that old flight into victory.",
+   "plus": "Brave, effective, clear in aim, you lead to victory.",
+   "minus": "Impulsive, aggressive, so busy you forget those you love.",
+   "advice": "Set the destination first, then go with all your strength.",
+   "year": "Years of movement. Travel, a vehicle or a new job, and you advance faster than you expected."
+  },
+  "8": {
+   "name": "Justice",
+   "self": "Your scales are exact, and you cannot sleep on an injustice. You judge yourself before anyone does and never forget an unfair word. Around you people think before they speak.",
+   "gift": "You analyse fairly. You will be called to solve what others could not. You take a problem apart and see the cause at once. Law, accounting, management and analysis suit your mind.",
+   "karma": "What you plant you harvest quickly. Your rights will return to you in full. What you do returns to you faster than to others, good and bad. You will face an official paper or dispute, and your honesty will save you.",
+   "love": "You want equal love. One who gives as much as you will come, and the unfair one will leave. No bond with a lie in it lasts with you, however strong the pull. Your destined partner is clear and carries half the load.",
+   "money": "Money comes from clean work, law and contracts. Read before you sign and you will gain. Never take doubtful money; it leaves you twice over. An old debt or sum you thought lost will reach you.",
+   "purpose": "You are destined to restore rights and speak for fairness. You will defend someone wronged or expose a serious mistake. Your word at the right time will change a verdict.",
+   "family": "A family matter left open will be settled justly through you. An inheritance, quarrel or silence stayed unsettled. When you speak the truth without taking sides, everyone rests.",
+   "plus": "Fair, organised, honest, trustworthy.",
+   "minus": "Harsh in judgement, critical, demanding perfection from all.",
+   "advice": "Be as fair to yourself as you are to others.",
+   "year": "Years of reckoning and fairness. Papers, contracts and official decisions, and you harvest what you planted."
+  },
+  "9": {
+   "name": "The Hermit",
+   "self": "Your soul is older than your years. You love depth and tire of noise. A few sincere companions are enough. You return from each solitude with a deeper thought.",
+   "gift": "You research patiently. You will become the reference in your field. You reach the roots and never settle for the surface. Research, writing, therapy and exact sciences suit you.",
+   "karma": "Your lesson is to leave your solitude and share your light. Each person you help opens a door. You will pass through a lonely stretch when everyone seems to step back. It is where you find yourself, and then people like you arrive.",
+   "love": "Love comes late and mature. It will be worth the wait. Fast relationships unsettle you, and you are right. Your match comes quietly from friendship or work and understands you without explanations.",
+   "money": "Your income grows slowly and then holds. Your expertise will be bought at a high price. You need a good name, not noise. Word passes from person to person until you have no empty hours.",
+   "purpose": "You are destined to carry the lamp for those in the dark. People older than you will ask for your advice. Your own painful experience will be someone's medicine.",
+   "family": "You inherited old wisdom and will know what your generation does not. Someone in your family lived alone or was sent away. You carry their wisdom, and by loving yourself you end their loneliness.",
+   "plus": "Deep, wise, patient, trusted.",
+   "minus": "Withdrawn, miserly with feelings, afraid of closeness.",
+   "advice": "Turn down the noise, then return to people with what you found.",
+   "year": "Years of reflection and maturity. Fewer people, truer ones, and a skill you will live from."
+  },
+  "10": {
+   "name": "Wheel of Fortune",
+   "self": "Luck walks with you. Chances arrive from nowhere. Your life does not run in a straight line, and each cycle leaves you richer. People wonder how things work out for you at the last minute.",
+   "gift": "You catch the right moment and are there when fortune is handed out. You smell a chance before others and know when to enter and leave. Trade, investment and marketing are your lucky fields.",
+   "karma": "Your lesson is to trust and let go. When you stop fighting change, the wheel turns your way. You will lose hold of something you clung to and discover that losing it saved you. Act and do not wait, because luck comes to those who move.",
+   "love": "A fated meeting awaits. It comes by chance and changes your days. A delayed appointment or changed route brings you to the one written for you. You will not plan this love; it will plan you.",
+   "money": "Money arrives in sudden waves. After every fall you rise higher. Do not spend everything in the fat days. A money chance comes twice, so if you miss the first, seize the second.",
+   "purpose": "You are destined to prove that relief follows hardship. People will see in you the proof that the world turns. Those who despaired will hope again when they hear your story.",
+   "family": "You inherited good fortune from the prayers of those before you. There was wealth and then loss in your line. Your turn is the upward one.",
+   "plus": "Optimistic, lucky, flexible, you profit from change.",
+   "minus": "Lazy while waiting for luck, or fighting every change.",
+   "advice": "Go with the current, hand on the rudder.",
+   "year": "Years that turn in your favour. Place, work or circumstances change suddenly, and a rare opportunity arrives."
+  },
+  "11": {
+   "name": "Strength",
+   "self": "A calm lion lives in you. Your patience beats other people's force. You bear what others cannot and do not complain. When people think you are finished, you come back stronger.",
+   "gift": "You endure and give courage. You will lift a project others could not. You have energy for yourself and everyone near you. Sport, leadership, field work and caring for animals make you shine.",
+   "karma": "Your lesson is to tame your anger. When you master yourself, what you want is handed to you. Your anger is your great exam. Each door you break closes again; each door you knock on patiently opens.",
+   "love": "Your love is fiery and loyal. You do not abandon the one you choose. You are jealous and protective, and your love fills the room. Your match is quietly strong and neither fears your fire nor tries to put it out.",
+   "money": "Money comes from your own effort and stamina. You will build your wealth yourself. You toil first, then money comes in one large wave. Do not work to exhaustion; rest is part of your income.",
+   "purpose": "You are destined to protect the weak and teach gentle strength. Those with no voice will stand behind you. Your strength was given to hold people up, not to defeat them.",
+   "family": "You inherited family toughness and will turn harshness into mercy. Men and women of your line lived with harshness and learned silence. You are the one who says: enough.",
+   "plus": "Brave, patient, loyal, in command of yourself.",
+   "minus": "Quick to anger, hard on yourself and others.",
+   "advice": "Strength is being able to, then choosing kindness.",
+   "year": "Years of effort and victory. You carry more than usual, find you are stronger than you thought, and end with something to be proud of."
+  },
+  "12": {
+   "name": "The Hanged Man",
+   "self": "You see the world from an angle nobody else does. You decide slowly because you see every side. Your heart is merciful and gives before being asked.",
+   "gift": "You have imagination ahead of its time. Solutions come when you stop and grow still. Art, design, writing and humanitarian work open your soul.",
+   "karma": "Your lesson is not to be the victim. The first time you say no, your life starts moving. Your life will hang for a while and everything will seem to stand still. In that pause you see the mistake you kept repeating, and then things move fast.",
+   "love": "You love with all of you. One who values that will come once you know your worth. You used to rescue the people you loved instead of loving them. The partner written for you needs no rescue and reaches out a hand to you.",
+   "money": "Money comes from art, unusual ideas and helping people. Stop working for free. Whoever asks for your service free takes from your income. The day you set a price, people respect you and pay.",
+   "purpose": "You are destined to change how people see things. You will show people beauty they never noticed. What they mock today they will copy tomorrow.",
+   "family": "You inherited unthanked sacrifices, and you will end them and live for yourself too. Someone gave up a dream for the family. When you live yours, their heart is mended.",
+   "plus": "Compassionate, creative, with a different way of seeing.",
+   "minus": "Playing the victim, postponing, waiting to be saved.",
+   "advice": "Say no without apology, and watch your life change.",
+   "year": "Years of pause and then release. Delays have a reason, your view shifts, and you come out with new vision."
+  },
+  "13": {
+   "name": "Transformation",
+   "self": "You come out of every ending stronger. One stage ends in you so another can start, and someone away for two years would not know you. You do not fear the truth, even when it hurts.",
+   "gift": "You rebuild what others thought was over. You know when a thing must end, and that is rare. You will succeed at relaunching projects, restoration, coaching and emotional support.",
+   "karma": "Your lesson is to release what has ended. Fate takes it to give you better. A door you thought was your whole life will close. Do not knock again, because what waits behind the next one is bigger.",
+   "love": "Love turns your life around and opens a better era. An old relationship must close before your match enters. Clear the past from your heart and they arrive soon after.",
+   "money": "Money comes from renewal, change and your own business. Every ending brings a wider income. Changing profession opens money for you, not enduring what you hate. You will start again at least once and earn more.",
+   "purpose": "You are destined to lead others out of their crises. Someone who lost everything will come to you, and you will show them how to begin. Your words convince because you lived them.",
+   "family": "You inherited an old fear of change and will be the one to pass it. There was a sudden loss in your line that nobody spoke of. Your courage to speak brings rest to generations.",
+   "plus": "Renewed, brave, able to start again without fear.",
+   "minus": "Clinging to the past, anxious, or cutting people off harshly.",
+   "advice": "Leave today what is over, and do not carry it into tomorrow.",
+   "year": "Years of transformation. A job, bond or habit ends, something worthier takes its place, and you emerge a new person."
+  },
+  "14": {
+   "name": "Temperance",
+   "self": "You are the balance between sides. Your calm heals. Shouting and excess tire you, and you look for meaning everywhere. Your presence calms an angry person without a word.",
+   "gift": "You blend, reconcile and create fine things from little. You join things nobody thinks belong together. Music, cooking, natural therapies and design leave your hands in harmony.",
+   "karma": "Your lesson is patience. What you rush stumbles; what you await with trust arrives whole. You will swing to one side and then its opposite until you find the middle. Stop giving too much or withholding too much, and life settles.",
+   "love": "A calm love that grows daily. Your match brings your heart peace. Do not trust a fire lit in a day. Your destined love begins as something ordinary, then you find you cannot do without it.",
+   "money": "Income is balanced and steady. What you save patiently becomes real capital. Two incomes suit you better than one. You will combine two different kinds of work, and your biggest gain comes from the blend.",
+   "purpose": "You are destined to reconcile people and restore harmony. You will be the bridge between people at odds. Where you sit, voices drop and solutions start.",
+   "family": "You inherited clashing traits and will blend them into a blessing. Your father's house and your mother's house are two worlds. You are where they meet in peace.",
+   "plus": "Calm, balanced, tasteful, with a lovely spirit.",
+   "minus": "Bottling up feelings, or going to extremes in everything.",
+   "advice": "A little that lasts is better than much that stops.",
+   "year": "Years of calm and repair. You regain your balance, relationships improve, and what you waited for bears fruit."
+  },
+  "15": {
+   "name": "Desire",
+   "self": "You have magnetism that is hard to resist and ambition without limit. People feel you before you speak, and they love you or fear you with nothing between. You want the best and do not apologise.",
+   "gift": "You read people and know what they want before they say it. You know what opens people and can sell any idea. Media, finance, psychology and marketing give you real influence.",
+   "karma": "Your lesson is to own your desires, not be owned. Free yourself and everything comes. A fast, glittering road will tempt you. Those who take it pay double; those who pass it by are given far more.",
+   "love": "Strong attraction and jealousy. Your love lasts once you stop holding it too tight. More than one person will be attached to you at once. The one who stays is the one with whom you are free, so do not confuse passion with pain.",
+   "money": "The door to money is wide open. You will earn well while your path stays clean. You draw money easily, and it leaves as easily. Put a limit on spending and appearances, and you build real wealth.",
+   "purpose": "You are destined to free yourself, then show others the way. You will bring people out of an attachment or habit that was eating their days. Whoever has known the chain knows the key.",
+   "family": "You inherited an attachment to money or people, and you will break it. Someone in your line was ruled by money, jealousy or a hard habit. The chain stops with you.",
+   "plus": "Magnetic, ambitious, influential, deep in understanding people.",
+   "minus": "Clinging, manipulative, jealous and controlling.",
+   "advice": "What you cannot leave owns you, so learn to leave.",
+   "year": "Years of temptation, money and strong desire. Many offers come, your principles are tested, and staying clean makes you the winner."
+  },
+  "16": {
+   "name": "The Great Change",
+   "self": "You pull down to build higher. You cannot stand pretence. Honesty comes out of you even when silence would be easier. You never stay long in a place that is not like you.",
+   "gift": "You see the crack before the wall falls and dare to fix it. You know where the fault lies, in walls and in people. Engineering, building, programming and crisis work suit you perfectly.",
+   "karma": "Your lesson is to change by choice. Cling to a cracked building and fate shakes it, then gives you firmer ground. Something you thought fixed will fall: a house, a job or a bond. Later you will say that without the fall you would not have arrived.",
+   "love": "A sudden meeting wakes you and rewrites your plans. Any relationship built on politeness collapses quickly with you. Your match enters without introduction and tells you the truth, and that is why they stay.",
+   "money": "Money comes from building, repair and new ventures. A big leap awaits. Your financial leap comes right after a crisis. Put part of your money aside, then enter the project others fear.",
+   "purpose": "You are destined to wake people up and start again with them. You will say what everyone is afraid to say. After your word nothing returns to how it was, and that is the point.",
+   "family": "Old quarrels end through you, and the family reconnects. The family lost a house, its standing or its unity. You are the one who rebuilds, stone by stone.",
+   "plus": "Daring, honest, able to rebuild after any crisis.",
+   "minus": "Reckless, sharp, tearing down before thinking.",
+   "advice": "Repair the crack while it is small.",
+   "year": "Years of shaking and then building. The weak is separated from the strong, you change a home, job or belief, and build on firmer ground."
+  },
+  "17": {
+   "name": "The Star",
+   "self": "There is a light in you that draws eyes. Hope never leaves you. People remember you from one meeting. Even on your worst days something stays lit, and from it you rise.",
+   "gift": "You inspire and belong in front of people. Your name will be known. Camera, stage, writing, design and content were made for you. One talent of yours is enough to change your life once you publish it.",
+   "karma": "Your lesson is to be seen. Hide your gift and income fades; show it and it shines. You will fear being seen and what people say, and that fear is the only lock. It breaks when you publish your first work without waiting for perfection.",
+   "love": "Someone will see you as you dream of being seen. Do not hide behind a role or an image. The one written for you falls in love with the real you, not your fame.",
+   "money": "Money comes from creativity and visibility. Your name alone will earn. Your work becomes known through a screen or a well-known person's recommendation. Raise your price after that, because the value is yours.",
+   "purpose": "You are destined to be an example that gives hope. A stranger will write to you: you are why I did not give up. Then you will understand your mission.",
+   "family": "You will achieve the dreams your family postponed, in front of everyone. Someone gifted in your family was told talent does not feed anyone. You are the answer.",
+   "plus": "Inspiring, gifted, humble, a giver of hope.",
+   "minus": "Vain or afraid of being seen, living in dreams without work.",
+   "advice": "Show your work today, even unfinished.",
+   "year": "Years of visibility. Your talent is recognised, new people know your name, and an old wish comes true."
+  },
+  "18": {
+   "name": "The Moon",
+   "self": "Your inner world is vast, and your dreams come true. You pick up the feelings of a whole room, so you need time alone. At night your mind clears and your best ideas come.",
+   "gift": "Your gifts are imagination, intuition and moving people with words and images. What you write or draw moves people because it comes from a true place. Your dreams warn you before events.",
+   "karma": "Your lesson is to beat your fears. What you picture happens, so picture what you want. You will enlarge fears until they look real. Face one, laugh at how small it is, and the others fall behind it.",
+   "love": "A love with mystery and longing. The clouds clear and the sincere one stays. Once you will be fooled by a picture you painted yourself, not by the person. Next time you see them as they are and choose with open eyes.",
+   "money": "Income comes from art, writing, psychology and astrology, and grows with self-trust. Read every agreement and sign nothing vague. Your income grows from night work, creative work or work at home.",
+   "purpose": "You are destined to light up what people fear. You will walk with people through their dark without fear. Whoever sits with you leaves understanding themselves.",
+   "family": "You inherited family worry and will dissolve it with awareness. The worry of the mothers reached you as a child. Your peace today reaches those before you and those to come.",
+   "plus": "Sensitive, creative, intuitive, a reader of souls.",
+   "minus": "Full of suspicions, changeable, escaping into fantasy.",
+   "advice": "Ask your fear: did this actually happen?",
+   "year": "Years of mystery and dreams. The truth about a person or matter becomes clear, your creativity blooms, and you beat an old fear."
+  },
+  "19": {
+   "name": "The Sun",
+   "self": "You are warmth and joy. Success is where you are. People relax and laugh more around you. A child who never grows old lives in you, and that is the secret of your luck.",
+   "gift": "You lead with love and make people happy. You lift any room and bring old and young together. Teaching, media, management and work with children suit you.",
+   "karma": "Your lesson is to shine without pride. Share your success and it doubles. You will learn that light needs no applause. Waiting for praise tires you; giving from the heart brings it unasked.",
+   "love": "Open happiness awaits, with a home full of laughter. You love openly and hide nothing. Your match is proud of you, and your union becomes a lucky point in your life.",
+   "money": "Wealth is written for people like you. What you put your heart into blooms. Generosity increases your money. You will reach a stage where you give others the chance to work with you.",
+   "purpose": "You are destined to fill others' lives with light and lead many. Where there is sadness you will be called. Your task is to remind people how to be happy.",
+   "family": "You inherited dignity and will raise your family's name. A joy left incomplete in the family is completed by you: a marriage, a success or a birth that gathers everyone.",
+   "plus": "Radiant, generous, successful, loved by young and old.",
+   "minus": "Proud, controlling, angry when ignored.",
+   "advice": "Share your joy; it grows when divided.",
+   "year": "Years of joy and success. Happy news, a union, a child or an honour, and the sense that doors stand open."
+  },
+  "20": {
+   "name": "The Awakening",
+   "self": "You have a calling of your own. One day you wake and know why you came. You cannot accept a life without meaning. One moment divided your years into before and after, or it is on its way to you.",
+   "gift": "You revive spirits and understand family bonds. You read the ties between generations and know where a wound began. Media, history, family guidance and music are your strengths.",
+   "karma": "Your lesson is to forgive your family and yourself. The day you do, a new fate opens. A word left unsaid between you and a parent delays many things. Say it, or forgive in your heart, and relief comes astonishingly fast.",
+   "love": "A love returns, or one arrives who feels long known. You meet someone and feel your story began before the meeting. With them you repair what an old relationship spoiled.",
+   "money": "Income is tied to family, media and reviving old things. A family business, an old house or an inherited trade becomes a door to income. You have passed that door before without noticing.",
+   "purpose": "You are destined to reunite your family and lift them. People apart for years will meet because of you. You will be the reason for the first phone call.",
+   "family": "You are the one chosen to end old grudges and start a clean page. The strength of the whole line stands behind you. Everyone who struggled before you now pushes you forward.",
+   "plus": "Aware, forgiving, awakening others, loyal to family.",
+   "minus": "Resentful of the past, blaming, carrying everyone's burdens.",
+   "advice": "Forgive so that you are free, not so that others are comfortable.",
+   "year": "Years of awakening and news. Someone returns from the past, a family matter is settled, and a call comes that you cannot ignore."
+  },
+  "21": {
+   "name": "The World",
+   "self": "The whole world is your home. Borders cannot hold you. You feel cramped when your world shrinks. You grasp other cultures quickly and have friends who are nothing alike.",
+   "gift": "You understand people of every kind and finish what you start. Languages, travel, international trade and online work are your fields. You are one of the few who bring a project to the finish line.",
+   "karma": "Your lesson is to widen your horizon. Travel and openness unlock your fate. Fear or family will try to keep you where you are. The decision that widens your world is the very one you kept postponing.",
+   "love": "Love opens the world for you and never closes it. Your match comes from a distant place or a different culture. You meet on a trip or through a screen, and with them you feel complete.",
+   "money": "Money comes from wide trade, languages and work across countries. Your customers are not only in your city. Offer your work to the world and your income multiplies.",
+   "purpose": "You are destined to carry your message further than you imagine. You will finish what many could not. Your work crosses borders you never will.",
+   "family": "You will live the travel your family longed for. Someone in your line longed to leave and stayed. Your first step outside the familiar is theirs too.",
+   "plus": "Open, successful, a finisher who unites people.",
+   "minus": "Closed out of fear, or feeling a stranger everywhere.",
+   "advice": "Widen your map. Fate waits outside your habits.",
+   "year": "Years of completion and growth. You finish something big, travel or foreign work arrives, and a wider circle opens."
+  },
+  "22": {
+   "name": "The Free Spirit",
+   "self": "Your soul is a free child. You start from zero without fear. Nobody can put you in a mould. You laugh when others cry, and that is why you always come through.",
+   "gift": "You are adventurous and see chances others fear. You see an open door where people see a wall. You will succeed at any new kind of work that has no rules yet.",
+   "karma": "Your lesson is to leap with awareness. Trust the road and ground appears under each step. Chaos and running from commitment are your exam. Real freedom comes when you choose one commitment and love it.",
+   "love": "A spontaneous, unplanned love with someone who leaves you your wings. Whoever confines you loses you overnight. Your match is a soul like yours who plays and travels with you and does not audit every step.",
+   "money": "Income comes from freelance work, new ideas and movement, when you stop chasing it. A fixed job suffocates you, and you will leave it. After a short fear, income comes from something you did for fun.",
+   "purpose": "You are destined to show that life is bigger than fear. You will live as many wish to and do not dare. The sight of you alone will push someone out of their cage.",
+   "family": "You inherited heavy customs and are the first to break free. The family's rules were not written for you. When you step out of them with love, those after you can breathe.",
+   "plus": "Free, playful, optimistic, open to the new.",
+   "minus": "Irresponsible, scattered, starting without commitment.",
+   "advice": "Leap, but look where you put your foot.",
+   "year": "Years of take-off. You leave something that held you, begin an adventure nobody expected, and beginner's luck goes with you."
+  }
+ }
+}

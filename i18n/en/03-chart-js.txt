@@ -41,8 +41,8 @@
 => Longitude
 @@ فرق التوقيت عن غرينتش (ساعات)
 => Offset from UTC (hours)
-@@ ارسم الخريطة
-=> Draw the chart
+@@ استخرج الخريطة
+=> Show my chart
 @@ خرائطي المحفوظة
 => My saved charts
 @@ جاري تجهيز الحسابات…
@@ -583,12 +583,12 @@
 => The calculator uses the Swiss Ephemeris, one of the most precise astronomical libraries, running directly in your browser. Time zones and daylight saving time are worked out automatically from your birth date and city, and you can also enter the coordinates and time offset by hand.
 @@ ما نظام البيوت المستخدم؟
 => Which house system is used?
-@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» تحت الخريطة.
-=> Placidus is the default. You can switch to Whole Sign, Equal, Koch, Porphyry, Regiomontanus or Campanus from the “House system” menu under the chart.
+@@ النظام الافتراضي هو بلاسيدوس، ويمكنك التبديل إلى البرج الكامل أو البيوت المتساوية أو كوخ أو بورفيري أو ريجيومونتانوس أو كامبانوس من قائمة «نظام البيوت» أعلى الجداول.
+=> Placidus is the default. You can switch to Whole Sign, Equal, Koch, Porphyry, Regiomontanus or Campanus from the “House system” menu above the tables.
 @@ هل الحاسبة مجانية؟
 => Is the calculator free?
-@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط وتنزيلها صورةً.
-=> Yes. The calculator and the short interpretation of your placements are completely free. You can save your charts in your browser, share them with a link and download them as an image.
+@@ نعم، الحاسبة والتفسير المختصر لمواقعك مجانيان بالكامل. ويمكنك حفظ خرائطك في المتصفح ومشاركتها بالرابط.
+=> Yes. The calculator and the short interpretation of your placements are completely free. You can save your charts in your browser and share them with a link.
 @@ قراءة 3 أسئلة
 => 3-question reading
 @@ باقة الدراسة والتخصص

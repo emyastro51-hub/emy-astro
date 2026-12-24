@@ -1,7 +1,7 @@
 // The compatibility calculator page (compat.html): two people's birth data in, an overall
 // compatibility percentage, four part scores and a free written analysis out. No chart is drawn.
 
-import { t, getLang, nameOf, SIGNS, RU_IN } from './i18n.js';
+import { t, getLang, nameOf, SIGNS, RU_IN, PL_IN } from './i18n.js';
 import { loadEngine, computeChart } from './astro.js';
 import { localToUtc } from './tz.js';
 import { loadMeta, visitorCity } from './cities.js';
@@ -172,6 +172,42 @@ const L = {
     shareText: (a, b, n) => `${a} और ${b} की ज्योतिषीय अनुकूलता: ${n}% ✨ Emy Astro पर अपनी अनुकूलता मुफ़्त जानें`,
     badDate: 'यह तारीख़ मौजूद नहीं है। कृपया दिन और महीना जाँचें।',
     title: 'अनुकूलता',
+  },
+  ko: {
+    names: ['첫 번째 사람', '두 번째 사람'],
+    of: (planet, name) => `${name}의 ${planet}`,
+    good: '조화', hard: '도전', mixed: '복합',
+    best: (b, w) => `가장 강한 영역: ${b}. 가장 신경 써야 할 영역: ${w}.`,
+    noTime: (n) => `${n}의 출생 시각이 입력되지 않아 달은 정오 기준으로 계산했으며 약간 다를 수 있고, 어센던트는 제외했습니다.`,
+    moonMaybe: (n, a, b) => `${n}의 달은 ${a} 또는 ${b}일 수 있습니다.`,
+    share: '결과 공유', again: '다시 계산', copied: '결과와 링크를 복사했습니다',
+    shareText: (a, b, n) => `${a}와 ${b}의 점성 궁합: ${n}% ✨ Emy Astro에서 무료로 확인해 보세요`,
+    badDate: '존재하지 않는 날짜입니다. 일과 월을 확인해 주세요.',
+    title: '궁합',
+  },
+  pl: {
+    names: ['Pierwsza osoba', 'Druga osoba'],
+    of: (planet, name) => `${planet} (${name})`,
+    good: 'harmonia', hard: 'wyzwanie', mixed: 'mieszane',
+    best: (b, w) => `Najmocniejszy obszar: ${b}. Obszar wymagający najwięcej uwagi: ${w}.`,
+    noTime: (n) => `${n}: brak godziny urodzenia, więc Księżyc obliczono na południe i może się nieco różnić, a ascendent pominięto.`,
+    moonMaybe: (n, a, b) => `${n}: Księżyc może być ${PL_IN[a] || a} lub ${PL_IN[b] || b}.`,
+    share: 'Udostępnij wynik', again: 'Oblicz ponownie', copied: 'Wynik i link skopiowane',
+    shareText: (a, b, n) => `Dopasowanie astrologiczne ${a} i ${b}: ${n}% ✨ Sprawdź za darmo na Emy Astro`,
+    badDate: 'Taka data nie istnieje. Sprawdź dzień i miesiąc.',
+    title: 'Dopasowanie',
+  },
+  vi: {
+    names: ['Người thứ nhất', 'Người thứ hai'],
+    of: (planet, name) => `${planet} của ${name}`,
+    good: 'hòa hợp', hard: 'thử thách', mixed: 'đan xen',
+    best: (b, w) => `Mảng mạnh nhất: ${b}. Mảng cần chú ý nhất: ${w}.`,
+    noTime: (n) => `${n}: không có giờ sinh nên Mặt Trăng được tính lúc 12 giờ trưa, có thể lệch đôi chút, và bỏ qua cung Mọc.`,
+    moonMaybe: (n, a, b) => `${n}: Mặt Trăng có thể ở ${a} hoặc ${b}.`,
+    share: 'Chia sẻ kết quả', again: 'Tính lại', copied: 'Đã chép kết quả và liên kết',
+    shareText: (a, b, n) => `Độ hợp chiêm tinh của ${a} và ${b}: ${n}% ✨ Xem miễn phí trên Emy Astro`,
+    badDate: 'Ngày này không tồn tại. Hãy kiểm tra ngày và tháng.',
+    title: 'Hợp đôi',
   },
 };
 const W = L[lang] || L.en;

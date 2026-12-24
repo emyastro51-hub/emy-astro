@@ -3,7 +3,7 @@
 // sign changes and the next New and Full Moon. Everything is worked out in the browser
 // for the visitor's own day, so the page is new every day.
 
-import { getLang, nameOf, SIGNS, t, RU_IN, RU_GEN } from './i18n.js';
+import { getLang, nameOf, SIGNS, t, RU_IN, RU_GEN, PL_IN, PL_GEN } from './i18n.js';
 import { loadEngine, computeChart, norm360, split } from './astro.js';
 import { visitorCity, NEW_YORK, placeLabel } from './cities.js';
 import { renderWheel, icon, pointColor, ASPECT_COLORS, SIGN_COLORS } from './wheel.js';
@@ -13,7 +13,7 @@ const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const lang = getLang();
 const LOCALES = { ar: 'ar-IQ-u-nu-latn', en: 'en-GB', es: 'es-ES', fr: 'fr-FR', pt: 'pt-BR', de: 'de-DE', tr: 'tr-TR',
-  it: 'it-IT', id: 'id-ID', ru: 'ru-RU', zh: 'zh-CN', ja: 'ja-JP', hi: 'hi-IN-u-nu-latn' };
+  it: 'it-IT', id: 'id-ID', ru: 'ru-RU', zh: 'zh-CN', ja: 'ja-JP', hi: 'hi-IN-u-nu-latn', ko: 'ko-KR', pl: 'pl-PL', vi: 'vi-VN' };
 const locale = LOCALES[lang] || lang;
 
 // words only this page uses (the static page text is translated by tools/build-i18n.py)
@@ -238,6 +238,57 @@ const L = {
     nowAt: 'इस समय का आकाश',
     noonAt: 'इस दिन दोपहर का आकाश',
     later: '7 महीने से ज़्यादा बाद',
+  },
+  ko: {
+    moonIn: (s) => `${s}의 달`,
+    lit: (n) => `${n}% 밝음`,
+    nextSign: (s, when) => `${s} 진입: ${when}`,
+    direct: (when) => `순행 전환: ${when}`,
+    retroFrom: (when) => `역행 시작: ${when}`,
+    inSign: (s) => `${s}`,
+    ingress: (p, s) => `${p}, ${s} 진입`,
+    newMoon: (s) => `${s} 신월`,
+    fullMoon: (s) => `${s} 보름달`,
+    noAspects: '오늘은 행성 간의 정확한 애스펙트가 없습니다.',
+    noIngress: '오늘은 별자리를 옮기는 행성이 없습니다.',
+    noSoon: '앞으로 6주 안에 역행을 시작하는 행성이 없습니다.',
+    nowAt: '지금의 하늘',
+    noonAt: '이날 정오의 하늘',
+    later: '7개월 이상 뒤',
+  },
+  pl: {
+    moonIn: (s) => `Księżyc ${PL_IN[s] || s}`,
+    lit: (n) => `oświetlony w ${n}%`,
+    nextSign: (s, when) => `Przejście do znaku ${PL_GEN[s] || s}: ${when}`,
+    direct: (when) => `ruch prosty od: ${when}`,
+    retroFrom: (when) => `retrogradacja od: ${when}`,
+    inSign: (s) => `${PL_IN[s] || s}`,
+    ingress: (p, s) => `${p} wchodzi do znaku ${PL_GEN[s] || s}`,
+    newMoon: (s) => `Nów ${PL_IN[s] || s}`,
+    fullMoon: (s) => `Pełnia ${PL_IN[s] || s}`,
+    noAspects: 'Dziś nie ma dokładnych aspektów między planetami.',
+    noIngress: 'Dziś żadna planeta nie zmienia znaku.',
+    noSoon: 'W ciągu najbliższych sześciu tygodni żadna planeta nie zaczyna retrogradacji.',
+    nowAt: 'Niebo teraz',
+    noonAt: 'Niebo w południe tego dnia',
+    later: 'za ponad 7 miesięcy',
+  },
+  vi: {
+    moonIn: (s) => `Mặt Trăng ở ${s}`,
+    lit: (n) => `sáng ${n}%`,
+    nextSign: (s, when) => `Chuyển sang ${s}: ${when}`,
+    direct: (when) => `đi thuận từ: ${when}`,
+    retroFrom: (when) => `nghịch hành từ: ${when}`,
+    inSign: (s) => `ở ${s}`,
+    ingress: (p, s) => `${p} vào ${s}`,
+    newMoon: (s) => `Trăng non ở ${s}`,
+    fullMoon: (s) => `Trăng tròn ở ${s}`,
+    noAspects: 'Hôm nay không có góc chiếu chính xác nào giữa các hành tinh.',
+    noIngress: 'Hôm nay không hành tinh nào đổi cung.',
+    noSoon: 'Trong sáu tuần tới không hành tinh nào bắt đầu nghịch hành.',
+    nowAt: 'Bầu trời lúc này',
+    noonAt: 'Bầu trời lúc giữa trưa ngày đó',
+    later: 'hơn 7 tháng nữa',
   },
 };
 const W = L[lang] || L.en;

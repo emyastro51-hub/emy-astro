@@ -1,0 +1,1426 @@
+{
+ "ui": {
+  "daily": "Lá bài trong ngày",
+  "yesno": "Có hoặc không",
+  "three": "Ba lá",
+  "dailyIntro": "Lá bài của bạn hôm nay. Nó giữ nguyên cả ngày trên thiết bị này.",
+  "yesnoIntro": "Nghĩ một câu hỏi rõ ràng rồi rút một lá.",
+  "threeIntro": "Ba lá: quá khứ, hiện tại và điều sắp đến.",
+  "question": "Câu hỏi của bạn (không bắt buộc)",
+  "draw": "Rút một lá",
+  "drawThree": "Rút ba lá",
+  "tapCard": "Chạm vào lá để lật",
+  "again": "Rút lại",
+  "yes": "Có",
+  "no": "Không",
+  "maybe": "Chưa",
+  "yesText": "Lá bài nói có. Cứ tiến tới.",
+  "noText": "Lá bài nói không. Đây không phải con đường đúng.",
+  "maybeText": "Câu trả lời là chưa. Hãy chờ và sớm xem lại.",
+  "past": "Quá khứ",
+  "present": "Hiện tại",
+  "future": "Sắp đến",
+  "meaning": "Ý nghĩa",
+  "love": "Tình yêu",
+  "work": "Công việc và tiền",
+  "advice": "Lời khuyên",
+  "yesnoLabel": "Có hoặc không",
+  "major": "Ẩn Chính",
+  "allCards": "Ý nghĩa cả 78 lá Tarot",
+  "tapAny": "Chạm vào lá bất kỳ để đọc ý nghĩa.",
+  "share": "Chia sẻ",
+  "copied": "Đã chép liên kết",
+  "shareText": "Lá Tarot của tôi: {name} ✨ Rút lá của bạn miễn phí trên Emy Astro",
+  "close": "Đóng"
+ },
+ "major": [
+  "Chàng Khờ",
+  "Ảo Thuật Gia",
+  "Nữ Tư Tế",
+  "Hoàng Hậu",
+  "Hoàng Đế",
+  "Giáo Hoàng",
+  "Tình Nhân",
+  "Cỗ Xe",
+  "Sức Mạnh",
+  "Ẩn Sĩ",
+  "Bánh Xe Số Phận",
+  "Công Lý",
+  "Người Treo",
+  "Cái Chết",
+  "Tiết Độ",
+  "Ác Quỷ",
+  "Tòa Tháp",
+  "Ngôi Sao",
+  "Mặt Trăng",
+  "Mặt Trời",
+  "Phán Xét",
+  "Thế Giới"
+ ],
+ "ranks": [
+  "Át",
+  "Hai",
+  "Ba",
+  "Bốn",
+  "Năm",
+  "Sáu",
+  "Bảy",
+  "Tám",
+  "Chín",
+  "Mười",
+  "Tiểu Đồng",
+  "Hiệp Sĩ",
+  "Nữ Hoàng",
+  "Vua"
+ ],
+ "suits": [
+  "Gậy",
+  "Cốc",
+  "Kiếm",
+  "Tiền"
+ ],
+ "pattern": "{rank} {suit}",
+ "cards": {
+  "fool": [
+   [
+    "Khởi đầu mới",
+    "Tự do",
+    "Bước liều tin"
+   ],
+   "Một chương mới mở ra và bạn bước vào với trái tim rộng mở. Lá này bảo bạn tin vào cuộc đời, thử điều chưa từng làm và bỏ lại nỗi sợ cũ. Đường chưa biết, và may mắn nằm đúng ở đó.",
+   "Một tình yêu tươi mới, nhẹ nhàng hoặc khởi đầu mới trong quan hệ. Để mọi thứ tự trôi, đừng lên kế hoạch nặng nề.",
+   "Công việc mới, dự án hay con đường khác. Bước bước đầu dù chưa sẵn sàng hết.",
+   "Nhảy đi: cơ hội không chờ bạn thấy sẵn sàng."
+  ],
+  "magician": [
+   [
+    "Ý chí",
+    "Tài năng",
+    "Hành động"
+   ],
+   "Bạn có đủ mọi thứ để thành công: công cụ, tài năng và thời điểm. Lá này là dấu hiệu mạnh rằng lời nói và hành động của bạn định hình chuyện đang diễn ra. Điều bắt đầu hôm nay sẽ thành hình nhanh.",
+   "Bạn thu hút người mình muốn bằng sự tự tin và lời nói rõ ràng. Hãy nói điều mình cảm.",
+   "Tài năng mở cửa. Lúc mạnh để trình ý tưởng, thương lượng hay khởi nghiệp.",
+   "Dùng cái đang có và làm ngay."
+  ],
+  "high-priestess": [
+   [
+    "Trực giác",
+    "Bí mật",
+    "Trí tuệ bên trong"
+   ],
+   "Câu trả lời đã ở trong bạn. Lá này nói về trực giác, điều ẩn giấu và hiểu biết đến lặng lẽ. Chưa phải mọi thứ đều được nói ra, nên hãy nghe nhiều hơn nói và tin điều mình cảm.",
+   "Cảm xúc giấu kín, hay một người bí ẩn. Điều không nói quan trọng hơn điều đã nói.",
+   "Tạm giữ kế hoạch cho riêng mình và xem xét tình hình trước khi hành động.",
+   "Tin tiếng nói bên trong và im lặng thêm chút nữa."
+  ],
+  "empress": [
+   [
+    "Sung túc",
+    "Chăm sóc",
+    "Phát triển"
+   ],
+   "Cuộc đời hào phóng với bạn. Hoàng Hậu mang đến sung túc, cái đẹp, dễ chịu và sự lớn lên trong mọi điều bạn chăm chút. Gieo gì lúc này cũng mọc, dù là tình cảm, tổ ấm, dự án hay gia đình.",
+   "Tình yêu ấm, dịu và đơm hoa. Lúc gần gũi, chăm sóc và nói chuyện tương lai.",
+   "Tăng trưởng đều và thu nhập tốt. Việc sáng tạo và chăm sóc phát đạt.",
+   "Chăm mình và điều mình yêu, nó sẽ lớn lên."
+  ],
+  "emperor": [
+   [
+    "Quyền uy",
+    "Trật tự",
+    "Vững vàng"
+   ],
+   "Trật tự, kỷ luật và quyết định chắc chắn đang dẫn bạn. Hoàng Đế là sức mạnh xây điều vững bền và nắm quyền chủ động. Luật rõ và kế hoạch chắc đem lại kết quả bạn muốn.",
+   "Người yêu nghiêm túc, che chở và mối quan hệ dựa trên cam kết. Ổn định đi trước lãng mạn.",
+   "Lãnh đạo, thăng chức hoặc được người có thế đỡ đầu. Hãy tổ chức và dẫn dắt.",
+   "Nắm quyền chủ động và đặt luật rõ."
+  ],
+  "hierophant": [
+   [
+    "Truyền thống",
+    "Chỉ dẫn",
+    "Cam kết"
+   ],
+   "Lá này nói về truyền thống, học hỏi và đi theo con đường đã được chứng minh. Thầy, bậc lớn tuổi hay một tổ chức đang dẫn bạn. Bước chính thức và phong tục đáng trọng đem lại kết quả tốt nhất.",
+   "Gắn kết nghiêm túc, chính thức: đính hôn, kết hôn hay gia đình chấp thuận.",
+   "Học hành, chứng chỉ và làm trong tổ chức vững đều thuận.",
+   "Nghe lời khuyên tốt và đi đường đã thử."
+  ],
+  "lovers": [
+   [
+    "Tình yêu",
+    "Lựa chọn",
+    "Hòa hợp"
+   ],
+   "Gắn kết sâu và lựa chọn quan trọng. Tình Nhân nói về sức hút thật, hòa hợp giữa hai người và quyết định từ trái tim, giá trị của bạn. Hãy chọn điều đúng với con người mình.",
+   "Tình mạnh và hút nhau. Mối quan hệ lên tầng sâu hơn.",
+   "Hợp tác hay chọn giữa hai ngả. Chọn theo giá trị của mình.",
+   "Chọn bằng trái tim và giữ lấy lựa chọn đó."
+  ],
+  "chariot": [
+   [
+    "Chiến thắng",
+    "Quyết tâm",
+    "Tiến bước"
+   ],
+   "Bạn tiến lên và thắng. Cỗ Xe là quyết tâm, làm chủ và thành công sau nỗ lực. Giữ hướng, nắm chắc dây cương, trở ngại sẽ lùi.",
+   "Bạn chủ động và tình cảm chuyển động. Xa cách hay chuyến đi kết thúc tốt.",
+   "Thành công, thắng nhanh hoặc lên vị trí tốt hơn. Đi công tác thuận.",
+   "Giữ mục tiêu trong mắt và đừng chậm lại."
+  ],
+  "strength": [
+   [
+    "Nội lực",
+    "Kiên nhẫn",
+    "Can đảm"
+   ],
+   "Sức mạnh thật của bạn là bình tĩnh, không phải vũ lực. Lá này nói về kiên nhẫn, can đảm và khả năng xử lý tình huống khó hay người khó bằng sự mềm mỏng. Bạn mạnh hơn thử thách trước mặt.",
+   "Kiên nhẫn và dịu dàng chiếm được lòng. Tình êm bền sẽ thắng.",
+   "Bạn chịu áp lực tốt và được nể nhờ tự tin điềm tĩnh.",
+   "Giữ mềm mà vững: lòng tốt là sức mạnh của bạn."
+  ],
+  "hermit": [
+   [
+    "Chiêm nghiệm",
+    "Đơn độc",
+    "Khôn ngoan"
+   ],
+   "Lúc lùi lại và nhìn vào trong. Ẩn Sĩ cần yên tĩnh, suy ngẫm và tìm sự thật của riêng mình, xa ồn ào. Câu trả lời đến trong tĩnh lặng, không giữa đám đông.",
+   "Thời gian một mình để hiểu mình thật sự muốn gì ở tình yêu.",
+   "Học, nghiên cứu, tính kỹ lúc này hơn hành động vội.",
+   "Dành thời gian một mình trước khi quyết."
+  ],
+  "wheel": [
+   [
+    "May mắn",
+    "Bước ngoặt",
+    "Định mệnh"
+   ],
+   "Bánh xe quay về phía bạn. Lá này mang đổi thay, may mắn và bước ngoặt đúng lúc. Điều bị kẹt bắt đầu chuyển, cơ hội mới xuất hiện.",
+   "Số phận đưa ai đó đến đời bạn, hoặc tình cảm rẽ sang hướng vui.",
+   "Vận may, cơ hội mới hay tiền bạc khá lên bất ngờ.",
+   "Chộp lấy: may mắn đang chuyển động."
+  ],
+  "justice": [
+   [
+    "Công bằng",
+    "Sự thật",
+    "Phán quyết"
+   ],
+   "Mọi thứ đang được cân công bằng. Công Lý đưa sự thật ra ánh sáng và trả mỗi người điều họ xứng đáng. Hợp đồng, pháp lý và quyết định lớn được giải quyết rõ ràng.",
+   "Cân bằng và thành thật quyết định mối quan hệ. Điều công bằng sẽ ở lại.",
+   "Hợp đồng, giấy tờ, việc chính thức có lợi cho bạn khi bạn trung thực.",
+   "Thật thà và công bằng, kết quả cũng sẽ như vậy."
+  ],
+  "hanged-man": [
+   [
+    "Tạm dừng",
+    "Góc nhìn mới",
+    "Buông theo"
+   ],
+   "Mọi thứ dừng lại để bạn nhìn từ góc mới. Người Treo bảo bạn chờ, buông kiểm soát và nhìn khác đi. Sự chậm trễ có ích: nó cho thấy điều bạn đã bỏ sót.",
+   "Tình cảm chờ đợi. Một hy sinh hay cách nhìn mới về người ấy làm đổi mọi thứ.",
+   "Dự án ngừng một thời gian. Tranh thủ nghĩ lại kế hoạch.",
+   "Thôi cố ép và nhìn từ góc khác."
+  ],
+  "death": [
+   [
+    "Kết thúc",
+    "Đổi thay",
+    "Chuyển hóa"
+   ],
+   "Một chương khép lại để chương khác mở ra. Lá này hiếm khi là cái chết thể xác; đó là thay đổi sâu, hết một giai đoạn và đổi mới thật sự. Buông bây giờ để chừa chỗ cho điều tốt hơn.",
+   "Một khuôn cũ hay mối quan hệ chấm dứt, điều mới bắt đầu.",
+   "Kết thúc một việc hay cách làm, rồi khởi đầu mới.",
+   "Để cái cũ đi, cái mới mới đến."
+  ],
+  "temperance": [
+   [
+    "Cân bằng",
+    "Kiên nhẫn",
+    "Chữa lành"
+   ],
+   "Cân bằng và chừng mực đem lại kết quả đẹp nhất. Tiết Độ pha đúng liều, hàn gắn chỗ căng và cần kiên nhẫn. Mọi thứ hợp lại chậm mà hài hòa.",
+   "Tình yêu điềm tĩnh, cân bằng. Làm lành và chữa lành giữa hai người.",
+   "Tiến đều và hợp tác tốt. Tránh cực đoan.",
+   "Tìm con đường giữa và kiên nhẫn."
+  ],
+  "devil": [
+   [
+    "Ràng buộc",
+    "Cám dỗ",
+    "Xiềng xích"
+   ],
+   "Có điều níu bạn hơn mức nên: thói quen, ham muốn, nỗi sợ hay một người. Ác Quỷ cho thấy sợi xích để bạn bẻ. Bạn tự do hơn bạn nghĩ.",
+   "Sức hút mạnh nhưng cũng ghen hay lệ thuộc. Để ý điều không lành mạnh.",
+   "Áp lực tiền bạc hay công việc trói buộc. Tìm lối thoát.",
+   "Gọi tên thứ trói mình, rồi tự giải thoát."
+  ],
+  "tower": [
+   [
+    "Biến cố",
+    "Chấn động",
+    "Lộ sự thật"
+   ],
+   "Một biến cố bất ngờ lay chuyển điều không xây trên nền vững. Tòa Tháp mang bất ngờ, sự thật bật ra và thay đổi ngoài kế hoạch. Cái đổ lúc này vốn không nên ở lại.",
+   "Bất ngờ hay sự thật lộ ra làm rung chuyển tình cảm.",
+   "Đổi đột ngột ở công việc hay tiền bạc. Xây lại trên nền chắc hơn.",
+   "Đừng níu thứ đang sụp."
+  ],
+  "star": [
+   [
+    "Hy vọng",
+    "Chữa lành",
+    "Cảm hứng"
+   ],
+   "Sau lúc khó khăn, hy vọng trở lại. Ngôi Sao mang chữa lành, bình yên, niềm tin vào tương lai và một điều ước bắt đầu thành thật. Ánh sáng của bạn lại hiện.",
+   "Tình yêu trong trẻo, đầy hy vọng và chữa lành sau tổn thương. Ước mong tình cảm đến gần.",
+   "Cảm hứng và triển vọng tốt. Tài năng được nhìn thấy.",
+   "Cứ tin: điều ước đang trên đường."
+  ],
+  "moon": [
+   [
+    "Ảo ảnh",
+    "Mơ hồ",
+    "Trực giác"
+   ],
+   "Không phải mọi thứ đều như vẻ ngoài. Mặt Trăng nói về rối bời, nỗi sợ ẩn và điều chưa rõ. Tin trực giác và chờ đến khi bức tranh sáng tỏ.",
+   "Nghi ngờ, tín hiệu lẫn lộn hay cảm xúc giấu kín. Đừng vội kết luận.",
+   "Tình huống mù mờ và thông tin không đáng tin. Kiểm tra trước khi ký.",
+   "Chờ rõ ràng rồi hãy quyết."
+  ],
+  "sun": [
+   [
+    "Thành công",
+    "Niềm vui",
+    "Sáng tỏ"
+   ],
+   "Một trong những lá vui nhất của Tarot. Mặt Trời mang thành công, niềm vui, ấm áp và sáng tỏ. Mọi việc suôn sẻ, sự thật rõ và bạn tỏa sáng.",
+   "Tình yêu hạnh phúc, ấm áp, cởi mở. Quãng thời gian vui bên nhau.",
+   "Thành công, được ghi nhận và tiền tốt. Công việc của bạn tỏa sáng.",
+   "Tận hưởng và chia sẻ ánh sáng."
+  ],
+  "judgement": [
+   [
+    "Thức tỉnh",
+    "Cơ hội thứ hai",
+    "Phán quyết"
+   ],
+   "Một tiếng gọi không thể làm ngơ. Phán Xét là đổi mới, quyết định quan trọng và cơ hội thứ hai. Quá khứ được khép lại và bạn lên một tầm mới.",
+   "Người cũ quay lại, hay khoảnh khắc quyết định trong tình yêu.",
+   "Quyết định lớn hay lời mời vai trò mới. Hãy đáp lại.",
+   "Lắng nghe tiếng gọi và đưa ra quyết định."
+  ],
+  "world": [
+   [
+    "Hoàn thành",
+    "Viên mãn",
+    "Thành công"
+   ],
+   "Một chu kỳ trọn vẹn và bạn chạm đích. Thế Giới mang viên mãn, thành công, đi xa và cảm giác mọi thứ đúng chỗ. Đây là lúc đạt thành quả thật.",
+   "Mối quan hệ trọn vẹn, hạnh phúc và lời hứa được giữ.",
+   "Đạt mục tiêu, xong dự án hay thành công ở nước ngoài.",
+   "Ăn mừng thành quả rồi bắt đầu chu kỳ mới."
+  ],
+  "wands-1": [
+   [
+    "Tia lửa",
+    "Cảm hứng",
+    "Dự án mới"
+   ],
+   "Một tia năng lượng mới và khát khao khởi sự. Một ý tưởng, dự án hay đam mê vừa sinh ra, và nó có sức mạnh thật.",
+   "Sức hút mới, đam mê mạnh. Bước táo bạo đầu tiên có kết quả.",
+   "Dự án mới hay lời mời việc. Làm ngay khi lửa còn nóng.",
+   "Hành động theo ý tưởng ngay hôm nay."
+  ],
+  "wands-2": [
+   [
+    "Hoạch định",
+    "Phán quyết",
+    "Chân trời"
+   ],
+   "Bạn cầm thế giới trong tay và nhìn điều có thể. Lúc tính bước tiếp và chọn hướng, có thể xa nhà.",
+   "Nghĩ xem tình cảm đi về đâu. Lựa chọn về khoảng cách hay tương lai.",
+   "Kế hoạch mở rộng hay làm việc nước ngoài. Chọn hướng đi.",
+   "Lập kế hoạch rồi theo đến cùng."
+  ],
+  "wands-3": [
+   [
+    "Mở rộng",
+    "Tiến triển",
+    "Chờ kết quả"
+   ],
+   "Điều bạn khởi sự bắt đầu lớn. Nỗ lực tiến tới, tin tức hay kết quả đến từ xa.",
+   "Tình cảm lớn dần, hoặc yêu qua chuyến đi hay khoảng cách.",
+   "Tăng trưởng, buôn bán với nước ngoài và tin vui về dự án.",
+   "Nhìn về phía trước: công sức đang sinh quả."
+  ],
+  "wands-4": [
+   [
+    "Ăn mừng",
+    "Tổ ấm",
+    "Vững vàng"
+   ],
+   "Một lúc vui, vững đáng ăn mừng. Nhà cửa, gia đình và cột mốc đã đạt.",
+   "Đính hôn, cưới hay về chung nhà. Một bước vui.",
+   "Dự án xong và được mừng. Môi trường làm việc ổn định.",
+   "Ăn mừng điều mình đã dựng nên."
+  ],
+  "wands-5": [
+   [
+    "Cạnh tranh",
+    "Xung đột",
+    "Căng thẳng"
+   ],
+   "Nhiều tiếng nói và trận nhỏ. Cạnh tranh và bất đồng thử bạn, nhưng cũng đẩy bạn chứng tỏ mình.",
+   "Cãi vã và hiểu lầm. Nói chuyện bình tĩnh thay vì đấu.",
+   "Cạnh tranh mạnh ở chỗ làm. Cho thấy bạn làm được gì.",
+   "Đừng phí sức cho trận nhỏ."
+  ],
+  "wands-6": [
+   [
+    "Chiến thắng",
+    "Được công nhận",
+    "Tự hào"
+   ],
+   "Thành công và được mọi người ghi nhận. Bạn thắng, người khác thấy.",
+   "Người yêu tự hào về bạn. Mối tình vui, được ngưỡng mộ.",
+   "Thăng chức, lời khen hay chiến thắng trước công chúng.",
+   "Nhận lấy thành công mình xứng đáng."
+  ],
+  "wands-7": [
+   [
+    "Giữ vững",
+    "Phòng thủ",
+    "Can đảm"
+   ],
+   "Bạn bảo vệ lập trường trước sức ép. Bạn đang ở thế cao, hãy giữ.",
+   "Che chở mối quan hệ khỏi sự can thiệp bên ngoài.",
+   "Đối thủ lấn tới, nhưng đứng vững là giữ được chỗ.",
+   "Tự tin giữ vị trí của mình."
+  ],
+  "wands-8": [
+   [
+    "Tốc độ",
+    "Tin tức",
+    "Tiến bước"
+   ],
+   "Mọi thứ đang đi nhanh. Tin nhắn, tin tức và diễn biến đến dồn dập.",
+   "Tin nhắn, tiến triển nhanh hay yêu từ cái nhìn đầu.",
+   "Hồi đáp nhanh, đi lại và kết quả mau.",
+   "Đi nhanh khi dòng đang thuận."
+  ],
+  "wands-9": [
+   [
+    "Kiên cường",
+    "Cẩn trọng",
+    "Nỗ lực cuối"
+   ],
+   "Bạn mệt nhưng sắp tới nơi. Tỉnh táo và đi thêm chút nữa.",
+   "Vết thương cũ làm bạn dè chừng. Mở lòng từ từ.",
+   "Cú đẩy cuối trước thành công. Đừng bỏ lúc này.",
+   "Ráng lên: sắp đến đích."
+  ],
+  "wands-10": [
+   [
+    "Gánh nặng",
+    "Trách nhiệm",
+    "Quá tải"
+   ],
+   "Bạn gánh một mình quá nhiều. Đích gần, nhưng sức nặng lớn.",
+   "Một người đang gánh cả mối quan hệ. Hãy chia đều.",
+   "Việc và áp lực quá nhiều. Hãy giao bớt.",
+   "Đặt xuống thứ không phải của mình."
+  ],
+  "wands-page": [
+   [
+    "Hăng hái",
+    "Tin tức",
+    "Khám phá"
+   ],
+   "Nhiệt huyết tươi mới và tin phấn khởi. Khởi đầu tò mò, đầy ý tưởng.",
+   "Tán tỉnh tinh nghịch hay tin nhắn mới thú vị.",
+   "Ý mới, khóa học hay khởi đầu nhỏ đầy hứa hẹn.",
+   "Đi theo sự tò mò."
+  ],
+  "wands-knight": [
+   [
+    "Phiêu lưu",
+    "Đam mê",
+    "Hành động"
+   ],
+   "Hành động táo bạo, năng lượng và phiêu lưu. Bạn đi nhanh và đầy đam mê.",
+   "Tình yêu nồng nhiệt, hồi hộp, đôi khi bốc đồng.",
+   "Chuyển nhanh, đi xa hay bước nghề can đảm.",
+   "Làm táo bạo, nhưng việc gì bắt đầu thì làm cho xong."
+  ],
+  "wands-queen": [
+   [
+    "Tự tin",
+    "Ấm áp",
+    "Cuốn hút"
+   ],
+   "Tự tin, ấm áp và hút người. Bạn thu hút và dẫn dắt bằng duyên.",
+   "Sức hút, tự tin và mối tình ấm, sôi nổi.",
+   "Lãnh đạo bằng sức hút. Sự hiện diện của bạn giành được khách.",
+   "Thể hiện mình đầy tự tin."
+  ],
+  "wands-king": [
+   [
+    "Dẫn dắt",
+    "Tầm nhìn",
+    "Khởi nghiệp"
+   ],
+   "Người dẫn đầu bẩm sinh có tầm nhìn. Bạn thấy bức tranh lớn và khiến người khác đi theo.",
+   "Người yêu mạnh mẽ, nồng nhiệt, biết chủ động.",
+   "Tầm nhìn kinh doanh, lãnh đạo và dự án lớn.",
+   "Dẫn dắt bằng tầm nhìn và can đảm."
+  ],
+  "cups-1": [
+   [
+    "Tình mới",
+    "Cảm xúc",
+    "Tim đầy ắp"
+   ],
+   "Một khởi đầu cảm xúc mới, trái tim tràn đầy. Yêu thương, tử tế và niềm vui ùa vào đời bạn.",
+   "Tình mới hay cảm xúc được làm mới sâu sắc.",
+   "Công việc bạn yêu, hay khởi đầu sáng tạo chạm lòng người.",
+   "Mở lòng đón điều đến."
+  ],
+  "cups-2": [
+   [
+    "Đôi lứa",
+    "Sức hút",
+    "Kết hợp"
+   ],
+   "Gắn kết mạnh, hai chiều giữa hai người. Thu hút, thấu hiểu và hai trái tim gặp nhau.",
+   "Yêu nhau, mối quan hệ mới hay làm lành.",
+   "Hợp tác tốt hay thỏa thuận có lợi đôi bên.",
+   "Đi nửa đường về phía người kia."
+  ],
+  "cups-3": [
+   [
+    "Tình bạn",
+    "Ăn mừng",
+    "Niềm vui"
+   ],
+   "Bạn bè, tiệc tùng và niềm vui chung. Lúc tụ họp và tin lành.",
+   "Tình yêu vui và giao lưu. Bạn bè đưa hai người lại.",
+   "Làm nhóm và dự án chung thành công.",
+   "Ăn mừng cùng người mình thương."
+  ],
+  "cups-4": [
+   [
+    "Chán chường",
+    "Thu mình",
+    "Lỡ cơ hội"
+   ],
+   "Bạn thấy chán hay chưa thỏa và không nhìn ra điều được trao. Cơ hội mới ngay trước mặt.",
+   "Xa cách cảm xúc hay nhàm chán. Nhìn lại điều mình đang có.",
+   "Bạn phớt lờ một lời mời. Xem lại trước khi từ chối.",
+   "Để ý cơ hội trước mắt."
+  ],
+  "cups-5": [
+   [
+    "Tiếc nuối",
+    "Mất mát",
+    "Buồn bã"
+   ],
+   "Bạn chăm chăm vào điều đã mất mà quên điều còn lại. Nỗi buồn là thật, nhưng chưa phải mất hết.",
+   "Tiếc một mối tình xưa. Buồn cho trọn rồi quay sang điều còn lại.",
+   "Thất vọng ở công việc, nhưng vẫn còn thứ đứng vững.",
+   "Quay lại nhìn: điều tốt vẫn còn đó."
+  ],
+  "cups-6": [
+   [
+    "Kỷ niệm",
+    "Tuổi thơ",
+    "Trở về"
+   ],
+   "Kỷ niệm ngọt, quá khứ và sự hồn nhiên. Ai đó hay điều gì từ xưa quay lại.",
+   "Tình cũ trở về, hay cảm xúc dịu dàng, trong sáng.",
+   "Quay lại lĩnh vực cũ hay mối quen cũ sẽ giúp ích.",
+   "Mang theo phần đẹp nhất của quá khứ."
+  ],
+  "cups-7": [
+   [
+    "Nhiều ngả",
+    "Ảo ảnh",
+    "Mộng tưởng"
+   ],
+   "Nhiều lựa chọn, nhưng không phải cái nào cũng thật. Mơ thì đẹp, nhưng cần chọn một và thực tế.",
+   "Phân vân giữa các ngả hay ảo tưởng trong tình.",
+   "Quá nhiều ý. Chọn một đường khả thi.",
+   "Tách mơ khỏi thực."
+  ],
+  "cups-8": [
+   [
+    "Rời đi",
+    "Tìm kiếm",
+    "Bước tiếp"
+   ],
+   "Bạn rời điều không còn làm mình đầy để tìm thứ sâu hơn.",
+   "Rời mối quan hệ không làm bạn thỏa lòng.",
+   "Rời công việc để tìm ý nghĩa hơn.",
+   "Bỏ điều không còn nuôi tâm hồn."
+  ],
+  "cups-9": [
+   [
+    "Ước thành",
+    "Mãn nguyện",
+    "Hưởng thụ"
+   ],
+   "Lá điều ước. Điều bạn muốn thành thật, bạn thấy thỏa và vui.",
+   "Hạnh phúc, mãn nguyện trong tình. Ước mong thành hiện thực.",
+   "Dễ chịu, thành công và hưởng quả công sức.",
+   "Ước đi và tận hưởng."
+  ],
+  "cups-10": [
+   [
+    "Gia đình",
+    "Hòa hợp",
+    "Hạnh phúc bền"
+   ],
+   "Hạnh phúc dài lâu, gia đình yêu thương và tim đầy. Mọi thứ hòa hợp.",
+   "Nhà vui, hôn nhân và gia đình đầm ấm.",
+   "Cân bằng việc và nhà, niềm vui vững.",
+   "Tận hưởng bên người thương."
+  ],
+  "cups-page": [
+   [
+    "Lời ngọt",
+    "Nhạy cảm",
+    "Sáng tạo"
+   ],
+   "Lời nhắn ngọt, bất ngờ lãng mạn hay ý sáng tạo. Cảm xúc dịu dàng nảy ra.",
+   "Tin nhắn yêu hay khởi đầu e ấp, dịu dàng.",
+   "Việc sáng tạo và ý đến từ trực giác.",
+   "Nghe những cảm xúc dịu của mình."
+  ],
+  "cups-knight": [
+   [
+    "Lãng mạn",
+    "Ngỏ lời",
+    "Duyên dáng"
+   ],
+   "Lãng mạn và lời mời tình cảm đến. Một người duyên dáng hay lời ngỏ chân thành.",
+   "Lời ngỏ lãng mạn, hoa hay tỏ tình.",
+   "Lời mời hấp dẫn hợp với đam mê của bạn.",
+   "Theo trái tim, mắt vẫn mở."
+  ],
+  "cups-queen": [
+   [
+    "Trắc ẩn",
+    "Trực giác",
+    "Chăm sóc"
+   ],
+   "Lòng trắc ẩn sâu, trí tuệ cảm xúc và trực giác. Bạn hiểu và chăm lo người khác.",
+   "Người yêu ân cần, chu đáo, chung thủy.",
+   "Việc chăm sóc, tư vấn và nghệ thuật phát đạt.",
+   "Lo cho người, và cho cả mình."
+  ],
+  "cups-king": [
+   [
+    "Cân bằng cảm xúc",
+    "Khôn ngoan",
+    "Điềm tĩnh"
+   ],
+   "Điềm tĩnh, khôn ngoan và làm chủ cảm xúc. Bạn vững dù sóng lớn.",
+   "Người yêu chín chắn, chung thủy, cảm xúc ổn định.",
+   "Lãnh đạo bình tĩnh và quyết định sáng suốt.",
+   "Giữ bình tĩnh và quyết cho khôn."
+  ],
+  "swords-1": [
+   [
+    "Sáng tỏ",
+    "Sự thật",
+    "Đột phá"
+   ],
+   "Một ý rõ cắt qua rối rắm. Sự thật lộ ra và bạn thấy phải làm gì.",
+   "Nói thẳng làm không khí giữa hai người trong lại.",
+   "Đột phá, quyết định rõ hay ý tưởng thắng cuộc.",
+   "Nói sự thật cho rõ."
+  ],
+  "swords-2": [
+   [
+    "Lưỡng lự",
+    "Bế tắc",
+    "Né tránh"
+   ],
+   "Bạn tránh chọn và kẹt giữa hai ngả. Chỉ khi quyết xong mới yên.",
+   "Bạn né một cuộc nói chuyện hay quyết định về tình cảm.",
+   "Bế tắc. Gom dữ kiện rồi chọn.",
+   "Mở mắt ra và quyết."
+  ],
+  "swords-3": [
+   [
+    "Đau lòng",
+    "Nỗi đau",
+    "Sự thật đau"
+   ],
+   "Sự thật đau hay tổn thương cảm xúc. Giờ thì đau, nhưng nó dọn đường cho lành lại.",
+   "Tổn thương, chia tay hay phát hiện đau lòng. Cho mình thời gian lành.",
+   "Thất vọng hay lời nặng. Đừng coi là chuyện cá nhân.",
+   "Cho phép mình đau, rồi buông."
+  ],
+  "swords-4": [
+   [
+    "Nghỉ ngơi",
+    "Hồi phục",
+    "Tạm dừng"
+   ],
+   "Lúc nghỉ và lại sức. Lùi một chút để lấy lại sức mạnh.",
+   "Khoảng lặng êm trong tình cảm để hồi phục.",
+   "Nghỉ trước bước tiếp. Đừng làm quá sức.",
+   "Nghỉ đi: sức sẽ trở lại."
+  ],
+  "swords-5": [
+   [
+    "Xung đột",
+    "Thắng mà rỗng",
+    "Cái tôi"
+   ],
+   "Trận đấu mà người thắng cũng mất. Hỏi xem có đáng không.",
+   "Cãi nhau cả hai đều thua. Chọn yên ổn.",
+   "Căng thẳng, ganh đua ở chỗ làm. Tránh trò bẩn.",
+   "Không phải trận nào cũng đáng thắng."
+  ],
+  "swords-6": [
+   [
+    "Bước tiếp",
+    "Chuyển tiếp",
+    "Nước lặng"
+   ],
+   "Bạn rời chỗ khó và đi về những ngày êm hơn.",
+   "Bỏ đau thương lại sau. Tình cảm lắng dịu.",
+   "Chuyển sang nơi hay việc tốt hơn, hoặc đi xa.",
+   "Đi tiếp: ngày êm đang ở phía trước."
+  ],
+  "swords-7": [
+   [
+    "Lừa dối",
+    "Mưu lược",
+    "Kín đáo"
+   ],
+   "Có người chưa hoàn toàn thật lòng, hoặc bạn cần mưu khéo. Để ý sau lưng.",
+   "Bí mật hay không trung thực. Cẩn thận tin ai.",
+   "Bảo vệ ý tưởng và kiểm tra mọi thứ.",
+   "Khôn khéo, và cẩn thận."
+  ],
+  "swords-8": [
+   [
+    "Mắc kẹt",
+    "Sợ hãi",
+    "Giới hạn"
+   ],
+   "Bạn thấy bị nhốt, nhưng nhà tù phần lớn ở trong đầu. Lối ra gần hơn bạn nghĩ.",
+   "Nỗi sợ níu bạn trong tình. Bạn tự do hơn mình cảm thấy.",
+   "Bạn thấy kẹt ở việc. Tìm lối thoát chưa thử.",
+   "Tháo khăn bịt mắt: bạn bước ra được."
+  ],
+  "swords-9": [
+   [
+    "Lo âu",
+    "Phiền muộn",
+    "Đêm mất ngủ"
+   ],
+   "Lo và nghĩ nhiều khiến bạn thức. Phần lớn điều bạn sợ sẽ không xảy ra.",
+   "Lo lắng về tình cảm. Nói ra thay vì tưởng tượng.",
+   "Căng thẳng vì việc hay tiền. Lập kế hoạch thay vì lo.",
+   "Để đầu óc lắng lại: không tệ như bạn nghĩ."
+  ],
+  "swords-10": [
+   [
+    "Kết thúc",
+    "Chạm đáy",
+    "Giải thoát"
+   ],
+   "Một kết thúc khó, nhưng điều tệ nhất đã qua. Từ đây chỉ có tốt lên.",
+   "Hết một chuyện đau. Sau đó là bình minh mới.",
+   "Kết thúc đau ở công việc, rồi khởi đầu mới.",
+   "Chấp nhận hồi kết: sau đó mặt trời lên."
+  ],
+  "swords-page": [
+   [
+    "Tò mò",
+    "Tin tức",
+    "Cảnh giác"
+   ],
+   "Tò mò, ý mới và đôi mắt tinh. Tin tức hay thông tin đến.",
+   "Để ý lời nói và tin nhắn. Hãy hỏi.",
+   "Học hỏi, nghiên cứu và thông tin mới giúp bạn.",
+   "Hỏi, học và giữ tỉnh táo."
+  ],
+  "swords-knight": [
+   [
+    "Tốc độ",
+    "Thẳng thắn",
+    "Tham vọng"
+   ],
+   "Nhanh, thẳng và quyết liệt. Bạn lao tới, đôi khi quá nhanh.",
+   "Lời thẳng, hành động nhanh. Tránh gay gắt.",
+   "Làm nhanh, táo bạo sẽ có kết quả.",
+   "Đi nhanh, nhưng nghĩ trước."
+  ],
+  "swords-queen": [
+   [
+    "Độc lập",
+    "Sáng tỏ",
+    "Trung thực"
+   ],
+   "Đầu óc sáng, độc lập và trung thực. Bạn nhìn thấu dối trá.",
+   "Tình yêu thành thật và ranh giới rõ.",
+   "Phán đoán sáng và giao tiếp mạnh.",
+   "Nói rõ ràng và đặt giới hạn."
+  ],
+  "swords-king": [
+   [
+    "Lý trí",
+    "Quyền uy",
+    "Công bằng"
+   ],
+   "Logic, quyền uy và quyết định công bằng. Lý trí đang dẫn đường.",
+   "Người yêu khôn ngoan, lý trí, hay một quyết định bằng cái đầu.",
+   "Chuyên môn, thẩm quyền pháp lý hay nghề nghiệp.",
+   "Quyết bằng logic và công tâm."
+  ],
+  "pentacles-1": [
+   [
+    "Tiền mới",
+    "Cơ hội",
+    "Khởi đầu vững"
+   ],
+   "Cơ hội vật chất thật: thu nhập mới, việc làm hay khởi đầu chắc.",
+   "Khởi đầu ổn định, nghiêm túc trong tình yêu.",
+   "Lời mời việc, thu nhập mới hay khoản đầu tư tốt.",
+   "Nắm lấy cơ hội chắc chắn."
+  ],
+  "pentacles-2": [
+   [
+    "Cân bằng",
+    "Xoay xở",
+    "Linh hoạt"
+   ],
+   "Bạn tung hứng nhiều việc cùng lúc. Giữ linh hoạt và thăng bằng.",
+   "Cân giữa tình yêu và cuộc sống bận rộn.",
+   "Quản tiền và việc. Giữ ngăn nắp.",
+   "Linh hoạt mà vẫn cân bằng."
+  ],
+  "pentacles-3": [
+   [
+    "Làm nhóm",
+    "Tài năng",
+    "Được công nhận"
+   ],
+   "Tay nghề được công nhận, hợp tác dựng nên điều bền.",
+   "Cùng xây tình cảm, từng bước một.",
+   "Cộng tác, việc chất lượng và được trân trọng.",
+   "Làm cùng người khác và làm cho tốt."
+  ],
+  "pentacles-4": [
+   [
+    "An toàn",
+    "Kiểm soát",
+    "Giữ chặt"
+   ],
+   "Bạn nắm chặt cái đang có. An toàn là tốt, nhưng kiểm soát quá thì tắc dòng.",
+   "Chiếm hữu hay sợ mất. Nới tay ra.",
+   "Tiết kiệm và ổn định, nhưng đừng quá chặt.",
+   "Giữ điều quan trọng, buông phần còn lại."
+  ],
+  "pentacles-5": [
+   [
+    "Khó khăn",
+    "Phiền muộn",
+    "Bị bỏ rơi"
+   ],
+   "Lúc khó về tiền hay chỗ dựa. Sự giúp đỡ gần hơn bạn nghĩ, hãy hỏi.",
+   "Thấy bị bỏ rơi hay cô đơn. Hãy chìa tay ra.",
+   "Lo tiền. Tìm giúp đỡ và lời khuyên.",
+   "Nhờ giúp: cửa đang mở."
+  ],
+  "pentacles-6": [
+   [
+    "Hào phóng",
+    "Cho đi",
+    "Nâng đỡ"
+   ],
+   "Cho và nhận cân bằng. Có người giúp bạn, hoặc bạn giúp người.",
+   "Tình yêu rộng lượng, cho và nhận hài hòa.",
+   "Được hỗ trợ, tăng lương hay được trả nợ.",
+   "Cho đi rộng rãi, và cũng nhận giúp đỡ."
+  ],
+  "pentacles-7": [
+   [
+    "Kiên nhẫn",
+    "Đầu tư",
+    "Chờ gặt"
+   ],
+   "Bạn đã gieo và giờ chờ. Kết quả sẽ đến, nhưng không qua một đêm.",
+   "Mối quan hệ cần thời gian để lớn.",
+   "Đầu tư dài hạn. Kiên nhẫn chờ kết quả.",
+   "Kiên nhẫn: mùa gặt đang tới."
+  ],
+  "pentacles-8": [
+   [
+    "Cần cù",
+    "Tinh thông",
+    "Học hỏi"
+   ],
+   "Tập trung, luyện tập và trau nghề. Công sức tạo nên tay nghề thật.",
+   "Vun đắp mối quan hệ với tâm huyết.",
+   "Chăm chỉ, rèn luyện và cải thiện sẽ được đền đáp.",
+   "Tiếp tục mài giũa tay nghề."
+  ],
+  "pentacles-9": [
+   [
+    "Độc lập",
+    "Sung sướng",
+    "Tự thưởng"
+   ],
+   "Thoải mái, độc lập và hưởng quả công sức.",
+   "Tự tin và mối tình tôn trọng sự độc lập của bạn.",
+   "Tự chủ tài chính và đời sống dễ chịu.",
+   "Tận hưởng điều mình làm ra."
+  ],
+  "pentacles-10": [
+   [
+    "Giàu có",
+    "Gia đình",
+    "Di sản"
+   ],
+   "Của cải bền lâu, gia đình yên ổn và nền tảng vững.",
+   "Mối quan hệ lâu dài, hướng về gia đình.",
+   "An toàn tài chính dài hạn và việc kinh doanh gia đình.",
+   "Xây cho đường dài."
+  ],
+  "pentacles-page": [
+   [
+    "Học hành",
+    "Cơ hội",
+    "Kỹ năng mới"
+   ],
+   "Người ham học và cơ hội mới để vun một điều thật.",
+   "Khởi đầu chân thành, chậm mà chắc.",
+   "Khóa học, việc mới hay cơ hội thực tế.",
+   "Học điều hữu ích."
+  ],
+  "pentacles-knight": [
+   [
+    "Đáng tin",
+    "Nếp đều",
+    "Tiến chắc"
+   ],
+   "Chậm, chắc, đáng tin. Chăm chỉ đưa bạn tiến từng bước.",
+   "Người yêu chung thủy, đáng cậy.",
+   "Làm đều và kết quả chậm mà chắc.",
+   "Cứ đi đều."
+  ],
+  "pentacles-queen": [
+   [
+    "Vun vén",
+    "Thực tế",
+    "Sung sướng"
+   ],
+   "Thực tế, rộng rãi và ân cần. Bạn tạo dễ chịu và yên tâm cho người khác.",
+   "Người yêu ấm áp, chu đáo, yêu tổ ấm.",
+   "Quản tiền giỏi và sống thoải mái.",
+   "Chăm nhà cửa và nguồn lực của mình."
+  ],
+  "pentacles-king": [
+   [
+    "Giàu có",
+    "Thành công",
+    "An toàn"
+   ],
+   "Giàu có, thành công và vững vàng. Bạn xây và giữ gìn điều đã xây.",
+   "Người yêu ổn định, rộng lượng, che chở.",
+   "Kinh doanh thành công, của cải và đầu tư an toàn.",
+   "Gây dựng của cải bằng khôn ngoan."
+  ]
+ },
+ "topicsUi": {
+  "ask": "Chọn chủ đề bài đọc",
+  "general": "Tổng quát",
+  "love": "Tình yêu",
+  "feelings": "Cảm xúc của người ấy",
+  "work": "Công việc",
+  "money": "Tiền bạc",
+  "health": "Sức khỏe",
+  "study": "Học tập",
+  "feelingsTitle": "Người bạn đang nghĩ đến cảm thấy gì về bạn",
+  "feelingsHint": "Nghĩ về người ấy trước khi rút.",
+  "meaning": "Ý nghĩa chung"
+ },
+ "more": {
+  "fool": [
+   "Người ấy bị bạn thu hút nhẹ nhàng, vui tươi và thích ở bên bạn không áp lực. Cảm xúc là thật, nhưng họ chưa nghĩ đến cam kết.",
+   "Một cơ hội tiền bạc mới hiện ra bất ngờ. Chỉ mạo hiểm khoản nhỏ, đừng phấn khích mà tiêu hết.",
+   "Năng lượng tươi và muốn vận động. Bắt đầu thói quen lành mạnh, coi chừng té ngã và va quệt nhỏ.",
+   "Một khóa học hay ngành mới bắt đầu. Lao vào học và sắp xếp thời gian ngay từ ngày đầu."
+  ],
+  "magician": [
+   "Người ấy thấy bạn đặc biệt và muốn được bạn để mắt. Họ chờ tín hiệu rõ từ bạn trước khi tiến tới.",
+   "Tay nghề sinh tiền. Lúc tốt để bán dịch vụ, mở việc nhỏ hay xin tăng lương.",
+   "Năng lượng mạnh, cơ thể nghe theo quyết tâm. Giữ kế hoạch ngủ ăn rõ ràng sẽ thấy kết quả nhanh.",
+   "Đầu óc nhạy, hiểu nhanh. Lúc tuyệt vời cho thi cử, thuyết trình và dự án."
+  ],
+  "high-priestess": [
+   "Người ấy có tình sâu với bạn nhưng giấu. Họ lặng lẽ dõi theo và nghĩ về bạn nhiều hơn nói ra.",
+   "Tạm giữ kín kế hoạch tiền bạc. Một thông tin ẩn sắp lộ, chờ nó trước quyết định lớn.",
+   "Lắng nghe tín hiệu cơ thể. Nghỉ ngơi, ngủ đủ và yên tĩnh là điều bạn cần nhất.",
+   "Hiểu thật hơn học vẹt. Học bình tĩnh một mình và tin linh cảm khi thi."
+  ],
+  "empress": [
+   "Người ấy thấy dịu dàng với bạn và muốn chăm sóc. Họ thấy bạn đáng được nâng niu và hình dung tương lai cùng bạn.",
+   "Sung túc, thu nhập tốt. Tiền đến từ việc bạn yêu, khoản đầu tư lúc này sinh lời.",
+   "Sức khỏe tốt, năng lượng ấm. Chăm ăn ngủ và cho cơ thể ra với thiên nhiên.",
+   "Học thấy vui, kết quả lớn dần. Môn sáng tạo và nghệ thuật đặc biệt thuận."
+  ],
+  "emperor": [
+   "Người ấy nghiêm túc với bạn và muốn che chở. Ít nói về cảm xúc nhưng muốn điều bền vững.",
+   "Ổn định tài chính nhờ ngăn nắp. Đặt ngân sách rõ, giữ đúng, kết quả chắc chắn.",
+   "Kỷ luật giữ bạn khỏe. Nếp ngủ và tập đều làm bạn mạnh, nên giảm căng thẳng do trách nhiệm.",
+   "Thành công nhờ kế hoạch và kỷ luật. Thời gian biểu học nghiêm cho kết quả tốt nhất."
+  ],
+  "hierophant": [
+   "Người ấy nghĩ nghiêm túc và muốn mối quan hệ đàng hoàng. Ý kiến gia đình quan trọng, họ đi từng bước theo lề lối.",
+   "Tiền đến qua con đường an toàn, quen thuộc. Hỏi chuyên gia trước khi đầu tư.",
+   "Làm theo lời bác sĩ và phương pháp đã được chứng minh. Khám định kỳ và thói quen lành mạnh bảo vệ bạn.",
+   "Lúc tốt cho học chính quy và chứng chỉ. Thầy cô hay người dẫn dắt giúp rất nhiều."
+  ],
+  "lovers": [
+   "Người ấy bị hút mạnh và yêu bạn thật. Họ thấy bạn đặc biệt trong đời, và tình cảm là hai chiều.",
+   "Lựa chọn tiền bạc quan trọng giữa hai ngả. Chọn điều hợp giá trị của bạn; hợp tác lúc này thành công.",
+   "Cân bằng tim và thân. Vui trong tình cảm hiện ra ở sức khỏe, nên tránh nguồn căng thẳng.",
+   "Lựa chọn quan trọng giữa hai môn hay hai hướng. Chọn điều mình thật yêu; học cùng bạn sẽ giúp."
+  ],
+  "chariot": [
+   "Người ấy muốn bạn nhiều và tiến tới đầy tự tin. Tình cảm táo bạo, quyết chiếm trái tim bạn.",
+   "Tiền tiến nhanh nhờ quyết tâm. Nỗ lực sinh lời, tránh tiêu liều.",
+   "Năng lượng và sức bền mạnh. Tập luyện rất tốt, nhưng coi chừng kiệt sức vì quá đà.",
+   "Thành công nhờ quyết tâm. Giữ mắt vào mục tiêu, đừng xao nhãng, sẽ thắng rõ."
+  ],
+  "strength": [
+   "Người ấy có tình cảm điềm đạm, kiên nhẫn và sâu. Họ chịu đựng nhiều vì bạn và yêu bền.",
+   "Kiên nhẫn và bình tĩnh làm tài chính khá lên. Đừng quyết chuyện tiền khi đang bực.",
+   "Nội lực giúp bạn hồi phục. Kiểm soát căng thẳng và giận là bước quan trọng nhất cho sức khỏe.",
+   "Bạn xử lý được môn khó bằng kiên nhẫn. Đừng chịu thua áp lực; bạn mạnh hơn kỳ thi."
+  ],
+  "hermit": [
+   "Người ấy có nghĩ đến bạn nhưng đang thu mình, bận với bản thân. Họ cần thời gian hiểu lòng mình trước khi lại gần.",
+   "Lúc cẩn trọng và tính toán tiền. Bình tĩnh rà chi tiêu, tránh rủi ro.",
+   "Bạn cần nghỉ, yên tĩnh, tránh xa áp lực. Ngủ đủ và đi dạo một mình trả lại năng lượng.",
+   "Tập trung sâu, học một mình. Nghiên cứu và đọc lặng cho kết quả tốt nhất."
+  ],
+  "wheel": [
+   "Tình cảm của người ấy đang nghiêng về bạn. Số phận kéo hai người lại, điều kẹt giữa hai bạn bắt đầu chuyển.",
+   "Tiền bạc khá lên bất ngờ, gặp vận. Chộp cơ hội nhanh; may mắn đang về phía bạn.",
+   "Năng lượng lên sau quãng khó. Đổi nếp sinh hoạt đem lại kết quả tốt.",
+   "Thay đổi có lợi và kết quả hơn mong đợi. May mắn giúp, công sức lo phần còn lại."
+  ],
+  "justice": [
+   "Người ấy nghĩ về bạn tỉnh táo, công tâm. Họ muốn mối quan hệ cân bằng, thành thật và quý sự thẳng thắn của bạn.",
+   "Hợp đồng, khoản nợ hay chuyện tiền được giải quyết công bằng. Kiểm tra giấy tờ kỹ.",
+   "Cân bằng là chìa khóa sức khỏe. Chừng mực ăn, làm, ngủ, cơ thể sẽ tự cân lại.",
+   "Kết quả xứng với công sức. Chăm chỉ được đền công bằng, đề thi công tâm."
+  ],
+  "hanged-man": [
+   "Tình cảm của người ấy đang treo lơ lửng. Họ yêu nhưng không biết làm sao, cần thời gian.",
+   "Tiền tạm ngưng. Đừng quyết lớn lúc này, hãy nhìn từ góc mới.",
+   "Cơ thể đòi bạn dừng lại nghỉ. Chậm lại và cho mình thời gian hồi phục.",
+   "Chậm trễ tạm thời hay môn bị kẹt. Đổi cách học, điều khó sẽ sáng ra."
+  ],
+  "death": [
+   "Cảm xúc của người ấy đang thay đổi lớn. Cách họ đối xử chuyển khác, mối quan hệ sang giai đoạn mới.",
+   "Nguồn thu cũ hết, nguồn mới bắt đầu. Cắt khoản chi vô ích.",
+   "Lúc bỏ thói quen hại sức và lật trang mới. Thay đổi bắt đầu giờ làm mới năng lượng.",
+   "Một chặng học kết thúc, chặng khác mở ra. Bỏ cách học cũ, thử cách mới."
+  ],
+  "temperance": [
+   "Người ấy thấy thoải mái, bình yên bên bạn. Tình cảm cân bằng, lớn chậm mà chắc.",
+   "Cân bằng tài chính nhờ chừng mực. Không vung tay, không keo kiệt, thu nhập khá dần.",
+   "Hồi phục êm và cân bằng. Chừng mực là thuốc, và uống nhiều nước.",
+   "Tiến đều. Học mỗi ngày một chút thay vì nhồi phút chót."
+  ],
+  "devil": [
+   "Người ấy bị bạn hút mạnh nhưng kèm bám víu, muốn sở hữu. Coi chừng ghen và kiểm soát.",
+   "Cẩn thận nợ nần, tiêu quá và cám dỗ. Cắt thói quen đang rút tiền.",
+   "Một thói xấu đang hại sức khỏe. Gọi tên nó và bắt đầu bỏ từ hôm nay.",
+   "Xao nhãng, điện thoại hay trì hoãn. Bỏ thứ kéo mình đi là thành công."
+  ],
+  "tower": [
+   "Tình cảm người ấy bị một cú chấn động. Sự thật lộ ra và đổi cách họ nhìn bạn.",
+   "Chi phí bất ngờ hay thu nhập đổi đột ngột. Để dành phòng khi khẩn cấp.",
+   "Thân và thần kinh căng đột ngột. Nghỉ ngơi, và đừng hoãn đi khám nếu thấy bất ổn.",
+   "Bất ngờ trong thi hay đổi kế hoạch. Đừng chỉ học thuộc; sẵn sàng cho mọi thứ."
+  ],
+  "star": [
+   "Người ấy thấy hy vọng và cái đẹp nơi bạn, tình cảm chân thành. Ở bên bạn họ bình yên.",
+   "Tiền khá lên sau lúc khó. Hy vọng trở lại, thu nhập tốt dần.",
+   "Hồi phục và năng lượng mới. Sức khỏe khá, tâm an giúp thân khỏe.",
+   "Kết quả khích lệ, hy vọng đỗ đạt thật. Cứ tiếp; bạn đi đúng đường."
+  ],
+  "moon": [
+   "Cảm xúc người ấy mơ hồ, hay đổi. Họ chưa nói hết sự thật, đừng dựng lên từ lời nói.",
+   "Thông tin tiền bạc chưa rõ. Tránh thương vụ mờ ám, kiểm tra kỹ trước khi ký hay trả.",
+   "Lo và ngủ kém rút năng lượng. Chỉnh giấc ngủ, để đầu óc chậm lại trước khi ngủ.",
+   "Rối và thiếu rõ ràng. Không hiểu thì hỏi, đừng đoán."
+  ],
+  "sun": [
+   "Người ấy hạnh phúc thật bên bạn và thích có bạn. Tình cảm rõ, ấm, không giấu.",
+   "Tài chính thành công, thu nhập tốt. Lúc hoàn hảo cho dự án và xin tiền.",
+   "Sức khỏe tuyệt, năng lượng cao. Nắng, vận động và tiếng cười làm bạn mạnh.",
+   "Thành công, điểm cao. Kết quả xuất sắc và ai cũng thấy công sức."
+  ],
+  "judgement": [
+   "Người ấy đang nghĩ lại chuyện hai người và muốn cơ hội mới. Tình xưa trở lại mạnh.",
+   "Cơ hội thứ hai về tiền. Điều lỡ trước đây quay lại, quyết cho khôn.",
+   "Đổi mới và hồi phục. Lúc đưa ra quyết định sức khỏe quan trọng và làm theo.",
+   "Cơ hội thứ hai hay kết quả quan trọng. Thi lại hay thử lại sẽ thành."
+  ],
+  "world": [
+   "Người ấy thấy trọn vẹn bên bạn, coi bạn là đúng người. Muốn mối quan hệ đầy đủ, lâu dài.",
+   "Đạt mục tiêu tiền bạc, ổn định trọn vẹn. Lúc gặt điều đã làm.",
+   "Cân bằng, khỏe mạnh, hồi phục hẳn. Giữ lấy điều đã đạt.",
+   "Tốt nghiệp hay xong một chặng. Mục tiêu học tập đã đạt."
+  ],
+  "wands-1": [
+   "Sức hút mới, tia lửa mạnh. Người ấy hào hứng thật và muốn lại gần.",
+   "Cơ hội thu nhập mới hay dự án khởi động. Làm nhanh.",
+   "Năng lượng cao, muốn vận động. Thử môn thể thao mới.",
+   "Hứng khởi cho khởi đầu mới. Xử môn khó ngay lúc còn động lực."
+  ],
+  "wands-2": [
+   "Người ấy nghĩ về tương lai với bạn nhưng còn chần chừ. Họ cân nhắc trước khi bước.",
+   "Tính nguồn thu tiếp theo. Làm ở thành phố hay nước khác thuận.",
+   "Lập nếp chăm sức khỏe rõ ràng và giữ.",
+   "Chọn trường hay ngành. Nghĩ xa và tính cho nhiều năm."
+  ],
+  "wands-3": [
+   "Tình cảm người ấy lớn dần, thấy tương lai với bạn dù còn khoảng cách.",
+   "Lãi đến từ xa hay từ buôn bán. Việc khởi sự đang lớn.",
+   "Cải thiện dần. Cứ tiếp sẽ thấy kết quả.",
+   "Kết quả tốt đang đến, du học là ý hay."
+  ],
+  "wands-4": [
+   "Người ấy thấy an toàn, hạnh phúc với bạn, đang nghĩ đến bước chính thức hay ăn mừng.",
+   "Tài chính ổn và dịp vui. Chi cho nhà cửa hay tiệc mừng.",
+   "Tâm an, sức khỏe ổn. Thời gian vui bên gia đình làm bạn mạnh.",
+   "Thành công đáng mừng. Bạn qua một chặng học."
+  ],
+  "wands-5": [
+   "Tình cảm người ấy lẫn lộn, giữa hai người có cãi vặt. Họ muốn bạn nhưng cứ bướng.",
+   "Tranh giành hay cãi nhau về tiền. Bình tĩnh giữ phần của mình.",
+   "Căng vì áp lực nhiều. Bớt cãi và dành thời gian nghỉ.",
+   "Cạnh tranh gắt với bạn học. Tập trung vào mình, không phải người khác."
+  ],
+  "wands-6": [
+   "Người ấy tự hào và công khai ngưỡng mộ bạn, thấy bạn là người thành công.",
+   "Thưởng, tăng lương hay khoản lãi ai cũng thấy.",
+   "Hồi phục và thắng quãng mệt kéo dài.",
+   "Đỗ đạt, điểm cao, được thầy cô khen."
+  ],
+  "wands-7": [
+   "Người ấy bảo vệ mối quan hệ dù bị phản đối và giữ chặt bạn.",
+   "Bạn giữ tiền trước sức ép. Đừng nhường phần của mình.",
+   "Cơ thể đang chống trả và cần tiếp sức. Đừng bỏ nghỉ.",
+   "Áp lực nặng nhưng bạn giữ được. Đừng lùi."
+  ],
+  "wands-8": [
+   "Cảm xúc và tin nhắn đến nhanh. Người ấy đang nghĩ đến bạn, muốn liên lạc ngay.",
+   "Tiền đến nhanh, tin về tiền sắp có.",
+   "Khá lên nhanh; đi đây đó và vận động tốt cho bạn.",
+   "Kết quả nhanh, tiến rõ. Tận dụng để học tăng tốc."
+  ],
+  "wands-9": [
+   "Người ấy yêu bạn nhưng phòng thủ vì vết thương cũ. Cần được trấn an mới mở lòng.",
+   "Cẩn trọng tiền sau lúc khó. Giữ tiết kiệm và kiên nhẫn thêm.",
+   "Kiệt sức sau cố gắng dài. Nghỉ rồi làm tiếp.",
+   "Mệt ngay trước đích. Ráng chút; kỳ thi cuối gần rồi."
+  ],
+  "wands-10": [
+   "Tình cảm người ấy chân thành nhưng bị trách nhiệm đè, không còn thời gian cho mình.",
+   "Gánh tiền quá nhiều. Chia bớt cam kết, đừng ôm một mình.",
+   "Mòn vì quá nhiều trách nhiệm. Giảm tải và chăm lưng, vai.",
+   "Nhiều môn, áp lực lớn. Chia nhỏ bài và bắt đầu từ cái quan trọng nhất."
+  ],
+  "wands-page": [
+   "Người ấy thích bạn và gửi tín hiệu tinh nghịch. Tò mò và muốn tìm hiểu.",
+   "Một ý nhỏ đem lại thu nhập. Bắt đầu với nó.",
+   "Năng lượng, sôi nổi. Thử môn thể thao mới.",
+   "Háo hức học điều mới; khóa ngắn đáng tiền."
+  ],
+  "wands-knight": [
+   "Người ấy lao đến đầy đam mê nhưng vội. Tận hưởng và coi chừng tâm trạng thất thường.",
+   "Quyết định tiền nhanh. Nghĩ trước khi tiêu.",
+   "Năng lượng cao; coi chừng chấn thương vì liều.",
+   "Nhiệt tình nhiều, kiên nhẫn ít. Làm cho xong điều đã bắt đầu."
+  ],
+  "wands-queen": [
+   "Người ấy thấy bạn cuốn hút, tự tin và ngưỡng mộ cá tính mạnh.",
+   "Sự tự tin đem lại tiền và khách.",
+   "Khỏe mạnh, đầy sức sống. Chăm mình như chăm người.",
+   "Tự tin, tỏa sáng khi thuyết trình và thảo luận."
+  ],
+  "wands-king": [
+   "Người ấy muốn bạn nghiêm túc, nồng nhiệt và chủ động trong mối quan hệ.",
+   "Tầm nhìn tài chính mạnh và dự án lớn thành công.",
+   "Năng lượng mạnh, đừng ép cơ thể quá giới hạn.",
+   "Lãnh đạo, tham vọng, kế hoạch học dài hơi."
+  ],
+  "cups-1": [
+   "Một tình cảm mới, chân thành nảy sinh với bạn. Trái tim họ mở ra.",
+   "Khởi đầu thu nhập từ việc mình yêu, hoặc được tặng tiền.",
+   "Tâm an hiện ra ở thân. Uống nước và chăm cảm xúc.",
+   "Mê một môn hay lĩnh vực mới. Học bằng đam mê sẽ thành."
+  ],
+  "cups-2": [
+   "Cảm xúc hai chiều, sức hút thật. Người ấy thấy bạn đúng là người đồng hành.",
+   "Hợp tác tiền bạc thành công, thương vụ lợi đôi bên.",
+   "Cân bằng, dễ chịu với một người nâng đỡ bên cạnh.",
+   "Học cùng bạn giúp rất nhiều."
+  ],
+  "cups-3": [
+   "Người ấy thích thời gian bên bạn, coi bạn vừa là bạn vừa là người yêu. Bạn bè đưa hai người gần.",
+   "Lãi từ việc nhóm hay sự kiện, chi thêm cho tiệc tùng.",
+   "Tinh thần cao, đừng thức khuya và ăn quá đà.",
+   "Học nhóm thành công và mừng kết quả."
+  ],
+  "cups-4": [
+   "Người ấy đang hờ hững, bận với mình, không thấy điều bạn trao.",
+   "Có cơ hội tiền trước mặt mà bạn bỏ qua. Nhìn lại.",
+   "Chán và uể oải. Đổi nếp và vận động thêm.",
+   "Chán học. Tìm cách mới đánh thức hứng thú."
+  ],
+  "cups-5": [
+   "Người ấy buồn và tiếc một điều giữa hai người, nghĩ về quá khứ hơn hiện tại.",
+   "Mất mát hay thất vọng về tiền, nhưng phần còn lại đủ để làm lại.",
+   "Nỗi buồn rút năng lượng. Nói chuyện với người mình tin.",
+   "Kết quả đáng thất vọng, nhưng vẫn còn cơ hội gỡ."
+  ],
+  "cups-6": [
+   "Người ấy nhớ bạn và những ngày đẹp. Tình xưa quay lại.",
+   "Tiền từ quá khứ hay gia đình giúp.",
+   "Thời gian ở nhà cha mẹ và kỷ niệm đẹp đem lại dễ chịu.",
+   "Quay lại môn cũ hay ôn bài đã học có ích."
+  ],
+  "cups-7": [
+   "Cảm xúc người ấy chưa rõ, tưởng tượng nhiều hơn làm. Đừng dựng trên mơ mộng.",
+   "Nhiều lời mời, có cái là ảo. Chỉ chọn cái thực tế.",
+   "Nghĩ tản mác và lo. Đừng tin mọi điều đọc được về sức khỏe; hỏi người chuyên.",
+   "Phân vân quá nhiều ngả. Chọn một mục tiêu và làm."
+  ],
+  "cups-8": [
+   "Người ấy đang lùi xa vì chưa thấy điều mình tìm. Tình nguội dần, họ muốn sâu hơn.",
+   "Rời nguồn thu không thỏa để tìm cái tốt hơn.",
+   "Tránh xa điều làm cạn cảm xúc; thay đổi đem nhẹ nhõm.",
+   "Bỏ môn hay cách không hợp để tìm cái hợp."
+  ],
+  "cups-9": [
+   "Người ấy hạnh phúc và mãn nguyện với bạn. Mối quan hệ này là điều họ ước.",
+   "Ước mơ tiền bạc thành thật, dễ chịu và thỏa lòng.",
+   "Sức khỏe tốt, vui vẻ; ăn ngọt vừa phải.",
+   "Được kết quả mình mong."
+  ],
+  "cups-10": [
+   "Người ấy mơ mái ấm và gia đình với bạn. Tình đầy và vững.",
+   "Tài chính gia đình ổn, nhà vui.",
+   "Cảm xúc lành mạnh, gia đình vui làm bạn mạnh.",
+   "Thành công khiến cả nhà vui."
+  ],
+  "cups-page": [
+   "Tin nhắn yêu hay ngưỡng mộ e ấp. Tình dịu bắt đầu.",
+   "Một tin tiền nho nhỏ dễ chịu.",
+   "Chăm cảm xúc; tâm an là gốc sức khỏe.",
+   "Ý sáng tạo hay năng khiếu lộ ra trong học."
+  ],
+  "cups-knight": [
+   "Người ấy đến lãng mạn với lời ngỏ chân thành. Tình rõ và muốn nói.",
+   "Lời mời tiền bạc hấp dẫn. Xem kỹ trước khi nhận.",
+   "Cảm xúc và thân thể khá lên. Yên tĩnh và nghệ thuật tốt cho bạn.",
+   "Hăng với môn yêu thích, có lời mời học hấp dẫn."
+  ],
+  "cups-queen": [
+   "Người ấy yêu bạn sâu, dịu và quan tâm cảm xúc của bạn.",
+   "Quản tiền bằng trực giác. Tin linh cảm khi quyết.",
+   "Chăm sức khỏe tinh thần, giấc ngủ và nghỉ ngơi.",
+   "Hiểu sâu qua cảm nhận, suy ngẫm; môn xã hội thuận."
+  ],
+  "cups-king": [
+   "Người ấy yêu chín chắn, điềm tĩnh, giữ cảm xúc. Mối quan hệ vững, an toàn.",
+   "Quyết định tiền khôn ngoan, bình tĩnh.",
+   "Thần kinh êm giữ sức khỏe, tránh kích động.",
+   "Tập trung bình tĩnh, chín chắn trước áp lực."
+  ],
+  "swords-1": [
+   "Người ấy thấy rõ mọi việc và biết mình muốn gì ở bạn. Lời thật sắp đến.",
+   "Quyết định tiền rõ ràng, dứt khoát. Sự thật nằm ở con số.",
+   "Bạn tìm ra rõ vì sao mệt. Theo giải pháp đến cùng.",
+   "Đột phá hiểu biết. Lúc tuyệt cho thi và viết."
+  ],
+  "swords-2": [
+   "Người ấy phân vân giữa bạn và điều khác, né đối mặt.",
+   "Chần chừ chuyện tiền. Gom dữ kiện rồi quyết.",
+   "Căng vì nghĩ nhiều. Cho đầu và mắt bớt mỏi.",
+   "Kẹt giữa hai lựa chọn. Quyết đi, đừng hoãn."
+  ],
+  "swords-3": [
+   "Người ấy bị tổn thương, hoặc lời họ làm bạn đau. Vết đau cần nói thật và chữa lành.",
+   "Mất mát hay thất vọng tiền bạc đau. Rút bài học và làm lại.",
+   "Buồn nặng lòng. Chăm mình, và đi khám nếu đau hay tức ngực.",
+   "Kết quả buồn hay lời phê gắt. Đừng bỏ cuộc."
+  ],
+  "swords-4": [
+   "Người ấy cần thời gian và yên tĩnh. Lùi một chút cho họ nghỉ.",
+   "Lúc để tiền nằm yên; chưa quyết lớn.",
+   "Cơ thể cần ngủ và nghỉ thật. Đừng hoãn.",
+   "Nghỉ ngắn trước kỳ thi rồi trở lại mạnh hơn."
+  ],
+  "swords-5": [
+   "Kiêu và bướng giữa hai người. Người ấy muốn thắng cãi hơn là giữ bạn.",
+   "Tranh chấp tiền. Đừng vì khoản nhỏ mà mất tình.",
+   "Căng và giận làm bạn mòn. Tránh cãi vã.",
+   "Cạnh tranh không sòng phẳng. Chỉ lo phần mình."
+  ],
+  "swords-6": [
+   "Người ấy bỏ lại quá khứ đau và hướng tới khởi đầu êm hơn với bạn.",
+   "Chuyển sang tình hình tiền tốt hơn sau lúc khó.",
+   "Khá dần và hồi phục. Đi xa hay đổi chỗ tốt cho bạn.",
+   "Sang giai đoạn dễ hơn hay chỗ học tốt hơn."
+  ],
+  "swords-7": [
+   "Người ấy chưa bày hết cảm xúc và đang giấu điều gì. Coi chừng bí mật.",
+   "Cẩn thận lừa đảo, trộm cắp; kiểm tra mọi giao dịch.",
+   "Đừng lờ hay giấu dấu hiệu cảnh báo sức khỏe. Đi khám.",
+   "Đừng trông vào gian lận hay đường tắt. Nỗ lực thật mới thành."
+  ],
+  "swords-8": [
+   "Người ấy thấy bị trói, không nói được lòng mình. Nỗi sợ giữ họ lại.",
+   "Bạn thấy kẹt tiền, nhưng lối ra gần hơn bạn nghĩ.",
+   "Lo trói buộc làm bạn mòn. Hít sâu và nói ra điều đang lo.",
+   "Sợ thi, dù bạn biết nhiều hơn mình tưởng."
+  ],
+  "swords-9": [
+   "Người ấy bất an về hai người, đêm nghĩ nhiều.",
+   "Lo tiền cướp giấc ngủ. Một kế hoạch đơn giản đem nhẹ lòng.",
+   "Mất ngủ và lo. Chỉnh giờ ngủ, nhờ giúp nếu lo kéo dài.",
+   "Áp lực thi. Học bình tĩnh và ngủ ngon."
+  ],
+  "swords-10": [
+   "Một chặng giữa hai người kết thúc đau, rồi khởi đầu rõ hơn.",
+   "Lúc tiền tệ nhất đã qua, từ giờ khá lên.",
+   "Kiệt sức sâu bảo bạn dừng hẳn mà nghỉ, cần thì đi khám.",
+   "Hết chặng khó; điều tệ nhất ở sau lưng."
+  ],
+  "swords-page": [
+   "Người ấy tò mò về bạn, quan sát và hỏi thăm.",
+   "Để ý chi tiết và tin tiền bạc.",
+   "Theo dõi sức khỏe và hỏi điều làm mình lo.",
+   "Ham học và nghiên cứu hữu ích. Hỏi thêm."
+  ],
+  "swords-knight": [
+   "Người ấy nói thẳng và nhanh. Cảm xúc trực diện, đôi khi sắc.",
+   "Quyết định tiền nhanh, táo bạo. Nghĩ trước khi vội.",
+   "Vội và căng. Chậm lại, coi chừng đau đầu.",
+   "Tiến nhanh. Soát bài trước khi nộp."
+  ],
+  "swords-queen": [
+   "Người ấy tôn trọng bạn nhưng giữ tim mình và đặt giới hạn rõ.",
+   "Quản tiền khôn, rõ. Đừng dễ cho vay.",
+   "Đầu óc sáng và quyết định sức khỏe dứt khoát.",
+   "Tư duy logic, kết quả cao ở môn cần đầu óc sắc."
+  ],
+  "swords-king": [
+   "Người ấy đến với bạn bằng đầu hơn tim, nhưng nghiêm túc và thật thà.",
+   "Quyết định tiền bằng lý lẽ và phân tích. Hỏi chuyên gia.",
+   "Theo lời bác sĩ chuyên khoa và giữ đúng điều trị.",
+   "Tư duy phân tích, mạnh môn khoa học."
+  ],
+  "pentacles-1": [
+   "Người ấy muốn điều thật và vững với bạn. Tình nghiêm túc bắt đầu.",
+   "Cơ hội tiền thật và thu nhập mới.",
+   "Khởi đầu tốt cho sức khỏe và thói quen mới có ích.",
+   "Cơ hội học hay học bổng. Nắm lấy."
+  ],
+  "pentacles-2": [
+   "Người ấy cố cân bạn với bao việc khác. Tình có đó, nhưng họ phân tâm.",
+   "Cân thu chi. Sắp xếp ngân sách.",
+   "Cân bằng làm và nghỉ lúc này quan trọng.",
+   "Xoay nhiều môn. Chia thời gian cho tốt."
+  ],
+  "pentacles-3": [
+   "Người ấy muốn xây điều thật với bạn, từng bước.",
+   "Lãi từ việc tay nghề và làm nhóm.",
+   "Theo kế hoạch sức khỏe cùng người chuyên.",
+   "Làm nhóm thành công, công sức được ghi nhận."
+  ],
+  "pentacles-4": [
+   "Người ấy giữ bạn và sợ mất, nhưng khó nói ra.",
+   "Tiết kiệm và ổn, nhưng đừng bóp mình quá.",
+   "Cơ căng vì ôm lo. Thả lỏng.",
+   "Ghi nhớ và nắm chắc kiến thức; đừng ngại thử."
+  ],
+  "pentacles-5": [
+   "Người ấy thấy cô đơn hay chưa đủ tốt. Họ cần bạn nâng đỡ.",
+   "Kẹt tiền tạm thời. Nhờ giúp, đừng ngại.",
+   "Mệt và thiếu sức. Chăm ăn uống, đi khám nếu mệt kéo dài.",
+   "Vướng một môn. Hỏi thầy cô hay bạn."
+  ],
+  "pentacles-6": [
+   "Người ấy rộng lòng cho tình cảm và quan tâm. Mối quan hệ cho nhận hai chiều.",
+   "Được giúp tiền hay được trả nợ. Cho và nhận cân bằng.",
+   "Người khác nâng đỡ làm bạn mạnh, đừng từ chối.",
+   "Được thầy cô giúp hay học bổng. Chia sẻ điều mình biết."
+  ],
+  "pentacles-7": [
+   "Người ấy đang chờ xem chuyện đi về đâu. Tình lớn chậm.",
+   "Khoản đầu tư cần thời gian. Kiên nhẫn chờ.",
+   "Kết quả thói quen lành mạnh đến chậm. Cứ giữ.",
+   "Công sức sắp được đền. Kiên nhẫn chờ kết quả."
+  ],
+  "pentacles-8": [
+   "Người ấy vun đắp nghiêm túc và muốn xứng với bạn.",
+   "Thu nhập từ việc cẩn thận, có tay nghề.",
+   "Giữ thói quen lành mạnh mỗi ngày sẽ có kết quả.",
+   "Chăm chỉ luyện tập; kỹ năng khá lên từng ngày."
+  ],
+  "pentacles-9": [
+   "Người ấy tôn trọng sự độc lập và ngưỡng mộ thành công của bạn.",
+   "Tự chủ tài chính và sung sướng do mình làm ra.",
+   "Sức khỏe tốt, thoải mái. Tự chiều mình chút.",
+   "Thành tích cho bạn tự tin và tự lập."
+  ],
+  "pentacles-10": [
+   "Người ấy nghĩ đến đường dài và gia đình với bạn.",
+   "Của cải và ổn định gia đình lâu dài.",
+   "Sức khỏe ổn, giữ khám định kỳ.",
+   "Thành công dựng tương lai vững."
+  ],
+  "pentacles-page": [
+   "Người ấy bắt đầu với bạn bằng bước chậm, chân thành.",
+   "Cơ hội nhỏ để học và kiếm.",
+   "Học thói quen lành mạnh mới.",
+   "Học sinh chăm và khởi đầu học thực hành."
+  ],
+  "pentacles-knight": [
+   "Vững và chung thủy; không vội, cũng không lùi.",
+   "Tài chính tiến chậm mà chắc.",
+   "Nếp đều đặn giữ sức khỏe.",
+   "Nỗ lực đều đưa bạn đến thành công."
+  ],
+  "pentacles-queen": [
+   "Người ấy chăm bạn bằng việc thiết thực, muốn bạn thoải mái.",
+   "Quản nhà và tiền khéo.",
+   "Chăm thân, ăn và nghỉ.",
+   "Học ngăn nắp, hữu ích, thực tế."
+  ],
+  "pentacles-king": [
+   "Người ấy muốn mối quan hệ an toàn, vững và che chở bạn.",
+   "Thành công tài chính lớn và ổn định.",
+   "Sức khỏe ổn nhờ nếp đều đặn.",
+   "Thành công dẫn đến việc tốt sau tốt nghiệp."
+  ]
+ }
+}
